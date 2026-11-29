@@ -962,6 +962,198 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-11-29",
+      "en": {
+        "titre": "Révision légère : les 5 réflexes de la semaine",
+        "mots": [
+          {
+            "mot": "a shipment",
+            "trad": "une expédition, un envoi (de marchandises)",
+            "exemple": "The shipment left the port of Le Havre this morning."
+          },
+          {
+            "mot": "a refund",
+            "trad": "un remboursement",
+            "exemple": "The customer asked for a full refund."
+          },
+          {
+            "mot": "a warranty",
+            "trad": "une garantie (sur un produit)",
+            "exemple": "This machine comes with a two-year warranty."
+          },
+          {
+            "mot": "to postpone",
+            "trad": "reporter, repousser",
+            "exemple": "We had to postpone the delivery by one week."
+          },
+          {
+            "mot": "a trade fair",
+            "trad": "un salon professionnel",
+            "exemple": "We met our new distributor at a trade fair in Barcelona."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "I have worked here ___ 2023.",
+            "choix": [
+              "for",
+              "since",
+              "during"
+            ],
+            "reponse": 1,
+            "explication": "2023 est un point de départ → since."
+          },
+          {
+            "type": "qcm",
+            "question": "« Actuellement, je cherche un stage » se dit :",
+            "choix": [
+              "Actually, I am looking for an internship.",
+              "Currently, I am looking for an internship.",
+              "Eventually, I am looking for an internship."
+            ],
+            "reponse": 1,
+            "explication": "Actuellement = currently. Actually = en fait : c'est un faux ami."
+          },
+          {
+            "type": "trou",
+            "phrase": "If the client ___ (call) back, I will send the documents.",
+            "reponse": [
+              "calls"
+            ],
+            "explication": "Après if, présent simple (calls avec le -s de la 3e personne), jamais will."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quel mot le -ed ajoute-t-il une syllabe (/ɪd/) ?",
+            "choix": [
+              "shipped",
+              "needed",
+              "called"
+            ],
+            "reponse": 1,
+            "explication": "needed se termine par d → /ɪd/ : « nee-did ». shipped = /t/, called = /d/."
+          },
+          {
+            "type": "trou",
+            "phrase": "We have known each other ___ ten years.",
+            "reponse": [
+              "for"
+            ],
+            "explication": "ten years est une durée → for."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous avons reporté la réunion à lundi.",
+            "mots": [
+              "to",
+              "postponed",
+              "have",
+              "the",
+              "We",
+              "meeting",
+              "Monday"
+            ],
+            "reponse": "We have postponed the meeting to Monday"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Révision légère : les 5 pièges à éviter",
+        "mots": [
+          {
+            "mot": "el reembolso",
+            "trad": "le remboursement",
+            "exemple": "El cliente ha pedido el reembolso completo."
+          },
+          {
+            "mot": "la garantía",
+            "trad": "la garantie",
+            "exemple": "La garantía cubre cualquier defecto de fabricación."
+          },
+          {
+            "mot": "aplazar",
+            "trad": "reporter, repousser",
+            "exemple": "Hemos tenido que aplazar la reunión hasta el martes."
+          },
+          {
+            "mot": "el embalaje",
+            "trad": "l'emballage",
+            "exemple": "El embalaje debe proteger la mercancía durante el transporte."
+          },
+          {
+            "mot": "la entrevista de trabajo",
+            "trad": "l'entretien d'embauche",
+            "exemple": "Tengo una entrevista de trabajo el jueves por la mañana."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Cuando ___ el pedido, te llamaré.",
+            "choix": [
+              "llegará",
+              "llegue",
+              "llega"
+            ],
+            "reponse": 1,
+            "explication": "Cuando + action future → subjonctif présent : llegue."
+          },
+          {
+            "type": "qcm",
+            "question": "« Le succès du produit » se dit :",
+            "choix": [
+              "la salida del producto",
+              "el éxito del producto",
+              "el suceso del producto"
+            ],
+            "reponse": 1,
+            "explication": "El éxito = le succès. La salida = la sortie ; el suceso = un fait divers."
+          },
+          {
+            "type": "trou",
+            "phrase": "Necesito el informe ___ el lunes.",
+            "reponse": [
+              "para"
+            ],
+            "explication": "Échéance → para."
+          },
+          {
+            "type": "trou",
+            "phrase": "No sé ___ (où) está la oficina.",
+            "reponse": [
+              "dónde"
+            ],
+            "explication": "Interrogatif indirect → tilde quand même : dónde."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans un e-mail à un client, quelle formule choisir ?",
+            "choix": [
+              "¿Puedes mandarme el contrato?",
+              "¿Podría usted enviarnos el contrato?",
+              "Mándame el contrato, porfa."
+            ],
+            "reponse": 1,
+            "explication": "Avec un client, on vouvoie : usted + 3e personne (podría)."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous avons dû reporter la livraison.",
+            "mots": [
+              "la",
+              "aplazar",
+              "Hemos",
+              "entrega",
+              "tenido",
+              "que"
+            ],
+            "reponse": "Hemos tenido que aplazar la entrega"
+          }
+        ]
+      }
     }
   ]
 }

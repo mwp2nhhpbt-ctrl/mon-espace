@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-11-28",
-  "synthese": "L'Espagne vote demain, dimanche 29 novembre : Pedro Sánchez accuse le grand patronat de soutenir la droite, tandis qu'une phrase jugée sexiste de son rival Feijóo agite la fin de campagne. En Europe, la menace russe pèse partout : semaine record d'affaires d'espionnage et achat groupé historique de 400 blindés par cinq pays du Nord. En France, le débat sur l'agriculture se tend autour de l'argent de la PAC et du retour possible d'un pesticide interdit. Côté sport, le Bayern est secoué par les critiques de Kimmich sur la gestion de Musiala.",
+  "date": "2026-11-29",
+  "synthese": "L'Espagne vote aujourd'hui pour ses législatives : la droite (PP) et l'extrême droite (Vox), en tête des sondages, espèrent gouverner ensemble, tandis que la gauche de Pedro Sánchez croit à une remontée de dernière minute. Si Vox entre au gouvernement, ce serait une première depuis la fin du franquisme, et les petits partis régionaux pourraient décider de la majorité de 176 sièges. En France, le coût du plastique non recyclé rappelle que l'écologie a aussi un prix pour le budget de l'État : 1,4 milliard d'euros par an versés à l'UE. Côté défense, l'Europe continue de s'armer face à la Russie, jusqu'au Luxembourg qui prépare l'achat d'une défense antiaérienne longue portée. Week-end calme ailleurs : pas d'actualité foot fraîche dans nos sources gratuites, mais des nouveautés rap et U2 de retour sur scène.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,118 +27,93 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "PAC : l'argent agricole risque de profiter surtout à l'agriculture intensive",
-      "resume": "L'État et les syndicats agricoles se battent pour garder le budget national de la Politique agricole commune (PAC), l'enveloppe européenne qui fait vivre beaucoup de fermes. Reporterre alerte : sans conditions, cet argent pourrait financer de plus en plus l'agriculture intensive plutôt que des pratiques durables.",
-      "source": "Reporterre",
-      "url": "https://reporterre.net/Les-paysans-se-battent-pour-l-argent-de-la-PAC-mais-celui-ci-risque-de-servir-l",
-      "bord": "gauche"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Betteraves : un pesticide interdit pourrait revenir par dérogation",
-      "resume": "Le gouvernement pourrait autoriser à titre exceptionnel le flupyradifurone, un insecticide réclamé par les producteurs de betteraves sucrières. Problème soulevé par Reporterre : l'agence sanitaire ANSES n'a pas rendu d'avis, et son silence vaut normalement refus.",
-      "source": "Reporterre",
-      "url": "https://reporterre.net/La-guerre-des-betteraves-le-gouvernement-parviendra-t-il-a-reintroduire-un-pesticide",
-      "bord": "gauche"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "En Ille-et-Vilaine, un programme aide les personnes fragiles psychiquement à retrouver un emploi",
-      "resume": "L'association bretonne Apase accompagne environ 207 adultes par an vers le travail grâce à un programme financé par le Fonds social européen (FSE+) ; 19 % des participants trouvent un emploi ou une formation. Un exemple concret de ce que l'argent européen finance près de chez toi, à Rennes et autour.",
+      "titre": "Déchets plastiques : la France paie 1,4 milliard d'euros par an à l'UE",
+      "resume": "Depuis 2021, chaque pays de l'UE verse une contribution calculée sur ses emballages plastiques non recyclés, et la France fait partie des plus gros payeurs. C'est important car cette somme est payée par le budget de l'État, donc par les contribuables, tant que le recyclage reste faible.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/l-europe-en-region/retrouver-le-chemin-de-l-emploi-malgre-les-fragilites-psychiques-le-pari-recompense-de-l-association-bretonne-apase/",
-      "bord": "centre"
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/environnement/pourquoi-la-france-verse-14-milliard-d-euros-par-an-a-l-union-europeenne-pour-ses-dechets-plastiques/"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Des champignons pour dépolluer les sols",
+      "resume": "Reporterre présente des recherches qui utilisent des moisissures pour dégrader des polluants présents dans la terre. C'est une piste moins chère et moins lourde que l'excavation des sols, un enjeu pour les anciennes friches industrielles et agricoles.",
+      "source": "Reporterre",
+      "bord": "gauche",
+      "url": "https://reporterre.net/"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : Pedro Sánchez accuse le grand patronat de soutenir la droite avant le vote de dimanche",
-      "resume": "À deux jours des élections générales du 29 novembre, le Premier ministre socialiste affirme que « le capital et les grandes entreprises » soutiennent la droite et l'extrême droite. Il vise 176 sièges pour la gauche (la majorité absolue) et appelle à une forte participation.",
+      "titre": "Espagne : jour de vote, la gauche espère une « remontada »",
+      "resume": "Les Espagnols votent aujourd'hui pour les législatives : le PP de Feijóo et Vox, en tête des sondages, pensent pouvoir gouverner ensemble, tandis que le PSOE de Sánchez croit à un retour de dernière minute. L'enjeu est historique : Vox n'a jamais participé à un gouvernement national depuis la fin du franquisme.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/pedro-sanchez-capital-gran-empresa-apoyando-derecha-ultraderecha-pais_1_13697070.html",
+      "url": "https://www.eldiario.es/politica/izquierda-cierra-campana-ilusionada-remontada-pp-vox-seguros-gobernar-pese-patinazos_1_13698983.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Fin de campagne en Espagne : le « calladita » de Feijóo fait polémique",
-      "resume": "Lors du débat à quatre, le chef de la droite (PP) Alberto Núñez Feijóo a lancé « et vous, taisez-vous » à Ada Colau (gauche), ce qui a été jugé sexiste. Il dit avoir parlé du silence sur la corruption et propose de retirer la phrase si elle a blessé quelqu'un.",
+      "titre": "Les 17 provinces qui feront basculer l'élection espagnole",
+      "resume": "Selon elDiario.es, 28 sièges se jouent entre gauche et droite dans 17 provinces, Almería étant la plus serrée. Avec le système électoral espagnol par province, quelques milliers de voix peuvent décider de la majorité de 176 sièges.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/feijoo-enreda-polemica-calladita-referirse-ada-colau-mujeres-no-calladitas_1_13697743.html",
+      "url": "https://www.eldiario.es/politica/mapa-17-provincias-izquierda-derecha-disputan-escanos-son-batallas-clave-elecciones-generales_1_13699828.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Espionnage russe : l'Europe vit sa semaine la plus agitée",
-      "resume": "Entre le 21 et le 27 novembre, 32 actions hostiles contre l'Europe ont été recensées, dont 18 attribuées à la Russie ou soupçonnées de l'être. C'est la semaine la plus chargée depuis le début du suivi, avec un nombre record d'affaires d'espionnage.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/27/leurope-fait-face-a-une-vague-daffaires-despionnage-russe/"
+      "titre": "Vote sous haute surveillance : 38,6 millions d'électeurs et cybersécurité renforcée",
+      "resume": "Le gouvernement espagnol promet un scrutin « normal » avec plus de 100 000 agents mobilisés et une protection renforcée contre les cyberattaques. Après les affaires d'espionnage russe en Europe, la sécurité des élections est devenue un sujet à part entière.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/gobierno-garantiza-normalidad-plenas-garantias-durante-elecciones-refuerza-ciberseguridad_1_13701378.html",
+      "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Asie : la France absente des grands sommets de novembre",
-      "resume": "Aux sommets de l'ASEAN à Manille et de l'APEC à Shenzhen, Donald Trump était présent mais ni la France ni l'UE. L'IRIS analyse la place de la France dans la région, alors qu'Emmanuel Macron a visité le Cambodge et la Malaisie.",
-      "source": "IRIS",
-      "url": "https://www.iris-france.org/retours-sur-les-sommets-asiatiques-quelle-place-pour-la-france-dans-la-region/"
+      "titre": "Que pense vraiment Vox ?",
+      "resume": "Le Grand Continent interroge Miguel Ángel Quintana Paz, présenté comme l'intellectuel de référence de l'extrême droite espagnole, sur l'Europe, l'immigration et l'école de formation du parti. Utile pour comprendre ce que porterait Vox s'il entrait au gouvernement après le vote.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/11/28/que-pense-vraiment-vox/"
     },
     {
       "rubrique": "geo",
-      "titre": "Sanctions : un accord trouvé pour racheter les actifs internationaux de Lukoil",
-      "resume": "Un consortium mené par l'Américain Todd Boehly veut racheter les actifs énergétiques hors de Russie du pétrolier Lukoil, sanctionné par Washington depuis plus d'un an, pour environ 10 milliards de dollars en actions. L'accord doit encore être validé par l'OFAC, l'agence américaine des sanctions.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/27/plus-dun-an-apres-limposition-de-sanctions-les-etats-unis-concluent-un-accord-pour-les-actifs-de-lukoil/"
+      "titre": "Sánchez défend son bilan écologique, les écologistes restent critiques",
+      "resume": "Depuis 2018, l'Espagne a fortement développé le solaire et l'éolien sous la gauche, mais les associations jugent le bilan incomplet sur d'autres sujets environnementaux. Elles craignent un recul si une coalition droite et extrême droite arrive au pouvoir.",
+      "source": "Reporterre",
+      "url": "https://reporterre.net/Le-Premier-ministre-espagnol-Pedro-Sanchez-defend-son-bilan-ecologique-avant-une-election"
     },
     {
       "rubrique": "defense",
-      "titre": "Record : cinq pays de l'OTAN commandent plus de 400 blindés CV90",
-      "resume": "La Suède, la Finlande, la Norvège, la Lituanie et les Pays-Bas achètent ensemble des véhicules de combat suédois pour environ 6 milliards de dollars, le plus gros contrat de l'histoire de BAE Hägglunds. Ces achats groupés répondent à la menace russe sur le flanc nord de l'OTAN.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Des pirates ont pénétré le cloud de l'US Air Force",
-      "resume": "Selon Reuters, des hackers ont infiltré Cloud One, la principale plateforme informatique de l'armée de l'air américaine, découverte lors d'une mise à jour. Des données logistiques, opérationnelles et sur le personnel pourraient être exposées.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Anti-drones : la France lance un pacte avec ses industriels",
-      "resume": "Paris a lancé jusqu'à fin 2027 un pacte avec les industriels pour développer des moyens de lutte contre les drones aériens, maritimes et terrestres. Le but : rapprocher les entreprises, les armées et la DGA, l'agence qui achète les armements.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Ukraine : un drone à réaction abattu au laser, une première",
-      "resume": "L'Ukraine a détruit pour la première fois un drone à réaction avec une arme laser, le « Blysk ». Les lasers coûtent très peu par tir, un vrai enjeu face aux vagues de drones russes.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/26/lukraine-a-detruit-pour-la-premiere-fois-un-drone-a-reaction-avec-une-arme-laser/"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Bayern : Kimmich critique le traitement réservé à Musiala",
-      "resume": "Le capitaine Joshua Kimmich juge « indigne du Bayern » la façon dont le club gère Jamal Musiala, atteint d'un problème de santé qui provoque des crises. Une rare critique publique en interne dans un grand club.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Dopage : l'Allemande Laura Freigang privée de Coupe du monde",
-      "resume": "L'attaquante allemande est suspendue 16 mois pour avoir manqué trois contrôles antidopage, et ratera la Coupe du monde féminine 2027. Rater trois contrôles est sanctionné même sans test positif.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50604130/germany-laura-freigang-womens-world-cup",
-      "vo": "en"
+      "titre": "Le Luxembourg veut une défense antiaérienne longue portée d'ici 2028",
+      "resume": "Selon un document parlementaire, le Luxembourg prévoit de signer en 2028 un contrat pour un système sol-air longue portée, et le SAMP/T NG franco-italien fait partie des deux candidats. Même les petits pays de l'OTAN investissent face à la menace des missiles et des drones.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/un-contrat-espere-en-2028-pour-la-defense-sol-air-luxembourgeoise/"
     },
     {
       "rubrique": "rap",
-      "titre": "Le festival Sonorama fête ses 30 ans avec une centaine d'artistes",
-      "resume": "Le festival d'Aranda de Duero (Castille-et-León), un des plus connus d'Espagne, a dévoilé l'affiche de son 30e anniversaire. Un bon indicateur de la scène pop-rock espagnole du moment.",
+      "titre": "Lil Kitty, la rappeuse qui mise tout sur la trap",
+      "resume": "L'Abcdr du Son retrace le parcours de Lil Kitty, révélée par son EP FREAKITTY en 2025, avec une esthétique années 2000 et des prods inspirées des États-Unis. Un bon portrait de la nouvelle génération du rap francophone.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/interviews/interview/lil-kitty-tout-cop-ou-rien/"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "6LACK, Caballero, Leto : les sorties rap de la semaine",
+      "resume": "The Backpackerz fait le tour des projets sortis vendredi, entre rap américain, belge et français. Pratique pour remplir ta playlist du week-end.",
+      "source": "The Backpackerz",
+      "url": "https://www.thebackpackerz.com/"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "U2 rend hommage à Dolly Parton à la mi-temps d'un match NFL",
+      "resume": "U2 a joué un show de mi-temps à Los Angeles la veille de Thanksgiving, avec « Torn », titre de son nouvel album où l'on entend la voix enregistrée de Dolly Parton. Le groupe repart en tournée des stades en 2027, une première depuis 2019.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/sonorama-trigesimo-aniversario/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/u2-ufl-dolly-parton/",
+      "vo": "es"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Within Temptation annonce deux concerts en Espagne en 2027",
+      "resume": "Le groupe néerlandais de metal symphonique jouera à Madrid (Palacio Vistalegre) et à Pamplona (Navarra Arena) en 2027. Signe que les grandes tournées européennes de 2027 se remplissent déjà.",
+      "source": "Mondo Sonoro",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/within-temptation-conciertos/",
       "vo": "es"
     }
   ],
@@ -146,44 +121,48 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Breaking Defense",
-      "titre": "Five NATO nations sign record deal for 400 combat vehicles",
-      "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
+      "source": "Rédigé d'après Defense News (Reuters)",
+      "titre": "Hackers break into the US Air Force's flagship cloud",
+      "url": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
       "texte": [
-        "Five northern European countries have joined forces to buy more than 400 armoured combat vehicles in a single deal worth around $6 billion. Finland, Lithuania, the Netherlands, Norway and Sweden signed contracts this week with BAE Systems Hägglunds, the Swedish manufacturer of the CV90 infantry fighting vehicle. The company's general manager described it as the biggest deal in its history.",
-        "The order is a clear example of joint procurement, a strategy that European governments increasingly favour. By pooling their orders, the five countries can negotiate better prices, share maintenance and make their armies work together more easily. Sweden's defence procurement agency signed the main contract, and each country then signs its own agreement.",
-        "The figures vary from one buyer to another. Finland is the largest customer, with 160 vehicles, a budget of €2.8 billion and an option for 100 more. Part of the funding could come from SAFE, the European Union's new loan scheme for defence. Lithuania is buying slightly more than 100 vehicles for about $1.3 billion, Norway 70 and Sweden around 60.",
-        "The context explains the urgency. All five countries see Russia as a direct threat to NATO's northern flank, and Lithuania's defence minister said that receiving the vehicles quickly, ideally before 2030, was crucial for deterrence. However, deliveries are only expected to start in 2029 and could run until 2034, which shows how long it takes the defence industry to scale up.",
-        "BAE has already invested around $450 million to expand its factory in Örnsköldsvik, in northern Sweden, where the hulls are welded. The rest of the assembly will be shared among the buyer nations, a way of creating jobs at home and keeping public opinion on side."
+        "Hackers have breached Cloud One, the computing platform at the heart of the US Air Force's digital systems, according to three people familiar with the matter quoted by Reuters. The intrusion was discovered within roughly the past month, while engineers were upgrading the system, and it could put a large amount of sensitive data at risk, from tactical information to personnel and logistics records.",
+        "Launched in 2017 as a \"one-stop shop\" for the Air Force's IT needs, Cloud One combines services from Microsoft, Amazon, Oracle and Google's parent company Alphabet. It hosts critical tools, including a system that gathers air-defence radar data across North America and another that tracks bombs and missiles at more than 200 Air Force sites.",
+        "According to one source, the attackers exploited a software vulnerability to reach the platform's \"control plane\", the layer that manages the whole system. In theory, that could reveal the status of military aircraft or the movement of spare parts. Reuters could not confirm who was behind the attack or whether any data was actually stolen. The Air Force said it does not comment on the security of specific networks.",
+        "The consequences are already visible. Migrations of back-office applications have been paused, some updates have been blocked, and certain users have lost their administrator rights. US Cyber Command has reportedly been called in to assess the damage.",
+        "The breach is the latest in a string of cyber incidents affecting the US government, including attacks on the FBI, the Treasury and two intelligence agencies. Ironically, Cloud One's leaders had boasted in 2023 of a \"100% success rate\" against intrusion attempts."
       ],
       "vocab": [
         {
-          "mot": "to join forces",
-          "trad": "s'associer, unir ses forces"
+          "mot": "to breach",
+          "trad": "pénétrer (un système), percer une défense"
         },
         {
-          "mot": "joint procurement",
-          "trad": "achat groupé (entre États)"
+          "mot": "familiar with the matter",
+          "trad": "au courant du dossier"
         },
         {
-          "mot": "to pool",
-          "trad": "mettre en commun"
+          "mot": "a vulnerability",
+          "trad": "une faille (de sécurité)"
         },
         {
-          "mot": "a loan scheme",
-          "trad": "un dispositif de prêts"
+          "mot": "to put at risk",
+          "trad": "mettre en danger"
         },
         {
-          "mot": "deterrence",
-          "trad": "la dissuasion"
+          "mot": "spare parts",
+          "trad": "les pièces détachées"
         },
         {
-          "mot": "to scale up",
-          "trad": "monter en puissance, augmenter la production"
+          "mot": "to assess the damage",
+          "trad": "évaluer les dégâts"
         },
         {
-          "mot": "to keep someone on side",
-          "trad": "garder quelqu'un de son côté"
+          "mot": "to boast",
+          "trad": "se vanter"
+        },
+        {
+          "mot": "a string of",
+          "trad": "une série de"
         }
       ]
     },
@@ -191,43 +170,47 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Sánchez cierra la campaña acusando a la gran empresa de apoyar a la derecha",
-      "url": "https://www.eldiario.es/politica/pedro-sanchez-capital-gran-empresa-apoyando-derecha-ultraderecha-pais_1_13697070.html",
+      "titre": "España vota entre la confianza del PP y la esperanza de la izquierda",
+      "url": "https://www.eldiario.es/politica/izquierda-cierra-campana-ilusionada-remontada-pp-vox-seguros-gobernar-pese-patinazos_1_13698983.html",
       "texte": [
-        "A dos días de las elecciones generales del 29 de noviembre, el presidente del Gobierno, Pedro Sánchez, ha endurecido su discurso. En una entrevista con elDiario.es, el candidato socialista afirma que «el capital y la gran empresa» están apoyando a la derecha y a la ultraderecha, y les acusa de haber contribuido a normalizar a Vox.",
-        "Sánchez cree que todavía existe una oportunidad de lograr una victoria histórica, pero insiste en que todo depende de la movilización. Por eso pide una participación del 75 % o más. Se fija tres objetivos: que el PP y Vox no sumen una mayoría, que los partidos progresistas alcancen 176 escaños, es decir, la mayoría absoluta en el Congreso, y que el PSOE vuelva a ser la primera fuerza.",
-        "En el terreno económico, el presidente defiende su balance. Según sus cifras, el salario medio ha subido un 28 % mientras que la inflación acumulada ha sido del 23 %, lo que supondría una ganancia de poder adquisitivo. También promete consolidar la ley estatal de vivienda y dedicar el 1 % del PIB a políticas de vivienda, uno de los grandes problemas para los jóvenes, y anuncia 19.000 millones de euros de inversión en el ferrocarril.",
-        "La entrevista tiene también un tono autocrítico: Sánchez pide perdón por haber confiado en su exministro José Luis Ábalos, al que califica de «gran decepción». Al mismo tiempo, ataca a su rival, Alberto Núñez Feijóo, a quien reprocha haber convertido el insulto y la mentira en un método político.",
-        "El domingo, los españoles decidirán si estos argumentos bastan para prolongar un Gobierno de izquierdas o si se abre la puerta a un cambio de mayoría."
+        "Unos 38,6 millones de españoles están llamados a las urnas este domingo 29 de noviembre en unas elecciones generales que pueden cambiar el rumbo del país. La campaña terminó con un panorama distinto al que dibujaban las encuestas hace un mes: el PSOE y el Frente Amplio, que parecían lejos de renovar el Gobierno de coalición, hablan ahora de una posible «remontada».",
+        "En el otro lado, el PP y Vox dan por hecho que Alberto Núñez Feijóo llegará a La Moncloa. La gran incógnita es si Vox entrará en el Gobierno, algo que no ocurre con la extrema derecha desde el final de la dictadura. Feijóo, que prometió dimitir si no logra gobernar, insiste en que esta vez no se quedará a las puertas del poder, como en 2023.",
+        "La campaña conservadora no ha estado libre de polémicas: el candidato rechazó entrevistas en la televisión pública y uno de sus mítines dejó cientos de sillas vacías. Además, Vox ha propuesto recortar a la mitad el gasto público, unos 112.000 millones de euros, una cifra que preocupa a muchos economistas.",
+        "Los socialistas, por su parte, aseguran que sus sondeos internos los sitúan primeros, con algo más del 30 % de los votos, aunque se trata de datos del propio partido. La izquierda cree que la huelga general del 11 de noviembre y el accidente ferroviario de Urda han movilizado a su electorado.",
+        "Para gobernar hace falta una mayoría de 176 escaños. Por eso, los partidos pequeños, como el PNV, EH Bildu, el BNG o Coalición Canaria, podrían tener la llave del próximo Gobierno."
       ],
       "vocab": [
         {
-          "mot": "endurecer el discurso",
-          "trad": "durcir le ton"
+          "mot": "acudir a las urnas",
+          "trad": "aller voter"
         },
         {
-          "mot": "la movilización",
-          "trad": "la mobilisation (des électeurs)"
+          "mot": "el rumbo",
+          "trad": "la direction, le cap"
         },
         {
-          "mot": "el escaño",
-          "trad": "le siège (de député)"
+          "mot": "la remontada",
+          "trad": "le retour au score, la remontée"
         },
         {
-          "mot": "el balance",
-          "trad": "le bilan"
+          "mot": "dar por hecho",
+          "trad": "considérer comme acquis"
         },
         {
-          "mot": "el poder adquisitivo",
-          "trad": "le pouvoir d'achat"
+          "mot": "la incógnita",
+          "trad": "l'inconnue, la question en suspens"
         },
         {
-          "mot": "el ferrocarril",
-          "trad": "le chemin de fer"
+          "mot": "dimitir",
+          "trad": "démissionner"
         },
         {
-          "mot": "pedir perdón",
-          "trad": "demander pardon, s'excuser"
+          "mot": "recortar el gasto público",
+          "trad": "réduire les dépenses publiques"
+        },
+        {
+          "mot": "tener la llave",
+          "trad": "détenir la clé, être décisif"
         }
       ]
     }

@@ -1,281 +1,282 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "en": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Révision : temps du passé, -ed, conditionnels et expressions pro",
+      "type": "Révision légère",
+      "titre": "Révision légère : les 5 réflexes de la semaine",
       "explication": [
-        "Samedi, on fait le tri dans tout ce qu'on a vu cette semaine. Quatre points à garder en tête, avec une règle simple pour chacun.",
-        "**Present perfect ou prétérit ?** Moment précis et terminé (yesterday, ago, in 2024) → **prétérit** : « I met him in 2024 ». Lien avec le présent (for, since, ever, never, already) → **present perfect** : « We have worked together since May ».",
-        "**Le -ed** se prononce **/ɪd/** (syllabe en plus) seulement après t ou d : decided, wanted. Après un son sourd (k, p, s, sh, ch) → **/t/** : worked, finished. Sinon → **/d/** : planned, called. **Les conditionnels** : probable → **if + présent, will** (« If you order today, we will ship tomorrow ») ; hypothèse → **if + prétérit, would** (« If I had more time, I would… »). Jamais de will juste après if.",
-        "**Expressions pro** : to get the ball rolling (lancer), to touch base (faire un point), a ballpark figure (un ordre de grandeur), on the same page (d'accord), to call it a day (s'arrêter là). Entraîne-toi à dire les phrases à voix haute : c'est en les répétant qu'elles sortiront toutes seules en réunion."
+        "Dimanche, on ne charge pas la tête : cinq réflexes rapides, ceux qui reviennent le plus souvent à l'oral. Fais l'évaluation de la semaine dans l'appli après cette leçon.",
+        "**1. since / for** : **since** + point de départ (since Monday, since 2022), **for** + durée (for three years). Les deux appellent le present perfect : « I have studied Spanish for ten years ».",
+        "**2. Pas de will après if** : « If you **send** the quote, I **will** check it ». **3. Le -ed** : seulement /ɪd/ après t ou d (wanted, needed) ; ailleurs on ne rajoute pas de syllabe (worked = « workt », called = « calld »).",
+        "**4. Les mots qui trompent** : **actually** = en fait (pas « actuellement », qui se dit currently) ; **eventually** = finalement. **5. Une expression pro par réunion** : to touch base, a ballpark figure, to call it a day. Dis-les à voix haute, lentement, puis plus vite."
       ],
       "exemples": [
         {
-          "vo": "We have signed three new clients since September.",
-          "fr": "Nous avons signé trois nouveaux clients depuis septembre."
+          "vo": "I have lived in Rennes for three years.",
+          "fr": "J'habite à Rennes depuis trois ans."
         },
         {
-          "vo": "I worked in a shop last summer, and I decided to study trade.",
-          "fr": "J'ai travaillé dans un magasin l'été dernier, et j'ai décidé d'étudier le commerce."
+          "vo": "If the shipment arrives late, we will ask for a refund.",
+          "fr": "Si l'expédition arrive en retard, nous demanderons un remboursement."
         },
         {
-          "vo": "If they lower the price, we will place a bigger order.",
-          "fr": "S'ils baissent le prix, nous passerons une plus grosse commande."
+          "vo": "Actually, the meeting has been postponed to Friday.",
+          "fr": "En fait, la réunion a été reportée à vendredi."
         },
         {
-          "vo": "Let's touch base on Monday to make sure we're on the same page.",
-          "fr": "Faisons un point lundi pour être sûrs d'être d'accord."
+          "vo": "We needed a ballpark figure, so we called the supplier.",
+          "fr": "Il nous fallait un ordre de grandeur, alors nous avons appelé le fournisseur."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "We ___ three new clients since September.",
+          "question": "I have worked here ___ 2023.",
           "choix": [
-            "have signed",
-            "signed",
-            "sign"
+            "for",
+            "since",
+            "during"
           ],
-          "reponse": 0,
-          "explication": "« since September » = lien avec le présent → present perfect."
+          "reponse": 1,
+          "explication": "2023 est un point de départ → since."
         },
         {
           "type": "qcm",
-          "question": "Comment se prononce le -ed de « worked » ?",
+          "question": "« Actuellement, je cherche un stage » se dit :",
           "choix": [
-            "/t/",
-            "/d/",
-            "/ɪd/ (une syllabe en plus)"
+            "Actually, I am looking for an internship.",
+            "Currently, I am looking for an internship.",
+            "Eventually, I am looking for an internship."
           ],
-          "reponse": 0,
-          "explication": "Le k est un son sourd → /t/ : workt."
+          "reponse": 1,
+          "explication": "Actuellement = currently. Actually = en fait : c'est un faux ami."
         },
         {
           "type": "trou",
-          "phrase": "If they ___ (lower) the price, we will place a bulk order.",
+          "phrase": "If the client ___ (call) back, I will send the documents.",
           "reponse": [
-            "lower"
+            "calls"
           ],
-          "explication": "1er conditionnel : if + présent (they lower), puis will."
-        },
-        {
-          "type": "trou",
-          "phrase": "If I ___ (have) more time, I would learn Chinese.",
-          "reponse": [
-            "had"
-          ],
-          "explication": "Hypothèse → if + prétérit (had), puis would."
+          "explication": "Après if, présent simple (calls avec le -s de la 3e personne), jamais will."
         },
         {
           "type": "qcm",
-          "question": "Let's ___ base next Monday to discuss the project.",
+          "question": "Dans quel mot le -ed ajoute-t-il une syllabe (/ɪd/) ?",
           "choix": [
-            "touch",
-            "call",
-            "get"
+            "shipped",
+            "needed",
+            "called"
           ],
-          "reponse": 0,
-          "explication": "L'expression figée est to touch base (faire un point)."
+          "reponse": 1,
+          "explication": "needed se termine par d → /ɪd/ : « nee-did ». shipped = /t/, called = /d/."
+        },
+        {
+          "type": "trou",
+          "phrase": "We have known each other ___ ten years.",
+          "reponse": [
+            "for"
+          ],
+          "explication": "ten years est une durée → for."
         },
         {
           "type": "ordre",
-          "fr": "Nous avons déjà envoyé la facture.",
+          "fr": "Nous avons reporté la réunion à lundi.",
           "mots": [
-            "invoice",
-            "already",
-            "We",
+            "to",
+            "postponed",
+            "have",
             "the",
-            "sent",
-            "have"
+            "We",
+            "meeting",
+            "Monday"
           ],
-          "reponse": "We have already sent the invoice"
+          "reponse": "We have postponed the meeting to Monday"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a forecast",
-        "trad": "une prévision",
-        "exemple": "The sales forecast for next year is very optimistic."
+        "mot": "a shipment",
+        "trad": "une expédition, un envoi (de marchandises)",
+        "exemple": "The shipment left the port of Le Havre this morning."
       },
       {
-        "mot": "a competitor",
-        "trad": "un concurrent",
-        "exemple": "Our main competitor has just lowered its prices."
+        "mot": "a refund",
+        "trad": "un remboursement",
+        "exemple": "The customer asked for a full refund."
       },
       {
-        "mot": "lead time",
-        "trad": "le délai (entre la commande et la livraison)",
-        "exemple": "The lead time for this product is six weeks."
+        "mot": "a warranty",
+        "trad": "une garantie (sur un produit)",
+        "exemple": "This machine comes with a two-year warranty."
       },
       {
-        "mot": "a bottleneck",
-        "trad": "un goulot d'étranglement, un point de blocage",
-        "exemple": "The port has become a bottleneck for our exports."
+        "mot": "to postpone",
+        "trad": "reporter, repousser",
+        "exemple": "We had to postpone the delivery by one week."
       },
       {
-        "mot": "to negotiate",
-        "trad": "négocier",
-        "exemple": "We managed to negotiate a better price with the supplier."
+        "mot": "a trade fair",
+        "trad": "un salon professionnel",
+        "exemple": "We met our new distributor at a trade fair in Barcelona."
       }
     ],
     "oral": {
       "repeter": [
-        "We have worked with this supplier since 2022.",
-        "If you order today, we will ship tomorrow.",
-        "Let's touch base on Monday."
+        "I have lived in Rennes for three years.",
+        "If the shipment arrives late, we will ask for a refund.",
+        "Actually, the meeting has been postponed."
       ],
-      "question": "Tell me about your week: what have you done, and what would you do differently if you could start it again?",
-      "aide": "Utilise le present perfect pour ce qui compte encore (« I have sent five applications »), le prétérit pour un moment précis (« On Tuesday I worked on… »), puis « If I could start again, I would… ». Fais bien entendre le -ed : worked /t/, decided /ɪd/."
+      "question": "What was the best moment of your week, and what are you planning for next week?",
+      "aide": "Deux temps suffisent : le prétérit pour le meilleur moment (« On Thursday, I met… ») et going to pour la semaine prochaine (« Next week, I'm going to… »). Parle 30 secondes sans t'arrêter, même si ce n'est pas parfait : c'est l'objectif."
     },
     "ecrit": {
-      "sujet": "Écris un e-mail (80 à 100 mots) à un fournisseur : tu rappelles depuis quand vous travaillez ensemble, tu expliques qu'un concurrent propose un délai plus court, et tu proposes une condition (« si vous réduisez le délai, nous commanderons plus »).",
+      "sujet": "Écris un court e-mail (80 à 100 mots) à un client anglais : tu expliques que l'expédition de sa commande est reportée de quelques jours, tu t'excuses et tu lui proposes une solution (remboursement des frais de port ou remise).",
       "mots_imposes": [
-        "a competitor",
-        "lead time",
-        "to negotiate"
+        "a shipment",
+        "to postpone",
+        "a refund"
       ],
-      "conseils": "Ouvre par « Dear Mr Brown, ». Utilise « We have worked together since… » (present perfect), puis un 1er conditionnel « If you reduce…, we will… ». Termine par « I look forward to hearing from you. Best regards, »."
+      "conseils": "Commence par « Dear Ms Taylor, ». Écris « Unfortunately, we have had to postpone… », puis un 1er conditionnel « If you prefer, we will… ». Évite actually si tu veux dire « actuellement ». Termine par « We apologise for the inconvenience. Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Révision : subjonctif, tildes, por/para et expressions du bureau",
+      "type": "Révision légère",
+      "titre": "Révision légère : les 5 pièges à éviter",
       "explication": [
-        "On reprend les quatre points de la semaine. Ton espagnol est déjà solide : l'objectif est d'éliminer les petites erreurs qui coûtent des points à l'écrit.",
-        "**Subjonctif** après espero que, es importante que, es necesario que, quiero que, cuando (+ futur), **quand le sujet change** : « Espero que **el cliente conteste** ». Même sujet → infinitif : « Quiero trabajar ». Attention aux irréguliers : sea, haga, tenga, dé.",
-        "**Tilde diacritique** : él (lui) / el (le), mí (moi) / mi (mon), sé (je sais) / se, tú / tu, más / mas. Les mots interrogatifs prennent toujours la tilde : **¿Cuándo? ¿Cuánto? ¿Qué?** **Por ou para** : para = but, destination, échéance, destinataire (para el viernes, sale para Madrid) ; por = cause, prix, échange, moyen (gracias por, por 2.000 euros, por correo).",
-        "**Expressions** : echar una mano (aider), ponerse las pilas (se bouger), meter la pata (faire une gaffe, familier), dar el visto bueno (donner son feu vert), ir al grano (aller droit au but). Garde le registre en tête : dans un e-mail formel, préfère cometer un error à meter la pata."
+        "Ton espagnol est ton point fort : la révision du dimanche sert à verrouiller les petites erreurs qui font perdre des points. Cinq pièges, une règle chacun, puis l'évaluation de la semaine dans l'appli.",
+        "**1. Subjonctif après cuando + futur** : « Cuando **llegue** el pedido, te llamaré » (jamais *cuando llegará*). **2. Por / para** : para = but ou échéance (para el lunes), por = cause, moyen, prix (por correo, por 50 euros).",
+        "**3. La tilde des interrogatifs** : ¿qué?, ¿cuándo?, ¿dónde?, ¿cuánto?, même dans une question indirecte : « No sé **cuándo** llega ». **4. Les faux amis du bureau** : **la carpeta** = le dossier (classeur), **el éxito** = le succès (pas la sortie, qui se dit la salida), **constipado** = enrhumé.",
+        "**5. Le registre** : dans un e-mail à un client, vouvoie avec **usted** et garde les verbes à la 3e personne (« ¿Podría usted enviarnos…? »). Les expressions familières comme meter la pata restent pour les collègues."
       ],
       "exemples": [
         {
-          "vo": "Espero que el proveedor nos conteste antes del viernes.",
-          "fr": "J'espère que le fournisseur nous répondra avant vendredi."
+          "vo": "Cuando llegue el pedido, le enviaremos la factura.",
+          "fr": "Quand la commande arrivera, nous vous enverrons la facture."
         },
         {
-          "vo": "¿Cuánto cuesta el envío a Valencia?",
-          "fr": "Combien coûte l'envoi à Valence ?"
+          "vo": "No sé cuándo se aplazará la reunión.",
+          "fr": "Je ne sais pas quand la réunion sera reportée."
         },
         {
-          "vo": "Necesitamos el informe para el lunes; gracias por tu ayuda.",
-          "fr": "Nous avons besoin du rapport pour lundi ; merci pour ton aide."
+          "vo": "El producto tiene una garantía de dos años.",
+          "fr": "Le produit a une garantie de deux ans."
         },
         {
-          "vo": "Cuando el director dé el visto bueno, firmaremos el contrato.",
-          "fr": "Quand le directeur donnera son feu vert, nous signerons le contrat."
+          "vo": "¿Podría usted confirmarnos el reembolso por correo?",
+          "fr": "Pourriez-vous nous confirmer le remboursement par e-mail ?"
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Espero que el cliente ___ pronto.",
+          "question": "Cuando ___ el pedido, te llamaré.",
           "choix": [
-            "contesta",
-            "conteste",
-            "contestar"
+            "llegará",
+            "llegue",
+            "llega"
           ],
           "reponse": 1,
-          "explication": "Espero que + autre sujet → subjonctif : contestar → conteste."
+          "explication": "Cuando + action future → subjonctif présent : llegue."
         },
         {
           "type": "qcm",
-          "question": "El tren sale ___ Madrid a las ocho.",
+          "question": "« Le succès du produit » se dit :",
           "choix": [
-            "por",
+            "la salida del producto",
+            "el éxito del producto",
+            "el suceso del producto"
+          ],
+          "reponse": 1,
+          "explication": "El éxito = le succès. La salida = la sortie ; el suceso = un fait divers."
+        },
+        {
+          "type": "trou",
+          "phrase": "Necesito el informe ___ el lunes.",
+          "reponse": [
             "para"
           ],
-          "reponse": 1,
-          "explication": "Destination → para."
+          "explication": "Échéance → para."
         },
         {
           "type": "trou",
-          "phrase": "¿___ (combien) cuesta el envío?",
+          "phrase": "No sé ___ (où) está la oficina.",
           "reponse": [
-            "Cuánto",
-            "cuánto"
+            "dónde"
           ],
-          "explication": "Mot interrogatif → tilde : cuánto."
-        },
-        {
-          "type": "trou",
-          "phrase": "Es necesario que ustedes ___ (tener) el pasaporte en regla.",
-          "reponse": [
-            "tengan"
-          ],
-          "explication": "tener → tengo → tenga, ustedes → tengan."
+          "explication": "Interrogatif indirect → tilde quand même : dónde."
         },
         {
           "type": "qcm",
-          "question": "Estamos a dos días del plazo: tenemos que ___.",
+          "question": "Dans un e-mail à un client, quelle formule choisir ?",
           "choix": [
-            "ponernos las pilas",
-            "meter la pata",
-            "dar el visto bueno"
+            "¿Puedes mandarme el contrato?",
+            "¿Podría usted enviarnos el contrato?",
+            "Mándame el contrato, porfa."
           ],
-          "reponse": 0,
-          "explication": "Ponerse las pilas = se bouger, se mettre au travail."
+          "reponse": 1,
+          "explication": "Avec un client, on vouvoie : usted + 3e personne (podría)."
         },
         {
           "type": "ordre",
-          "fr": "Je veux qu'il signe le contrat.",
+          "fr": "Nous avons dû reporter la livraison.",
           "mots": [
-            "firme",
-            "Quiero",
-            "contrato",
-            "él",
-            "el",
+            "la",
+            "aplazar",
+            "Hemos",
+            "entrega",
+            "tenido",
             "que"
           ],
-          "reponse": "Quiero que él firme el contrato"
+          "reponse": "Hemos tenido que aplazar la entrega"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la competencia",
-        "trad": "la concurrence",
-        "exemple": "La competencia en el sector textil es muy fuerte."
+        "mot": "el reembolso",
+        "trad": "le remboursement",
+        "exemple": "El cliente ha pedido el reembolso completo."
       },
       {
-        "mot": "el beneficio",
-        "trad": "le bénéfice, le profit",
-        "exemple": "La empresa ha duplicado sus beneficios este año."
+        "mot": "la garantía",
+        "trad": "la garantie",
+        "exemple": "La garantía cubre cualquier defecto de fabricación."
       },
       {
-        "mot": "la previsión",
-        "trad": "la prévision",
-        "exemple": "Las previsiones de ventas para 2027 son positivas."
+        "mot": "aplazar",
+        "trad": "reporter, repousser",
+        "exemple": "Hemos tenido que aplazar la reunión hasta el martes."
       },
       {
-        "mot": "el cuello de botella",
-        "trad": "le goulot d'étranglement",
-        "exemple": "El puerto se ha convertido en un cuello de botella."
+        "mot": "el embalaje",
+        "trad": "l'emballage",
+        "exemple": "El embalaje debe proteger la mercancía durante el transporte."
       },
       {
-        "mot": "la feria comercial",
-        "trad": "le salon professionnel",
-        "exemple": "Conocimos a nuestro socio en una feria comercial en Madrid."
+        "mot": "la entrevista de trabajo",
+        "trad": "l'entretien d'embauche",
+        "exemple": "Tengo una entrevista de trabajo el jueves por la mañana."
       }
     ],
     "oral": {
       "repeter": [
-        "Espero que el cliente conteste pronto.",
-        "¿Cuánto cuesta el envío?",
-        "Gracias por tu ayuda."
+        "Cuando llegue el pedido, le enviaré la factura.",
+        "No sé cuándo empieza la reunión.",
+        "Hemos tenido que aplazar la entrega."
       ],
-      "question": "¿Qué esperas de tus prácticas del año que viene y qué es importante que aprendas?",
-      "aide": "Réponds avec « Espero que mis prácticas sean… » et « Es importante que aprenda… » : deux subjonctifs à placer. Donne un exemple concret (un pays, un secteur). Vise 4 ou 5 phrases."
+      "question": "Imagina que tienes una entrevista de trabajo mañana: ¿cómo te presentarías en un minuto?",
+      "aide": "Structure en trois temps : qui tu es (« Me llamo Hugues, estudio LEA en Rennes »), ce que tu sais faire (« Hablo inglés y español, tengo experiencia en… »), ce que tu cherches (« Busco unas prácticas en comercio internacional para que pueda… »). Place un subjonctif si tu peux."
     },
     "ecrit": {
-      "sujet": "Écris un e-mail (80 à 100 mots) à un client espagnol rencontré sur un salon : tu le remercies pour l'échange, tu proposes de lui envoyer un devis pour la fin de la semaine et tu dis que tu espères qu'il donnera son feu vert rapidement.",
+      "sujet": "Écris un e-mail (80 à 100 mots) à un client espagnol dont le colis est arrivé avec un emballage abîmé : tu t'excuses, tu rappelles que le produit est sous garantie et tu proposes soit un remplacement, soit un remboursement.",
       "mots_imposes": [
-        "la feria comercial",
-        "dar el visto bueno",
-        "la competencia"
+        "el embalaje",
+        "la garantía",
+        "el reembolso"
       ],
-      "conseils": "Commence par « Estimado señor García: » (deux-points en espagnol). Pense à « gracias por », « para el viernes » et « Espero que + subjonctif ». Termine par « Quedo a su disposición. Un cordial saludo, »."
+      "conseils": "Commence par « Estimada señora López: ». Vouvoie avec usted (« Lamentamos que usted haya recibido… » : subjonctif après lamentar que). Propose « Si lo prefiere, le enviaremos… ». Termine par « Quedamos a su disposición. Un cordial saludo, »."
     }
   }
 }
