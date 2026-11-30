@@ -1,282 +1,286 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "en": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Révision légère : les 5 réflexes de la semaine",
+      "type": "Grammaire",
+      "titre": "La voix passive : « The goods were shipped »",
       "explication": [
-        "Dimanche, on ne charge pas la tête : cinq réflexes rapides, ceux qui reviennent le plus souvent à l'oral. Fais l'évaluation de la semaine dans l'appli après cette leçon.",
-        "**1. since / for** : **since** + point de départ (since Monday, since 2022), **for** + durée (for three years). Les deux appellent le present perfect : « I have studied Spanish for ten years ».",
-        "**2. Pas de will après if** : « If you **send** the quote, I **will** check it ». **3. Le -ed** : seulement /ɪd/ après t ou d (wanted, needed) ; ailleurs on ne rajoute pas de syllabe (worked = « workt », called = « calld »).",
-        "**4. Les mots qui trompent** : **actually** = en fait (pas « actuellement », qui se dit currently) ; **eventually** = finalement. **5. Une expression pro par réunion** : to touch base, a ballpark figure, to call it a day. Dis-les à voix haute, lentement, puis plus vite."
+        "En anglais des affaires, on parle souvent de **ce qui a été fait** plutôt que de **qui l'a fait** : la commande a été expédiée, le contrat a été signé. C'est la **voix passive** : **be** (conjugué au bon temps) + **participe passé**.",
+        "Le temps se porte sur **be** : présent « The goods **are** shipped », prétérit « The goods **were** shipped yesterday », present perfect « The invoice **has been** paid », futur « The samples **will be** sent on Friday », modal « It **can be** delivered tomorrow ».",
+        "Pour dire qui fait l'action, on ajoute **by** : « The contract was signed **by** the CEO ». Mais le plus souvent on l'omet, car c'est inutile ou évident : « Your order has been confirmed ».",
+        "**Piège** : le participe passé des verbes irréguliers (sent, made, paid, built, sold). Et à l'oral, la forme **has been** se réduit souvent à « 's been » : « It's been delivered »."
       ],
       "exemples": [
         {
-          "vo": "I have lived in Rennes for three years.",
-          "fr": "J'habite à Rennes depuis trois ans."
+          "vo": "Your order was shipped yesterday from Le Havre.",
+          "fr": "Votre commande a été expédiée hier depuis Le Havre."
         },
         {
-          "vo": "If the shipment arrives late, we will ask for a refund.",
-          "fr": "Si l'expédition arrive en retard, nous demanderons un remboursement."
+          "vo": "The invoice has already been paid.",
+          "fr": "La facture a déjà été payée."
         },
         {
-          "vo": "Actually, the meeting has been postponed to Friday.",
-          "fr": "En fait, la réunion a été reportée à vendredi."
+          "vo": "The samples will be sent by the end of the week.",
+          "fr": "Les échantillons seront envoyés d'ici la fin de la semaine."
         },
         {
-          "vo": "We needed a ballpark figure, so we called the supplier.",
-          "fr": "Il nous fallait un ordre de grandeur, alors nous avons appelé le fournisseur."
+          "vo": "Most of our products are made in Brittany.",
+          "fr": "La plupart de nos produits sont fabriqués en Bretagne."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "I have worked here ___ 2023.",
+          "question": "The contract ___ by both parties last Monday.",
           "choix": [
-            "for",
-            "since",
-            "during"
+            "was signed",
+            "has signed",
+            "is signing"
           ],
-          "reponse": 1,
-          "explication": "2023 est un point de départ → since."
-        },
-        {
-          "type": "qcm",
-          "question": "« Actuellement, je cherche un stage » se dit :",
-          "choix": [
-            "Actually, I am looking for an internship.",
-            "Currently, I am looking for an internship.",
-            "Eventually, I am looking for an internship."
-          ],
-          "reponse": 1,
-          "explication": "Actuellement = currently. Actually = en fait : c'est un faux ami."
+          "reponse": 0,
+          "explication": "Action passée datée (last Monday) → prétérit passif : was + signed."
         },
         {
           "type": "trou",
-          "phrase": "If the client ___ (call) back, I will send the documents.",
+          "phrase": "The goods ___ (deliver) tomorrow morning.",
           "reponse": [
-            "calls"
+            "will be delivered",
+            "are going to be delivered"
           ],
-          "explication": "Après if, présent simple (calls avec le -s de la 3e personne), jamais will."
+          "explication": "Futur passif : will be + participe passé."
         },
         {
           "type": "qcm",
-          "question": "Dans quel mot le -ed ajoute-t-il une syllabe (/ɪd/) ?",
+          "question": "Quelle phrase est au passif ?",
           "choix": [
-            "shipped",
-            "needed",
-            "called"
+            "We sent the quote.",
+            "The quote was sent.",
+            "We are sending the quote."
           ],
           "reponse": 1,
-          "explication": "needed se termine par d → /ɪd/ : « nee-did ». shipped = /t/, called = /d/."
+          "explication": "Be (was) + participe passé (sent) : le sujet (the quote) subit l'action."
         },
         {
           "type": "trou",
-          "phrase": "We have known each other ___ ten years.",
+          "phrase": "Your payment ___ (receive) — thank you!",
           "reponse": [
-            "for"
+            "has been received"
           ],
-          "explication": "ten years est une durée → for."
+          "explication": "Résultat présent d'une action passée non datée → present perfect passif : has been + received."
+        },
+        {
+          "type": "qcm",
+          "question": "Participe passé de « to sell » :",
+          "choix": [
+            "selled",
+            "sold",
+            "sell"
+          ],
+          "reponse": 1,
+          "explication": "Verbe irrégulier : sell – sold – sold. « The company was sold in 2024. »"
         },
         {
           "type": "ordre",
-          "fr": "Nous avons reporté la réunion à lundi.",
+          "fr": "La réunion a été annulée par le directeur.",
           "mots": [
-            "to",
-            "postponed",
-            "have",
-            "the",
-            "We",
+            "by",
+            "was",
+            "The",
+            "cancelled",
+            "manager",
             "meeting",
-            "Monday"
+            "the"
           ],
-          "reponse": "We have postponed the meeting to Monday"
+          "reponse": "The meeting was cancelled by the manager"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a shipment",
-        "trad": "une expédition, un envoi (de marchandises)",
-        "exemple": "The shipment left the port of Le Havre this morning."
+        "mot": "a purchase order",
+        "trad": "un bon de commande",
+        "exemple": "The purchase order was approved this morning."
       },
       {
-        "mot": "a refund",
-        "trad": "un remboursement",
-        "exemple": "The customer asked for a full refund."
+        "mot": "to dispatch",
+        "trad": "expédier, envoyer",
+        "exemple": "Your parcel will be dispatched within 48 hours."
       },
       {
-        "mot": "a warranty",
-        "trad": "une garantie (sur un produit)",
-        "exemple": "This machine comes with a two-year warranty."
+        "mot": "a customs declaration",
+        "trad": "une déclaration en douane",
+        "exemple": "A customs declaration is required for goods leaving the EU."
       },
       {
-        "mot": "to postpone",
-        "trad": "reporter, repousser",
-        "exemple": "We had to postpone the delivery by one week."
+        "mot": "to comply with",
+        "trad": "respecter, se conformer à",
+        "exemple": "All our products comply with European standards."
       },
       {
-        "mot": "a trade fair",
-        "trad": "un salon professionnel",
-        "exemple": "We met our new distributor at a trade fair in Barcelona."
+        "mot": "a backlog",
+        "trad": "un retard accumulé, des commandes en attente",
+        "exemple": "We have a backlog of orders after the strike."
       }
     ],
     "oral": {
       "repeter": [
-        "I have lived in Rennes for three years.",
-        "If the shipment arrives late, we will ask for a refund.",
-        "Actually, the meeting has been postponed."
+        "Your order was dispatched yesterday.",
+        "The invoice has already been paid.",
+        "All our products comply with European standards."
       ],
-      "question": "What was the best moment of your week, and what are you planning for next week?",
-      "aide": "Deux temps suffisent : le prétérit pour le meilleur moment (« On Thursday, I met… ») et going to pour la semaine prochaine (« Next week, I'm going to… »). Parle 30 secondes sans t'arrêter, même si ce n'est pas parfait : c'est l'objectif."
+      "question": "Can you describe how a product you like is made or delivered?",
+      "aide": "Utilise au moins deux passifs : « It is made in… », « It is shipped by… ». Prononce bien « was » comme « wuz » (faible) et articule le participe : « shipped » = « shipt ». Parle 30 secondes."
     },
     "ecrit": {
-      "sujet": "Écris un court e-mail (80 à 100 mots) à un client anglais : tu expliques que l'expédition de sa commande est reportée de quelques jours, tu t'excuses et tu lui proposes une solution (remboursement des frais de port ou remise).",
+      "sujet": "Écris un court e-mail (80 à 100 mots) à un client anglais pour faire le point sur sa commande : elle a été validée, une partie a déjà été expédiée, le reste sera envoyé la semaine prochaine à cause d'un retard dans l'entrepôt.",
       "mots_imposes": [
-        "a shipment",
-        "to postpone",
-        "a refund"
+        "a purchase order",
+        "to dispatch",
+        "a backlog"
       ],
-      "conseils": "Commence par « Dear Ms Taylor, ». Écris « Unfortunately, we have had to postpone… », puis un 1er conditionnel « If you prefer, we will… ». Évite actually si tu veux dire « actuellement ». Termine par « We apologise for the inconvenience. Kind regards, »."
+      "conseils": "Commence par « Dear Mr Evans, ». Utilise au moins trois passifs à des temps différents : « Your purchase order has been approved », « Part of it was dispatched on… », « The rest will be sent… ». Termine par « Please do not hesitate to contact me. Best regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Révision légère : les 5 pièges à éviter",
+      "type": "Grammaire",
+      "titre": "Si tuviéramos… : l'hypothèse avec le subjonctif imparfait",
       "explication": [
-        "Ton espagnol est ton point fort : la révision du dimanche sert à verrouiller les petites erreurs qui font perdre des points. Cinq pièges, une règle chacun, puis l'évaluation de la semaine dans l'appli.",
-        "**1. Subjonctif après cuando + futur** : « Cuando **llegue** el pedido, te llamaré » (jamais *cuando llegará*). **2. Por / para** : para = but ou échéance (para el lunes), por = cause, moyen, prix (por correo, por 50 euros).",
-        "**3. La tilde des interrogatifs** : ¿qué?, ¿cuándo?, ¿dónde?, ¿cuánto?, même dans une question indirecte : « No sé **cuándo** llega ». **4. Les faux amis du bureau** : **la carpeta** = le dossier (classeur), **el éxito** = le succès (pas la sortie, qui se dit la salida), **constipado** = enrhumé.",
-        "**5. Le registre** : dans un e-mail à un client, vouvoie avec **usted** et garde les verbes à la 3e personne (« ¿Podría usted enviarnos…? »). Les expressions familières comme meter la pata restent pour les collègues."
+        "Pour une hypothèse **peu probable ou imaginaire** (« si nous avions plus de budget, nous embaucherions »), l'espagnol utilise **si + subjonctif imparfait**, puis le **conditionnel** : « **Si tuviéramos** más presupuesto, **contrataríamos** a otra persona ».",
+        "Formation du subjonctif imparfait : on part de la 3e personne du pluriel du passé simple (pretérito indefinido), on enlève **-ron** et on ajoute **-ra, -ras, -ra, -ramos, -rais, -ran**. tuvieron → **tuviera** ; pudieron → **pudiera** ; fueron → **fuera** ; hicieron → **hiciera**. Attention à l'accent du nous : tuv**ié**ramos.",
+        "**Piège n°1 pour un francophone** : jamais de conditionnel après **si**. « Si tendría » est une faute ; on dit « Si **tuviera** ». **Piège n°2** : pour une condition réaliste, on garde le présent : « Si **llega** el pedido hoy, lo **enviamos** mañana ».",
+        "En négociation, c'est l'outil parfait pour proposer sans s'engager : « **Si pidieran** 500 unidades, **podríamos** ofrecerles un 10 % de descuento »."
       ],
       "exemples": [
         {
-          "vo": "Cuando llegue el pedido, le enviaremos la factura.",
-          "fr": "Quand la commande arrivera, nous vous enverrons la facture."
+          "vo": "Si tuviéramos más presupuesto, abriríamos una oficina en México.",
+          "fr": "Si nous avions plus de budget, nous ouvririons un bureau au Mexique."
         },
         {
-          "vo": "No sé cuándo se aplazará la reunión.",
-          "fr": "Je ne sais pas quand la réunion sera reportée."
+          "vo": "Si el cliente pagara a tiempo, no tendríamos problemas de tesorería.",
+          "fr": "Si le client payait à temps, nous n'aurions pas de problèmes de trésorerie."
         },
         {
-          "vo": "El producto tiene una garantía de dos años.",
-          "fr": "Le produit a une garantie de deux ans."
+          "vo": "Si yo fuera tú, aceptaría las prácticas en Madrid.",
+          "fr": "Si j'étais toi, j'accepterais le stage à Madrid."
         },
         {
-          "vo": "¿Podría usted confirmarnos el reembolso por correo?",
-          "fr": "Pourriez-vous nous confirmer le remboursement par e-mail ?"
+          "vo": "Si pidieran más unidades, podríamos bajar el precio.",
+          "fr": "S'ils commandaient plus d'unités, nous pourrions baisser le prix."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Cuando ___ el pedido, te llamaré.",
+          "question": "Si ___ más tiempo, revisaría el contrato otra vez.",
           "choix": [
-            "llegará",
-            "llegue",
-            "llega"
+            "tendría",
+            "tuviera",
+            "tengo"
           ],
           "reponse": 1,
-          "explication": "Cuando + action future → subjonctif présent : llegue."
-        },
-        {
-          "type": "qcm",
-          "question": "« Le succès du produit » se dit :",
-          "choix": [
-            "la salida del producto",
-            "el éxito del producto",
-            "el suceso del producto"
-          ],
-          "reponse": 1,
-          "explication": "El éxito = le succès. La salida = la sortie ; el suceso = un fait divers."
+          "explication": "Hypothèse irréelle : si + subjonctif imparfait (tuviera), jamais de conditionnel après si."
         },
         {
           "type": "trou",
-          "phrase": "Necesito el informe ___ el lunes.",
+          "phrase": "Si el proveedor ___ (bajar) sus precios, le haríamos un pedido mayor.",
           "reponse": [
-            "para"
+            "bajara",
+            "bajase"
           ],
-          "explication": "Échéance → para."
-        },
-        {
-          "type": "trou",
-          "phrase": "No sé ___ (où) está la oficina.",
-          "reponse": [
-            "dónde"
-          ],
-          "explication": "Interrogatif indirect → tilde quand même : dónde."
+          "explication": "bajaron → baja-ra. La forme en -se (bajase) est aussi correcte."
         },
         {
           "type": "qcm",
-          "question": "Dans un e-mail à un client, quelle formule choisir ?",
+          "question": "Si yo ___ el director, cambiaría la estrategia.",
           "choix": [
-            "¿Puedes mandarme el contrato?",
-            "¿Podría usted enviarnos el contrato?",
-            "Mándame el contrato, porfa."
+            "fuera",
+            "sería",
+            "era"
           ],
-          "reponse": 1,
-          "explication": "Avec un client, on vouvoie : usted + 3e personne (podría)."
+          "reponse": 0,
+          "explication": "Ser : fueron → fuera. « Si yo fuera… » = si j'étais…"
+        },
+        {
+          "type": "trou",
+          "phrase": "Si pudiéramos exportar a Chile, ___ (ganar) nuevos clientes.",
+          "reponse": [
+            "ganaríamos"
+          ],
+          "explication": "Dans la principale : conditionnel (ganar-íamos)."
+        },
+        {
+          "type": "qcm",
+          "question": "Condition réaliste : « Si llega el pedido hoy, lo ___ mañana. »",
+          "choix": [
+            "enviaríamos",
+            "enviáramos",
+            "enviamos"
+          ],
+          "reponse": 2,
+          "explication": "Condition probable → si + présent, puis présent ou futur. Le subjonctif imparfait est réservé à l'hypothèse peu probable."
         },
         {
           "type": "ordre",
-          "fr": "Nous avons dû reporter la livraison.",
+          "fr": "Si j'avais le choix, je ferais mon stage à Valence.",
           "mots": [
-            "la",
-            "aplazar",
-            "Hemos",
-            "entrega",
-            "tenido",
-            "que"
+            "Valencia",
+            "prácticas",
+            "las",
+            "haría",
+            "Si",
+            "elección",
+            "en",
+            "tuviera"
           ],
-          "reponse": "Hemos tenido que aplazar la entrega"
+          "reponse": "Si tuviera elección haría las prácticas en Valencia"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el reembolso",
-        "trad": "le remboursement",
-        "exemple": "El cliente ha pedido el reembolso completo."
+        "mot": "la tesorería",
+        "trad": "la trésorerie",
+        "exemple": "La empresa tiene problemas de tesorería a final de mes."
       },
       {
-        "mot": "la garantía",
-        "trad": "la garantie",
-        "exemple": "La garantía cubre cualquier defecto de fabricación."
+        "mot": "el pedido mínimo",
+        "trad": "la commande minimum",
+        "exemple": "El pedido mínimo es de 200 unidades."
       },
       {
-        "mot": "aplazar",
-        "trad": "reporter, repousser",
-        "exemple": "Hemos tenido que aplazar la reunión hasta el martes."
+        "mot": "la mercancía",
+        "trad": "la marchandise",
+        "exemple": "La mercancía llegó al puerto de Valencia el lunes."
       },
       {
-        "mot": "el embalaje",
-        "trad": "l'emballage",
-        "exemple": "El embalaje debe proteger la mercancía durante el transporte."
+        "mot": "cumplir con",
+        "trad": "respecter (une norme, un engagement)",
+        "exemple": "Nuestros productos cumplen con la normativa europea."
       },
       {
-        "mot": "la entrevista de trabajo",
-        "trad": "l'entretien d'embauche",
-        "exemple": "Tengo una entrevista de trabajo el jueves por la mañana."
+        "mot": "el retraso",
+        "trad": "le retard",
+        "exemple": "Pedimos disculpas por el retraso en la entrega."
       }
     ],
     "oral": {
       "repeter": [
-        "Cuando llegue el pedido, le enviaré la factura.",
-        "No sé cuándo empieza la reunión.",
-        "Hemos tenido que aplazar la entrega."
+        "Si tuviéramos más presupuesto, contrataríamos a otra persona.",
+        "Si yo fuera tú, aceptaría la oferta.",
+        "Si pidieran más unidades, podríamos bajar el precio."
       ],
-      "question": "Imagina que tienes una entrevista de trabajo mañana: ¿cómo te presentarías en un minuto?",
-      "aide": "Structure en trois temps : qui tu es (« Me llamo Hugues, estudio LEA en Rennes »), ce que tu sais faire (« Hablo inglés y español, tengo experiencia en… »), ce que tu cherches (« Busco unas prácticas en comercio internacional para que pueda… »). Place un subjonctif si tu peux."
+      "question": "Si pudieras trabajar en cualquier país del mundo, ¿dónde trabajarías y por qué?",
+      "aide": "Réponds avec la structure complète : « Si pudiera elegir, trabajaría en… porque… ». Glisse au moins deux autres conditionnels (me gustaría, podría). Vise 45 secondes, c'est ta langue forte : travaille la fluidité."
     },
     "ecrit": {
-      "sujet": "Écris un e-mail (80 à 100 mots) à un client espagnol dont le colis est arrivé avec un emballage abîmé : tu t'excuses, tu rappelles que le produit est sous garantie et tu proposes soit un remplacement, soit un remboursement.",
+      "sujet": "Écris un court e-mail (80 à 100 mots) à un fournisseur espagnol : tu lui fais une proposition hypothétique. Si vous commandiez une plus grande quantité, pourrait-il baisser le prix et réduire le délai de livraison ?",
       "mots_imposes": [
-        "el embalaje",
-        "la garantía",
-        "el reembolso"
+        "el pedido mínimo",
+        "la mercancía",
+        "el retraso"
       ],
-      "conseils": "Commence par « Estimada señora López: ». Vouvoie avec usted (« Lamentamos que usted haya recibido… » : subjonctif après lamentar que). Propose « Si lo prefiere, le enviaremos… ». Termine par « Quedamos a su disposición. Un cordial saludo, »."
+      "conseils": "Commence par « Estimado señor García: ». Utilise au moins deux phrases « Si + subjonctif imparfait, conditionnel » (Si duplicáramos el pedido, ¿podría…?). Vérifie l'accent de -ámos : pidiéramos. Termine par « Quedo a la espera de su respuesta. Atentamente, »."
     }
   }
 }

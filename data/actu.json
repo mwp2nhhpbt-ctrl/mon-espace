@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-11-29",
-  "synthese": "L'Espagne vote aujourd'hui pour ses législatives : la droite (PP) et l'extrême droite (Vox), en tête des sondages, espèrent gouverner ensemble, tandis que la gauche de Pedro Sánchez croit à une remontée de dernière minute. Si Vox entre au gouvernement, ce serait une première depuis la fin du franquisme, et les petits partis régionaux pourraient décider de la majorité de 176 sièges. En France, le coût du plastique non recyclé rappelle que l'écologie a aussi un prix pour le budget de l'État : 1,4 milliard d'euros par an versés à l'UE. Côté défense, l'Europe continue de s'armer face à la Russie, jusqu'au Luxembourg qui prépare l'achat d'une défense antiaérienne longue portée. Week-end calme ailleurs : pas d'actualité foot fraîche dans nos sources gratuites, mais des nouveautés rap et U2 de retour sur scène.",
+  "date": "2026-11-30",
+  "synthese": "L'événement du jour vient d'Espagne : aux législatives anticipées de dimanche, les résultats provisoires donnent la majorité absolue au bloc de droite PP-Vox (environ 186 sièges sur 350), loin devant le PSOE de Pedro Sánchez (117), avec une participation en forte hausse. Si cela se confirme, l'extrême droite pourrait entrer au gouvernement espagnol pour la première fois depuis la fin du franquisme. En défense, cinq pays de l'OTAN (dont la Finlande et la Suède) signent une commande record de plus de 400 blindés CV90 face à la menace russe, pendant qu'un rapport alerte sur les attaques hybrides russes en Europe. En France, la question du mal-logement et le coût des déchets plastiques non recyclés (1,4 milliard d'euros par an versés à l'UE) rappellent deux faiblesses du pays. Week-end calme côté sport : aucun média accessible n'a publié d'actu foot récente.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,93 +27,117 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Déchets plastiques : la France paie 1,4 milliard d'euros par an à l'UE",
-      "resume": "Depuis 2021, chaque pays de l'UE verse une contribution calculée sur ses emballages plastiques non recyclés, et la France fait partie des plus gros payeurs. C'est important car cette somme est payée par le budget de l'État, donc par les contribuables, tant que le recyclage reste faible.",
-      "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/environnement/pourquoi-la-france-verse-14-milliard-d-euros-par-an-a-l-union-europeenne-pour-ses-dechets-plastiques/"
+      "titre": "Marseille : la colère contre le mal-logement devient une force politique",
+      "resume": "Un livre du sociologue Kevin Bhema Vacher raconte la mobilisation des Marseillais après l'effondrement des immeubles de la rue d'Aubagne en 2018 (8 morts). C'est important car le logement indigne reste un problème majeur dans les grandes villes françaises, et le livre montre comment une catastrophe locale peut faire naître un mouvement politique.",
+      "source": "Reporterre",
+      "bord": "gauche",
+      "url": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement"
     },
     {
       "rubrique": "politique",
-      "titre": "Des champignons pour dépolluer les sols",
-      "resume": "Reporterre présente des recherches qui utilisent des moisissures pour dégrader des polluants présents dans la terre. C'est une piste moins chère et moins lourde que l'excavation des sols, un enjeu pour les anciennes friches industrielles et agricoles.",
+      "titre": "Déchets plastiques : la France paie 1,4 milliard d'euros par an à l'UE",
+      "resume": "Depuis 2021, chaque pays verse à l'Union une contribution calculée sur ses emballages plastiques non recyclés, et la France est l'un des plus gros payeurs. Cela montre le retard français sur le recyclage et pèse sur un budget national déjà très tendu.",
+      "source": "Toute l'Europe",
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/feed/"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Des plongeurs amateurs au secours des hippocampes du bassin d'Arcachon",
+      "resume": "Des bénévoles recensent les hippocampes pour aider les chercheurs, car leur nombre semble baisser avec la dégradation de leur habitat. C'est un exemple de « science participative », de plus en plus utilisée pour suivre les effets du réchauffement climatique.",
       "source": "Reporterre",
       "bord": "gauche",
-      "url": "https://reporterre.net/"
+      "url": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : jour de vote, la gauche espère une « remontada »",
-      "resume": "Les Espagnols votent aujourd'hui pour les législatives : le PP de Feijóo et Vox, en tête des sondages, pensent pouvoir gouverner ensemble, tandis que le PSOE de Sánchez croit à un retour de dernière minute. L'enjeu est historique : Vox n'a jamais participé à un gouvernement national depuis la fin du franquisme.",
+      "titre": "Espagne : la droite (PP) et l'extrême droite (Vox) en route vers la majorité",
+      "resume": "Aux législatives anticipées de dimanche, les résultats provisoires (environ 79 % des bulletins dépouillés dimanche soir) donnaient 186 sièges au bloc PP-Vox-UPN, au-dessus de la majorité absolue de 176, contre 117 au PSOE de Pedro Sánchez. Si ces chiffres se confirment, Alberto Núñez Feijóo (PP) pourrait former un gouvernement avec Vox, un tournant pour le 4e pays de l'UE.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/izquierda-cierra-campana-ilusionada-remontada-pp-vox-seguros-gobernar-pese-patinazos_1_13698983.html",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Les 17 provinces qui feront basculer l'élection espagnole",
-      "resume": "Selon elDiario.es, 28 sièges se jouent entre gauche et droite dans 17 provinces, Almería étant la plus serrée. Avec le système électoral espagnol par province, quelques milliers de voix peuvent décider de la majorité de 176 sièges.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/mapa-17-provincias-izquierda-derecha-disputan-escanos-son-batallas-clave-elecciones-generales_1_13699828.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Vote sous haute surveillance : 38,6 millions d'électeurs et cybersécurité renforcée",
-      "resume": "Le gouvernement espagnol promet un scrutin « normal » avec plus de 100 000 agents mobilisés et une protection renforcée contre les cyberattaques. Après les affaires d'espionnage russe en Europe, la sécurité des élections est devenue un sujet à part entière.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/gobierno-garantiza-normalidad-plenas-garantias-durante-elecciones-refuerza-ciberseguridad_1_13701378.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Que pense vraiment Vox ?",
-      "resume": "Le Grand Continent interroge Miguel Ángel Quintana Paz, présenté comme l'intellectuel de référence de l'extrême droite espagnole, sur l'Europe, l'immigration et l'école de formation du parti. Utile pour comprendre ce que porterait Vox s'il entrait au gouvernement après le vote.",
+      "titre": "Pourquoi l'Espagne pouvait basculer à droite",
+      "resume": "Pedro Sánchez a convoqué ces élections anticipées parce qu'il ne parvenait plus à faire voter de budget depuis trois ans. Les sondages donnaient environ 15 points d'avance au bloc de droite : cet article explique les causes du vote.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/28/que-pense-vraiment-vox/"
+      "url": "https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/"
     },
     {
       "rubrique": "geo",
-      "titre": "Sánchez défend son bilan écologique, les écologistes restent critiques",
-      "resume": "Depuis 2018, l'Espagne a fortement développé le solaire et l'éolien sous la gauche, mais les associations jugent le bilan incomplet sur d'autres sujets environnementaux. Elles craignent un recul si une coalition droite et extrême droite arrive au pouvoir.",
-      "source": "Reporterre",
-      "url": "https://reporterre.net/Le-Premier-ministre-espagnol-Pedro-Sanchez-defend-son-bilan-ecologique-avant-une-election"
+      "titre": "Le Shandong, la province qui fournit ses dirigeants à la Chine",
+      "resume": "Premier volet d'une série sur les provinces chinoises : le Shandong, sur le fleuve Jaune, pèse lourd dans l'histoire impériale et dans les postes clés de Pékin aujourd'hui. Utile pour comprendre comment le pouvoir chinois se construit de l'intérieur.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/11/29/la-province-qui-gouverne-la-chine/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Attaques hybrides russes : un rapport alerte sur le risque d'incident grave en Europe",
+      "resume": "Sabotages, cyberattaques, drones et désinformation : un rapport estime que ces actions attribuées à la Russie pourraient provoquer un incident sérieux. C'est un enjeu de sécurité pour toute l'UE, au-delà de la guerre en Ukraine.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/feed/"
     },
     {
       "rubrique": "defense",
-      "titre": "Le Luxembourg veut une défense antiaérienne longue portée d'ici 2028",
-      "resume": "Selon un document parlementaire, le Luxembourg prévoit de signer en 2028 un contrat pour un système sol-air longue portée, et le SAMP/T NG franco-italien fait partie des deux candidats. Même les petits pays de l'OTAN investissent face à la menace des missiles et des drones.",
+      "titre": "Record : cinq pays de l'OTAN commandent plus de 400 blindés CV90",
+      "resume": "La Finlande, la Lituanie, les Pays-Bas, la Norvège et la Suède achètent ensemble ces véhicules de combat suédois pour environ 6 milliards de dollars, le plus gros contrat de l'histoire de BAE Hägglunds. Cet achat groupé répond directement à la menace russe sur le flanc nord de l'OTAN ; livraisons à partir de 2029.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Golfe : de nouvelles alliances régionales et une industrie de défense locale",
+      "resume": "Les pays du Golfe (CCG) nouent de nouveaux partenariats, notamment avec le Qatar, la Turquie et autour des drones, et veulent produire davantage d'armement chez eux. Un marché clé pour les industriels européens, dont les français.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Le Luxembourg vise un contrat de défense sol-air en 2028",
+      "resume": "Le Grand-Duché prépare l'achat d'un système de défense antiaérienne, avec une signature espérée en 2028. Même les petits pays européens renforcent leur protection contre les missiles et les drones.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/un-contrat-espere-en-2028-pour-la-defense-sol-air-luxembourgeoise/"
+      "url": "https://www.forcesoperations.com/feed/"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Des pirates informatiques ont pénétré le cloud de l'US Air Force",
+      "resume": "La plateforme Cloud One, qui sert de base informatique à l'armée de l'air américaine, a été piratée. Cela rappelle que la cybersécurité est devenue un front à part entière de la défense.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Lil Kitty, la rappeuse qui mise tout sur la trap",
-      "resume": "L'Abcdr du Son retrace le parcours de Lil Kitty, révélée par son EP FREAKITTY en 2025, avec une esthétique années 2000 et des prods inspirées des États-Unis. Un bon portrait de la nouvelle génération du rap francophone.",
+      "titre": "Lil Kitty, « tout cop ou rien »",
+      "resume": "L'Abcdr du Son publie un long entretien avec Lil Kitty, une voix de la nouvelle scène rap. Une bonne façon de découvrir son parcours et sa musique.",
       "source": "Abcdr du Son",
       "url": "https://www.abcdrduson.com/interviews/interview/lil-kitty-tout-cop-ou-rien/"
     },
     {
       "rubrique": "rap",
-      "titre": "6LACK, Caballero, Leto : les sorties rap de la semaine",
-      "resume": "The Backpackerz fait le tour des projets sortis vendredi, entre rap américain, belge et français. Pratique pour remplir ta playlist du week-end.",
+      "titre": "6LACK, Caballero, Leto… les sorties rap de la semaine",
+      "resume": "La sélection hebdomadaire des nouveaux projets rap, français et américains. Pratique pour savoir quoi écouter cette semaine.",
       "source": "The Backpackerz",
-      "url": "https://www.thebackpackerz.com/"
+      "url": "https://www.thebackpackerz.com/6lack-caballero-leto-les-sorties-rap-de-la-semaine/"
     },
     {
       "rubrique": "rap",
-      "titre": "U2 rend hommage à Dolly Parton à la mi-temps d'un match NFL",
-      "resume": "U2 a joué un show de mi-temps à Los Angeles la veille de Thanksgiving, avec « Torn », titre de son nouvel album où l'on entend la voix enregistrée de Dolly Parton. Le groupe repart en tournée des stades en 2027, une première depuis 2019.",
+      "titre": "Los Planetas annoncent l'album « Amores imposibles en el capitalismo »",
+      "resume": "Le groupe de rock indépendant de Grenade, très influent en Espagne, sortira son nouveau disque le 29 janvier. Un titre qui mêle amour et critique sociale.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/u2-ufl-dolly-parton/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/los-planetas-nuevo-disco/",
       "vo": "es"
     },
     {
       "rubrique": "rap",
-      "titre": "Within Temptation annonce deux concerts en Espagne en 2027",
-      "resume": "Le groupe néerlandais de metal symphonique jouera à Madrid (Palacio Vistalegre) et à Pamplona (Navarra Arena) en 2027. Signe que les grandes tournées européennes de 2027 se remplissent déjà.",
+      "titre": "Le festival Mostra Barcelona 2027 complète son affiche électro",
+      "resume": "Le festival, du 11 au 14 mars à Barcelone, ajoute des artistes d'électro d'avant-garde comme Moritz von Oswald Trio. Barcelone reste une capitale européenne des musiques électroniques.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/within-temptation-conciertos/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/mostra-barcelona-2027-completa-su-cartel-con-electronica-de-vanguardia/",
       "vo": "es"
     }
   ],
@@ -121,48 +145,47 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Defense News (Reuters)",
-      "titre": "Hackers break into the US Air Force's flagship cloud",
-      "url": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+      "source": "Rédigé d'après Breaking Defense",
+      "titre": "Five NATO nations sign record deal for 400 armoured vehicles",
+      "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
       "texte": [
-        "Hackers have breached Cloud One, the computing platform at the heart of the US Air Force's digital systems, according to three people familiar with the matter quoted by Reuters. The intrusion was discovered within roughly the past month, while engineers were upgrading the system, and it could put a large amount of sensitive data at risk, from tactical information to personnel and logistics records.",
-        "Launched in 2017 as a \"one-stop shop\" for the Air Force's IT needs, Cloud One combines services from Microsoft, Amazon, Oracle and Google's parent company Alphabet. It hosts critical tools, including a system that gathers air-defence radar data across North America and another that tracks bombs and missiles at more than 200 Air Force sites.",
-        "According to one source, the attackers exploited a software vulnerability to reach the platform's \"control plane\", the layer that manages the whole system. In theory, that could reveal the status of military aircraft or the movement of spare parts. Reuters could not confirm who was behind the attack or whether any data was actually stolen. The Air Force said it does not comment on the security of specific networks.",
-        "The consequences are already visible. Migrations of back-office applications have been paused, some updates have been blocked, and certain users have lost their administrator rights. US Cyber Command has reportedly been called in to assess the damage.",
-        "The breach is the latest in a string of cyber incidents affecting the US government, including attacks on the FBI, the Treasury and two intelligence agencies. Ironically, Cloud One's leaders had boasted in 2023 of a \"100% success rate\" against intrusion attempts."
+        "Five European members of NATO have signed a joint contract to buy more than 400 CV90 infantry fighting vehicles from BAE Systems Hägglunds, in a deal worth about six billion dollars. The agreement, signed in Stockholm last week, brings together Finland, Lithuania, the Netherlands, Norway and Sweden. The Swedish defence procurement agency, FMV, signed the main contract on behalf of the group, and BAE described it as the largest order in the company's history.",
+        "Finland is the biggest buyer, with 160 vehicles and an option for 100 more, partly financed by low-interest loans from the European Union. Lithuania is purchasing slightly more than 100 vehicles, Norway 70 and Sweden around 60, while the Netherlands has not yet released its figures. Estonia had originally joined the project but pulled out earlier this year and will upgrade its existing fleet instead.",
+        "Officials made no secret of the reason behind the order. Russia's war in Ukraine has pushed countries on NATO's northern flank to rearm quickly, and Lithuania's defence minister said the vehicles would strengthen deterrence. Buying together allows governments to cut costs, standardise equipment and train their soldiers on the same platform.",
+        "Speed, however, remains a challenge. The first deliveries are expected in 2029, with most vehicles arriving between 2030 and 2034. To meet demand, BAE has invested roughly 450 million dollars in its factory in northern Sweden, where the hulls will be welded, while final assembly will take place in each customer country. More than 2,300 CV90s have now been ordered by eleven European nations, making it one of the continent's most successful defence exports."
       ],
       "vocab": [
         {
-          "mot": "to breach",
-          "trad": "pénétrer (un système), percer une défense"
+          "mot": "a joint contract",
+          "trad": "un contrat commun"
         },
         {
-          "mot": "familiar with the matter",
-          "trad": "au courant du dossier"
+          "mot": "infantry fighting vehicle",
+          "trad": "véhicule de combat d'infanterie"
         },
         {
-          "mot": "a vulnerability",
-          "trad": "une faille (de sécurité)"
+          "mot": "procurement agency",
+          "trad": "agence d'achats (d'armement)"
         },
         {
-          "mot": "to put at risk",
-          "trad": "mettre en danger"
+          "mot": "to pull out",
+          "trad": "se retirer"
         },
         {
-          "mot": "spare parts",
-          "trad": "les pièces détachées"
+          "mot": "to rearm",
+          "trad": "se réarmer"
         },
         {
-          "mot": "to assess the damage",
-          "trad": "évaluer les dégâts"
+          "mot": "deterrence",
+          "trad": "la dissuasion"
         },
         {
-          "mot": "to boast",
-          "trad": "se vanter"
+          "mot": "to standardise",
+          "trad": "uniformiser, standardiser"
         },
         {
-          "mot": "a string of",
-          "trad": "une série de"
+          "mot": "to weld",
+          "trad": "souder"
         }
       ]
     },
@@ -170,47 +193,46 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "España vota entre la confianza del PP y la esperanza de la izquierda",
-      "url": "https://www.eldiario.es/politica/izquierda-cierra-campana-ilusionada-remontada-pp-vox-seguros-gobernar-pese-patinazos_1_13698983.html",
+      "titre": "El bloque de la derecha roza la mayoría absoluta en España",
+      "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
       "texte": [
-        "Unos 38,6 millones de españoles están llamados a las urnas este domingo 29 de noviembre en unas elecciones generales que pueden cambiar el rumbo del país. La campaña terminó con un panorama distinto al que dibujaban las encuestas hace un mes: el PSOE y el Frente Amplio, que parecían lejos de renovar el Gobierno de coalición, hablan ahora de una posible «remontada».",
-        "En el otro lado, el PP y Vox dan por hecho que Alberto Núñez Feijóo llegará a La Moncloa. La gran incógnita es si Vox entrará en el Gobierno, algo que no ocurre con la extrema derecha desde el final de la dictadura. Feijóo, que prometió dimitir si no logra gobernar, insiste en que esta vez no se quedará a las puertas del poder, como en 2023.",
-        "La campaña conservadora no ha estado libre de polémicas: el candidato rechazó entrevistas en la televisión pública y uno de sus mítines dejó cientos de sillas vacías. Además, Vox ha propuesto recortar a la mitad el gasto público, unos 112.000 millones de euros, una cifra que preocupa a muchos economistas.",
-        "Los socialistas, por su parte, aseguran que sus sondeos internos los sitúan primeros, con algo más del 30 % de los votos, aunque se trata de datos del propio partido. La izquierda cree que la huelga general del 11 de noviembre y el accidente ferroviario de Urda han movilizado a su electorado.",
-        "Para gobernar hace falta una mayoría de 176 escaños. Por eso, los partidos pequeños, como el PNV, EH Bildu, el BNG o Coalición Canaria, podrían tener la llave del próximo Gobierno."
+        "Las elecciones generales anticipadas del domingo dibujaron un cambio de ciclo político en España. Con cerca del 80 % de los votos escrutados en la noche electoral, el Partido Popular de Alberto Núñez Feijóo se situaba como primera fuerza con unos 133 escaños, mientras que Vox obtenía alrededor de 51. Junto a los dos diputados de UPN, el bloque de la derecha sumaba 186 escaños, por encima de los 176 que marcan la mayoría absoluta en el Congreso.",
+        "El PSOE de Pedro Sánchez, que convocó estos comicios tras tres años sin lograr aprobar unos presupuestos, se quedaba en 117 diputados. Sus posibles socios tampoco salían reforzados: ERC conseguía 11 escaños, Frente Amplio 10 y EH Bildu 7, lejos de las cifras necesarias para repetir una investidura del líder socialista.",
+        "Otro dato llamativo fue la participación. A las seis de la tarde ya había votado más del 68 % del censo, unos quince puntos más que en los comicios de julio de 2023, con subidas especialmente fuertes en Madrid, Cataluña y el País Vasco. Esta movilización puede leerse como un voto de castigo al Gobierno, aunque también podría reflejar la reacción de votantes progresistas ante el avance de la extrema derecha.",
+        "Si se confirman los resultados definitivos, que incluirán el voto de los españoles residentes en el extranjero, Feijóo podría negociar un Ejecutivo con Vox. Sería la primera vez desde el regreso de la democracia que un partido de extrema derecha entra en el Gobierno central, un giro que se seguirá de cerca en Bruselas y en los mercados."
       ],
       "vocab": [
         {
-          "mot": "acudir a las urnas",
-          "trad": "aller voter"
+          "mot": "el escrutinio / escrutado",
+          "trad": "le dépouillement / dépouillé"
         },
         {
-          "mot": "el rumbo",
-          "trad": "la direction, le cap"
+          "mot": "el escaño",
+          "trad": "le siège (de député)"
         },
         {
-          "mot": "la remontada",
-          "trad": "le retour au score, la remontée"
+          "mot": "los comicios",
+          "trad": "les élections"
         },
         {
-          "mot": "dar por hecho",
-          "trad": "considérer comme acquis"
+          "mot": "los presupuestos",
+          "trad": "le budget"
         },
         {
-          "mot": "la incógnita",
-          "trad": "l'inconnue, la question en suspens"
+          "mot": "la investidura",
+          "trad": "le vote d'investiture du chef du gouvernement"
         },
         {
-          "mot": "dimitir",
-          "trad": "démissionner"
+          "mot": "el censo",
+          "trad": "le corps électoral (les inscrits)"
         },
         {
-          "mot": "recortar el gasto público",
-          "trad": "réduire les dépenses publiques"
+          "mot": "el voto de castigo",
+          "trad": "le vote sanction"
         },
         {
-          "mot": "tener la llave",
-          "trad": "détenir la clé, être décisif"
+          "mot": "el Ejecutivo",
+          "trad": "le gouvernement (le pouvoir exécutif)"
         }
       ]
     }
