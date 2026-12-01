@@ -1,195 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-11-24",
-      "en": {
-        "titre": "Present perfect ou prétérit ?",
-        "mots": [
-          {
-            "mot": "a lead",
-            "trad": "un prospect, un contact commercial",
-            "exemple": "We got ten new leads at the trade fair."
-          },
-          {
-            "mot": "to follow up",
-            "trad": "relancer, faire un suivi",
-            "exemple": "I'll follow up with the client on Monday."
-          },
-          {
-            "mot": "a shortlist",
-            "trad": "une liste restreinte (de candidats)",
-            "exemple": "You are on the shortlist for the internship."
-          },
-          {
-            "mot": "to meet a deadline",
-            "trad": "respecter une échéance",
-            "exemple": "We worked late to meet the deadline."
-          },
-          {
-            "mot": "a strength",
-            "trad": "un point fort",
-            "exemple": "My main strength is that I speak three languages."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "I ___ the report yesterday.",
-            "choix": [
-              "have finished",
-              "finished",
-              "finish"
-            ],
-            "reponse": 1,
-            "explication": "« yesterday » = moment précis terminé → prétérit."
-          },
-          {
-            "type": "qcm",
-            "question": "We ___ this supplier for five years.",
-            "choix": [
-              "have known",
-              "knew",
-              "know"
-            ],
-            "reponse": 0,
-            "explication": "« for five years » et c'est toujours vrai → present perfect."
-          },
-          {
-            "type": "trou",
-            "phrase": "Have you ever ___ (be) to Spain?",
-            "reponse": [
-              "been"
-            ],
-            "explication": "Ever + expérience → present perfect : have + participe passé (been)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "I have met the client in 2024.",
-              "I met the client in 2024.",
-              "I meet the client in 2024."
-            ],
-            "reponse": 1,
-            "explication": "« in 2024 » = date précise → prétérit."
-          },
-          {
-            "type": "ordre",
-            "fr": "Elle n'a jamais travaillé à l'étranger.",
-            "mots": [
-              "abroad",
-              "has",
-              "worked",
-              "She",
-              "never"
-            ],
-            "reponse": "She has never worked abroad"
-          },
-          {
-            "type": "trou",
-            "phrase": "They ___ (sign) the deal two days ago.",
-            "reponse": [
-              "signed"
-            ],
-            "explication": "« ago » → prétérit."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Le subjonctif après « es importante que » et « espero que »",
-        "mots": [
-          {
-            "mot": "el presupuesto",
-            "trad": "le devis, le budget",
-            "exemple": "Nos han enviado el presupuesto esta mañana."
-          },
-          {
-            "mot": "el plazo de entrega",
-            "trad": "le délai de livraison",
-            "exemple": "El plazo de entrega es de dos semanas."
-          },
-          {
-            "mot": "las prácticas",
-            "trad": "le stage",
-            "exemple": "Busco unas prácticas en comercio internacional."
-          },
-          {
-            "mot": "rentable",
-            "trad": "rentable",
-            "exemple": "Este mercado no es rentable a corto plazo."
-          },
-          {
-            "mot": "llegar a un acuerdo",
-            "trad": "parvenir à un accord",
-            "exemple": "Por fin llegamos a un acuerdo con el cliente."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Espero que el proveedor ___ los precios.",
-            "choix": [
-              "baja",
-              "baje",
-              "bajar"
-            ],
-            "reponse": 1,
-            "explication": "Espero que + changement de sujet → subjonctif : bajar → baje."
-          },
-          {
-            "type": "trou",
-            "phrase": "Es importante que nosotros ___ (llegar) puntuales.",
-            "reponse": [
-              "lleguemos"
-            ],
-            "explication": "llegar → llegue au subjonctif, nosotros → lleguemos (le -g devient -gu)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "Quiero que trabajar en Madrid.",
-              "Quiero trabajar en Madrid.",
-              "Quiero que trabajo en Madrid."
-            ],
-            "reponse": 1,
-            "explication": "Même sujet (yo… yo) → infinitif, sans « que »."
-          },
-          {
-            "type": "trou",
-            "phrase": "Es necesario que tú ___ (hacer) el informe.",
-            "reponse": [
-              "hagas"
-            ],
-            "explication": "hacer → hago → haga, tú → hagas."
-          },
-          {
-            "type": "ordre",
-            "fr": "J'espère qu'ils me répondent bientôt.",
-            "mots": [
-              "respondan",
-              "Espero",
-              "pronto",
-              "me",
-              "que"
-            ],
-            "reponse": "Espero que me respondan pronto"
-          },
-          {
-            "type": "qcm",
-            "question": "Es importante que el contrato ___ claro.",
-            "choix": [
-              "es",
-              "sea",
-              "está"
-            ],
-            "reponse": 1,
-            "explication": "ser → sea (irrégulier)."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-11-25",
       "en": {
         "titre": "Bien prononcer le -ed du passé",
@@ -1347,6 +1158,202 @@
               "tuviera"
             ],
             "reponse": "Si tuviera elección haría las prácticas en Valencia"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "en": {
+        "titre": "Se faire payer à l'international : payment terms, overdue, wire transfer…",
+        "mots": [
+          {
+            "mot": "payment terms",
+            "trad": "les conditions de paiement",
+            "exemple": "We offer payment terms of 60 days to our regular customers."
+          },
+          {
+            "mot": "overdue",
+            "trad": "en retard (paiement)",
+            "exemple": "Three invoices are still overdue."
+          },
+          {
+            "mot": "a wire transfer",
+            "trad": "un virement bancaire",
+            "exemple": "The wire transfer should reach your account tomorrow."
+          },
+          {
+            "mot": "a letter of credit",
+            "trad": "un crédit documentaire",
+            "exemple": "For this new market, we require a letter of credit."
+          },
+          {
+            "mot": "cash flow",
+            "trad": "la trésorerie, les flux de trésorerie",
+            "exemple": "Late payments hurt a small company's cash flow."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Net 30 » sur une facture veut dire…",
+            "choix": [
+              "30 % de remise",
+              "à payer sous 30 jours",
+              "30 euros de frais"
+            ],
+            "reponse": 1,
+            "explication": "Net 30 = le montant total est à payer dans les 30 jours."
+          },
+          {
+            "type": "trou",
+            "phrase": "The invoice was due on 15 November, so it is now ___ (en retard).",
+            "reponse": [
+              "overdue",
+              "past due"
+            ],
+            "explication": "Overdue (ou past due) = non payé après la date d'échéance."
+          },
+          {
+            "type": "qcm",
+            "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
+            "choix": [
+              "a letter of credit",
+              "a purchase order",
+              "a receipt"
+            ],
+            "reponse": 0,
+            "explication": "A letter of credit (crédit documentaire) : la banque s'engage à payer si les documents sont conformes."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous facturons des frais de retard de 2 %",
+            "mots": [
+              "a",
+              "We",
+              "late",
+              "charge",
+              "2%",
+              "fee"
+            ],
+            "reponse": "We charge a 2% late fee"
+          },
+          {
+            "type": "trou",
+            "phrase": "Please send the remaining ___ (solde dû) by Friday.",
+            "reponse": [
+              "outstanding balance",
+              "balance"
+            ],
+            "explication": "The outstanding balance = la somme qui reste à payer."
+          },
+          {
+            "type": "qcm",
+            "question": "« Our cash flow is tight this month » signifie…",
+            "choix": [
+              "Nos ventes explosent ce mois-ci",
+              "Notre trésorerie est tendue ce mois-ci",
+              "Nos prix sont trop bas ce mois-ci"
+            ],
+            "reponse": 1,
+            "explication": "Cash flow = les entrées et sorties d'argent, la trésorerie. Tight = serré, tendu."
+          }
+        ]
+      },
+      "es": {
+        "titre": "Cobrar y pagar en una empresa : el plazo de pago, el impago, la transferencia…",
+        "mots": [
+          {
+            "mot": "el plazo de pago",
+            "trad": "le délai de paiement",
+            "exemple": "Negociamos un plazo de pago de 45 días."
+          },
+          {
+            "mot": "la transferencia bancaria",
+            "trad": "le virement bancaire",
+            "exemple": "La transferencia bancaria tarda uno o dos días."
+          },
+          {
+            "mot": "el impago",
+            "trad": "l'impayé, le non-paiement",
+            "exemple": "Un solo impago puede poner en peligro a una pyme."
+          },
+          {
+            "mot": "el anticipo",
+            "trad": "l'acompte",
+            "exemple": "El cliente ya ha pagado el anticipo."
+          },
+          {
+            "mot": "el tipo de cambio",
+            "trad": "le taux de change",
+            "exemple": "El tipo de cambio entre el euro y el dólar ha bajado."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Todavía no hemos cobrado » signifie…",
+            "choix": [
+              "Nous n'avons pas encore payé",
+              "Nous n'avons pas encore été payés",
+              "Nous n'avons pas encore commandé"
+            ],
+            "reponse": 1,
+            "explication": "Cobrar = recevoir l'argent, encaisser. Pagar = payer."
+          },
+          {
+            "type": "trou",
+            "phrase": "Le enviaremos el dinero por ___ (virement) bancaria.",
+            "reponse": [
+              "transferencia"
+            ],
+            "explication": "La transferencia bancaria = le virement bancaire."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment dit-on « un impayé » ?",
+            "choix": [
+              "un impago",
+              "un despago",
+              "un sinpago"
+            ],
+            "reponse": 0,
+            "explication": "El impago = le non-paiement. Le verbe correspondant : no pagar / dejar de pagar."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le délai de paiement est de soixante jours",
+            "mots": [
+              "de",
+              "El",
+              "es",
+              "plazo",
+              "sesenta",
+              "pago",
+              "días",
+              "de"
+            ],
+            "reponse": "El plazo de pago es de sesenta días"
+          },
+          {
+            "type": "trou",
+            "phrase": "Antes de fabricar, pedimos un ___ (acompte) del 30 %.",
+            "reponse": [
+              "anticipo",
+              "adelanto"
+            ],
+            "explication": "El anticipo (ou el adelanto) = l'acompte versé à l'avance."
+          },
+          {
+            "type": "qcm",
+            "question": "« La empresa facturó 3 millones de euros » veut dire…",
+            "choix": [
+              "L'entreprise a envoyé 3 millions de factures",
+              "L'entreprise a réalisé 3 millions d'euros de chiffre d'affaires",
+              "L'entreprise doit 3 millions d'euros"
+            ],
+            "reponse": 1,
+            "explication": "Facturar = réaliser un chiffre d'affaires (la facturación)."
           }
         ]
       }

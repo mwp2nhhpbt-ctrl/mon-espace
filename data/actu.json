@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-11-30",
-  "synthese": "L'événement du jour vient d'Espagne : aux législatives anticipées de dimanche, les résultats provisoires donnent la majorité absolue au bloc de droite PP-Vox (environ 186 sièges sur 350), loin devant le PSOE de Pedro Sánchez (117), avec une participation en forte hausse. Si cela se confirme, l'extrême droite pourrait entrer au gouvernement espagnol pour la première fois depuis la fin du franquisme. En défense, cinq pays de l'OTAN (dont la Finlande et la Suède) signent une commande record de plus de 400 blindés CV90 face à la menace russe, pendant qu'un rapport alerte sur les attaques hybrides russes en Europe. En France, la question du mal-logement et le coût des déchets plastiques non recyclés (1,4 milliard d'euros par an versés à l'UE) rappellent deux faiblesses du pays. Week-end calme côté sport : aucun média accessible n'a publié d'actu foot récente.",
+  "date": "2026-12-01",
+  "synthese": "L'Espagne bascule à droite : avec les résultats définitifs, le Parti populaire d'Alberto Núñez Feijóo (134 sièges) et l'extrême droite Vox (52 sièges, record historique) obtiennent ensemble la majorité absolue, ce qui met fin à huit ans de gouvernement de Pedro Sánchez. Ce résultat s'inscrit dans une tendance européenne : l'extrême droite atteint désormais un niveau record dans les cinq pays les plus peuplés de l'Union. Côté guerre en Ukraine, une fuite de données russes suggère que la Russie aurait perdu au moins 490 000 soldats, et la Pologne affirme que des missiles russes tombés sur son sol pendant un exercice allié n'étaient « pas un accident ». Au Moyen-Orient, les États-Unis ont détruit un drone naval iranien soupçonné de poser des mines dans le détroit d'Ormuz, passage clé du pétrole mondial. En sport, le choc Arsenal-Manchester City (2-2) fait polémique à cause de l'arbitrage.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,117 +27,120 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Marseille : la colère contre le mal-logement devient une force politique",
-      "resume": "Un livre du sociologue Kevin Bhema Vacher raconte la mobilisation des Marseillais après l'effondrement des immeubles de la rue d'Aubagne en 2018 (8 morts). C'est important car le logement indigne reste un problème majeur dans les grandes villes françaises, et le livre montre comment une catastrophe locale peut faire naître un mouvement politique.",
+      "titre": "40 parlementaires demandent à l'État de ne pas sacrifier le vélo",
+      "resume": "Dans une tribune, une quarantaine de députés et sénateurs s'opposent aux coupes budgétaires dans les aides au vélo. Pour eux, c'est un investissement rentable pour la santé publique, le pouvoir d'achat et le climat, alors que l'État cherche des économies.",
       "source": "Reporterre",
       "bord": "gauche",
-      "url": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement"
+      "url": "https://reporterre.net/Renoncer-au-velo-la-France-ne-peut-pas-se-le-permettre-l-alerte-de-40-deputes-et"
     },
     {
       "rubrique": "politique",
-      "titre": "Déchets plastiques : la France paie 1,4 milliard d'euros par an à l'UE",
-      "resume": "Depuis 2021, chaque pays verse à l'Union une contribution calculée sur ses emballages plastiques non recyclés, et la France est l'un des plus gros payeurs. Cela montre le retard français sur le recyclage et pèse sur un budget national déjà très tendu.",
-      "source": "Toute l'Europe",
+      "titre": "Paiements : l'Europe dépend encore à 90 % de Visa et Mastercard",
+      "resume": "Une étude de l'IRIS rappelle que deux groupes américains gèrent environ 90 % des paiements par carte transfrontaliers en Europe. C'est un enjeu de souveraineté économique : en cas de crise avec Washington, une partie du commerce européen pourrait être fragilisée, d'où l'intérêt de solutions comme la carte CB ou l'euro numérique.",
+      "source": "IRIS",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/feed/"
+      "url": "https://www.iris-france.org/souverainete-europeenne-des-paiements-2026-2035-de-la-dependance-structurelle-a-la-construction-dune-doctrine-des-paiements-europeenne-2/"
     },
     {
       "rubrique": "politique",
-      "titre": "Des plongeurs amateurs au secours des hippocampes du bassin d'Arcachon",
-      "resume": "Des bénévoles recensent les hippocampes pour aider les chercheurs, car leur nombre semble baisser avec la dégradation de leur habitat. C'est un exemple de « science participative », de plus en plus utilisée pour suivre les effets du réchauffement climatique.",
-      "source": "Reporterre",
-      "bord": "gauche",
-      "url": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes"
+      "titre": "L'extrême droite à un niveau record dans les cinq grands pays de l'UE",
+      "resume": "Pour la première fois, les partis d'extrême droite dépassent 15 % en Allemagne, en France, en Italie, en Espagne et en Pologne en même temps. Leur poids moyen atteint près de 28 %, ce qui change les équilibres pour les futures majorités nationales et européennes.",
+      "source": "Le Grand Continent",
+      "bord": "centre",
+      "url": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : la droite (PP) et l'extrême droite (Vox) en route vers la majorité",
-      "resume": "Aux législatives anticipées de dimanche, les résultats provisoires (environ 79 % des bulletins dépouillés dimanche soir) donnaient 186 sièges au bloc PP-Vox-UPN, au-dessus de la majorité absolue de 176, contre 117 au PSOE de Pedro Sánchez. Si ces chiffres se confirment, Alberto Núñez Feijóo (PP) pourrait former un gouvernement avec Vox, un tournant pour le 4e pays de l'UE.",
+      "titre": "Espagne : Feijóo gagne et pourra gouverner avec Vox",
+      "resume": "Résultats définitifs : le PP obtient 134 sièges et Vox 52, soit 186 sur 350, dix de plus que la majorité absolue ; le PSOE tombe à 116 sièges avec une participation record (plus de 79 %). Pedro Sánchez, qui avait convoqué des élections anticipées après une série de crises, quitte le pouvoir après huit ans.",
       "source": "elDiario.es",
-      "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
+      "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Pourquoi l'Espagne pouvait basculer à droite",
-      "resume": "Pedro Sánchez a convoqué ces élections anticipées parce qu'il ne parvenait plus à faire voter de budget depuis trois ans. Les sondages donnaient environ 15 points d'avance au bloc de droite : cet article explique les causes du vote.",
+      "titre": "Vox promet un changement « profond et total » en Espagne",
+      "resume": "Le Grand Continent traduit et commente le discours de victoire de Santiago Abascal, dont le parti réalise son meilleur score (16 %). Il défend la « priorité nationale », ce qui annonce des négociations difficiles avec le PP pour former le gouvernement.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/"
+      "url": "https://legrandcontinent.eu/fr/2026/11/30/vox-promet-a-lespagne-un-changement-profond-et-total/"
     },
     {
       "rubrique": "geo",
-      "titre": "Le Shandong, la province qui fournit ses dirigeants à la Chine",
-      "resume": "Premier volet d'une série sur les provinces chinoises : le Shandong, sur le fleuve Jaune, pèse lourd dans l'histoire impériale et dans les postes clés de Pékin aujourd'hui. Utile pour comprendre comment le pouvoir chinois se construit de l'intérieur.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/29/la-province-qui-gouverne-la-chine/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Attaques hybrides russes : un rapport alerte sur le risque d'incident grave en Europe",
-      "resume": "Sabotages, cyberattaques, drones et désinformation : un rapport estime que ces actions attribuées à la Russie pourraient provoquer un incident sérieux. C'est un enjeu de sécurité pour toute l'UE, au-delà de la guerre en Ukraine.",
-      "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/feed/"
+      "titre": "Ukraine : au moins 490 000 soldats russes tués, selon une fuite de données",
+      "resume": "Une fuite de statistiques officielles russes, analysée par des médias indépendants, évoque au moins 490 000 morts jusqu'en septembre 2026, et peut-être 720 000. L'IRIS montre que les régions pauvres et les minorités ethniques paient le plus lourd tribut, ce que le Kremlin cherche à cacher.",
+      "source": "IRIS",
+      "url": "https://www.iris-france.org/za-rodinu-une-geopolitique-de-la-mort-en-ukraine/"
     },
     {
       "rubrique": "defense",
-      "titre": "Record : cinq pays de l'OTAN commandent plus de 400 blindés CV90",
-      "resume": "La Finlande, la Lituanie, les Pays-Bas, la Norvège et la Suède achètent ensemble ces véhicules de combat suédois pour environ 6 milliards de dollars, le plus gros contrat de l'histoire de BAE Hägglunds. Cet achat groupé répond directement à la menace russe sur le flanc nord de l'OTAN ; livraisons à partir de 2029.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Golfe : de nouvelles alliances régionales et une industrie de défense locale",
-      "resume": "Les pays du Golfe (CCG) nouent de nouveaux partenariats, notamment avec le Qatar, la Turquie et autour des drones, et veulent produire davantage d'armement chez eux. Un marché clé pour les industriels européens, dont les français.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le Luxembourg vise un contrat de défense sol-air en 2028",
-      "resume": "Le Grand-Duché prépare l'achat d'un système de défense antiaérienne, avec une signature espérée en 2028. Même les petits pays européens renforcent leur protection contre les missiles et les drones.",
-      "source": "FOB",
-      "url": "https://www.forcesoperations.com/feed/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Des pirates informatiques ont pénétré le cloud de l'US Air Force",
-      "resume": "La plateforme Cloud One, qui sert de base informatique à l'armée de l'air américaine, a été piratée. Cela rappelle que la cybersécurité est devenue un front à part entière de la défense.",
+      "titre": "Pologne : des missiles russes « pas un accident » pendant un exercice allié",
+      "resume": "Le 20 novembre, trois missiles de croisière russes sont entrés dans l'espace aérien polonais, l'un tombant près d'un site où s'entraînait la future force de soutien à l'Ukraine (2 800 soldats de 11 pays). Le ministre polonais y voit une provocation volontaire pour diviser les alliés.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Ormuz : les États-Unis détruisent un drone naval iranien",
+      "resume": "Selon l'armée américaine, un avion a détruit un drone de surface des Gardiens de la révolution qui s'apprêtait à poser des mines magnétiques. Le détroit d'Ormuz voit passer une grande partie du pétrole mondial : toute menace sur la navigation peut faire grimper les prix de l'énergie.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Rheinmetall livre la première pièce de F-35 fabriquée en Allemagne",
+      "resume": "Le groupe allemand a terminé le premier fuselage central de F-35 dans son usine de Weeze, qui doit en produire au moins 400. C'est un exemple de la stratégie européenne qui consiste à acheter américain tout en obtenant du travail pour sa propre industrie.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Arsenal-Manchester City (2-2) : City se plaint de l'arbitrage",
+      "resume": "Après le nul spectaculaire à Londres, Manchester City a envoyé une lettre officielle aux arbitres anglais pour contester cinq décisions. ESPN estime que ces polémiques à répétition sur la VAR abîment la réputation de la Premier League.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Pochettino : Manchester United ne s'en sortira pas qu'en dépensant",
+      "resume": "L'entraîneur de Manchester United prévient qu'acheter des joueurs au mercato de janvier ne suffira pas. Il veut d'abord changer l'état d'esprit d'un club qu'il juge « toxique ».",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50645000/mauricio-pochettino-manchester-united-january-transfer-window",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Coupe du monde féminine 2027 : la billetterie ouvre aujourd'hui",
+      "resume": "La FIFA lance ce 1er décembre la première phase de vente des billets pour le Mondial féminin au Brésil. Plus d'un million de personnes ont déjà manifesté leur intérêt, signe de la croissance du football féminin.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50646952/fifa-women-world-cup-ticket-sales-starts",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Lil Kitty, « tout cop ou rien »",
-      "resume": "L'Abcdr du Son publie un long entretien avec Lil Kitty, une voix de la nouvelle scène rap. Une bonne façon de découvrir son parcours et sa musique.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/interviews/interview/lil-kitty-tout-cop-ou-rien/"
+      "titre": "Meek Mill s'en prend à A$AP Rocky et défie Joe Budden",
+      "resume": "Le rappeur de Philadelphie a lancé des piques contre A$AP Rocky et l'animateur Joe Budden, sur fond de mécontentement à propos de ses contrats de tournée. Un nouvel épisode des clashs qui font l'actualité du rap US.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/meek-mill-disses-asap-rocky-challenges-joe-budden/",
+      "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "6LACK, Caballero, Leto… les sorties rap de la semaine",
-      "resume": "La sélection hebdomadaire des nouveaux projets rap, français et américains. Pratique pour savoir quoi écouter cette semaine.",
-      "source": "The Backpackerz",
-      "url": "https://www.thebackpackerz.com/6lack-caballero-leto-les-sorties-rap-de-la-semaine/"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Los Planetas annoncent l'album « Amores imposibles en el capitalismo »",
-      "resume": "Le groupe de rock indépendant de Grenade, très influent en Espagne, sortira son nouveau disque le 29 janvier. Un titre qui mêle amour et critique sociale.",
+      "titre": "Heilung jouera pour la première fois en Espagne, à Madrid",
+      "resume": "Le groupe nordique, connu pour ses concerts en forme de rituel, va présenter son spectacle « Eldgeithfardha » à Madrid. Ce sera son premier concert espagnol après l'annulation d'une précédente venue.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/los-planetas-nuevo-disco/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/heilung-madrid/",
       "vo": "es"
     },
     {
       "rubrique": "rap",
-      "titre": "Le festival Mostra Barcelona 2027 complète son affiche électro",
-      "resume": "Le festival, du 11 au 14 mars à Barcelone, ajoute des artistes d'électro d'avant-garde comme Moritz von Oswald Trio. Barcelone reste une capitale européenne des musiques électroniques.",
+      "titre": "Mort de Phil Barker, batteur des Buzzcocks",
+      "resume": "Le groupe punk britannique a annoncé la mort de son batteur, emporté par un cancer. Les Buzzcocks ont marqué la fin des années 1970 et influencé une grande partie du rock indépendant.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/mostra-barcelona-2027-completa-su-cartel-con-electronica-de-vanguardia/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/phil-barker-muere-cancer-buzzcocks/",
       "vo": "es"
     }
   ],
@@ -145,47 +148,47 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Breaking Defense",
-      "titre": "Five NATO nations sign record deal for 400 armoured vehicles",
-      "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
+      "source": "Rédigé d'après Defense News",
+      "titre": "Russian missiles over Poland cast a shadow on allied drill",
+      "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
       "texte": [
-        "Five European members of NATO have signed a joint contract to buy more than 400 CV90 infantry fighting vehicles from BAE Systems Hägglunds, in a deal worth about six billion dollars. The agreement, signed in Stockholm last week, brings together Finland, Lithuania, the Netherlands, Norway and Sweden. The Swedish defence procurement agency, FMV, signed the main contract on behalf of the group, and BAE described it as the largest order in the company's history.",
-        "Finland is the biggest buyer, with 160 vehicles and an option for 100 more, partly financed by low-interest loans from the European Union. Lithuania is purchasing slightly more than 100 vehicles, Norway 70 and Sweden around 60, while the Netherlands has not yet released its figures. Estonia had originally joined the project but pulled out earlier this year and will upgrade its existing fleet instead.",
-        "Officials made no secret of the reason behind the order. Russia's war in Ukraine has pushed countries on NATO's northern flank to rearm quickly, and Lithuania's defence minister said the vehicles would strengthen deterrence. Buying together allows governments to cut costs, standardise equipment and train their soldiers on the same platform.",
-        "Speed, however, remains a challenge. The first deliveries are expected in 2029, with most vehicles arriving between 2030 and 2034. To meet demand, BAE has invested roughly 450 million dollars in its factory in northern Sweden, where the hulls will be welded, while final assembly will take place in each customer country. More than 2,300 CV90s have now been ordered by eleven European nations, making it one of the continent's most successful defence exports."
+        "Poland has accused Moscow of deliberately targeting a major allied exercise after three Russian cruise missiles crossed into Polish airspace on 20 November. One of them came down near a site where troops from the so-called Coalition of the Willing were training, only hours before defence ministers from France, Britain, Lithuania and Estonia arrived to watch the final showcase.",
+        "The exercise, called Koalicja 26.2, brought together 2,800 personnel from eleven countries under joint French and British command. Its purpose was to rehearse the deployment of a multinational force that would help secure Ukraine once a peace deal is signed. Poland acted as the main host and was in charge of logistics: more than 340 military vehicles, 370 containers and almost a hundred convoys were moved across the country.",
+        "When the missiles were detected, Polish F-16s and Swedish Gripens were scrambled, supported by a Dutch refuelling aircraft, and Patriot air defence batteries were put on alert. Poland's defence minister, Władysław Kosiniak-Kamysz, insisted that the incursion was 'not an accident'. In his view, it was a calculated attempt to intimidate the allies and undermine cooperation between NATO, the EU and the coalition.",
+        "Beyond the incident, the drill was used to test new technologies, such as drone swarms, robotic medical evacuation and radars able to spot low-flying threats, with feedback from Ukrainian soldiers. However, the force will only be deployed if the war ends, and recent US-brokered talks have made little progress. France says the coalition should be ready to deploy at short notice, while its headquarters is due to move from Paris to Britain before the end of the year."
       ],
       "vocab": [
         {
-          "mot": "a joint contract",
-          "trad": "un contrat commun"
+          "mot": "to cast a shadow on",
+          "trad": "jeter une ombre sur, assombrir"
         },
         {
-          "mot": "infantry fighting vehicle",
-          "trad": "véhicule de combat d'infanterie"
+          "mot": "airspace",
+          "trad": "l'espace aérien"
         },
         {
-          "mot": "procurement agency",
-          "trad": "agence d'achats (d'armement)"
+          "mot": "to rehearse",
+          "trad": "répéter, s'entraîner à"
         },
         {
-          "mot": "to pull out",
-          "trad": "se retirer"
+          "mot": "to be scrambled",
+          "trad": "décoller en urgence (avions de chasse)"
         },
         {
-          "mot": "to rearm",
-          "trad": "se réarmer"
+          "mot": "an incursion",
+          "trad": "une incursion, une intrusion"
         },
         {
-          "mot": "deterrence",
-          "trad": "la dissuasion"
+          "mot": "to undermine",
+          "trad": "saper, affaiblir"
         },
         {
-          "mot": "to standardise",
-          "trad": "uniformiser, standardiser"
+          "mot": "US-brokered talks",
+          "trad": "des négociations sous médiation américaine"
         },
         {
-          "mot": "to weld",
-          "trad": "souder"
+          "mot": "at short notice",
+          "trad": "dans un délai très court"
         }
       ]
     },
@@ -193,46 +196,46 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "El bloque de la derecha roza la mayoría absoluta en España",
-      "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
+      "titre": "España cambia de ciclo: Feijóo podrá gobernar con Vox",
+      "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
       "texte": [
-        "Las elecciones generales anticipadas del domingo dibujaron un cambio de ciclo político en España. Con cerca del 80 % de los votos escrutados en la noche electoral, el Partido Popular de Alberto Núñez Feijóo se situaba como primera fuerza con unos 133 escaños, mientras que Vox obtenía alrededor de 51. Junto a los dos diputados de UPN, el bloque de la derecha sumaba 186 escaños, por encima de los 176 que marcan la mayoría absoluta en el Congreso.",
-        "El PSOE de Pedro Sánchez, que convocó estos comicios tras tres años sin lograr aprobar unos presupuestos, se quedaba en 117 diputados. Sus posibles socios tampoco salían reforzados: ERC conseguía 11 escaños, Frente Amplio 10 y EH Bildu 7, lejos de las cifras necesarias para repetir una investidura del líder socialista.",
-        "Otro dato llamativo fue la participación. A las seis de la tarde ya había votado más del 68 % del censo, unos quince puntos más que en los comicios de julio de 2023, con subidas especialmente fuertes en Madrid, Cataluña y el País Vasco. Esta movilización puede leerse como un voto de castigo al Gobierno, aunque también podría reflejar la reacción de votantes progresistas ante el avance de la extrema derecha.",
-        "Si se confirman los resultados definitivos, que incluirán el voto de los españoles residentes en el extranjero, Feijóo podría negociar un Ejecutivo con Vox. Sería la primera vez desde el regreso de la democracia que un partido de extrema derecha entra en el Gobierno central, un giro que se seguirá de cerca en Bruselas y en los mercados."
+        "Las elecciones generales anticipadas del domingo 29 de noviembre han abierto un nuevo ciclo político en España. Con el escrutinio prácticamente cerrado, el Partido Popular obtiene 134 escaños, incluidos los dos de su socio navarro UPN, y Vox alcanza 52, el mejor resultado de su historia. Juntos suman 186 diputados, diez más que la mayoría absoluta, de modo que Alberto Núñez Feijóo podrá ser investido presidente del Gobierno con el apoyo de la extrema derecha.",
+        "Para Pedro Sánchez, el resultado supone el final de ocho años en La Moncloa. El PSOE retrocede de 121 a 116 escaños, con el 28,9 % de los votos, mientras que el PP supera el 32 % y los nueve millones de papeletas. A la izquierda del PSOE, la caída es aún más dura: el Frente Amplio se queda en 13 diputados y Podemos pierde toda su representación propia.",
+        "La participación superó el 79 %, la más alta de la historia democrática del país, entre unos 38,7 millones de electores. Los comicios fueron convocados por Sánchez el 5 de octubre, tras una serie de reveses: el rechazo del Congreso a sus decretos sobre vivienda, un desahucio que conmocionó a la opinión pública y el accidente ferroviario de Urda, que causó 69 muertos a finales de octubre.",
+        "Ahora empieza la negociación. Feijóo ha pedido «paz social», pero tendrá que pactar con un Vox reforzado que exige cambios profundos, sobre todo en inmigración. Las nuevas Cortes se constituirán el 23 de diciembre, y Bruselas seguirá de cerca un giro que acerca a España a la tendencia de otros grandes países europeos."
       ],
       "vocab": [
         {
-          "mot": "el escrutinio / escrutado",
-          "trad": "le dépouillement / dépouillé"
+          "mot": "el escrutinio",
+          "trad": "le dépouillement des votes"
         },
         {
           "mot": "el escaño",
           "trad": "le siège (de député)"
         },
         {
+          "mot": "ser investido",
+          "trad": "être investi (élu chef du gouvernement par le Parlement)"
+        },
+        {
+          "mot": "retroceder",
+          "trad": "reculer"
+        },
+        {
+          "mot": "la papeleta",
+          "trad": "le bulletin de vote"
+        },
+        {
           "mot": "los comicios",
-          "trad": "les élections"
+          "trad": "les élections, le scrutin"
         },
         {
-          "mot": "los presupuestos",
-          "trad": "le budget"
+          "mot": "un revés",
+          "trad": "un revers, un échec"
         },
         {
-          "mot": "la investidura",
-          "trad": "le vote d'investiture du chef du gouvernement"
-        },
-        {
-          "mot": "el censo",
-          "trad": "le corps électoral (les inscrits)"
-        },
-        {
-          "mot": "el voto de castigo",
-          "trad": "le vote sanction"
-        },
-        {
-          "mot": "el Ejecutivo",
-          "trad": "le gouvernement (le pouvoir exécutif)"
+          "mot": "un desahucio",
+          "trad": "une expulsion locative"
         }
       ]
     }

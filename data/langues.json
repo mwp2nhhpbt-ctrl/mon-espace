@@ -1,286 +1,286 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "La voix passive : « The goods were shipped »",
+      "type": "Vocabulaire thématique",
+      "titre": "Se faire payer à l'international : payment terms, overdue, wire transfer…",
       "explication": [
-        "En anglais des affaires, on parle souvent de **ce qui a été fait** plutôt que de **qui l'a fait** : la commande a été expédiée, le contrat a été signé. C'est la **voix passive** : **be** (conjugué au bon temps) + **participe passé**.",
-        "Le temps se porte sur **be** : présent « The goods **are** shipped », prétérit « The goods **were** shipped yesterday », present perfect « The invoice **has been** paid », futur « The samples **will be** sent on Friday », modal « It **can be** delivered tomorrow ».",
-        "Pour dire qui fait l'action, on ajoute **by** : « The contract was signed **by** the CEO ». Mais le plus souvent on l'omet, car c'est inutile ou évident : « Your order has been confirmed ».",
-        "**Piège** : le participe passé des verbes irréguliers (sent, made, paid, built, sold). Et à l'oral, la forme **has been** se réduit souvent à « 's been » : « It's been delivered »."
+        "Dans un stage en commerce international, une grande partie des e-mails parle d'**argent** : quand le client paie, comment, et ce qu'on fait s'il est en retard. Ce vocabulaire est très codé, et le connaître te fait tout de suite paraître professionnel.",
+        "Les **payment terms** (conditions de paiement) fixent le délai : « **net 30** » veut dire « à payer sous 30 jours ». Le paiement se fait souvent par **wire transfer** (virement bancaire). Une facture qui n'est pas payée à temps est **overdue** (en retard), et la somme restante est l'**outstanding balance** (le solde dû).",
+        "À l'export, on se protège avec une **letter of credit** (L/C, crédit documentaire) : la banque de l'acheteur garantit le paiement. Il faut aussi surveiller l'**exchange rate** (taux de change) quand on facture en dollars, et le **cash flow** (la trésorerie) de l'entreprise.",
+        "**Piège** : « to charge » = facturer, faire payer (« We charge a 2% late fee »), alors que « to pay » = payer. Et « the bill » s'emploie pour l'addition ou une facture courante, mais en B2B on dit plutôt « **the invoice** »."
       ],
       "exemples": [
         {
-          "vo": "Your order was shipped yesterday from Le Havre.",
-          "fr": "Votre commande a été expédiée hier depuis Le Havre."
+          "vo": "Our payment terms are net 30 from the invoice date.",
+          "fr": "Nos conditions de paiement sont de 30 jours à compter de la date de facture."
         },
         {
-          "vo": "The invoice has already been paid.",
-          "fr": "La facture a déjà été payée."
+          "vo": "Your invoice is now two weeks overdue.",
+          "fr": "Votre facture a maintenant deux semaines de retard."
         },
         {
-          "vo": "The samples will be sent by the end of the week.",
-          "fr": "Les échantillons seront envoyés d'ici la fin de la semaine."
+          "vo": "Could you send the payment by wire transfer?",
+          "fr": "Pourriez-vous effectuer le paiement par virement bancaire ?"
         },
         {
-          "vo": "Most of our products are made in Brittany.",
-          "fr": "La plupart de nos produits sont fabriqués en Bretagne."
+          "vo": "A weaker euro improves our exchange rate for exports to the US.",
+          "fr": "Un euro plus faible améliore notre taux de change pour les exportations vers les États-Unis."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "The contract ___ by both parties last Monday.",
+          "question": "« Net 30 » sur une facture veut dire…",
           "choix": [
-            "was signed",
-            "has signed",
-            "is signing"
+            "30 % de remise",
+            "à payer sous 30 jours",
+            "30 euros de frais"
+          ],
+          "reponse": 1,
+          "explication": "Net 30 = le montant total est à payer dans les 30 jours."
+        },
+        {
+          "type": "trou",
+          "phrase": "The invoice was due on 15 November, so it is now ___ (en retard).",
+          "reponse": [
+            "overdue",
+            "past due"
+          ],
+          "explication": "Overdue (ou past due) = non payé après la date d'échéance."
+        },
+        {
+          "type": "qcm",
+          "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
+          "choix": [
+            "a letter of credit",
+            "a purchase order",
+            "a receipt"
           ],
           "reponse": 0,
-          "explication": "Action passée datée (last Monday) → prétérit passif : was + signed."
-        },
-        {
-          "type": "trou",
-          "phrase": "The goods ___ (deliver) tomorrow morning.",
-          "reponse": [
-            "will be delivered",
-            "are going to be delivered"
-          ],
-          "explication": "Futur passif : will be + participe passé."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle phrase est au passif ?",
-          "choix": [
-            "We sent the quote.",
-            "The quote was sent.",
-            "We are sending the quote."
-          ],
-          "reponse": 1,
-          "explication": "Be (was) + participe passé (sent) : le sujet (the quote) subit l'action."
-        },
-        {
-          "type": "trou",
-          "phrase": "Your payment ___ (receive) — thank you!",
-          "reponse": [
-            "has been received"
-          ],
-          "explication": "Résultat présent d'une action passée non datée → present perfect passif : has been + received."
-        },
-        {
-          "type": "qcm",
-          "question": "Participe passé de « to sell » :",
-          "choix": [
-            "selled",
-            "sold",
-            "sell"
-          ],
-          "reponse": 1,
-          "explication": "Verbe irrégulier : sell – sold – sold. « The company was sold in 2024. »"
+          "explication": "A letter of credit (crédit documentaire) : la banque s'engage à payer si les documents sont conformes."
         },
         {
           "type": "ordre",
-          "fr": "La réunion a été annulée par le directeur.",
+          "fr": "Nous facturons des frais de retard de 2 %",
           "mots": [
-            "by",
-            "was",
-            "The",
-            "cancelled",
-            "manager",
-            "meeting",
-            "the"
+            "a",
+            "We",
+            "late",
+            "charge",
+            "2%",
+            "fee"
           ],
-          "reponse": "The meeting was cancelled by the manager"
+          "reponse": "We charge a 2% late fee"
+        },
+        {
+          "type": "trou",
+          "phrase": "Please send the remaining ___ (solde dû) by Friday.",
+          "reponse": [
+            "outstanding balance",
+            "balance"
+          ],
+          "explication": "The outstanding balance = la somme qui reste à payer."
+        },
+        {
+          "type": "qcm",
+          "question": "« Our cash flow is tight this month » signifie…",
+          "choix": [
+            "Nos ventes explosent ce mois-ci",
+            "Notre trésorerie est tendue ce mois-ci",
+            "Nos prix sont trop bas ce mois-ci"
+          ],
+          "reponse": 1,
+          "explication": "Cash flow = les entrées et sorties d'argent, la trésorerie. Tight = serré, tendu."
         }
       ]
     },
     "mots": [
       {
-        "mot": "a purchase order",
-        "trad": "un bon de commande",
-        "exemple": "The purchase order was approved this morning."
+        "mot": "payment terms",
+        "trad": "les conditions de paiement",
+        "exemple": "We offer payment terms of 60 days to our regular customers."
       },
       {
-        "mot": "to dispatch",
-        "trad": "expédier, envoyer",
-        "exemple": "Your parcel will be dispatched within 48 hours."
+        "mot": "overdue",
+        "trad": "en retard (paiement)",
+        "exemple": "Three invoices are still overdue."
       },
       {
-        "mot": "a customs declaration",
-        "trad": "une déclaration en douane",
-        "exemple": "A customs declaration is required for goods leaving the EU."
+        "mot": "a wire transfer",
+        "trad": "un virement bancaire",
+        "exemple": "The wire transfer should reach your account tomorrow."
       },
       {
-        "mot": "to comply with",
-        "trad": "respecter, se conformer à",
-        "exemple": "All our products comply with European standards."
+        "mot": "a letter of credit",
+        "trad": "un crédit documentaire",
+        "exemple": "For this new market, we require a letter of credit."
       },
       {
-        "mot": "a backlog",
-        "trad": "un retard accumulé, des commandes en attente",
-        "exemple": "We have a backlog of orders after the strike."
+        "mot": "cash flow",
+        "trad": "la trésorerie, les flux de trésorerie",
+        "exemple": "Late payments hurt a small company's cash flow."
       }
     ],
     "oral": {
       "repeter": [
-        "Your order was dispatched yesterday.",
-        "The invoice has already been paid.",
-        "All our products comply with European standards."
+        "Our payment terms are net thirty.",
+        "Your invoice is now overdue.",
+        "Could you pay by wire transfer, please?"
       ],
-      "question": "Can you describe how a product you like is made or delivered?",
-      "aide": "Utilise au moins deux passifs : « It is made in… », « It is shipped by… ». Prononce bien « was » comme « wuz » (faible) et articule le participe : « shipped » = « shipt ». Parle 30 secondes."
+      "question": "Imagine a client hasn't paid an invoice for a month. How would you remind them politely on the phone?",
+      "aide": "Reste poli et factuel : « I'm calling about invoice number… », « It seems it is now overdue », « Could you tell me when we can expect the payment? ». Prononce bien « overdue » avec l'accent sur « due » (ô-veu-DIOU) et « wire » comme « waïeur ». Parle 30 secondes."
     },
     "ecrit": {
-      "sujet": "Écris un court e-mail (80 à 100 mots) à un client anglais pour faire le point sur sa commande : elle a été validée, une partie a déjà été expédiée, le reste sera envoyé la semaine prochaine à cause d'un retard dans l'entrepôt.",
+      "sujet": "Écris un e-mail de relance (80 à 100 mots) à un client britannique qui n'a pas payé une facture de 4 800 € échue depuis trois semaines. Reste cordial, rappelle les conditions de paiement et propose une solution s'il a un problème.",
       "mots_imposes": [
-        "a purchase order",
-        "to dispatch",
-        "a backlog"
+        "overdue",
+        "payment terms",
+        "a wire transfer"
       ],
-      "conseils": "Commence par « Dear Mr Evans, ». Utilise au moins trois passifs à des temps différents : « Your purchase order has been approved », « Part of it was dispatched on… », « The rest will be sent… ». Termine par « Please do not hesitate to contact me. Best regards, »."
+      "conseils": "Commence par « Dear Ms Hall, ». Structure : 1) le rappel (« I am writing regarding invoice no. 2026-118, which is now three weeks overdue »), 2) les conditions (« As per our payment terms… »), 3) l'action demandée et une ouverture (« If there is any issue, please let me know »). Termine par « Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Si tuviéramos… : l'hypothèse avec le subjonctif imparfait",
+      "type": "Vocabulaire thématique",
+      "titre": "Cobrar y pagar en una empresa : el plazo de pago, el impago, la transferencia…",
       "explication": [
-        "Pour une hypothèse **peu probable ou imaginaire** (« si nous avions plus de budget, nous embaucherions »), l'espagnol utilise **si + subjonctif imparfait**, puis le **conditionnel** : « **Si tuviéramos** más presupuesto, **contrataríamos** a otra persona ».",
-        "Formation du subjonctif imparfait : on part de la 3e personne du pluriel du passé simple (pretérito indefinido), on enlève **-ron** et on ajoute **-ra, -ras, -ra, -ramos, -rais, -ran**. tuvieron → **tuviera** ; pudieron → **pudiera** ; fueron → **fuera** ; hicieron → **hiciera**. Attention à l'accent du nous : tuv**ié**ramos.",
-        "**Piège n°1 pour un francophone** : jamais de conditionnel après **si**. « Si tendría » est une faute ; on dit « Si **tuviera** ». **Piège n°2** : pour une condition réaliste, on garde le présent : « Si **llega** el pedido hoy, lo **enviamos** mañana ».",
-        "En négociation, c'est l'outil parfait pour proposer sans s'engager : « **Si pidieran** 500 unidades, **podríamos** ofrecerles un 10 % de descuento »."
+        "En espagnol des affaires, on distingue bien **cobrar** (encaisser, se faire payer) et **pagar** (payer). « Todavía no hemos cobrado » = on n'a pas encore été payés. C'est le verbe clé de toute la gestion financière.",
+        "Le **plazo de pago** est le délai de paiement : « a 30 días », « a 60 días fecha factura ». On paie souvent par **transferencia bancaria** (virement), et on peut demander un **anticipo** (acompte) avant de lancer la production.",
+        "Quand un client ne paie pas, on parle d'**impago** (un impayé) ou de **morosidad** (retards de paiement, très utilisé dans la presse éco). Et à l'international, il faut suivre le **tipo de cambio** (taux de change) entre l'euro et le dollar ou le peso.",
+        "**Piège** : « la factura » = la facture, mais « facturar » veut aussi dire « réaliser un chiffre d'affaires » (« La empresa facturó 3 millones »). Et « el cobro » = l'encaissement, pas « le cobra » !"
       ],
       "exemples": [
         {
-          "vo": "Si tuviéramos más presupuesto, abriríamos una oficina en México.",
-          "fr": "Si nous avions plus de budget, nous ouvririons un bureau au Mexique."
+          "vo": "El plazo de pago es de 30 días desde la fecha de la factura.",
+          "fr": "Le délai de paiement est de 30 jours à compter de la date de la facture."
         },
         {
-          "vo": "Si el cliente pagara a tiempo, no tendríamos problemas de tesorería.",
-          "fr": "Si le client payait à temps, nous n'aurions pas de problèmes de trésorerie."
+          "vo": "Todavía no hemos cobrado el último pedido.",
+          "fr": "Nous n'avons toujours pas été payés pour la dernière commande."
         },
         {
-          "vo": "Si yo fuera tú, aceptaría las prácticas en Madrid.",
-          "fr": "Si j'étais toi, j'accepterais le stage à Madrid."
+          "vo": "Le pedimos un anticipo del 30 % antes de empezar la producción.",
+          "fr": "Nous vous demandons un acompte de 30 % avant de commencer la production."
         },
         {
-          "vo": "Si pidieran más unidades, podríamos bajar el precio.",
-          "fr": "S'ils commandaient plus d'unités, nous pourrions baisser le prix."
+          "vo": "La morosidad de las pymes ha subido este año.",
+          "fr": "Les retards de paiement des PME ont augmenté cette année."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Si ___ más tiempo, revisaría el contrato otra vez.",
+          "question": "« Todavía no hemos cobrado » signifie…",
           "choix": [
-            "tendría",
-            "tuviera",
-            "tengo"
+            "Nous n'avons pas encore payé",
+            "Nous n'avons pas encore été payés",
+            "Nous n'avons pas encore commandé"
           ],
           "reponse": 1,
-          "explication": "Hypothèse irréelle : si + subjonctif imparfait (tuviera), jamais de conditionnel après si."
+          "explication": "Cobrar = recevoir l'argent, encaisser. Pagar = payer."
         },
         {
           "type": "trou",
-          "phrase": "Si el proveedor ___ (bajar) sus precios, le haríamos un pedido mayor.",
+          "phrase": "Le enviaremos el dinero por ___ (virement) bancaria.",
           "reponse": [
-            "bajara",
-            "bajase"
+            "transferencia"
           ],
-          "explication": "bajaron → baja-ra. La forme en -se (bajase) est aussi correcte."
+          "explication": "La transferencia bancaria = le virement bancaire."
         },
         {
           "type": "qcm",
-          "question": "Si yo ___ el director, cambiaría la estrategia.",
+          "question": "Comment dit-on « un impayé » ?",
           "choix": [
-            "fuera",
-            "sería",
-            "era"
+            "un impago",
+            "un despago",
+            "un sinpago"
           ],
           "reponse": 0,
-          "explication": "Ser : fueron → fuera. « Si yo fuera… » = si j'étais…"
-        },
-        {
-          "type": "trou",
-          "phrase": "Si pudiéramos exportar a Chile, ___ (ganar) nuevos clientes.",
-          "reponse": [
-            "ganaríamos"
-          ],
-          "explication": "Dans la principale : conditionnel (ganar-íamos)."
-        },
-        {
-          "type": "qcm",
-          "question": "Condition réaliste : « Si llega el pedido hoy, lo ___ mañana. »",
-          "choix": [
-            "enviaríamos",
-            "enviáramos",
-            "enviamos"
-          ],
-          "reponse": 2,
-          "explication": "Condition probable → si + présent, puis présent ou futur. Le subjonctif imparfait est réservé à l'hypothèse peu probable."
+          "explication": "El impago = le non-paiement. Le verbe correspondant : no pagar / dejar de pagar."
         },
         {
           "type": "ordre",
-          "fr": "Si j'avais le choix, je ferais mon stage à Valence.",
+          "fr": "Le délai de paiement est de soixante jours",
           "mots": [
-            "Valencia",
-            "prácticas",
-            "las",
-            "haría",
-            "Si",
-            "elección",
-            "en",
-            "tuviera"
+            "de",
+            "El",
+            "es",
+            "plazo",
+            "sesenta",
+            "pago",
+            "días",
+            "de"
           ],
-          "reponse": "Si tuviera elección haría las prácticas en Valencia"
+          "reponse": "El plazo de pago es de sesenta días"
+        },
+        {
+          "type": "trou",
+          "phrase": "Antes de fabricar, pedimos un ___ (acompte) del 30 %.",
+          "reponse": [
+            "anticipo",
+            "adelanto"
+          ],
+          "explication": "El anticipo (ou el adelanto) = l'acompte versé à l'avance."
+        },
+        {
+          "type": "qcm",
+          "question": "« La empresa facturó 3 millones de euros » veut dire…",
+          "choix": [
+            "L'entreprise a envoyé 3 millions de factures",
+            "L'entreprise a réalisé 3 millions d'euros de chiffre d'affaires",
+            "L'entreprise doit 3 millions d'euros"
+          ],
+          "reponse": 1,
+          "explication": "Facturar = réaliser un chiffre d'affaires (la facturación)."
         }
       ]
     },
     "mots": [
       {
-        "mot": "la tesorería",
-        "trad": "la trésorerie",
-        "exemple": "La empresa tiene problemas de tesorería a final de mes."
+        "mot": "el plazo de pago",
+        "trad": "le délai de paiement",
+        "exemple": "Negociamos un plazo de pago de 45 días."
       },
       {
-        "mot": "el pedido mínimo",
-        "trad": "la commande minimum",
-        "exemple": "El pedido mínimo es de 200 unidades."
+        "mot": "la transferencia bancaria",
+        "trad": "le virement bancaire",
+        "exemple": "La transferencia bancaria tarda uno o dos días."
       },
       {
-        "mot": "la mercancía",
-        "trad": "la marchandise",
-        "exemple": "La mercancía llegó al puerto de Valencia el lunes."
+        "mot": "el impago",
+        "trad": "l'impayé, le non-paiement",
+        "exemple": "Un solo impago puede poner en peligro a una pyme."
       },
       {
-        "mot": "cumplir con",
-        "trad": "respecter (une norme, un engagement)",
-        "exemple": "Nuestros productos cumplen con la normativa europea."
+        "mot": "el anticipo",
+        "trad": "l'acompte",
+        "exemple": "El cliente ya ha pagado el anticipo."
       },
       {
-        "mot": "el retraso",
-        "trad": "le retard",
-        "exemple": "Pedimos disculpas por el retraso en la entrega."
+        "mot": "el tipo de cambio",
+        "trad": "le taux de change",
+        "exemple": "El tipo de cambio entre el euro y el dólar ha bajado."
       }
     ],
     "oral": {
       "repeter": [
-        "Si tuviéramos más presupuesto, contrataríamos a otra persona.",
-        "Si yo fuera tú, aceptaría la oferta.",
-        "Si pidieran más unidades, podríamos bajar el precio."
+        "Todavía no hemos cobrado la factura.",
+        "El plazo de pago es de treinta días.",
+        "¿Podría hacer una transferencia bancaria?"
       ],
-      "question": "Si pudieras trabajar en cualquier país del mundo, ¿dónde trabajarías y por qué?",
-      "aide": "Réponds avec la structure complète : « Si pudiera elegir, trabajaría en… porque… ». Glisse au moins deux autres conditionnels (me gustaría, podría). Vise 45 secondes, c'est ta langue forte : travaille la fluidité."
+      "question": "¿Qué harías si un cliente importante no te paga una factura desde hace dos meses?",
+      "aide": "Utilise « cobrar », « el impago » et une formule polie (« le agradecería que… »). Tu peux aussi utiliser le conditionnel : « Primero llamaría al cliente, luego… ». Prononce bien le « r » roulé de « transferencia » et l'accent tonique de « impago » (im-PA-go). Parle 30 secondes."
     },
     "ecrit": {
-      "sujet": "Écris un court e-mail (80 à 100 mots) à un fournisseur espagnol : tu lui fais une proposition hypothétique. Si vous commandiez une plus grande quantité, pourrait-il baisser le prix et réduire le délai de livraison ?",
+      "sujet": "Écris un e-mail (80 à 100 mots) à un fournisseur mexicain pour confirmer une commande : tu annonces que l'acompte de 30 % a été versé par virement aujourd'hui, et tu demandes de confirmer le délai de paiement du solde et le taux de change appliqué.",
       "mots_imposes": [
-        "el pedido mínimo",
-        "la mercancía",
-        "el retraso"
+        "el anticipo",
+        "la transferencia bancaria",
+        "el tipo de cambio"
       ],
-      "conseils": "Commence par « Estimado señor García: ». Utilise au moins deux phrases « Si + subjonctif imparfait, conditionnel » (Si duplicáramos el pedido, ¿podría…?). Vérifie l'accent de -ámos : pidiéramos. Termine par « Quedo a la espera de su respuesta. Atentamente, »."
+      "conseils": "Commence par « Estimado Sr. Ramírez: » (avec deux-points). Utilise le passé composé pour l'action du jour (« Hoy hemos realizado la transferencia… ») et une demande polie (« Le agradecería que me confirmara… »). Termine par « Un cordial saludo, »."
     }
   }
 }
