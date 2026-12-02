@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-01",
-  "synthese": "L'Espagne bascule à droite : avec les résultats définitifs, le Parti populaire d'Alberto Núñez Feijóo (134 sièges) et l'extrême droite Vox (52 sièges, record historique) obtiennent ensemble la majorité absolue, ce qui met fin à huit ans de gouvernement de Pedro Sánchez. Ce résultat s'inscrit dans une tendance européenne : l'extrême droite atteint désormais un niveau record dans les cinq pays les plus peuplés de l'Union. Côté guerre en Ukraine, une fuite de données russes suggère que la Russie aurait perdu au moins 490 000 soldats, et la Pologne affirme que des missiles russes tombés sur son sol pendant un exercice allié n'étaient « pas un accident ». Au Moyen-Orient, les États-Unis ont détruit un drone naval iranien soupçonné de poser des mines dans le détroit d'Ormuz, passage clé du pétrole mondial. En sport, le choc Arsenal-Manchester City (2-2) fait polémique à cause de l'arbitrage.",
+  "date": "2026-12-02",
+  "synthese": "En Espagne, la droite prépare son arrivée au pouvoir : le PP et Vox promettent de grosses baisses d'impôts, tandis que le PSOE cherche un chef après la démission de Pedro Sánchez. En France, Les Écologistes annoncent un accord avec LFI pour la présidentielle, qui doit encore être validé par leurs adhérents. À l'est de l'Europe, l'Estonie ferme sa frontière avec la Russie après des attaques attribuées à Moscou, et un sondage montre que la géopolitique est devenue la première inquiétude des Européens. Côté défense, l'US Navy alerte sur le départ massif de ses pilotes, épuisés par des déploiements toujours plus longs.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,120 +27,120 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "40 parlementaires demandent à l'État de ne pas sacrifier le vélo",
-      "resume": "Dans une tribune, une quarantaine de députés et sénateurs s'opposent aux coupes budgétaires dans les aides au vélo. Pour eux, c'est un investissement rentable pour la santé publique, le pouvoir d'achat et le climat, alors que l'État cherche des économies.",
+      "titre": "Présidentielle : Les Écologistes annoncent un accord de coalition avec LFI",
+      "resume": "Marine Tondelier a annoncé dimanche un « accord de coalition » entre son parti et La France insoumise en vue de la présidentielle. Rien n'est encore fait : les adhérents écologistes doivent voter du 10 au 13 décembre, et le choix pèsera sur l'union de la gauche.",
       "source": "Reporterre",
-      "bord": "gauche",
-      "url": "https://reporterre.net/Renoncer-au-velo-la-France-ne-peut-pas-se-le-permettre-l-alerte-de-40-deputes-et"
+      "url": "https://reporterre.net/Marine-Tondelier-annonce-un-accord-de-coalition-entre-Les-Ecologistes-et-LFI",
+      "bord": "gauche"
     },
     {
       "rubrique": "politique",
-      "titre": "Paiements : l'Europe dépend encore à 90 % de Visa et Mastercard",
-      "resume": "Une étude de l'IRIS rappelle que deux groupes américains gèrent environ 90 % des paiements par carte transfrontaliers en Europe. C'est un enjeu de souveraineté économique : en cas de crise avec Washington, une partie du commerce européen pourrait être fragilisée, d'où l'intérêt de solutions comme la carte CB ou l'euro numérique.",
-      "source": "IRIS",
-      "bord": "centre",
-      "url": "https://www.iris-france.org/souverainete-europeenne-des-paiements-2026-2035-de-la-dependance-structurelle-a-la-construction-dune-doctrine-des-paiements-europeenne-2/"
+      "titre": "Rénovation des lycées : la liste du gouvernement critiquée",
+      "resume": "Le gouvernement a retenu 200 lycées prioritaires pour des travaux de rénovation, alors que les besoins sont bien plus nombreux et l'argent limité. Reporterre et des élus de gauche dénoncent des choix incohérents, alors que beaucoup de bâtiments sont mal isolés face à la chaleur et au froid.",
+      "source": "Reporterre",
+      "url": "https://reporterre.net/Renovation-des-lycees-incoherences-bricolage-et-injustice-au-menu-du-gouvernement",
+      "bord": "gauche"
     },
     {
       "rubrique": "politique",
-      "titre": "L'extrême droite à un niveau record dans les cinq grands pays de l'UE",
-      "resume": "Pour la première fois, les partis d'extrême droite dépassent 15 % en Allemagne, en France, en Italie, en Espagne et en Pologne en même temps. Leur poids moyen atteint près de 28 %, ce qui change les équilibres pour les futures majorités nationales et européennes.",
-      "source": "Le Grand Continent",
-      "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Espagne : Feijóo gagne et pourra gouverner avec Vox",
-      "resume": "Résultats définitifs : le PP obtient 134 sièges et Vox 52, soit 186 sur 350, dix de plus que la majorité absolue ; le PSOE tombe à 116 sièges avec une participation record (plus de 79 %). Pedro Sánchez, qui avait convoqué des élections anticipées après une série de crises, quitte le pouvoir après huit ans.",
+      "titre": "Espagne : ce que changerait l'économie selon le PP et Vox",
+      "resume": "Après les élections du 29 novembre, la droite prépare un gouvernement : baisses d'impôts, révision des arrêts maladie, prolongation des centrales nucléaires et « audit » des comptes publics. Hacienda estime que la réforme fiscale de Vox coûterait 85 milliards d'euros de recettes, ce qui fait craindre des déficits plus élevés.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
+      "url": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html",
+      "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Vox promet un changement « profond et total » en Espagne",
-      "resume": "Le Grand Continent traduit et commente le discours de victoire de Santiago Abascal, dont le parti réalise son meilleur score (16 %). Il défend la « priorité nationale », ce qui annonce des négociations difficiles avec le PP pour former le gouvernement.",
+      "titre": "L'Estonie ferme sa frontière avec la Russie",
+      "resume": "Après plusieurs attaques attribuées à Moscou, Tallinn a fermé sa frontière, y compris à Narva, l'un des derniers points de passage entre l'UE et la Russie. C'est un signe de plus de la montée des tensions sur le flanc est de l'Europe.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/11/30/vox-promet-a-lespagne-un-changement-profond-et-total/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/01/apres-plusieurs-attaques-attribuees-a-moscou-lestonie-ferme-sa-frontiere-avec-la-russie/"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : au moins 490 000 soldats russes tués, selon une fuite de données",
-      "resume": "Une fuite de statistiques officielles russes, analysée par des médias indépendants, évoque au moins 490 000 morts jusqu'en septembre 2026, et peut-être 720 000. L'IRIS montre que les régions pauvres et les minorités ethniques paient le plus lourd tribut, ce que le Kremlin cherche à cacher.",
-      "source": "IRIS",
-      "url": "https://www.iris-france.org/za-rodinu-une-geopolitique-de-la-mort-en-ukraine/"
+      "titre": "Eurobaromètre : la géopolitique devient la première inquiétude des Européens",
+      "resume": "Selon le dernier Eurobaromètre, le conflit au Moyen-Orient et la situation internationale passent devant la guerre en Ukraine dans les préoccupations. 81 % des Européens soutiennent une politique de défense commune, un chiffre qui renforce les projets de défense européenne.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/01/la-geopolitique-sest-imposee-comme-la-principale-preoccupation-commune-aux-europeens/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Espagne : le PSOE cherche un chef après la démission de Sánchez",
+      "resume": "Pedro Sánchez a quitté la tête du parti socialiste après la défaite électorale. María Jesús Montero, Patxi López et d'autres se positionnent pour diriger la direction provisoire, mais certains contestent les statuts : la gauche espagnole entre dans une période de recomposition.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/torro-montero-mueven-ficha-dirigir-gestora-psoe-pleno-debate-relevar-sanchez-municipales_1_13706519.html",
+      "vo": "es"
     },
     {
       "rubrique": "defense",
-      "titre": "Pologne : des missiles russes « pas un accident » pendant un exercice allié",
-      "resume": "Le 20 novembre, trois missiles de croisière russes sont entrés dans l'espace aérien polonais, l'un tombant près d'un site où s'entraînait la future force de soutien à l'Ukraine (2 800 soldats de 11 pays). Le ministre polonais y voit une provocation volontaire pour diviser les alliés.",
+      "titre": "US Navy : les pilotes quittent l'armée en masse",
+      "resume": "Un contre-amiral américain alerte sur une crise de fidélisation des pilotes de l'aéronavale : 66 % des instructeurs éligibles refusent de briguer un poste de chef de département. En cause, des déploiements de plus en plus longs depuis la guerre avec l'Iran et des primes qui ont perdu leur pouvoir d'achat.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+      "url": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Ormuz : les États-Unis détruisent un drone naval iranien",
-      "resume": "Selon l'armée américaine, un avion a détruit un drone de surface des Gardiens de la révolution qui s'apprêtait à poser des mines magnétiques. Le détroit d'Ormuz voit passer une grande partie du pétrole mondial : toute menace sur la navigation peut faire grimper les prix de l'énergie.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
-      "vo": "en"
+      "titre": "Hélicoptère Guépard : le troisième prototype en cours d'assemblage",
+      "resume": "Le troisième prototype du Guépard, futur hélicoptère interarmées léger (HIL), est assemblé à Marignane. La première livraison à l'Armée de terre est attendue dans environ deux ans, avec un calendrier qui a un peu glissé.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/des-nouvelles-du-hil/"
     },
     {
       "rubrique": "defense",
-      "titre": "Rheinmetall livre la première pièce de F-35 fabriquée en Allemagne",
-      "resume": "Le groupe allemand a terminé le premier fuselage central de F-35 dans son usine de Weeze, qui doit en produire au moins 400. C'est un exemple de la stratégie européenne qui consiste à acheter américain tout en obtenant du travail pour sa propre industrie.",
+      "titre": "La Turquie vend deux patrouilleurs à l'est de la Libye",
+      "resume": "Deux patrouilleurs turcs, construits au départ pour le Nigeria, ont été présentés à Benghazi. Cette vente renforce le maréchal Haftar, qui contrôle l'est du pays, et montre l'influence croissante de l'industrie de défense turque en Afrique.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
+      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Arsenal-Manchester City (2-2) : City se plaint de l'arbitrage",
-      "resume": "Après le nul spectaculaire à Londres, Manchester City a envoyé une lettre officielle aux arbitres anglais pour contester cinq décisions. ESPN estime que ces polémiques à répétition sur la VAR abîment la réputation de la Premier League.",
+      "titre": "Les Anglaises écrasent l'Ukraine (4-0) en barrages du Mondial",
+      "resume": "L'Angleterre a battu l'Ukraine 4-0 au match aller des barrages qualificatifs pour la Coupe du monde féminine 2027 au Brésil. Les Lionesses ont pratiquement leur qualification en main avant le match retour.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Arsenal-City : l'arbitrage abîme l'image de la Premier League",
+      "resume": "Après le 2-2 entre Arsenal et Manchester City, City reproche aux arbitres de ne pas s'être excusés publiquement. Pour le chroniqueur d'ESPN Mark Ogden, ces polémiques à répétition sur la VAR menacent la réputation du championnat le plus riche du monde.",
       "source": "ESPN",
       "url": "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Pochettino : Manchester United ne s'en sortira pas qu'en dépensant",
-      "resume": "L'entraîneur de Manchester United prévient qu'acheter des joueurs au mercato de janvier ne suffira pas. Il veut d'abord changer l'état d'esprit d'un club qu'il juge « toxique ».",
+      "titre": "Serie A : Milan s'impose 1-0 à Cagliari grâce à une erreur du gardien",
+      "resume": "L'AC Milan a gagné 1-0 lundi sur une bévue du gardien Elia Caprile et remonte à la 4e place, qualificative pour la Ligue des champions. L'Américain Christian Pulisic a été bien tenu par la défense adverse.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50645000/mauricio-pochettino-manchester-united-january-transfer-window",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Coupe du monde féminine 2027 : la billetterie ouvre aujourd'hui",
-      "resume": "La FIFA lance ce 1er décembre la première phase de vente des billets pour le Mondial féminin au Brésil. Plus d'un million de personnes ont déjà manifesté leur intérêt, signe de la croissance du football féminin.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50646952/fifa-women-world-cup-ticket-sales-starts",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401875019",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Meek Mill s'en prend à A$AP Rocky et défie Joe Budden",
-      "resume": "Le rappeur de Philadelphie a lancé des piques contre A$AP Rocky et l'animateur Joe Budden, sur fond de mécontentement à propos de ses contrats de tournée. Un nouvel épisode des clashs qui font l'actualité du rap US.",
+      "titre": "Lil Durk : le juge accepte sa libération sous caution, sous conditions",
+      "resume": "Un juge a accordé sous conditions la mise en liberté sous caution de Lil Durk, en détention dans une affaire judiciaire très suivie. C'est une étape importante pour le rappeur de Chicago, même si son procès n'est pas terminé.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/meek-mill-disses-asap-rocky-challenges-joe-budden/",
+      "url": "https://www.xxlmag.com/lil-durk-bond-conditionally-granted/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Heilung jouera pour la première fois en Espagne, à Madrid",
-      "resume": "Le groupe nordique, connu pour ses concerts en forme de rituel, va présenter son spectacle « Eldgeithfardha » à Madrid. Ce sera son premier concert espagnol après l'annulation d'une précédente venue.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/heilung-madrid/",
-      "vo": "es"
+      "titre": "Chief Keef met aux enchères ses bijoux et son Cybertruck",
+      "resume": "Le rappeur de Chicago vend des bijoux rares, un Cybertruck et d'autres objets lors d'une vente aux enchères de trois semaines. Ces ventes d'objets personnels deviennent une nouvelle source de revenus pour les artistes.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/chief-keef-auction/",
+      "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Mort de Phil Barker, batteur des Buzzcocks",
-      "resume": "Le groupe punk britannique a annoncé la mort de son batteur, emporté par un cancer. Les Buzzcocks ont marqué la fin des années 1970 et influencé une grande partie du rock indépendant.",
+      "titre": "Mort de Mike Love, cofondateur des Beach Boys",
+      "resume": "Le chanteur Mike Love, cofondateur des Beach Boys, est mort à 85 ans. Le groupe californien a marqué la pop des années 60 avec des tubes comme « Good Vibrations ».",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/phil-barker-muere-cancer-buzzcocks/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/muere-mike-love-beach-boys/",
       "vo": "es"
     }
   ],
@@ -149,93 +149,87 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Russian missiles over Poland cast a shadow on allied drill",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+      "titre": "US Navy warns of a pilot retention crisis",
+      "url": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
       "texte": [
-        "Poland has accused Moscow of deliberately targeting a major allied exercise after three Russian cruise missiles crossed into Polish airspace on 20 November. One of them came down near a site where troops from the so-called Coalition of the Willing were training, only hours before defence ministers from France, Britain, Lithuania and Estonia arrived to watch the final showcase.",
-        "The exercise, called Koalicja 26.2, brought together 2,800 personnel from eleven countries under joint French and British command. Its purpose was to rehearse the deployment of a multinational force that would help secure Ukraine once a peace deal is signed. Poland acted as the main host and was in charge of logistics: more than 340 military vehicles, 370 containers and almost a hundred convoys were moved across the country.",
-        "When the missiles were detected, Polish F-16s and Swedish Gripens were scrambled, supported by a Dutch refuelling aircraft, and Patriot air defence batteries were put on alert. Poland's defence minister, Władysław Kosiniak-Kamysz, insisted that the incursion was 'not an accident'. In his view, it was a calculated attempt to intimidate the allies and undermine cooperation between NATO, the EU and the coalition.",
-        "Beyond the incident, the drill was used to test new technologies, such as drone swarms, robotic medical evacuation and radars able to spot low-flying threats, with feedback from Ukrainian soldiers. However, the force will only be deployed if the war ends, and recent US-brokered talks have made little progress. France says the coalition should be ready to deploy at short notice, while its headquarters is due to move from Paris to Britain before the end of the year."
+        "The US Navy is struggling to keep its most experienced pilots, according to Rear Admiral Christopher Hill, a senior officer at Navy Personnel Command. In an essay published this week in the professional journal Proceedings, he warns that naval aviation is heading towards a crisis-level retention problem.",
+        "The figures are striking. This year, 66% of eligible strike-fighter tactics instructors, the elite pilots who train others, asked not to be selected for department-head posts, a key step in an officer's career. Nearly three quarters of strike-fighter aviators leave as soon as their minimum service obligation ends, and only 36% of naval aviators with ten years of service stay until twenty years, compared with 52% of submarine officers.",
+        "Hill blames an almost unbroken combat posture since 1991. The carrier fleet has shrunk from fifteen to eleven ships since the Gulf War, so each crew deploys more often. The war with Iran has disrupted the usual six-to-seven-month cycle, and the Chief of Naval Operations has told sailors to expect deployments of at least ten months. A recent survey found that frequent moves, disrupted spouse careers and housing costs push many aviators out.",
+        "Money matters too. Flight pay and bonuses have lost purchasing power since their legal caps were set in 2008, and an aviation officer can earn about $600,000 less in lifetime bonuses than a submarine officer. The Navy now wants Congress to raise monthly flight pay, create a larger annual bonus and reward long careers. It is also considering recruiting Army helicopter pilots as the Army scales back its aviation units.",
+        "For Hill, only a holistic change will work, because morale, he argues, is the final line of defense."
       ],
       "vocab": [
         {
-          "mot": "to cast a shadow on",
-          "trad": "jeter une ombre sur, assombrir"
+          "mot": "retention",
+          "trad": "la fidélisation (du personnel)"
         },
         {
-          "mot": "airspace",
-          "trad": "l'espace aérien"
+          "mot": "striking",
+          "trad": "frappant"
         },
         {
-          "mot": "to rehearse",
-          "trad": "répéter, s'entraîner à"
+          "mot": "to shrink (shrunk)",
+          "trad": "rétrécir, diminuer"
         },
         {
-          "mot": "to be scrambled",
-          "trad": "décoller en urgence (avions de chasse)"
+          "mot": "to disrupt",
+          "trad": "perturber"
         },
         {
-          "mot": "an incursion",
-          "trad": "une incursion, une intrusion"
+          "mot": "purchasing power",
+          "trad": "le pouvoir d'achat"
         },
         {
-          "mot": "to undermine",
-          "trad": "saper, affaiblir"
+          "mot": "a cap",
+          "trad": "un plafond (limite)"
         },
         {
-          "mot": "US-brokered talks",
-          "trad": "des négociations sous médiation américaine"
-        },
-        {
-          "mot": "at short notice",
-          "trad": "dans un délai très court"
+          "mot": "to scale back",
+          "trad": "réduire, revoir à la baisse"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "geo",
+      "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "España cambia de ciclo: Feijóo podrá gobernar con Vox",
-      "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
+      "titre": "La economía que llega con PP y Vox",
+      "url": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html",
       "texte": [
-        "Las elecciones generales anticipadas del domingo 29 de noviembre han abierto un nuevo ciclo político en España. Con el escrutinio prácticamente cerrado, el Partido Popular obtiene 134 escaños, incluidos los dos de su socio navarro UPN, y Vox alcanza 52, el mejor resultado de su historia. Juntos suman 186 diputados, diez más que la mayoría absoluta, de modo que Alberto Núñez Feijóo podrá ser investido presidente del Gobierno con el apoyo de la extrema derecha.",
-        "Para Pedro Sánchez, el resultado supone el final de ocho años en La Moncloa. El PSOE retrocede de 121 a 116 escaños, con el 28,9 % de los votos, mientras que el PP supera el 32 % y los nueve millones de papeletas. A la izquierda del PSOE, la caída es aún más dura: el Frente Amplio se queda en 13 diputados y Podemos pierde toda su representación propia.",
-        "La participación superó el 79 %, la más alta de la historia democrática del país, entre unos 38,7 millones de electores. Los comicios fueron convocados por Sánchez el 5 de octubre, tras una serie de reveses: el rechazo del Congreso a sus decretos sobre vivienda, un desahucio que conmocionó a la opinión pública y el accidente ferroviario de Urda, que causó 69 muertos a finales de octubre.",
-        "Ahora empieza la negociación. Feijóo ha pedido «paz social», pero tendrá que pactar con un Vox reforzado que exige cambios profundos, sobre todo en inmigración. Las nuevas Cortes se constituirán el 23 de diciembre, y Bruselas seguirá de cerca un giro que acerca a España a la tendencia de otros grandes países europeos."
+        "Tras las elecciones generales del 29 de noviembre, todo apunta a un Gobierno del Partido Popular de Alberto Núñez Feijóo con el apoyo de Vox. El cambio llega en un momento en que la economía española ha sido la que más ha crecido de la Unión Europea durante cinco años seguidos.",
+        "La primera medida del PP sería una «auditoría independiente» de las cuentas públicas, porque el partido desconfía de las cifras de organismos como la AIReF o el Banco de España. Sus conclusiones condicionarán el primer presupuesto y, por tanto, casi todas las demás promesas.",
+        "En materia fiscal, el PP propone actualizar los tramos del IRPF, que los jóvenes de 18 a 35 años no paguen este impuesto durante su primer año de trabajo y suprimir el impuesto a la banca y el de grandes fortunas. Vox va más lejos: dejar exentos los primeros 22.000 euros y aplicar solo dos tipos, del 15 % y del 25 %. Según Vox, la recaudación caería en 40.000 millones; Hacienda eleva la cifra a 85.000 millones. Por eso, varios economistas advierten del riesgo de un déficit más alto.",
+        "El futuro Gobierno también quiere revisar las bajas médicas, dar más poder a las mutuas y transformar el ingreso mínimo vital en una «renta de activación» que se perdería al rechazar un empleo. Los sindicatos ya se muestran preocupados.",
+        "En energía, ambos partidos quieren prorrogar las centrales nucleares y anular el calendario de cierre pactado en 2019. Sin embargo, la mayoría de estas medidas dependerán todavía de la negociación entre el PP y Vox en las próximas semanas."
       ],
       "vocab": [
         {
-          "mot": "el escrutinio",
-          "trad": "le dépouillement des votes"
+          "mot": "la auditoría",
+          "trad": "l'audit"
         },
         {
-          "mot": "el escaño",
-          "trad": "le siège (de député)"
+          "mot": "el presupuesto",
+          "trad": "le budget"
         },
         {
-          "mot": "ser investido",
-          "trad": "être investi (élu chef du gouvernement par le Parlement)"
+          "mot": "los tramos del IRPF",
+          "trad": "les tranches de l'impôt sur le revenu"
         },
         {
-          "mot": "retroceder",
-          "trad": "reculer"
+          "mot": "la recaudación",
+          "trad": "les recettes fiscales"
         },
         {
-          "mot": "la papeleta",
-          "trad": "le bulletin de vote"
+          "mot": "la baja médica",
+          "trad": "l'arrêt maladie"
         },
         {
-          "mot": "los comicios",
-          "trad": "les élections, le scrutin"
+          "mot": "la mutua",
+          "trad": "l'organisme mutualiste (accidents du travail)"
         },
         {
-          "mot": "un revés",
-          "trad": "un revers, un échec"
-        },
-        {
-          "mot": "un desahucio",
-          "trad": "une expulsion locative"
+          "mot": "prorrogar",
+          "trad": "prolonger"
         }
       ]
     }

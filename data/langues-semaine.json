@@ -1,197 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-11-25",
-      "en": {
-        "titre": "Bien prononcer le -ed du passé",
-        "mots": [
-          {
-            "mot": "a receipt",
-            "trad": "un reçu, un ticket de caisse (le p est muet)",
-            "exemple": "Please keep the receipt for your expense report."
-          },
-          {
-            "mot": "a debt",
-            "trad": "une dette (le b est muet)",
-            "exemple": "The company has paid off most of its debt."
-          },
-          {
-            "mot": "a foreign market",
-            "trad": "un marché étranger (le g est muet)",
-            "exemple": "Mexico is our fastest-growing foreign market."
-          },
-          {
-            "mot": "a warehouse",
-            "trad": "un entrepôt",
-            "exemple": "The goods are stored in a warehouse near the port."
-          },
-          {
-            "mot": "to ship",
-            "trad": "expédier (par n'importe quel transport)",
-            "exemple": "We shipped the order to Madrid on Friday."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment se prononce le -ed de « decided » ?",
-            "choix": [
-              "/t/",
-              "/d/",
-              "/ɪd/ (une syllabe en plus)"
-            ],
-            "reponse": 2,
-            "explication": "Le verbe se termine par d → /ɪd/ : de-ci-ded."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment se prononce le -ed de « finished » ?",
-            "choix": [
-              "/t/",
-              "/d/",
-              "/ɪd/ (une syllabe en plus)"
-            ],
-            "reponse": 0,
-            "explication": "Son « sh » sourd → /t/ : finisht."
-          },
-          {
-            "type": "trou",
-            "phrase": "I ___ (apply) for three internships last week.",
-            "reponse": [
-              "applied"
-            ],
-            "explication": "Consonne + y → ied : apply → applied."
-          },
-          {
-            "type": "trou",
-            "phrase": "We ___ (plan) the meeting for Monday.",
-            "reponse": [
-              "planned"
-            ],
-            "explication": "plan = consonne + voyelle + consonne, une syllabe → on double le n."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle orthographe est correcte ?",
-            "choix": [
-              "offerred",
-              "offered",
-              "offred"
-            ],
-            "reponse": 1,
-            "explication": "OF-fer : l'accent est sur la 1re syllabe, donc on ne double pas le r."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le client a accepté notre offre hier.",
-            "mots": [
-              "offer",
-              "accepted",
-              "The",
-              "yesterday",
-              "client",
-              "our"
-            ],
-            "reponse": "The client accepted our offer yesterday"
-          }
-        ]
-      },
-      "es": {
-        "titre": "La tilde diacritique : él/el, más/mas, sí/si…",
-        "mots": [
-          {
-            "mot": "el almacén",
-            "trad": "l'entrepôt, le magasin de stockage",
-            "exemple": "La mercancía está en el almacén de Valencia."
-          },
-          {
-            "mot": "la factura",
-            "trad": "la facture",
-            "exemple": "Le enviamos la factura por correo electrónico."
-          },
-          {
-            "mot": "el envío",
-            "trad": "l'envoi, l'expédition",
-            "exemple": "El envío sale del puerto el lunes."
-          },
-          {
-            "mot": "el éxito",
-            "trad": "le succès, la réussite (faux ami : pas « la sortie »)",
-            "exemple": "La feria fue un éxito para la empresa."
-          },
-          {
-            "mot": "la cuota de mercado",
-            "trad": "la part de marché",
-            "exemple": "Queremos aumentar nuestra cuota de mercado en México."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "___ cliente quiere hablar con ___.",
-            "choix": [
-              "El / el",
-              "Él / el",
-              "El / él"
-            ],
-            "reponse": 2,
-            "explication": "« El cliente » = article (le) ; « con él » = pronom (avec lui) → tilde."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "¿Cuando llega el pedido?",
-              "¿Cuándo llega el pedido?",
-              "¿Cuándo llegá el pedido?"
-            ],
-            "reponse": 1,
-            "explication": "Interrogatif → cuándo prend la tilde. « llega » n'en prend pas."
-          },
-          {
-            "type": "trou",
-            "phrase": "Este informe es para ___ (moi).",
-            "reponse": [
-              "mí"
-            ],
-            "explication": "Après une préposition, le pronom « moi » = mí, avec tilde. « mi » sans tilde = mon/ma."
-          },
-          {
-            "type": "trou",
-            "phrase": "No ___ (je sais) si el proveedor aceptará.",
-            "reponse": [
-              "sé"
-            ],
-            "explication": "saber → yo sé (tilde). « se » sans tilde est le pronom."
-          },
-          {
-            "type": "qcm",
-            "question": "Si l'on suit la RAE (2010), comment écrire « seulement » ?",
-            "choix": [
-              "sólo",
-              "solo",
-              "sòlo"
-            ],
-            "reponse": 1,
-            "explication": "La RAE recommande « solo » sans tilde dans tous les cas."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je veux plus d'informations sur le prix.",
-            "mots": [
-              "el",
-              "información",
-              "Quiero",
-              "sobre",
-              "precio",
-              "más"
-            ],
-            "reponse": "Quiero más información sobre el precio"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-11-26",
       "en": {
         "titre": "Négocier avec les conditionnels : If we order…, will you…?",
@@ -1354,6 +1163,199 @@
             ],
             "reponse": 1,
             "explication": "Facturar = réaliser un chiffre d'affaires (la facturación)."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "en": {
+        "titre": "Nom ou verbe ? L'accent qui change tout : an IMport / to imPORT",
+        "mots": [
+          {
+            "mot": "a tariff",
+            "trad": "un droit de douane",
+            "exemple": "The new tariff makes our products more expensive in the US."
+          },
+          {
+            "mot": "a trade deficit",
+            "trad": "un déficit commercial",
+            "exemple": "The country imports more than it exports, so it has a trade deficit."
+          },
+          {
+            "mot": "a contract",
+            "trad": "un contrat",
+            "exemple": "We signed a three-year contract with a German distributor."
+          },
+          {
+            "mot": "a discount",
+            "trad": "une remise, une réduction",
+            "exemple": "We can offer a 10% discount on orders over 500 units."
+          },
+          {
+            "mot": "an increase",
+            "trad": "une hausse, une augmentation",
+            "exemple": "The increase in energy prices hit our margins."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Dans « We need to import more steel », où est l'accent de import ?",
+            "choix": [
+              "IM-port",
+              "im-PORT",
+              "les deux syllabes pareil"
+            ],
+            "reponse": 1,
+            "explication": "Ici import est un verbe (to import), donc l'accent est derrière : im-PORT."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans « a 5% increase in sales », comment prononce-t-on increase ?",
+            "choix": [
+              "IN-crease",
+              "in-CREASE",
+              "ça dépend de l'accent britannique ou américain"
+            ],
+            "reponse": 0,
+            "explication": "An increase est un nom : accent devant, IN-crease. Le verbe se dit in-CREASE."
+          },
+          {
+            "type": "trou",
+            "phrase": "Sales ___ (augmenter, au passé) by 12% last quarter.",
+            "reponse": [
+              "increased",
+              "rose",
+              "went up"
+            ],
+            "explication": "Increased est un verbe : on dit in-CREASED. Rose et went up sont aussi corrects."
+          },
+          {
+            "type": "qcm",
+            "question": "Où tombe l'accent dans « economic » ?",
+            "choix": [
+              "E-co-no-mic",
+              "e-CO-no-mic",
+              "e-co-NO-mic"
+            ],
+            "reponse": 2,
+            "explication": "Avec le suffixe -ic, l'accent tombe sur la syllabe juste avant : eco-NO-mic. Mais e-CO-nomy pour le nom."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous exportons la moitié de notre production",
+            "mots": [
+              "half",
+              "We",
+              "our",
+              "export",
+              "production",
+              "of"
+            ],
+            "reponse": "We export half of our production"
+          },
+          {
+            "type": "trou",
+            "phrase": "Our main ___ (produits exportés, nom au pluriel) are wine and cheese.",
+            "reponse": [
+              "exports"
+            ],
+            "explication": "Exports est ici un nom : accent devant, EX-ports. Le verbe se dit ex-PORT."
+          }
+        ]
+      },
+      "es": {
+        "titre": "Agudas, llanas, esdrújulas : savoir où mettre l'accent écrit",
+        "mots": [
+          {
+            "mot": "el arancel",
+            "trad": "le droit de douane",
+            "exemple": "El nuevo arancel encarece nuestros productos en Estados Unidos."
+          },
+          {
+            "mot": "el déficit comercial",
+            "trad": "le déficit commercial",
+            "exemple": "El país importa más de lo que exporta y tiene un déficit comercial."
+          },
+          {
+            "mot": "el balance",
+            "trad": "le bilan (comptable)",
+            "exemple": "El balance del año muestra una buena situación financiera."
+          },
+          {
+            "mot": "la licitación",
+            "trad": "l'appel d'offres",
+            "exemple": "Nos presentamos a una licitación pública en Valencia."
+          },
+          {
+            "mot": "el crédito",
+            "trad": "le crédit, le prêt",
+            "exemple": "El banco nos concedió un crédito para comprar maquinaria."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quel mot est mal écrit ?",
+            "choix": [
+              "el camion",
+              "la canción",
+              "el café"
+            ],
+            "reponse": 0,
+            "explication": "Camión est une aguda qui finit par -n : elle prend une tilde."
+          },
+          {
+            "type": "trou",
+            "phrase": "Los ___ (examen, au pluriel) de aduana son más estrictos este año.",
+            "reponse": [
+              "exámenes"
+            ],
+            "explication": "Examen est une llana en -n (pas de tilde), mais exámenes devient esdrújula : tilde obligatoire."
+          },
+          {
+            "type": "qcm",
+            "question": "Pourquoi « licitación » porte une tilde, mais pas « licitaciones » ?",
+            "choix": [
+              "Le pluriel n'a jamais de tilde",
+              "Au pluriel, le mot devient une llana terminée par -s",
+              "C'est une exception à apprendre par cœur"
+            ],
+            "reponse": 1,
+            "explication": "Li-ci-ta-CIO-nes : l'accent est sur l'avant-dernière syllabe et le mot finit par -s, donc pas de tilde."
+          },
+          {
+            "type": "trou",
+            "phrase": "Nuestra empresa exporta a más de veinte ___ (pays).",
+            "reponse": [
+              "países"
+            ],
+            "explication": "Pa-Í-ses : le i accentué à côté du a forme un hiatus, il garde sa tilde comme dans país."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le chiffre d'affaires a augmenté le trimestre dernier",
+            "mots": [
+              "trimestre",
+              "La",
+              "aumentó",
+              "pasado",
+              "facturación",
+              "el"
+            ],
+            "reponse": "La facturación aumentó el trimestre pasado"
+          },
+          {
+            "type": "qcm",
+            "question": "Lequel de ces mots est une esdrújula ?",
+            "choix": [
+              "el arancel",
+              "el balance",
+              "el crédito"
+            ],
+            "reponse": 2,
+            "explication": "CRÉ-di-to : accent sur l'antépénultième, donc esdrújula avec tilde. Arancel est aguda, balance est llana."
           }
         ]
       }
