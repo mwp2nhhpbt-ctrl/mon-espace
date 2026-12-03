@@ -1,283 +1,282 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "en": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Nom ou verbe ? L'accent qui change tout : an IMport / to imPORT",
+      "type": "Grammaire",
+      "titre": "Rapporter ce qu'on t'a dit : « She said the order was late »",
       "explication": [
-        "En anglais, l'**accent tonique** (la syllabe qu'on prononce plus fort et plus longtemps) peut changer le sens d'un mot. Beaucoup de mots de deux syllabes existent comme **nom** et comme **verbe**, avec la même orthographe mais un accent différent. C'est très fréquent dans le vocabulaire du commerce.",
-        "La règle simple : **nom = accent devant, verbe = accent derrière**. On dit « an **IM**port » (une importation) mais « to im**PORT** » (importer), « an **IN**crease » (une hausse) mais « to in**CREASE** » (augmenter), « a **CON**tract » (un contrat) mais « to con**TRACT** » (se contracter), « a **RE**cord » (un record, un dossier) mais « to re**CORD** » (enregistrer). Même chose pour export, decrease, present, produce, progress.",
-        "La syllabe qui n'est pas accentuée devient souvent très faible, un son « euh » (le **schwa**) : « to re**CORD** » se dit presque « reu-KORD », « a **CON**tract » se dit « KONN-treukt ». Si tu accentues toutes les syllabes de la même façon, comme en français, ton anglais paraît haché et moins clair pour un natif.",
-        "**Bonus** : les suffixes guident l'accent. Avec **-ic** et **-tion**, l'accent tombe juste avant : eco**NO**mic, pro**DUC**tion, nego**TIA**tion. Attention donc à la famille de mots : **E**conomy → e**CO**nomy, mais eco**NO**mic. Certains mots ne changent pas : a de**LAY** / to de**LAY**, a re**QUEST** / to re**QUEST**."
+        "Quand tu rapportes les paroles de quelqu'un (à ton tuteur, dans un compte rendu de réunion, dans un e-mail), tu utilises le **discours indirect**. Les deux verbes clés sont **say** et **tell**. Attention : **tell** est toujours suivi de la personne (« He told **me** that… »), **say** jamais (« He said that… », et non « he said me »). Le mot **that** est souvent omis à l'oral.",
+        "Quand le verbe qui introduit est au passé (said, told, asked), les temps **reculent d'un cran** : présent → prétérit (« I'm busy » → she said she **was** busy), prétérit ou present perfect → past perfect (« We shipped the goods » → they said they **had shipped** the goods), **will → would**, **can → could**, **must → had to**.",
+        "Les repères de temps et de lieu changent aussi : today → **that day**, tomorrow → **the next day**, yesterday → **the day before**, here → **there**. Pour une question, on garde l'ordre normal sujet + verbe, sans do/does : « Where is the invoice? » → she asked where the invoice **was**. Pour une question fermée (oui/non), on ajoute **if** ou **whether** : « Can you deliver on Monday? » → they asked **if** we could deliver on Monday.",
+        "**Astuce** : si l'information est toujours vraie, ou si tu la rapportes tout de suite, tu peux garder le présent : « The client said he needs the quote today. » C'est très courant à l'oral et parfaitement correct."
       ],
       "exemples": [
         {
-          "vo": "Our imports from Asia increased last year.",
-          "fr": "Nos importations d'Asie ont augmenté l'an dernier. (IMports, inCREASED)"
+          "vo": "The supplier said the goods were ready.",
+          "fr": "Le fournisseur a dit que la marchandise était prête."
         },
         {
-          "vo": "We import our coffee directly from Colombia.",
-          "fr": "Nous importons notre café directement de Colombie. (imPORT)"
+          "vo": "She told me she would send the invoice the next day.",
+          "fr": "Elle m'a dit qu'elle enverrait la facture le lendemain."
         },
         {
-          "vo": "There has been a sharp increase in shipping costs.",
-          "fr": "Il y a eu une forte hausse des coûts de transport. (INcrease)"
+          "vo": "The client asked if we could lower the price.",
+          "fr": "Le client a demandé si nous pouvions baisser le prix."
         },
         {
-          "vo": "Please sign the contract and return it by Friday.",
-          "fr": "Merci de signer le contrat et de le renvoyer d'ici vendredi. (CONtract)"
+          "vo": "My manager said we had to finish the report by Friday.",
+          "fr": "Ma responsable a dit que nous devions finir le rapport avant vendredi."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Dans « We need to import more steel », où est l'accent de import ?",
+          "question": "Quelle phrase est correcte ?",
           "choix": [
-            "IM-port",
-            "im-PORT",
-            "les deux syllabes pareil"
+            "He said me that the order was late.",
+            "He told me that the order was late.",
+            "He told that the order was late."
           ],
           "reponse": 1,
-          "explication": "Ici import est un verbe (to import), donc l'accent est derrière : im-PORT."
-        },
-        {
-          "type": "qcm",
-          "question": "Dans « a 5% increase in sales », comment prononce-t-on increase ?",
-          "choix": [
-            "IN-crease",
-            "in-CREASE",
-            "ça dépend de l'accent britannique ou américain"
-          ],
-          "reponse": 0,
-          "explication": "An increase est un nom : accent devant, IN-crease. Le verbe se dit in-CREASE."
+          "explication": "Tell est toujours suivi de la personne (told me). Say ne prend pas de personne directement : he said that…"
         },
         {
           "type": "trou",
-          "phrase": "Sales ___ (augmenter, au passé) by 12% last quarter.",
+          "phrase": "« We will call you. » → They said they ___ (will) call us.",
           "reponse": [
-            "increased",
-            "rose",
-            "went up"
+            "would"
           ],
-          "explication": "Increased est un verbe : on dit in-CREASED. Rose et went up sont aussi corrects."
+          "explication": "Au discours indirect après said, will devient would."
         },
         {
           "type": "qcm",
-          "question": "Où tombe l'accent dans « economic » ?",
+          "question": "« Where is the warehouse? » → She asked…",
           "choix": [
-            "E-co-no-mic",
-            "e-CO-no-mic",
-            "e-co-NO-mic"
+            "where was the warehouse.",
+            "where the warehouse was.",
+            "where is the warehouse."
           ],
-          "reponse": 2,
-          "explication": "Avec le suffixe -ic, l'accent tombe sur la syllabe juste avant : eco-NO-mic. Mais e-CO-nomy pour le nom."
+          "reponse": 1,
+          "explication": "Dans une question rapportée, on remet l'ordre sujet + verbe (the warehouse was) et on recule le temps."
+        },
+        {
+          "type": "trou",
+          "phrase": "« I can't come to the meeting. » → Tom said he ___ (can't) come to the meeting.",
+          "reponse": [
+            "couldn't",
+            "could not"
+          ],
+          "explication": "Can devient could : can't → couldn't."
         },
         {
           "type": "ordre",
-          "fr": "Nous exportons la moitié de notre production",
+          "fr": "Le client a demandé si nous pouvions livrer lundi",
           "mots": [
-            "half",
-            "We",
-            "our",
-            "export",
-            "production",
-            "of"
+            "asked",
+            "if",
+            "The",
+            "client",
+            "could",
+            "we",
+            "deliver",
+            "on",
+            "Monday"
           ],
-          "reponse": "We export half of our production"
+          "reponse": "The client asked if we could deliver on Monday"
         },
         {
           "type": "trou",
-          "phrase": "Our main ___ (produits exportés, nom au pluriel) are wine and cheese.",
+          "phrase": "« We shipped the goods yesterday. » → They told us they had shipped the goods the day ___ (la veille).",
           "reponse": [
-            "exports"
+            "before"
           ],
-          "explication": "Exports est ici un nom : accent devant, EX-ports. Le verbe se dit ex-PORT."
+          "explication": "Yesterday devient the day before (la veille) au discours indirect."
         }
       ]
     },
     "mots": [
       {
-        "mot": "a tariff",
-        "trad": "un droit de douane",
-        "exemple": "The new tariff makes our products more expensive in the US."
+        "mot": "a deadline",
+        "trad": "une date limite, une échéance",
+        "exemple": "The deadline for the tender is next Monday."
       },
       {
-        "mot": "a trade deficit",
-        "trad": "un déficit commercial",
-        "exemple": "The country imports more than it exports, so it has a trade deficit."
+        "mot": "a supplier",
+        "trad": "un fournisseur",
+        "exemple": "We are looking for a new supplier in Vietnam."
       },
       {
-        "mot": "a contract",
-        "trad": "un contrat",
-        "exemple": "We signed a three-year contract with a German distributor."
+        "mot": "to follow up",
+        "trad": "relancer, assurer le suivi",
+        "exemple": "I'll follow up with the client if he doesn't answer by Friday."
       },
       {
-        "mot": "a discount",
-        "trad": "une remise, une réduction",
-        "exemple": "We can offer a 10% discount on orders over 500 units."
+        "mot": "a merger",
+        "trad": "une fusion (d'entreprises)",
+        "exemple": "The merger of the two companies created a European leader."
       },
       {
-        "mot": "an increase",
-        "trad": "une hausse, une augmentation",
-        "exemple": "The increase in energy prices hit our margins."
+        "mot": "market share",
+        "trad": "la part de marché",
+        "exemple": "Our market share in Spain grew to 12% this year."
       }
     ],
     "oral": {
       "repeter": [
-        "We import raw materials and export finished products.",
-        "There was a sharp increase in tariffs this year.",
-        "Please sign the contract before Friday."
+        "The supplier said the goods were ready.",
+        "She told me she would follow up with the client.",
+        "They asked if we could meet the deadline."
       ],
-      "question": "What does France export the most, and what does it import? Describe it in about thirty seconds.",
-      "aide": "Pense nom/verbe : « France EXports a lot of wine » (nom) mais « France exPORTS planes » (verbe). Pistes : planes, wine and spirits, luxury goods, cosmetics ; imports : oil, gas, cars, electronics. Commence par « France mainly exports… » puis « On the other hand, it imports… ». Parle lentement et exagère l'accent tonique."
+      "question": "Think of the last important thing a teacher, a manager or a friend told you. What did they say? Report it in about thirty seconds.",
+      "aide": "Utilise « He told me that… », « She said that… », « They asked me if… » et recule les temps : is → was, will → would, can → could. Exemple : « My teacher told me that I had to speak more in class, and she said that it would help me for my internship. » Parle lentement, une idée par phrase."
     },
     "ecrit": {
-      "sujet": "Ton tuteur de stage te demande un court message (80 à 100 mots) qui résume les ventes du trimestre vers les États-Unis : elles ont augmenté de 8 % malgré un nouveau droit de douane, grâce à une remise accordée à un gros client. Propose une idée pour le trimestre suivant.",
+      "sujet": "Ton tuteur de stage n'a pas pu assister à la réunion avec un client espagnol. Écris-lui un court compte rendu (80 à 100 mots) en anglais : le client a dit qu'il voulait une remise de 5 %, il a demandé si vous pouviez livrer avant Noël, et il a dit qu'il signerait le contrat la semaine prochaine si le prix baissait.",
       "mots_imposes": [
-        "an increase",
-        "a tariff",
-        "a discount"
+        "told me",
+        "asked if",
+        "a deadline"
       ],
-      "conseils": "Commence par « Hi Mark, » puis va droit au but : « Here is a quick summary of our US sales this quarter. » Donne le chiffre (« We saw an 8% increase… »), la cause (« despite the new tariff », « thanks to a discount for… »), puis ta proposition (« Next quarter, I suggest… »). Termine par « Best, »."
+      "conseils": "Commence par « Hi Mark, here is a quick summary of today's meeting with… ». Rapporte chaque point avec un verbe différent (said, told me, asked if) et pense au recul des temps (wants → wanted, will → would, can → could). Termine par une proposition : « Should I follow up with him on Monday? » puis « Best, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Agudas, llanas, esdrújulas : savoir où mettre l'accent écrit",
+      "type": "Grammaire",
+      "titre": "Ser ou estar : les cas qui piègent même à un bon niveau",
       "explication": [
-        "En espagnol, chaque mot a une **syllabe accentuée** (sílaba tónica). L'accent écrit (la **tilde**) n'apparaît que quand le mot ne suit pas la prononciation « normale ». Si tu connais 3 règles, tu ne te trompes plus jamais, même sur des mots que tu n'as jamais vus.",
-        "**Agudas** (accent sur la dernière syllabe) : tilde seulement si le mot finit par **une voyelle, -n ou -s** : café, camión, después, licitación. Mais arancel, ciudad, exportar n'en ont pas. **Llanas** (accent sur l'avant-dernière, les plus nombreuses) : c'est l'inverse, tilde seulement si le mot **ne finit pas** par voyelle, -n ou -s : fácil, árbol, lápiz, césped. Mais contrato, balance, examen n'en ont pas.",
-        "**Esdrújulas** (accent sur l'antépénultième) et **sobresdrújulas** : tilde **toujours**, sans exception : crédito, déficit, económico, teléfono, miércoles, envíenoslo. C'est le cas le plus simple, et c'est là que les étudiants l'oublient le plus à l'écrit.",
-        "**Deux pièges** : 1) le **pluriel** peut ajouter ou enlever la tilde : examen → exámenes (devient esdrújula), nación → naciones (devient llana en -s). 2) Le **hiatus** : quand un i ou un u accentué est à côté d'une autre voyelle, il prend une tilde pour se séparer : país, día, río, economía, oír."
+        "La base, tu la connais : **ser** exprime l'identité, la nature, une caractéristique durable (origine, métier, matière, heure) ; **estar** exprime un état, une situation, le résultat d'un changement, et la localisation d'une personne ou d'un objet. « **Es** abogada » (c'est son métier), « **Está** cansada » (c'est son état aujourd'hui).",
+        "Le vrai piège, ce sont les **adjectifs qui changent de sens** : **ser listo** (être malin) / **estar listo** (être prêt) ; **ser rico** (être riche) / **estar rico** (être délicieux) ; **ser aburrido** (être ennuyeux) / **estar aburrido** (s'ennuyer) ; **ser malo** (être méchant, mauvais) / **estar malo** (être malade) ; **ser verde** (être vert) / **estar verde** (ne pas être mûr, manquer d'expérience).",
+        "Deuxième piège, le **lieu** : on situe un objet ou une personne avec estar (« La oficina **está** en Valencia »), mais un **événement** avec **ser**, au sens de « avoir lieu » (« La reunión **es** en la sala 3 », « La feria **es** en marzo en Madrid »).",
+        "Troisième piège, avec un **participe** : **ser + participe** = voix passive, on décrit l'action (« El contrato **fue firmado** ayer por el director ») ; **estar + participe** = le résultat, l'état final (« El contrato ya **está firmado** »). **Bonus** : pour un prix qui varie, on utilise estar : « ¿A cuánto **está** el dólar hoy? »."
       ],
       "exemples": [
         {
-          "vo": "La licitación se publicó el miércoles.",
-          "fr": "L'appel d'offres a été publié mercredi. (licitación : aguda en -n ; miércoles : esdrújula)"
+          "vo": "El pedido ya está listo para el envío.",
+          "fr": "La commande est déjà prête pour l'expédition."
         },
         {
-          "vo": "Las naciones europeas negocian un nuevo arancel.",
-          "fr": "Les nations européennes négocient un nouveau droit de douane. (nación → naciones)"
+          "vo": "La reunión con el proveedor es en la sede de Madrid.",
+          "fr": "La réunion avec le fournisseur a lieu au siège de Madrid."
         },
         {
-          "vo": "Un déficit comercial elevado preocupa al Gobierno.",
-          "fr": "Un déficit commercial élevé inquiète le gouvernement. (déficit : esdrújula)"
+          "vo": "El contrato fue firmado por ambas partes en octubre.",
+          "fr": "Le contrat a été signé par les deux parties en octobre."
         },
         {
-          "vo": "Este producto es fácil de vender, pero el envío es caro.",
-          "fr": "Ce produit est facile à vendre, mais l'envoi coûte cher. (fácil : llana en -l ; envío : hiatus)"
+          "vo": "Nuestro director es muy listo, pero hoy está de mal humor.",
+          "fr": "Notre directeur est très malin, mais aujourd'hui il est de mauvaise humeur."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Quel mot est mal écrit ?",
+          "question": "« La feria comercial ___ en Barcelona en marzo. »",
           "choix": [
-            "el camion",
-            "la canción",
-            "el café"
+            "está",
+            "es",
+            "son"
           ],
-          "reponse": 0,
-          "explication": "Camión est une aguda qui finit par -n : elle prend une tilde."
-        },
-        {
-          "type": "trou",
-          "phrase": "Los ___ (examen, au pluriel) de aduana son más estrictos este año.",
-          "reponse": [
-            "exámenes"
-          ],
-          "explication": "Examen est une llana en -n (pas de tilde), mais exámenes devient esdrújula : tilde obligatoire."
+          "reponse": 1,
+          "explication": "Une foire est un événement : pour dire où et quand il a lieu, on utilise ser."
         },
         {
           "type": "qcm",
-          "question": "Pourquoi « licitación » porte une tilde, mais pas « licitaciones » ?",
+          "question": "« Este informe ___ muy aburrido, nadie lo ha leído entero. »",
           "choix": [
-            "Le pluriel n'a jamais de tilde",
-            "Au pluriel, le mot devient une llana terminée par -s",
-            "C'est une exception à apprendre par cœur"
+            "es",
+            "está"
           ],
-          "reponse": 1,
-          "explication": "Li-ci-ta-CIO-nes : l'accent est sur l'avant-dernière syllabe et le mot finit par -s, donc pas de tilde."
+          "reponse": 0,
+          "explication": "Ser aburrido = être ennuyeux (caractéristique du rapport). Estar aburrido = s'ennuyer, ce qui ne marche pas pour un document."
         },
         {
           "type": "trou",
-          "phrase": "Nuestra empresa exporta a más de veinte ___ (pays).",
+          "phrase": "Los documentos ya ___ (estar) firmados, podemos enviarlos.",
           "reponse": [
-            "países"
+            "están"
           ],
-          "explication": "Pa-Í-ses : le i accentué à côté du a forme un hiatus, il garde sa tilde comme dans país."
+          "explication": "Estar + participe exprime le résultat : les documents sont signés (état final)."
+        },
+        {
+          "type": "trou",
+          "phrase": "El nuevo almacén ___ (estar) a diez kilómetros del puerto.",
+          "reponse": [
+            "está"
+          ],
+          "explication": "La localisation d'un lieu ou d'un objet se fait avec estar."
         },
         {
           "type": "ordre",
-          "fr": "Le chiffre d'affaires a augmenté le trimestre dernier",
+          "fr": "La commande est prête depuis lundi",
           "mots": [
-            "trimestre",
-            "La",
-            "aumentó",
-            "pasado",
-            "facturación",
-            "el"
+            "está",
+            "El",
+            "listo",
+            "desde",
+            "pedido",
+            "el",
+            "lunes"
           ],
-          "reponse": "La facturación aumentó el trimestre pasado"
+          "reponse": "El pedido está listo desde el lunes"
         },
         {
           "type": "qcm",
-          "question": "Lequel de ces mots est une esdrújula ?",
+          "question": "« El cliente ___ malo, no vendrá a la reunión. »",
           "choix": [
-            "el arancel",
-            "el balance",
-            "el crédito"
+            "es",
+            "está",
+            "fue"
           ],
-          "reponse": 2,
-          "explication": "CRÉ-di-to : accent sur l'antépénultième, donc esdrújula avec tilde. Arancel est aguda, balance est llana."
+          "reponse": 1,
+          "explication": "Estar malo = être malade. Es malo voudrait dire qu'il est méchant ou mauvais."
         }
       ]
     },
     "mots": [
       {
-        "mot": "el arancel",
-        "trad": "le droit de douane",
-        "exemple": "El nuevo arancel encarece nuestros productos en Estados Unidos."
+        "mot": "el presupuesto",
+        "trad": "le budget ; le devis",
+        "exemple": "Necesitamos el presupuesto antes del viernes para aprobar la compra."
       },
       {
-        "mot": "el déficit comercial",
-        "trad": "le déficit commercial",
-        "exemple": "El país importa más de lo que exporta y tiene un déficit comercial."
+        "mot": "la cuota de mercado",
+        "trad": "la part de marché",
+        "exemple": "La empresa ha aumentado su cuota de mercado en México."
       },
       {
-        "mot": "el balance",
-        "trad": "le bilan (comptable)",
-        "exemple": "El balance del año muestra una buena situación financiera."
+        "mot": "la fusión",
+        "trad": "la fusion (d'entreprises)",
+        "exemple": "La fusión de los dos bancos se cerró en noviembre."
       },
       {
-        "mot": "la licitación",
-        "trad": "l'appel d'offres",
-        "exemple": "Nos presentamos a una licitación pública en Valencia."
+        "mot": "el envío",
+        "trad": "l'envoi, l'expédition",
+        "exemple": "El envío sale mañana desde el puerto de Valencia."
       },
       {
-        "mot": "el crédito",
-        "trad": "le crédit, le prêt",
-        "exemple": "El banco nos concedió un crédito para comprar maquinaria."
+        "mot": "el cliente potencial",
+        "trad": "le client potentiel, le prospect",
+        "exemple": "En la feria contactamos a veinte clientes potenciales."
       }
     ],
     "oral": {
       "repeter": [
-        "El arancel subió un diez por ciento.",
-        "Firmamos el contrato el miércoles.",
-        "Exportamos a más de veinte países."
+        "El pedido está listo para el envío.",
+        "La reunión es en la sede, a las diez.",
+        "El presupuesto ya está aprobado."
       ],
-      "question": "¿Cómo afectan los aranceles a las pequeñas empresas que exportan?",
-      "aide": "Appuie bien sur la syllabe accentuée : a-ran-CEL, MIÉR-co-les, pa-Í-ses. Structure : « Los aranceles encarecen los productos… », « Por eso, las pymes pierden competitividad… », « Una solución sería… ». Vise 40 secondes avec au moins deux connecteurs (además, sin embargo, por lo tanto)."
+      "question": "¿Cómo es tu ciudad y cómo estás tú hoy? Describe las dos cosas en unos treinta segundos.",
+      "aide": "Fais exprès d'utiliser les deux verbes : ser pour décrire la ville (« Rennes es una ciudad joven, es estudiantil… ») et estar pour la situation et ton état (« Está en Bretaña », « Hoy estoy un poco cansado porque… »). Essaie de placer un adjectif piège : estar listo, ser aburrido…"
     },
     "ecrit": {
-      "sujet": "Ton entreprise veut répondre à un appel d'offres en Espagne. Écris un e-mail (80 à 100 mots) à un partenaire espagnol pour lui demander les documents nécessaires, la date limite et s'il peut vous aider à obtenir un crédit auprès d'une banque locale.",
+      "sujet": "Un client mexicain t'écrit pour savoir où en est sa commande. Réponds-lui (80 à 100 mots) en espagnol : la commande est prête, l'envoi part jeudi du port du Havre, et la réunion pour préparer le prochain contrat aura lieu à Madrid en janvier. Propose-lui de lui envoyer un devis d'ici là.",
       "mots_imposes": [
-        "la licitación",
-        "el crédito",
-        "el plazo"
+        "el envío",
+        "el presupuesto",
+        "la reunión es"
       ],
-      "conseils": "Commence par « Estimado Sr. Ruiz: ». Avant d'envoyer, relis chaque mot en -ción/-ión (licitación, información), les esdrújulas (crédito, técnico, próximo, rápido) et les hiatus (días, compañía). Termine par « Quedo a la espera de su respuesta. Un cordial saludo, »."
+      "conseils": "Commence par « Estimado señor… : » puis « Le escribo para informarle de que su pedido ya está listo. » Vérifie chaque ser/estar : état de la commande = estar, lieu de la réunion (événement) = ser. Termine par « Quedo a su disposición para cualquier consulta. Un cordial saludo, »."
     }
   }
 }

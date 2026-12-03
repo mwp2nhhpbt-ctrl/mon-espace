@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-02",
-  "synthese": "En Espagne, la droite prépare son arrivée au pouvoir : le PP et Vox promettent de grosses baisses d'impôts, tandis que le PSOE cherche un chef après la démission de Pedro Sánchez. En France, Les Écologistes annoncent un accord avec LFI pour la présidentielle, qui doit encore être validé par leurs adhérents. À l'est de l'Europe, l'Estonie ferme sa frontière avec la Russie après des attaques attribuées à Moscou, et un sondage montre que la géopolitique est devenue la première inquiétude des Européens. Côté défense, l'US Navy alerte sur le départ massif de ses pilotes, épuisés par des déploiements toujours plus longs.",
+  "date": "2026-12-03",
+  "synthese": "En Espagne, le PP prépare un gouvernement avec Vox en suivant la formule déjà appliquée dans les régions : environ trois quarts des ministères pour lui, un quart pour l'extrême droite. En France, Emmanuel Macron annonce huit réacteurs nucléaires supplémentaires, tandis que les agences de l'environnement redoutent une victoire du RN. En Chine, Xi Jinping multiplie les purges avant un quatrième mandat, et la planète vient de rester plus de dix jours au-dessus de +2 °C, un record inquiétant. Côté défense, des drones ont survolé la principale base de chasseurs américains en Europe, et Taïwan s'attend à une action chinoise majeure après 2028.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,120 +27,118 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle : Les Écologistes annoncent un accord de coalition avec LFI",
-      "resume": "Marine Tondelier a annoncé dimanche un « accord de coalition » entre son parti et La France insoumise en vue de la présidentielle. Rien n'est encore fait : les adhérents écologistes doivent voter du 10 au 13 décembre, et le choix pèsera sur l'union de la gauche.",
+      "titre": "Nucléaire : Macron annonce 8 réacteurs EPR2 de plus",
+      "resume": "Dans une interview à Politico sur l'intelligence artificielle, Emmanuel Macron a dit qu'il annoncerait huit nouveaux réacteurs, en plus des six EPR2 déjà prévus. Ni le calendrier, ni le coût, ni les sites n'ont été précisés, alors que l'IA fait exploser les besoins en électricité.",
       "source": "Reporterre",
-      "url": "https://reporterre.net/Marine-Tondelier-annonce-un-accord-de-coalition-entre-Les-Ecologistes-et-LFI",
+      "url": "https://reporterre.net/8-nouveaux-reacteurs-nucleaires-EPR2-annonces-par-Macron",
       "bord": "gauche"
     },
     {
       "rubrique": "politique",
-      "titre": "Rénovation des lycées : la liste du gouvernement critiquée",
-      "resume": "Le gouvernement a retenu 200 lycées prioritaires pour des travaux de rénovation, alors que les besoins sont bien plus nombreux et l'argent limité. Reporterre et des élus de gauche dénoncent des choix incohérents, alors que beaucoup de bâtiments sont mal isolés face à la chaleur et au froid.",
-      "source": "Reporterre",
-      "url": "https://reporterre.net/Renovation-des-lycees-incoherences-bricolage-et-injustice-au-menu-du-gouvernement",
-      "bord": "gauche"
+      "titre": "Effacer la dette publique détenue par la BCE ? Une fausse bonne idée",
+      "resume": "Certains proposent d'annuler les quelque 3 000 milliards d'euros de dette publique détenus par les banques centrales de la zone euro. Cette analyse explique que cela ne libérerait aucun argent neuf et affaiblirait l'indépendance de la BCE.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/02/le-prix-cache-de-lannulation-de-la-dette-europeenne/",
+      "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : ce que changerait l'économie selon le PP et Vox",
-      "resume": "Après les élections du 29 novembre, la droite prépare un gouvernement : baisses d'impôts, révision des arrêts maladie, prolongation des centrales nucléaires et « audit » des comptes publics. Hacienda estime que la réforme fiscale de Vox coûterait 85 milliards d'euros de recettes, ce qui fait craindre des déficits plus élevés.",
+      "titre": "Espagne : le PP veut gouverner avec Vox selon la « formule des régions »",
+      "resume": "Après sa victoire aux législatives du 29 novembre, le PP prévoit de garder environ trois quarts des ministères et d'en laisser un quart à Vox, comme dans plusieurs régions. Vox exige en échange la « priorité nationale », un point de friction.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html",
+      "url": "https://www.eldiario.es/politica/pp-quiere-replicar-vox-formula-negociacion-comunidades_1_13709336.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "L'Estonie ferme sa frontière avec la Russie",
-      "resume": "Après plusieurs attaques attribuées à Moscou, Tallinn a fermé sa frontière, y compris à Narva, l'un des derniers points de passage entre l'UE et la Russie. C'est un signe de plus de la montée des tensions sur le flanc est de l'Europe.",
+      "titre": "Chine : Xi Jinping verrouille le Parti avant un 4e mandat",
+      "resume": "Plus de 100 hauts responsables du Parti communiste ont été sanctionnés en neuf mois en 2026, deux fois plus qu'en 2025. Xi élimine ainsi les rivaux potentiels avant de briguer un quatrième mandat.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/01/apres-plusieurs-attaques-attribuees-a-moscou-lestonie-ferme-sa-frontiere-avec-la-russie/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/02/xi-verrouille-le-parti-avant-de-briguer-un-quatrieme-mandat/"
     },
     {
       "rubrique": "geo",
-      "titre": "Eurobaromètre : la géopolitique devient la première inquiétude des Européens",
-      "resume": "Selon le dernier Eurobaromètre, le conflit au Moyen-Orient et la situation internationale passent devant la guerre en Ukraine dans les préoccupations. 81 % des Européens soutiennent une politique de défense commune, un chiffre qui renforce les projets de défense européenne.",
+      "titre": "Asie centrale : les sanctions contre la Russie enrichissent le Kirghizistan",
+      "resume": "Le PIB du Kirghizistan a plus que doublé depuis 2022 car une partie du commerce avec la Russie passe désormais par lui pour contourner les sanctions. L'UE a donc activé contre lui son mécanisme anti-contournement.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/01/la-geopolitique-sest-imposee-comme-la-principale-preoccupation-commune-aux-europeens/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : le PSOE cherche un chef après la démission de Sánchez",
-      "resume": "Pedro Sánchez a quitté la tête du parti socialiste après la défaite électorale. María Jesús Montero, Patxi López et d'autres se positionnent pour diriger la direction provisoire, mais certains contestent les statuts : la gauche espagnole entre dans une période de recomposition.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/torro-montero-mueven-ficha-dirigir-gestora-psoe-pleno-debate-relevar-sanchez-municipales_1_13706519.html",
-      "vo": "es"
+      "titre": "Climat : la Terre au-dessus de +2 °C pendant 11 jours d'affilée",
+      "resume": "Selon les données provisoires de Copernicus, la température moyenne mondiale est restée plus de 2 °C au-dessus de l'ère préindustrielle du 19 au 29 novembre, un record depuis 1940. Cela tombe juste après la COP31, jugée un échec sur la sortie des énergies fossiles.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/02/la-terre-vient-de-battre-un-inquietant-record-de-temperature/"
     },
     {
       "rubrique": "defense",
-      "titre": "US Navy : les pilotes quittent l'armée en masse",
-      "resume": "Un contre-amiral américain alerte sur une crise de fidélisation des pilotes de l'aéronavale : 66 % des instructeurs éligibles refusent de briguer un poste de chef de département. En cause, des déploiements de plus en plus longs depuis la guerre avec l'Iran et des primes qui ont perdu leur pouvoir d'achat.",
+      "titre": "Drones au-dessus de la plus grande base de chasseurs américains en Europe",
+      "resume": "Des drones non autorisés ont survolé la base de Lakenheath, en Angleterre, le 13 novembre, sans faire de dégâts. L'incident inquiète car une autre base utilisée par les Américains avait été visée par un projet d'attentat lié à l'Iran en septembre.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Hélicoptère Guépard : le troisième prototype en cours d'assemblage",
-      "resume": "Le troisième prototype du Guépard, futur hélicoptère interarmées léger (HIL), est assemblé à Marignane. La première livraison à l'Armée de terre est attendue dans environ deux ans, avec un calendrier qui a un peu glissé.",
+      "titre": "Taïwan craint une action « majeure » de la Chine après 2028",
+      "resume": "Le vice-ministre taïwanais des Affaires étrangères estime que Pékin pourrait lancer quelque chose de majeur après les élections taïwanaises de 2028. La menace peut être repoussée, dit-il, mais elle ne disparaît pas.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Plus de 700 M€ pour habiller et protéger les soldats français",
+      "resume": "Le commissariat des armées a signé des contrats-cadres pour fabriquer les tenues de combat et les plaques de protection balistique. C'est un exemple concret de la remontée en puissance du budget des armées.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/des-nouvelles-du-hil/"
+      "url": "https://forcesoperations.com/treillis-et-protection-balistique-plus-de-700-me-pour-habiller-les-armees-francaises/"
     },
     {
-      "rubrique": "defense",
-      "titre": "La Turquie vend deux patrouilleurs à l'est de la Libye",
-      "resume": "Deux patrouilleurs turcs, construits au départ pour le Nigeria, ont été présentés à Benghazi. Cette vente renforce le maréchal Haftar, qui contrôle l'est du pays, et montre l'influence croissante de l'industrie de défense turque en Afrique.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/",
+      "rubrique": "sport",
+      "titre": "Manchester United s'enfonce : 11 matchs sans victoire",
+      "resume": "United a perdu 2-1 à Newcastle, son pire début de saison depuis 105 ans. L'entraîneur Mauricio Pochettino réclame des recrues dès le mercato de janvier.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Les Anglaises écrasent l'Ukraine (4-0) en barrages du Mondial",
-      "resume": "L'Angleterre a battu l'Ukraine 4-0 au match aller des barrages qualificatifs pour la Coupe du monde féminine 2027 au Brésil. Les Lionesses ont pratiquement leur qualification en main avant le match retour.",
+      "titre": "Liga : le Barça bat l'Atlético, Yamal buteur puis remplacé",
+      "resume": "Barcelone s'impose 2-1 contre l'Atlético avec un but et un penalty obtenu par Lamine Yamal, sorti ensuite pour fatigue musculaire. Le Real Madrid de Mourinho a écrasé la Real Sociedad 4-0.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50668020/lamine-yamal-injured-scoring-barcelona-atletico-madrid",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Premier League : Chelsea renverse Palace dans le temps additionnel",
+      "resume": "Menés, les Blues ont marqué à la 94e et à la 96e minute pour gagner 2-1. Arsenal a de son côté concédé le nul 1-1 à Brentford sur un but à la 88e minute.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Arsenal-City : l'arbitrage abîme l'image de la Premier League",
-      "resume": "Après le 2-2 entre Arsenal et Manchester City, City reproche aux arbitres de ne pas s'être excusés publiquement. Pour le chroniqueur d'ESPN Mark Ogden, ces polémiques à répétition sur la VAR menacent la réputation du championnat le plus riche du monde.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Serie A : Milan s'impose 1-0 à Cagliari grâce à une erreur du gardien",
-      "resume": "L'AC Milan a gagné 1-0 lundi sur une bévue du gardien Elia Caprile et remonte à la 4e place, qualificative pour la Ligue des champions. L'Américain Christian Pulisic a été bien tenu par la défense adverse.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401875019",
+      "url": "https://www.skysports.com/football/chelsea-vs-crystal-palace/report/559567",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Lil Durk : le juge accepte sa libération sous caution, sous conditions",
-      "resume": "Un juge a accordé sous conditions la mise en liberté sous caution de Lil Durk, en détention dans une affaire judiciaire très suivie. C'est une étape importante pour le rappeur de Chicago, même si son procès n'est pas terminé.",
+      "titre": "La Comera contre LMC Click : le premier « Versus » à la française",
+      "resume": "L'Abcdr du Son revient sur le premier Versus français, où deux groupes de l'Essonne ont confronté leurs classiques le 7 novembre. Le format, venu des États-Unis, oppose deux artistes titre contre titre.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/articles/la-comera-versus-lmc-click/"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Mort de Maceo Parker, saxophoniste de James Brown et de De La Soul",
+      "resume": "Figure du funk, passé par le groupe de James Brown, le saxophoniste est mort à 83 ans. Le funk de cette époque est l'une des grandes sources de samples du rap, et il avait collaboré avec De La Soul.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/lil-durk-bond-conditionally-granted/",
+      "url": "https://www.xxlmag.com/maceo-parker-saxophonist-dead-at-83/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Chief Keef met aux enchères ses bijoux et son Cybertruck",
-      "resume": "Le rappeur de Chicago vend des bijoux rares, un Cybertruck et d'autres objets lors d'une vente aux enchères de trois semaines. Ces ventes d'objets personnels deviennent une nouvelle source de revenus pour les artistes.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/chief-keef-auction/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Mort de Mike Love, cofondateur des Beach Boys",
-      "resume": "Le chanteur Mike Love, cofondateur des Beach Boys, est mort à 85 ans. Le groupe californien a marqué la pop des années 60 avec des tubes comme « Good Vibrations ».",
+      "titre": "Bunbury et Nacho Vegas : 20 ans d'un album culte en Espagne",
+      "resume": "Mondo Sonoro revient sur « El tiempo de las cerezas », l'album commun de deux grandes voix du rock espagnol, sorti il y a vingt ans.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/muere-mike-love-beach-boys/",
+      "url": "https://www.mondosonoro.com/blog-musica/el-tiempo-de-las-cerezas-bunbury-vegas/",
       "vo": "es"
     }
   ],
@@ -149,43 +147,46 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "US Navy warns of a pilot retention crisis",
-      "url": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+      "titre": "Drones spotted over America's biggest fighter base in Europe",
+      "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
       "texte": [
-        "The US Navy is struggling to keep its most experienced pilots, according to Rear Admiral Christopher Hill, a senior officer at Navy Personnel Command. In an essay published this week in the professional journal Proceedings, he warns that naval aviation is heading towards a crisis-level retention problem.",
-        "The figures are striking. This year, 66% of eligible strike-fighter tactics instructors, the elite pilots who train others, asked not to be selected for department-head posts, a key step in an officer's career. Nearly three quarters of strike-fighter aviators leave as soon as their minimum service obligation ends, and only 36% of naval aviators with ten years of service stay until twenty years, compared with 52% of submarine officers.",
-        "Hill blames an almost unbroken combat posture since 1991. The carrier fleet has shrunk from fifteen to eleven ships since the Gulf War, so each crew deploys more often. The war with Iran has disrupted the usual six-to-seven-month cycle, and the Chief of Naval Operations has told sailors to expect deployments of at least ten months. A recent survey found that frequent moves, disrupted spouse careers and housing costs push many aviators out.",
-        "Money matters too. Flight pay and bonuses have lost purchasing power since their legal caps were set in 2008, and an aviation officer can earn about $600,000 less in lifetime bonuses than a submarine officer. The Navy now wants Congress to raise monthly flight pay, create a larger annual bonus and reward long careers. It is also considering recruiting Army helicopter pilots as the Army scales back its aviation units.",
-        "For Hill, only a holistic change will work, because morale, he argues, is the final line of defense."
+        "US Air Force security forces responded to suspected unauthorized drone activity over RAF Lakenheath, a British air base in Suffolk that hosts the largest American fighter operation in Europe, Defense News reported this week. According to a spokesperson, no personnel, aircraft or infrastructure were affected, and the situation was quickly brought under control.",
+        "The UK Ministry of Defence said the incident took place on 13 November and that it coordinated its response with Suffolk police and the US forces stationed at the base. Officials, however, have shared very few details. Citing operational security, the spokesperson declined to say how many drones were seen, what type they were, whether any were recovered, or who might have been flying them. They also refused to describe the defensive measures used, speaking only of a \"proactive, integrated and layered approach\" to protecting the base together with host-nation partners.",
+        "The stakes are high. Lakenheath is home to the 48th Fighter Wing, with nearly 7,000 active-duty personnel and around 11,000 family members living on or near the base. Its four squadrons fly F-15E and F-35A jets, which makes it a key asset for NATO air power in Europe.",
+        "The episode also comes against a tense background. In September, a suspected terror plot targeted RAF Fairford, another base used by American forces, about 130 miles away. Washington responded by withdrawing all its bombers from Fairford. US prosecutors have since indicted three Iranian-backed men, accusing them of conspiring to carry out nearly 20 attacks and attempted attacks in Europe and the United States. For military planners, cheap drones flying over sensitive sites have become one of the hardest threats to deal with."
       ],
       "vocab": [
         {
-          "mot": "retention",
-          "trad": "la fidélisation (du personnel)"
+          "mot": "unauthorized",
+          "trad": "non autorisé"
         },
         {
-          "mot": "striking",
-          "trad": "frappant"
+          "mot": "to be brought under control",
+          "trad": "être maîtrisé"
         },
         {
-          "mot": "to shrink (shrunk)",
-          "trad": "rétrécir, diminuer"
+          "mot": "to decline to say",
+          "trad": "refuser de dire"
         },
         {
-          "mot": "to disrupt",
-          "trad": "perturber"
+          "mot": "host-nation partners",
+          "trad": "les partenaires du pays hôte"
         },
         {
-          "mot": "purchasing power",
-          "trad": "le pouvoir d'achat"
+          "mot": "active-duty personnel",
+          "trad": "les militaires d'active"
         },
         {
-          "mot": "a cap",
-          "trad": "un plafond (limite)"
+          "mot": "a key asset",
+          "trad": "un atout essentiel"
         },
         {
-          "mot": "to scale back",
-          "trad": "réduire, revoir à la baisse"
+          "mot": "a terror plot",
+          "trad": "un projet d'attentat"
+        },
+        {
+          "mot": "to indict",
+          "trad": "inculper"
         }
       ]
     },
@@ -193,43 +194,46 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "La economía que llega con PP y Vox",
-      "url": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html",
+      "titre": "El PP prepara un Gobierno con Vox según el modelo autonómico",
+      "url": "https://www.eldiario.es/politica/pp-quiere-replicar-vox-formula-negociacion-comunidades_1_13709336.html",
       "texte": [
-        "Tras las elecciones generales del 29 de noviembre, todo apunta a un Gobierno del Partido Popular de Alberto Núñez Feijóo con el apoyo de Vox. El cambio llega en un momento en que la economía española ha sido la que más ha crecido de la Unión Europea durante cinco años seguidos.",
-        "La primera medida del PP sería una «auditoría independiente» de las cuentas públicas, porque el partido desconfía de las cifras de organismos como la AIReF o el Banco de España. Sus conclusiones condicionarán el primer presupuesto y, por tanto, casi todas las demás promesas.",
-        "En materia fiscal, el PP propone actualizar los tramos del IRPF, que los jóvenes de 18 a 35 años no paguen este impuesto durante su primer año de trabajo y suprimir el impuesto a la banca y el de grandes fortunas. Vox va más lejos: dejar exentos los primeros 22.000 euros y aplicar solo dos tipos, del 15 % y del 25 %. Según Vox, la recaudación caería en 40.000 millones; Hacienda eleva la cifra a 85.000 millones. Por eso, varios economistas advierten del riesgo de un déficit más alto.",
-        "El futuro Gobierno también quiere revisar las bajas médicas, dar más poder a las mutuas y transformar el ingreso mínimo vital en una «renta de activación» que se perdería al rechazar un empleo. Los sindicatos ya se muestran preocupados.",
-        "En energía, ambos partidos quieren prorrogar las centrales nucleares y anular el calendario de cierre pactado en 2019. Sin embargo, la mayoría de estas medidas dependerán todavía de la negociación entre el PP y Vox en las próximas semanas."
+        "Tras las elecciones generales del 29 de noviembre, el Partido Popular ya trabaja en el reparto del poder con Vox. Según publica elDiario.es, la dirección del PP calcula que, si se forma un Gobierno de coalición, aproximadamente tres de cada cuatro ministerios serían para los populares y uno de cada cuatro para el partido de Santiago Abascal.",
+        "La fórmula no es nueva. PP y Vox ya la aplicaron en Extremadura, Castilla y León, Aragón y Andalucía, donde los cargos se repartieron en proporción a los escaños de cada partido. Ante su comité nacional, Alberto Núñez Feijóo afirmó que el PP aporta \"el 72 % de los diputados del cambio\", una frase que su equipo de comunicación intentó matizar después. Vox, por su parte, reivindica su 28 % y promete venderlo caro.",
+        "Los barones regionales del PP consideran \"lógico\" que Vox entre en el Gobierno, aunque la decisión todavía no se ha tomado oficialmente. El principal escollo podría ser la llamada \"prioridad nacional\", la condición que Abascal puso sobre la mesa el lunes. En los pactos autonómicos, esta idea se tradujo en exigir años de residencia en un municipio, y no la nacionalidad, para acceder a ciertas ayudas. La Unión Europea ya ha advertido contra los requisitos de residencia desproporcionados en materia de vivienda.",
+        "Feijóo, mientras tanto, presentó su hoja de ruta: once prioridades que empiezan por la soberanía y la integridad territorial, incluidas Ceuta y Melilla, y terminan con recuperar la imagen internacional del país. También prometió unos Presupuestos para 2027 en primavera y otros para 2028 en septiembre. Queda por ver cómo encajará esa agenda con las exigencias de su futuro socio."
       ],
       "vocab": [
         {
-          "mot": "la auditoría",
-          "trad": "l'audit"
+          "mot": "el reparto",
+          "trad": "la répartition, le partage"
         },
         {
-          "mot": "el presupuesto",
-          "trad": "le budget"
+          "mot": "los escaños",
+          "trad": "les sièges (de députés)"
         },
         {
-          "mot": "los tramos del IRPF",
-          "trad": "les tranches de l'impôt sur le revenu"
+          "mot": "matizar",
+          "trad": "nuancer"
         },
         {
-          "mot": "la recaudación",
-          "trad": "les recettes fiscales"
+          "mot": "reivindicar",
+          "trad": "revendiquer"
         },
         {
-          "mot": "la baja médica",
-          "trad": "l'arrêt maladie"
+          "mot": "el escollo",
+          "trad": "l'écueil, l'obstacle"
         },
         {
-          "mot": "la mutua",
-          "trad": "l'organisme mutualiste (accidents du travail)"
+          "mot": "poner sobre la mesa",
+          "trad": "mettre sur la table"
         },
         {
-          "mot": "prorrogar",
-          "trad": "prolonger"
+          "mot": "la hoja de ruta",
+          "trad": "la feuille de route"
+        },
+        {
+          "mot": "encajar",
+          "trad": "s'accorder, coller avec"
         }
       ]
     }

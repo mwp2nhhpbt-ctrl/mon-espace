@@ -1,200 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-11-26",
-      "en": {
-        "titre": "Négocier avec les conditionnels : If we order…, will you…?",
-        "mots": [
-          {
-            "mot": "a quote",
-            "trad": "un devis",
-            "exemple": "Could you send us a quote for 1,000 units?"
-          },
-          {
-            "mot": "a bulk order",
-            "trad": "une commande en gros volume",
-            "exemple": "We offer better prices for bulk orders."
-          },
-          {
-            "mot": "a deposit",
-            "trad": "un acompte, une caution",
-            "exemple": "A 30% deposit is required before production."
-          },
-          {
-            "mot": "a profit margin",
-            "trad": "une marge bénéficiaire",
-            "exemple": "Our profit margin on this product is only 12%."
-          },
-          {
-            "mot": "to meet halfway",
-            "trad": "couper la poire en deux, faire un compromis",
-            "exemple": "If you meet us halfway, we can sign today."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "If you ___ before Friday, we will deliver next week.",
-            "choix": [
-              "will confirm",
-              "confirm",
-              "would confirm"
-            ],
-            "reponse": 1,
-            "explication": "1er conditionnel : if + présent. Jamais de will après if."
-          },
-          {
-            "type": "qcm",
-            "question": "If we had a bigger budget, we ___ a stand at the trade fair.",
-            "choix": [
-              "will book",
-              "would book",
-              "booked"
-            ],
-            "reponse": 1,
-            "explication": "2e conditionnel : if + prétérit (had), puis would + verbe."
-          },
-          {
-            "type": "trou",
-            "phrase": "If the client ___ (accept) our offer, we will start production on Monday.",
-            "reponse": [
-              "accepts"
-            ],
-            "explication": "Situation probable → présent après if, avec le -s de la 3e personne."
-          },
-          {
-            "type": "trou",
-            "phrase": "If I ___ (be) the manager, I would hire more interns.",
-            "reponse": [
-              "were",
-              "was"
-            ],
-            "explication": "Hypothèse → If I were (forme soignée) ; « was » est accepté à l'oral."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase veut dire « Nous ne baisserons pas le prix sauf si vous commandez plus » ?",
-            "choix": [
-              "We won't lower the price unless you order more.",
-              "We won't lower the price if you order more.",
-              "We won't lower the price unless you don't order more."
-            ],
-            "reponse": 0,
-            "explication": "unless = if… not, donc pas de négation après unless."
-          },
-          {
-            "type": "ordre",
-            "fr": "Si vous payiez d'avance, nous expédierions plus vite.",
-            "mots": [
-              "faster",
-              "paid",
-              "we",
-              "If",
-              "would",
-              "in",
-              "you",
-              "advance",
-              "ship"
-            ],
-            "reponse": "If you paid in advance we would ship faster"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Por ou para ? Enfin clair",
-        "mots": [
-          {
-            "mot": "el pedido",
-            "trad": "la commande",
-            "exemple": "El pedido llegará el próximo martes."
-          },
-          {
-            "mot": "el proveedor",
-            "trad": "le fournisseur",
-            "exemple": "Hemos cambiado de proveedor para reducir costes."
-          },
-          {
-            "mot": "el descuento",
-            "trad": "la remise, la réduction",
-            "exemple": "Nos han hecho un descuento del 8 por ciento."
-          },
-          {
-            "mot": "la aduana",
-            "trad": "la douane",
-            "exemple": "La mercancía está bloqueada en la aduana."
-          },
-          {
-            "mot": "por lo tanto",
-            "trad": "par conséquent, donc",
-            "exemple": "El coste ha subido; por lo tanto, subiremos el precio."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Trabajo ___ una empresa de exportación.",
-            "choix": [
-              "por",
-              "para"
-            ],
-            "reponse": 1,
-            "explication": "Travailler pour (le compte de) une entreprise = trabajar para."
-          },
-          {
-            "type": "qcm",
-            "question": "Gracias ___ tu ayuda.",
-            "choix": [
-              "por",
-              "para"
-            ],
-            "reponse": 0,
-            "explication": "La cause du remerciement → gracias por."
-          },
-          {
-            "type": "trou",
-            "phrase": "Hemos pagado el 30 % ___ adelantado.",
-            "reponse": [
-              "por"
-            ],
-            "explication": "Expression figée : por adelantado (d'avance)."
-          },
-          {
-            "type": "trou",
-            "phrase": "El informe tiene que estar listo ___ el viernes.",
-            "reponse": [
-              "para"
-            ],
-            "explication": "Échéance (d'ici à vendredi) → para."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "Vendimos el stock para 2.000 euros.",
-              "Vendimos el stock por 2.000 euros.",
-              "Vendimos el stock a por 2.000 euros."
-            ],
-            "reponse": 1,
-            "explication": "Le prix, l'échange → por."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je cherche un stage pour améliorer mon anglais.",
-            "mots": [
-              "mejorar",
-              "prácticas",
-              "Busco",
-              "inglés",
-              "para",
-              "mi",
-              "unas"
-            ],
-            "reponse": "Busco unas prácticas para mejorar mi inglés"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-11-27",
       "en": {
         "titre": "Parler comme un pro en réunion : touch base, ballpark figure…",
@@ -1356,6 +1162,198 @@
             ],
             "reponse": 2,
             "explication": "CRÉ-di-to : accent sur l'antépénultième, donc esdrújula avec tilde. Arancel est aguda, balance est llana."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "en": {
+        "titre": "Rapporter ce qu'on t'a dit : « She said the order was late »",
+        "mots": [
+          {
+            "mot": "a deadline",
+            "trad": "une date limite, une échéance",
+            "exemple": "The deadline for the tender is next Monday."
+          },
+          {
+            "mot": "a supplier",
+            "trad": "un fournisseur",
+            "exemple": "We are looking for a new supplier in Vietnam."
+          },
+          {
+            "mot": "to follow up",
+            "trad": "relancer, assurer le suivi",
+            "exemple": "I'll follow up with the client if he doesn't answer by Friday."
+          },
+          {
+            "mot": "a merger",
+            "trad": "une fusion (d'entreprises)",
+            "exemple": "The merger of the two companies created a European leader."
+          },
+          {
+            "mot": "market share",
+            "trad": "la part de marché",
+            "exemple": "Our market share in Spain grew to 12% this year."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correcte ?",
+            "choix": [
+              "He said me that the order was late.",
+              "He told me that the order was late.",
+              "He told that the order was late."
+            ],
+            "reponse": 1,
+            "explication": "Tell est toujours suivi de la personne (told me). Say ne prend pas de personne directement : he said that…"
+          },
+          {
+            "type": "trou",
+            "phrase": "« We will call you. » → They said they ___ (will) call us.",
+            "reponse": [
+              "would"
+            ],
+            "explication": "Au discours indirect après said, will devient would."
+          },
+          {
+            "type": "qcm",
+            "question": "« Where is the warehouse? » → She asked…",
+            "choix": [
+              "where was the warehouse.",
+              "where the warehouse was.",
+              "where is the warehouse."
+            ],
+            "reponse": 1,
+            "explication": "Dans une question rapportée, on remet l'ordre sujet + verbe (the warehouse was) et on recule le temps."
+          },
+          {
+            "type": "trou",
+            "phrase": "« I can't come to the meeting. » → Tom said he ___ (can't) come to the meeting.",
+            "reponse": [
+              "couldn't",
+              "could not"
+            ],
+            "explication": "Can devient could : can't → couldn't."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le client a demandé si nous pouvions livrer lundi",
+            "mots": [
+              "asked",
+              "if",
+              "The",
+              "client",
+              "could",
+              "we",
+              "deliver",
+              "on",
+              "Monday"
+            ],
+            "reponse": "The client asked if we could deliver on Monday"
+          },
+          {
+            "type": "trou",
+            "phrase": "« We shipped the goods yesterday. » → They told us they had shipped the goods the day ___ (la veille).",
+            "reponse": [
+              "before"
+            ],
+            "explication": "Yesterday devient the day before (la veille) au discours indirect."
+          }
+        ]
+      },
+      "es": {
+        "titre": "Ser ou estar : les cas qui piègent même à un bon niveau",
+        "mots": [
+          {
+            "mot": "el presupuesto",
+            "trad": "le budget ; le devis",
+            "exemple": "Necesitamos el presupuesto antes del viernes para aprobar la compra."
+          },
+          {
+            "mot": "la cuota de mercado",
+            "trad": "la part de marché",
+            "exemple": "La empresa ha aumentado su cuota de mercado en México."
+          },
+          {
+            "mot": "la fusión",
+            "trad": "la fusion (d'entreprises)",
+            "exemple": "La fusión de los dos bancos se cerró en noviembre."
+          },
+          {
+            "mot": "el envío",
+            "trad": "l'envoi, l'expédition",
+            "exemple": "El envío sale mañana desde el puerto de Valencia."
+          },
+          {
+            "mot": "el cliente potencial",
+            "trad": "le client potentiel, le prospect",
+            "exemple": "En la feria contactamos a veinte clientes potenciales."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« La feria comercial ___ en Barcelona en marzo. »",
+            "choix": [
+              "está",
+              "es",
+              "son"
+            ],
+            "reponse": 1,
+            "explication": "Une foire est un événement : pour dire où et quand il a lieu, on utilise ser."
+          },
+          {
+            "type": "qcm",
+            "question": "« Este informe ___ muy aburrido, nadie lo ha leído entero. »",
+            "choix": [
+              "es",
+              "está"
+            ],
+            "reponse": 0,
+            "explication": "Ser aburrido = être ennuyeux (caractéristique du rapport). Estar aburrido = s'ennuyer, ce qui ne marche pas pour un document."
+          },
+          {
+            "type": "trou",
+            "phrase": "Los documentos ya ___ (estar) firmados, podemos enviarlos.",
+            "reponse": [
+              "están"
+            ],
+            "explication": "Estar + participe exprime le résultat : les documents sont signés (état final)."
+          },
+          {
+            "type": "trou",
+            "phrase": "El nuevo almacén ___ (estar) a diez kilómetros del puerto.",
+            "reponse": [
+              "está"
+            ],
+            "explication": "La localisation d'un lieu ou d'un objet se fait avec estar."
+          },
+          {
+            "type": "ordre",
+            "fr": "La commande est prête depuis lundi",
+            "mots": [
+              "está",
+              "El",
+              "listo",
+              "desde",
+              "pedido",
+              "el",
+              "lunes"
+            ],
+            "reponse": "El pedido está listo desde el lunes"
+          },
+          {
+            "type": "qcm",
+            "question": "« El cliente ___ malo, no vendrá a la reunión. »",
+            "choix": [
+              "es",
+              "está",
+              "fue"
+            ],
+            "reponse": 1,
+            "explication": "Estar malo = être malade. Es malo voudrait dire qu'il est méchant ou mauvais."
           }
         ]
       }
