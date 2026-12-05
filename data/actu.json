@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-03",
-  "synthese": "En Espagne, le PP prépare un gouvernement avec Vox en suivant la formule déjà appliquée dans les régions : environ trois quarts des ministères pour lui, un quart pour l'extrême droite. En France, Emmanuel Macron annonce huit réacteurs nucléaires supplémentaires, tandis que les agences de l'environnement redoutent une victoire du RN. En Chine, Xi Jinping multiplie les purges avant un quatrième mandat, et la planète vient de rester plus de dix jours au-dessus de +2 °C, un record inquiétant. Côté défense, des drones ont survolé la principale base de chasseurs américains en Europe, et Taïwan s'attend à une action chinoise majeure après 2028.",
+  "date": "2026-12-05",
+  "synthese": "L'hiver s'annonce tendu pour l'énergie : la France vide ses stocks de gaz à un rythme record, au point qu'ils pourraient être à sec fin février. Sur le front de l'Est, la Russie perd deux fois plus d'hommes en Ukraine pour presque aucun gain, mais elle construit de nouvelles bases face à la Finlande et mène une guerre de l'information contre Paris et Londres. En Espagne, la gauche se recompose après la chute de Podemos, dont la cheffe Ione Belarra s'en va. En foot, le Barça perd Lamine Yamal jusqu'en janvier, et Brentford continue de bousculer la Premier League.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,118 +27,118 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Nucléaire : Macron annonce 8 réacteurs EPR2 de plus",
-      "resume": "Dans une interview à Politico sur l'intelligence artificielle, Emmanuel Macron a dit qu'il annoncerait huit nouveaux réacteurs, en plus des six EPR2 déjà prévus. Ni le calendrier, ni le coût, ni les sites n'ont été précisés, alors que l'IA fait exploser les besoins en électricité.",
-      "source": "Reporterre",
-      "url": "https://reporterre.net/8-nouveaux-reacteurs-nucleaires-EPR2-annonces-par-Macron",
-      "bord": "gauche"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Effacer la dette publique détenue par la BCE ? Une fausse bonne idée",
-      "resume": "Certains proposent d'annuler les quelque 3 000 milliards d'euros de dette publique détenus par les banques centrales de la zone euro. Cette analyse explique que cela ne libérerait aucun argent neuf et affaiblirait l'indépendance de la BCE.",
+      "titre": "Gaz : les stocks français fondent à une vitesse record",
+      "resume": "En novembre, la France a puisé 27 TWh dans ses réserves de gaz, soit environ 22 points de remplissage en un mois, un record depuis 2011. À ce rythme, les stocks seraient vides fin février, avant la fin de l'hiver, dans un marché tendu par la guerre au Moyen-Orient.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/02/le-prix-cache-de-lannulation-de-la-dette-europeenne/",
-      "bord": "centre"
+      "bord": "centre",
+      "url": "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le PP veut gouverner avec Vox selon la « formule des régions »",
-      "resume": "Après sa victoire aux législatives du 29 novembre, le PP prévoit de garder environ trois quarts des ministères et d'en laisser un quart à Vox, comme dans plusieurs régions. Vox exige en échange la « priorité nationale », un point de friction.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/pp-quiere-replicar-vox-formula-negociacion-comunidades_1_13709336.html",
+      "titre": "Présidentielle 2027 : l'« Europe des États » de Bruno Retailleau",
+      "resume": "Le projet du candidat de la droite donnerait à la France plus de marge pour fixer ses propres règles face au droit européen. Certaines mesures demanderaient toutefois l'accord des partenaires ou une modification des traités, ce qui les rend difficiles à appliquer.",
+      "source": "Toute l'Europe",
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Les data centers pourraient boire autant d'eau que 8,8 millions de Français",
+      "resume": "Une enquête estime que les centres de données prévus en France consommeraient d'énormes quantités d'eau et d'électricité. C'est l'envers de la course à l'IA, que le gouvernement veut attirer sur le territoire.",
+      "source": "Reporterre",
       "bord": "gauche",
+      "url": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Ukraine : Moscou accuse Paris et Londres à partir d'un faux grossier",
+      "resume": "Les médias d'État russes ont diffusé une prétendue conversation entre Emmanuel Macron et un dirigeant britannique, fabriquée de toutes pièces, pour accuser la France et le Royaume-Uni de vouloir prolonger la guerre. C'est un exemple typique de guerre de l'information.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "L'armée russe perd deux fois plus d'hommes pour presque aucun gain",
+      "resume": "En novembre, les pertes russes en Ukraine ont presque doublé sur un an, alors que les gains de terrain sont quasi nuls. Un signe d'usure qui pèse sur les négociations de paix.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/03/les-pertes-de-larmee-russe-ont-double-en-un-an-tandis-que-ses-gains-territoriaux-sont-quasi-nuls/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "La mondialisation, nouvelle arme de guerre économique",
+      "resume": "Pour l'IRIS, les dépendances commerciales (puces, énergie, moyens de paiement) deviennent des instruments de pression entre puissances. Un sujet central en commerce international : comment protéger sa souveraineté économique sans se fermer.",
+      "source": "IRIS",
+      "url": "https://www.iris-france.org/la-mondialisation-est-elle-devenue-une-arme-de-guerre-economique/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Espagne : Ione Belarra quitte la tête de Podemos",
+      "resume": "Après une débâcle électorale (0,3 % là où le parti se présentait seul), Podemos convoque un congrès extraordinaire en mars. La gauche espagnole se recompose, tandis que la droite profite d'un rapport de la police (UCO) pour attaquer Pedro Sánchez.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
       "vo": "es"
     },
     {
-      "rubrique": "geo",
-      "titre": "Chine : Xi Jinping verrouille le Parti avant un 4e mandat",
-      "resume": "Plus de 100 hauts responsables du Parti communiste ont été sanctionnés en neuf mois en 2026, deux fois plus qu'en 2025. Xi élimine ainsi les rivaux potentiels avant de briguer un quatrième mandat.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/02/xi-verrouille-le-parti-avant-de-briguer-un-quatrieme-mandat/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Asie centrale : les sanctions contre la Russie enrichissent le Kirghizistan",
-      "resume": "Le PIB du Kirghizistan a plus que doublé depuis 2022 car une partie du commerce avec la Russie passe désormais par lui pour contourner les sanctions. L'UE a donc activé contre lui son mécanisme anti-contournement.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Climat : la Terre au-dessus de +2 °C pendant 11 jours d'affilée",
-      "resume": "Selon les données provisoires de Copernicus, la température moyenne mondiale est restée plus de 2 °C au-dessus de l'ère préindustrielle du 19 au 29 novembre, un record depuis 1940. Cela tombe juste après la COP31, jugée un échec sur la sortie des énergies fossiles.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/02/la-terre-vient-de-battre-un-inquietant-record-de-temperature/"
-    },
-    {
       "rubrique": "defense",
-      "titre": "Drones au-dessus de la plus grande base de chasseurs américains en Europe",
-      "resume": "Des drones non autorisés ont survolé la base de Lakenheath, en Angleterre, le 13 novembre, sans faire de dégâts. L'incident inquiète car une autre base utilisée par les Américains avait été visée par un projet d'attentat lié à l'Iran en septembre.",
+      "titre": "La Russie construit des bases près de la frontière finlandaise",
+      "resume": "Des images satellites montrent de nouveaux casernements, dépôts et terrains d'entraînement sur cinq sites, de la région de Leningrad à l'Arctique. Depuis l'entrée de la Finlande et de la Suède dans l'OTAN, la frontière de l'Alliance avec la Russie s'est allongée de 1 300 km.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Taïwan craint une action « majeure » de la Chine après 2028",
-      "resume": "Le vice-ministre taïwanais des Affaires étrangères estime que Pékin pourrait lancer quelque chose de majeur après les élections taïwanaises de 2028. La menace peut être repoussée, dit-il, mais elle ne disparaît pas.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+      "titre": "Un F-16 américain s'abîme près de l'Iran, le pilote sauvé par un drone",
+      "resume": "L'avion serait tombé près du détroit d'Ormuz pendant une mission, et c'est un bateau sans équipage qui a récupéré le pilote. Un épisode qui montre la place prise par les drones navals et la tension persistante dans le Golfe.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Plus de 700 M€ pour habiller et protéger les soldats français",
-      "resume": "Le commissariat des armées a signé des contrats-cadres pour fabriquer les tenues de combat et les plaques de protection balistique. C'est un exemple concret de la remontée en puissance du budget des armées.",
+      "titre": "Successeur du char Leclerc : Arquus passe à l'offensive",
+      "resume": "L'industriel propose une motorisation plus souveraine pour le char intermédiaire, plus compact, que veut l'armée de Terre. Un gros marché pour l'industrie française de défense.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/treillis-et-protection-balistique-plus-de-700-me-pour-habiller-les-armees-francaises/"
+      "url": "https://forcesoperations.com/arquus-a-la-charge-sur-le-successeur-du-leclerc/"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester United s'enfonce : 11 matchs sans victoire",
-      "resume": "United a perdu 2-1 à Newcastle, son pire début de saison depuis 105 ans. L'entraîneur Mauricio Pochettino réclame des recrues dès le mercato de janvier.",
+      "titre": "Barça : Lamine Yamal blessé jusqu'en janvier",
+      "resume": "Le prodige s'est touché aux ischio-jambiers lors de la victoire 2-1 contre l'Atlético. Un coup dur pour le leader de la Liga.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+      "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Liga : le Barça bat l'Atlético, Yamal buteur puis remplacé",
-      "resume": "Barcelone s'impose 2-1 contre l'Atlético avec un but et un penalty obtenu par Lamine Yamal, sorti ensuite pour fatigue musculaire. Le Real Madrid de Mourinho a écrasé la Real Sociedad 4-0.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50668020/lamine-yamal-injured-scoring-barcelona-atletico-madrid",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Premier League : Chelsea renverse Palace dans le temps additionnel",
-      "resume": "Menés, les Blues ont marqué à la 94e et à la 96e minute pour gagner 2-1. Arsenal a de son côté concédé le nul 1-1 à Brentford sur un but à la 88e minute.",
+      "titre": "Brentford, le petit club qui bouscule les grands",
+      "resume": "Sixième de Premier League, Brentford a écrasé Manchester United 4-0 et accroché Arsenal. Son coach Keith Andrews refuse de « protéger » un score : il veut toujours attaquer.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/chelsea-vs-crystal-palace/report/559567",
+      "url": "https://www.skysports.com/football/news/12040/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "La Comera contre LMC Click : le premier « Versus » à la française",
-      "resume": "L'Abcdr du Son revient sur le premier Versus français, où deux groupes de l'Essonne ont confronté leurs classiques le 7 novembre. Le format, venu des États-Unis, oppose deux artistes titre contre titre.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/articles/la-comera-versus-lmc-click/"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Mort de Maceo Parker, saxophoniste de James Brown et de De La Soul",
-      "resume": "Figure du funk, passé par le groupe de James Brown, le saxophoniste est mort à 83 ans. Le funk de cette époque est l'une des grandes sources de samples du rap, et il avait collaboré avec De La Soul.",
+      "titre": "Sauce Walka arrêté et poursuivi pour traite d'êtres humains",
+      "resume": "Le rappeur de Houston a été interpellé au Texas sur mandat fédéral et fait face à des accusations très lourdes.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/maceo-parker-saxophonist-dead-at-83/",
+      "url": "https://www.xxlmag.com/sauce-walka-federal-human-trafficking-charges/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Bunbury et Nacho Vegas : 20 ans d'un album culte en Espagne",
-      "resume": "Mondo Sonoro revient sur « El tiempo de las cerezas », l'album commun de deux grandes voix du rock espagnol, sorti il y a vingt ans.",
+      "titre": "Tupac : l'interview intégrale avec Angie Martinez publiée",
+      "resume": "Les deux heures d'entretien ont été dévoilées dans un épisode surprise d'une série Netflix. Une archive rare pour comprendre l'artiste.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/tupac-shakur-angie-martinez-full-interview/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Tarántula, groupe culte espagnol, enfin sur les plateformes",
+      "resume": "Ses albums sont réédités et arrivent pour la première fois en streaming. Côté concerts, Nick Cave et Colin Greenwood (Radiohead) annoncent deux dates en Espagne.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/blog-musica/el-tiempo-de-las-cerezas-bunbury-vegas/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/tarantula-reediciones/",
       "vo": "es"
     }
   ],
@@ -146,94 +146,130 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "Drones spotted over America's biggest fighter base in Europe",
-      "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "source": "Rédigé d'après Defense News (Reuters)",
+      "titre": "Russia builds up its forces along the Finnish border",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
       "texte": [
-        "US Air Force security forces responded to suspected unauthorized drone activity over RAF Lakenheath, a British air base in Suffolk that hosts the largest American fighter operation in Europe, Defense News reported this week. According to a spokesperson, no personnel, aircraft or infrastructure were affected, and the situation was quickly brought under control.",
-        "The UK Ministry of Defence said the incident took place on 13 November and that it coordinated its response with Suffolk police and the US forces stationed at the base. Officials, however, have shared very few details. Citing operational security, the spokesperson declined to say how many drones were seen, what type they were, whether any were recovered, or who might have been flying them. They also refused to describe the defensive measures used, speaking only of a \"proactive, integrated and layered approach\" to protecting the base together with host-nation partners.",
-        "The stakes are high. Lakenheath is home to the 48th Fighter Wing, with nearly 7,000 active-duty personnel and around 11,000 family members living on or near the base. Its four squadrons fly F-15E and F-35A jets, which makes it a key asset for NATO air power in Europe.",
-        "The episode also comes against a tense background. In September, a suspected terror plot targeted RAF Fairford, another base used by American forces, about 130 miles away. Washington responded by withdrawing all its bombers from Fairford. US prosecutors have since indicted three Iranian-backed men, accusing them of conspiring to carry out nearly 20 attacks and attempted attacks in Europe and the United States. For military planners, cheap drones flying over sensitive sites have become one of the hardest threats to deal with."
+        "Russia is rapidly expanding its military footprint along NATO's northeastern flank, according to commercial satellite imagery analysed by Reuters. Construction is under way at five sites stretching from the Leningrad region to the Arctic, including new troop housing, equipment storage and larger training grounds.",
+        "The build-up comes against a backdrop of deep mistrust. European governments accuse Moscow of sabotage and cyberattacks, which Russia denies, while the Kremlin claims that Europe is escalating the war in Ukraine by arming Kyiv. This week, Estonia shut its border with Russia and installed concrete blocks and razor wire at its southern crossings.",
+        "Analysts say the work is part of a military overhaul launched in 2024, when Russia re-established the Leningrad Military District facing the Nordic and Baltic states. Since Finland joined NATO in 2023, followed by Sweden a year later, the alliance's border with Russia has grown by more than 1,300 kilometres. Helsinki has responded by closing its eastern border, building a 200-kilometre fence and planning to expand its wartime reserve to around one million people by 2031.",
+        "At Novaya Vilga, a forested area the size of more than a hundred football pitches is being cleared for a new military town. Near Kamenka, about 60 kilometres from Finland, new firing ranges serve a division that was upgraded from a brigade in 2024.",
+        "Experts disagree on how worrying this is. One Finnish analyst argues that the changes are mostly organisational, since most of the troops are still fighting in Ukraine. Others point to the speed and scale of the construction as a clear sign of Moscow's priorities once the war ends."
       ],
       "vocab": [
         {
-          "mot": "unauthorized",
-          "trad": "non autorisé"
+          "mot": "footprint",
+          "trad": "empreinte, présence (militaire)"
         },
         {
-          "mot": "to be brought under control",
-          "trad": "être maîtrisé"
+          "mot": "flank",
+          "trad": "flanc"
         },
         {
-          "mot": "to decline to say",
-          "trad": "refuser de dire"
+          "mot": "against a backdrop of",
+          "trad": "sur fond de"
         },
         {
-          "mot": "host-nation partners",
-          "trad": "les partenaires du pays hôte"
+          "mot": "mistrust",
+          "trad": "méfiance"
         },
         {
-          "mot": "active-duty personnel",
-          "trad": "les militaires d'active"
+          "mot": "overhaul",
+          "trad": "refonte, réorganisation complète"
         },
         {
-          "mot": "a key asset",
-          "trad": "un atout essentiel"
+          "mot": "razor wire",
+          "trad": "barbelé tranchant"
         },
         {
-          "mot": "a terror plot",
-          "trad": "un projet d'attentat"
+          "mot": "to clear (a forest)",
+          "trad": "défricher, déboiser"
+        }
+      ]
+    },
+    {
+      "langue": "en",
+      "rubrique": "sport",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Brentford: the fearless underdogs shaking up the Premier League",
+      "url": "https://www.skysports.com/football/news/12040/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+      "texte": [
+        "Thirteen games into the season, Brentford sit sixth in the Premier League, and their manager Keith Andrews believes they could be even higher. The west London club have dropped eleven points from winning positions; had they held on, they would be top of the table.",
+        "Their results speak for themselves. Brentford thrashed Manchester United 4-0, held champions Arsenal to a 1-1 draw thanks to a late equaliser, and have also beaten Tottenham, Chelsea and Everton. Only Manchester City and Brighton have scored more goals.",
+        "Andrews, who took over from Thomas Frank last summer, insists on the collective rather than individual brilliance. His motto is \"substance over style\": he picks a system that suits the players he has, then gives them the freedom to express themselves. Above all, he refuses to sit back. In his view, it is not acceptable to simply protect a lead.",
+        "That unpredictability is a weapon. Brentford mix direct, fast attacks with short, intricate passing, and they work hard on set pieces and throw-ins. Last season's top scorer, Igor Thiago, has only two league goals so far because defenders now mark him closely, yet eleven different players have found the net. According to Andrews, some opponents are now so wary of Brentford's pace that they add an extra defender. Their next test is a visit from Manchester City."
+      ],
+      "vocab": [
+        {
+          "mot": "an underdog",
+          "trad": "un outsider, le petit poucet"
         },
         {
-          "mot": "to indict",
-          "trad": "inculper"
+          "mot": "to drop points",
+          "trad": "perdre des points"
+        },
+        {
+          "mot": "to thrash",
+          "trad": "écraser, battre largement"
+        },
+        {
+          "mot": "an equaliser",
+          "trad": "but égalisateur"
+        },
+        {
+          "mot": "to sit back",
+          "trad": "reculer, jouer défensif"
+        },
+        {
+          "mot": "a set piece",
+          "trad": "coup de pied arrêté"
+        },
+        {
+          "mot": "wary of",
+          "trad": "méfiant envers"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "politique",
+      "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "El PP prepara un Gobierno con Vox según el modelo autonómico",
-      "url": "https://www.eldiario.es/politica/pp-quiere-replicar-vox-formula-negociacion-comunidades_1_13709336.html",
+      "titre": "Belarra deja el liderazgo de Podemos tras el hundimiento electoral",
+      "url": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
       "texte": [
-        "Tras las elecciones generales del 29 de noviembre, el Partido Popular ya trabaja en el reparto del poder con Vox. Según publica elDiario.es, la dirección del PP calcula que, si se forma un Gobierno de coalición, aproximadamente tres de cada cuatro ministerios serían para los populares y uno de cada cuatro para el partido de Santiago Abascal.",
-        "La fórmula no es nueva. PP y Vox ya la aplicaron en Extremadura, Castilla y León, Aragón y Andalucía, donde los cargos se repartieron en proporción a los escaños de cada partido. Ante su comité nacional, Alberto Núñez Feijóo afirmó que el PP aporta \"el 72 % de los diputados del cambio\", una frase que su equipo de comunicación intentó matizar después. Vox, por su parte, reivindica su 28 % y promete venderlo caro.",
-        "Los barones regionales del PP consideran \"lógico\" que Vox entre en el Gobierno, aunque la decisión todavía no se ha tomado oficialmente. El principal escollo podría ser la llamada \"prioridad nacional\", la condición que Abascal puso sobre la mesa el lunes. En los pactos autonómicos, esta idea se tradujo en exigir años de residencia en un municipio, y no la nacionalidad, para acceder a ciertas ayudas. La Unión Europea ya ha advertido contra los requisitos de residencia desproporcionados en materia de vivienda.",
-        "Feijóo, mientras tanto, presentó su hoja de ruta: once prioridades que empiezan por la soberanía y la integridad territorial, incluidas Ceuta y Melilla, y terminan con recuperar la imagen internacional del país. También prometió unos Presupuestos para 2027 en primavera y otros para 2028 en septiembre. Queda por ver cómo encajará esa agenda con las exigencias de su futuro socio."
+        "La secretaria general de Podemos, Ione Belarra, anunció este viernes que el partido celebrará un congreso extraordinario en marzo y que ella no se presentará a la reelección. Seguirá al frente de la formación hasta esa cita, pero su salida ya es un hecho.",
+        "La decisión llega pocos días después de un auténtico batacazo electoral. En las circunscripciones donde concurrió con su propia marca, Podemos apenas obtuvo un 0,3 % de los votos. La misma noche electoral, Irene Montero, candidata del partido, anunció que abandona la política institucional y que renunciará a su escaño en el Parlamento Europeo.",
+        "En una breve comparecencia, Belarra agradeció el apoyo recibido y recordó que Podemos ha sido el único partido en el que ha militado. Aseguró que seguirá trabajando «a pie de calle» junto a la militancia, en un momento en que muchos se preguntan si la formación morada tiene futuro.",
+        "La crisis de Podemos forma parte de una recomposición más amplia de la izquierda española. Sumar ha perdido más de la mitad de sus escaños y en Izquierda Unida también se exigen responsabilidades a la dirección. Mientras tanto, el PSOE de Pedro Sánchez gestiona su propia transición interna y la derecha aprovecha un informe de la UCO, la unidad de la Guardia Civil que investiga casos de corrupción, para redoblar sus ataques contra el presidente del Gobierno."
       ],
       "vocab": [
         {
-          "mot": "el reparto",
-          "trad": "la répartition, le partage"
+          "mot": "el batacazo",
+          "trad": "la claque, la lourde défaite"
         },
         {
-          "mot": "los escaños",
-          "trad": "les sièges (de députés)"
+          "mot": "concurrir (a unas elecciones)",
+          "trad": "se présenter (à des élections)"
         },
         {
-          "mot": "matizar",
-          "trad": "nuancer"
+          "mot": "el escaño",
+          "trad": "le siège (de député)"
         },
         {
-          "mot": "reivindicar",
-          "trad": "revendiquer"
+          "mot": "la comparecencia",
+          "trad": "la déclaration publique, l'intervention"
         },
         {
-          "mot": "el escollo",
-          "trad": "l'écueil, l'obstacle"
+          "mot": "a pie de calle",
+          "trad": "sur le terrain, au contact des gens"
         },
         {
-          "mot": "poner sobre la mesa",
-          "trad": "mettre sur la table"
+          "mot": "la militancia",
+          "trad": "les militants, la base"
         },
         {
-          "mot": "la hoja de ruta",
-          "trad": "la feuille de route"
-        },
-        {
-          "mot": "encajar",
-          "trad": "s'accorder, coller avec"
+          "mot": "redoblar",
+          "trad": "redoubler, intensifier"
         }
       ]
     }
