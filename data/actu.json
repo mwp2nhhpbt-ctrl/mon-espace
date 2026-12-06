@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-05",
-  "synthese": "L'hiver s'annonce tendu pour l'énergie : la France vide ses stocks de gaz à un rythme record, au point qu'ils pourraient être à sec fin février. Sur le front de l'Est, la Russie perd deux fois plus d'hommes en Ukraine pour presque aucun gain, mais elle construit de nouvelles bases face à la Finlande et mène une guerre de l'information contre Paris et Londres. En Espagne, la gauche se recompose après la chute de Podemos, dont la cheffe Ione Belarra s'en va. En foot, le Barça perd Lamine Yamal jusqu'en janvier, et Brentford continue de bousculer la Premier League.",
+  "date": "2026-12-06",
+  "synthese": "Ce week-end, l'Espagne prépare son alternance : le PSOE, battu et privé de Pedro Sánchez, se donne une direction provisoire, tandis que le conservateur Feijóo organise son arrivée au pouvoir. En France, la course à 2027 se dessine : l'électorat central de Macron se disperse, et le président veut une « règle d'or » budgétaire dans la Constitution. Côté défense, l'Europe se prépare au long terme face à la Russie : bouclier anti-drones de l'OTAN dès 2027, service militaire rallongé en Autriche, tandis que la Chine expose sa puissance à Zhuhai. En foot, la colère des supporters de Manchester United contre leurs propriétaires a retardé un match de 95 minutes, et Arsenal reste en tête de la Premier League avant le derby à Tottenham.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,206 +27,215 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Gaz : les stocks français fondent à une vitesse record",
-      "resume": "En novembre, la France a puisé 27 TWh dans ses réserves de gaz, soit environ 22 points de remplissage en un mois, un record depuis 2011. À ce rythme, les stocks seraient vides fin février, avant la fin de l'hiver, dans un marché tendu par la guerre au Moyen-Orient.",
+      "titre": "Présidentielle 2027 : l'électorat de Macron se disperse",
+      "resume": "Selon une analyse du Grand Continent, la baisse d'Édouard Philippe dans les sondages montre que le « bloc central » qui a porté Emmanuel Macron se défait. Ses anciens électeurs partent à gauche vers Raphaël Glucksmann et à droite vers David Lisnard, ce qui rebat les cartes avant 2027.",
       "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/"
     },
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : l'« Europe des États » de Bruno Retailleau",
-      "resume": "Le projet du candidat de la droite donnerait à la France plus de marge pour fixer ses propres règles face au droit européen. Certaines mesures demanderaient toutefois l'accord des partenaires ou une modification des traités, ce qui les rend difficiles à appliquer.",
+      "titre": "« Règle d'or » budgétaire : ce que Macron veut inscrire dans la Constitution",
+      "resume": "Emmanuel Macron envisage de graver dans la Constitution une règle limitant le déficit, sur la base d'un projet de 2011. Le pacte budgétaire européen encadre déjà le déficit structurel de la France ; la réforme rendrait surtout obligatoires des plafonds de dépenses sur plusieurs années.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/"
+      "url": "https://www.touteleurope.eu/economie-et-social/regle-d-or-budgetaire-ce-que-le-pacte-europeen-impose-deja-a-la-france-et-ce-que-changerait-la-reforme/"
     },
     {
       "rubrique": "politique",
-      "titre": "Les data centers pourraient boire autant d'eau que 8,8 millions de Français",
-      "resume": "Une enquête estime que les centres de données prévus en France consommeraient d'énormes quantités d'eau et d'électricité. C'est l'envers de la course à l'IA, que le gouvernement veut attirer sur le territoire.",
+      "titre": "Autoroute A69 : un mois après l'ouverture, peu de voitures et beaucoup de critiques",
+      "resume": "Ouverte le 6 novembre entre Toulouse et Castres, l'A69 reste peu fréquentée et son péage est jugé trop cher. Élus, habitants et agriculteurs parlent de « fiasco » et dénoncent la dégradation des routes gratuites qui servaient d'alternative.",
       "source": "Reporterre",
       "bord": "gauche",
-      "url": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais"
+      "url": "https://reporterre.net/Hors-de-prix-et-deconnectee-de-la-realite-les-debuts-calamiteux-de-l-autoroute-A69"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : Moscou accuse Paris et Londres à partir d'un faux grossier",
-      "resume": "Les médias d'État russes ont diffusé une prétendue conversation entre Emmanuel Macron et un dirigeant britannique, fabriquée de toutes pièces, pour accuser la France et le Royaume-Uni de vouloir prolonger la guerre. C'est un exemple typique de guerre de l'information.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "L'armée russe perd deux fois plus d'hommes pour presque aucun gain",
-      "resume": "En novembre, les pertes russes en Ukraine ont presque doublé sur un an, alors que les gains de terrain sont quasi nuls. Un signe d'usure qui pèse sur les négociations de paix.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/03/les-pertes-de-larmee-russe-ont-double-en-un-an-tandis-que-ses-gains-territoriaux-sont-quasi-nuls/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "La mondialisation, nouvelle arme de guerre économique",
-      "resume": "Pour l'IRIS, les dépendances commerciales (puces, énergie, moyens de paiement) deviennent des instruments de pression entre puissances. Un sujet central en commerce international : comment protéger sa souveraineté économique sans se fermer.",
+      "titre": "Ukraine : vers une fracture durable de l'Europe ?",
+      "resume": "Pour le général Vincent Desportes (IRIS), la guerre redessine toute l'architecture de sécurité européenne. Il s'interroge sur un possible gel du front et sur la rivalité durable entre la Russie, l'élargissement euro-atlantique et le réarmement de l'Europe.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/la-mondialisation-est-elle-devenue-une-arme-de-guerre-economique/"
+      "url": "https://www.iris-france.org/ukraine-europe-russie-vers-une-nouvelle-fracture-durable-du-continent/"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : Ione Belarra quitte la tête de Podemos",
-      "resume": "Après une débâcle électorale (0,3 % là où le parti se présentait seul), Podemos convoque un congrès extraordinaire en mars. La gauche espagnole se recompose, tandis que la droite profite d'un rapport de la police (UCO) pour attaquer Pedro Sánchez.",
+      "titre": "Argentine : le ministre de la dérégulation de Milei défend sa « révolution »",
+      "resume": "Dans un entretien, le ministre argentin chargé de la dérégulation défend l'excédent budgétaire, les coupes dans les dépenses et le remplacement de règles publiques par le marché. Il reconnaît toutefois que les résultats restent limités, un test pour ce modèle ultra-libéral suivi dans le monde entier.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/05/dans-la-tete-de-leconomiste-de-la-revolution-milei/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Espagne : le PSOE se dote d'une direction provisoire, Feijóo prépare son arrivée",
+      "resume": "Après sa défaite aux législatives et la démission de Pedro Sánchez, le PSOE a confié la direction du parti à une « gestora » présidée par Francina Armengol. En parallèle, les équipes de Sánchez et du conservateur Alberto Núñez Feijóo, futur chef du gouvernement, organisent la passation de pouvoir.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
+      "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
       "vo": "es"
     },
     {
       "rubrique": "defense",
-      "titre": "La Russie construit des bases près de la frontière finlandaise",
-      "resume": "Des images satellites montrent de nouveaux casernements, dépôts et terrains d'entraînement sur cinq sites, de la région de Leningrad à l'Arctique. Depuis l'entrée de la Finlande et de la Suède dans l'OTAN, la frontière de l'Alliance avec la Russie s'est allongée de 1 300 km.",
+      "titre": "L'OTAN aura un bouclier anti-drones sur son flanc est dès 2027",
+      "resume": "L'initiative de dissuasion du flanc est (EFDI), pilotée par un général français, vise une première capacité opérationnelle contre les drones en 2027, d'abord dans huit pays de la Finlande à la Bulgarie. L'idée : relier les capteurs de tous les alliés pour réagir vite face aux attaques massives de drones vues en Ukraine.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Un F-16 américain s'abîme près de l'Iran, le pilote sauvé par un drone",
-      "resume": "L'avion serait tombé près du détroit d'Ormuz pendant une mission, et c'est un bateau sans équipage qui a récupéré le pilote. Un épisode qui montre la place prise par les drones navals et la tension persistante dans le Golfe.",
+      "titre": "La Chine sort le grand jeu au salon aéronautique de Zhuhai",
+      "resume": "Du 7 au 13 décembre, l'armée chinoise exposera plus de 60 équipements, dont les chasseurs furtifs J-20A et J-35A. Pour les analystes, Pékin veut à la fois rassurer son opinion, impressionner les autres puissances et vendre ses armes à l'export.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Successeur du char Leclerc : Arquus passe à l'offensive",
-      "resume": "L'industriel propose une motorisation plus souveraine pour le char intermédiaire, plus compact, que veut l'armée de Terre. Un gros marché pour l'industrie française de défense.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/arquus-a-la-charge-sur-le-successeur-du-leclerc/"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Barça : Lamine Yamal blessé jusqu'en janvier",
-      "resume": "Le prodige s'est touché aux ischio-jambiers lors de la victoire 2-1 contre l'Atlético. Un coup dur pour le leader de la Liga.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+      "titre": "L'Autriche allonge son service militaire obligatoire à 9 mois",
+      "resume": "La loi qui fait passer la conscription de six à neuf mois a obtenu la majorité des deux tiers nécessaire et entrera en vigueur début 2027. Comme d'autres pays européens, l'Autriche, pourtant neutre, renforce ses effectifs face à la menace russe.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Brentford, le petit club qui bouscule les grands",
-      "resume": "Sixième de Premier League, Brentford a écrasé Manchester United 4-0 et accroché Arsenal. Son coach Keith Andrews refuse de « protéger » un score : il veut toujours attaquer.",
+      "titre": "Manchester United : des supporters bloquent le bus, le match retardé de 95 minutes",
+      "resume": "Des fans opposés aux propriétaires (la famille Glazer et Jim Ratcliffe) ont empêché le car de l'équipe de quitter le centre d'entraînement samedi. United a finalement battu Coventry 3-1, première victoire de Mauricio Pochettino, mais le club reste en zone de relégation.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+      "url": "https://www.skysports.com/football/news/12040/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Premier League : City accroché à Brentford, Arsenal garde de l'avance",
+      "resume": "Manchester City a concédé le nul 1-1 à Brentford sur un but de Thiago à la 88e minute, après une erreur défensive. City laisse passer l'occasion de revenir à un point d'Arsenal, qui joue ce dimanche le derby du nord de Londres à Tottenham.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/brentford-vs-manchester-city/report/559576",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Mondial féminin 2027 : l'Irlande qualifiée, l'Angleterre à 200 jours de l'échéance",
+      "resume": "L'Irlande s'est qualifiée pour sa deuxième Coupe du monde de suite en battant la Pologne 2-0 devant un public record à Dublin. Le tournoi commence au Brésil dans 200 jours, et les Anglaises de Sarina Wiegman font partie des favorites.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13620577/womens-world-cup-anna-patten-and-emily-murphy-send-ireland-through",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Sauce Walka arrêté et poursuivi pour traite d'êtres humains",
-      "resume": "Le rappeur de Houston a été interpellé au Texas sur mandat fédéral et fait face à des accusations très lourdes.",
+      "titre": "Laylow, Timar, Don Toliver : les sorties rap de la semaine",
+      "resume": "Le récap hebdomadaire de The Backpackerz met en avant les nouveaux projets de Laylow, Timar et abel31 côté français. Côté US, on retrouve notamment 2 Chainz, Bladee et Don Toliver.",
+      "source": "The Backpackerz",
+      "url": "https://www.thebackpackerz.com/laylow-timar-don-toliver-les-sorties-rap-de-la-semaine/"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Procès de Drake contre « Not Like Us » : le juge doute de la diffamation",
+      "resume": "Drake poursuit sa maison de disques pour le titre de Kendrick Lamar qui l'attaque, en parlant de diffamation. Le juge a remis en cause cet argument, un mauvais signe pour la plainte du rappeur canadien.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/sauce-walka-federal-human-trafficking-charges/",
+      "url": "https://www.xxlmag.com/drake-not-like-us-defamation-lawsuit-pushback/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Tupac : l'interview intégrale avec Angie Martinez publiée",
-      "resume": "Les deux heures d'entretien ont été dévoilées dans un épisode surprise d'une série Netflix. Une archive rare pour comprendre l'artiste.",
+      "titre": "Soulja Boy, premier rappeur à la mi-temps d'un match des Rams",
+      "resume": "Soulja Boy s'est produit à la mi-temps d'un match de saison régulière des Los Angeles Rams en NFL. Selon XXL, c'est une première pour un rappeur lors d'un match à domicile de l'équipe.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/tupac-shakur-angie-martinez-full-interview/",
+      "url": "https://www.xxlmag.com/soulja-boy-performs-halftime-show-rams/",
       "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Tarántula, groupe culte espagnol, enfin sur les plateformes",
-      "resume": "Ses albums sont réédités et arrivent pour la première fois en streaming. Côté concerts, Nick Cave et Colin Greenwood (Radiohead) annoncent deux dates en Espagne.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/tarantula-reediciones/",
-      "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "defense",
-      "source": "Rédigé d'après Defense News (Reuters)",
-      "titre": "Russia builds up its forces along the Finnish border",
-      "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "rubrique": "sport",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Why Manchester United fans are at war with their owners",
+      "url": "https://www.skysports.com/football/news/12040/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
       "texte": [
-        "Russia is rapidly expanding its military footprint along NATO's northeastern flank, according to commercial satellite imagery analysed by Reuters. Construction is under way at five sites stretching from the Leningrad region to the Arctic, including new troop housing, equipment storage and larger training grounds.",
-        "The build-up comes against a backdrop of deep mistrust. European governments accuse Moscow of sabotage and cyberattacks, which Russia denies, while the Kremlin claims that Europe is escalating the war in Ukraine by arming Kyiv. This week, Estonia shut its border with Russia and installed concrete blocks and razor wire at its southern crossings.",
-        "Analysts say the work is part of a military overhaul launched in 2024, when Russia re-established the Leningrad Military District facing the Nordic and Baltic states. Since Finland joined NATO in 2023, followed by Sweden a year later, the alliance's border with Russia has grown by more than 1,300 kilometres. Helsinki has responded by closing its eastern border, building a 200-kilometre fence and planning to expand its wartime reserve to around one million people by 2031.",
-        "At Novaya Vilga, a forested area the size of more than a hundred football pitches is being cleared for a new military town. Near Kamenka, about 60 kilometres from Finland, new firing ranges serve a division that was upgraded from a brigade in 2024.",
-        "Experts disagree on how worrying this is. One Finnish analyst argues that the changes are mostly organisational, since most of the troops are still fighting in Ukraine. Others point to the speed and scale of the construction as a clear sign of Moscow's priorities once the war ends."
+        "Manchester United's home game against Coventry City on Saturday kicked off 95 minutes late after supporters tried to stop the team coach from leaving the club's Carrington training ground. Protesters blocked minibuses, the club cited \"unforeseen circumstances\", and the players only reached Old Trafford at 3.33pm. Police reported several scuffles, one arrest for assaulting an officer and two officers with minor injuries. Ironically, the match itself ended in a 3-1 win, Mauricio Pochettino's first victory since taking charge.",
+        "The anger is not new. Fans have campaigned against the club's owners for 21 years, ever since the Glazer family bought United in 2005 through a leveraged buyout, borrowing around £540m to fund the deal. That debt was loaded onto the club, which still carries some £577m of legacy debt and has paid roughly £1bn in interest and bank charges. The Glazers later sold a minority stake of just under 30 per cent to Sir Jim Ratcliffe, who took control of football operations.",
+        "Many supporters hoped Ratcliffe would turn things around. Instead, they argue, matters have got worse: United are in the relegation zone, the director of football was sacked last week, around 450 staff have lost their jobs and new ticketing policies have alienated loyal fans. A planned £2bn stadium has added to the suspicion, with 82 per cent of supporters' clubs polled opposing the demolition of Old Trafford.",
+        "Analysts doubt the protests will force a sale, but they show how toxic the relationship between the owners and the fan base has become. Further demonstrations are expected when United host RB Leipzig on Tuesday."
       ],
       "vocab": [
         {
-          "mot": "footprint",
-          "trad": "empreinte, présence (militaire)"
+          "mot": "to kick off",
+          "trad": "donner le coup d'envoi"
         },
         {
-          "mot": "flank",
-          "trad": "flanc"
+          "mot": "scuffles",
+          "trad": "des échauffourées, des bousculades"
         },
         {
-          "mot": "against a backdrop of",
-          "trad": "sur fond de"
+          "mot": "a leveraged buyout",
+          "trad": "un rachat par endettement (LBO)"
         },
         {
-          "mot": "mistrust",
-          "trad": "méfiance"
+          "mot": "legacy debt",
+          "trad": "une dette héritée (du passé)"
         },
         {
-          "mot": "overhaul",
-          "trad": "refonte, réorganisation complète"
+          "mot": "a minority stake",
+          "trad": "une participation minoritaire"
         },
         {
-          "mot": "razor wire",
-          "trad": "barbelé tranchant"
+          "mot": "the relegation zone",
+          "trad": "la zone de relégation"
         },
         {
-          "mot": "to clear (a forest)",
-          "trad": "défricher, déboiser"
+          "mot": "to alienate",
+          "trad": "s'aliéner, éloigner"
+        },
+        {
+          "mot": "to force a sale",
+          "trad": "contraindre à vendre"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Brentford: the fearless underdogs shaking up the Premier League",
-      "url": "https://www.skysports.com/football/news/12040/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+      "rubrique": "defense",
+      "source": "Rédigé d'après Defense News",
+      "titre": "NATO builds a counter-drone shield on its eastern flank",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
       "texte": [
-        "Thirteen games into the season, Brentford sit sixth in the Premier League, and their manager Keith Andrews believes they could be even higher. The west London club have dropped eleven points from winning positions; had they held on, they would be top of the table.",
-        "Their results speak for themselves. Brentford thrashed Manchester United 4-0, held champions Arsenal to a 1-1 draw thanks to a late equaliser, and have also beaten Tottenham, Chelsea and Everton. Only Manchester City and Brighton have scored more goals.",
-        "Andrews, who took over from Thomas Frank last summer, insists on the collective rather than individual brilliance. His motto is \"substance over style\": he picks a system that suits the players he has, then gives them the freedom to express themselves. Above all, he refuses to sit back. In his view, it is not acceptable to simply protect a lead.",
-        "That unpredictability is a weapon. Brentford mix direct, fast attacks with short, intricate passing, and they work hard on set pieces and throw-ins. Last season's top scorer, Igor Thiago, has only two league goals so far because defenders now mark him closely, yet eleven different players have found the net. According to Andrews, some opponents are now so wary of Brentford's pace that they add an extra defender. Their next test is a visit from Manchester City."
+        "NATO plans to have a first operational counter-drone capability on its eastern flank in 2027, commanders announced this week. The project, called the Eastern Flank Deterrence Initiative (EFDI), is designed to deter, and if necessary defend against, the kind of massed drone attacks that have become routine in the war in Ukraine.",
+        "Speaking at a land warfare conference in Wiesbaden, Germany, on 3 December, French Brigadier General François d'Eimar de Jabrun, deputy chief of staff at NATO's Allied Land Command, said a multinational team known as Task Force X had just completed the key software and platform phase. The focus, he explained, is now shifting from experimentation to real operational use.",
+        "The first phase will cover eight countries close to Russia, Belarus or the Black Sea: Finland, Estonia, Latvia, Lithuania, Poland, Slovakia, Romania and Bulgaria. The long-term goal is to extend the system to all 32 member states.",
+        "According to US Army Europe and Africa, the initiative rests on three pillars: a concept for how future battles will be fought, a catalogue of systems that allies can buy off the shelf, and an open-source data backbone that links sensors from different countries. Twelve allies have already connected to that backbone through a laboratory in Wiesbaden. In one test in Romania, a five-person team plugged three sensors into a national air-control centre in about four days.",
+        "The message is clear: after a series of drone incursions into allied airspace, NATO wants a shield that is shared, fast and affordable. If the timeline holds, the first systems could be guarding the alliance's borders within a year."
       ],
       "vocab": [
         {
-          "mot": "an underdog",
-          "trad": "un outsider, le petit poucet"
+          "mot": "to deter",
+          "trad": "dissuader"
         },
         {
-          "mot": "to drop points",
-          "trad": "perdre des points"
+          "mot": "massed drone attacks",
+          "trad": "des attaques massives de drones"
         },
         {
-          "mot": "to thrash",
-          "trad": "écraser, battre largement"
+          "mot": "deputy chief of staff",
+          "trad": "chef d'état-major adjoint"
         },
         {
-          "mot": "an equaliser",
-          "trad": "but égalisateur"
+          "mot": "to rest on three pillars",
+          "trad": "reposer sur trois piliers"
         },
         {
-          "mot": "to sit back",
-          "trad": "reculer, jouer défensif"
+          "mot": "off the shelf",
+          "trad": "sur étagère, déjà disponible dans le commerce"
         },
         {
-          "mot": "a set piece",
-          "trad": "coup de pied arrêté"
+          "mot": "a backbone",
+          "trad": "une colonne vertébrale, une infrastructure centrale"
         },
         {
-          "mot": "wary of",
-          "trad": "méfiant envers"
+          "mot": "to plug into",
+          "trad": "brancher sur, raccorder à"
+        },
+        {
+          "mot": "affordable",
+          "trad": "abordable, peu coûteux"
         }
       ]
     },
@@ -234,42 +243,46 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Belarra deja el liderazgo de Podemos tras el hundimiento electoral",
-      "url": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
+      "titre": "El PSOE elige una gestora mientras el PP prepara el traspaso de poderes",
+      "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
       "texte": [
-        "La secretaria general de Podemos, Ione Belarra, anunció este viernes que el partido celebrará un congreso extraordinario en marzo y que ella no se presentará a la reelección. Seguirá al frente de la formación hasta esa cita, pero su salida ya es un hecho.",
-        "La decisión llega pocos días después de un auténtico batacazo electoral. En las circunscripciones donde concurrió con su propia marca, Podemos apenas obtuvo un 0,3 % de los votos. La misma noche electoral, Irene Montero, candidata del partido, anunció que abandona la política institucional y que renunciará a su escaño en el Parlamento Europeo.",
-        "En una breve comparecencia, Belarra agradeció el apoyo recibido y recordó que Podemos ha sido el único partido en el que ha militado. Aseguró que seguirá trabajando «a pie de calle» junto a la militancia, en un momento en que muchos se preguntan si la formación morada tiene futuro.",
-        "La crisis de Podemos forma parte de una recomposición más amplia de la izquierda española. Sumar ha perdido más de la mitad de sus escaños y en Izquierda Unida también se exigen responsabilidades a la dirección. Mientras tanto, el PSOE de Pedro Sánchez gestiona su propia transición interna y la derecha aprovecha un informe de la UCO, la unidad de la Guardia Civil que investiga casos de corrupción, para redoblar sus ataques contra el presidente del Gobierno."
+        "El PSOE intenta pasar página tras la derrota en las elecciones generales y la dimisión de Pedro Sánchez. Este sábado, el Comité Federal aprobó por unanimidad, con solo dos abstenciones, una comisión gestora presidida por Francina Armengol, con Rebeca Torró como coordinadora y 19 vocales que representan a las distintas federaciones territoriales. La gestora dirigirá el partido hasta el próximo congreso, cuya fecha todavía no se ha fijado.",
+        "A puerta cerrada, Armengol pidió decidir \"juntos\" el calendario sucesorio para evitar una guerra interna. Varios barones, como el presidente de Castilla-La Mancha, Emiliano García-Page, reclaman \"cerrar filas\" y aplazar el debate sobre quién será el próximo secretario general. En público, Armengol prometió una oposición firme a los futuros gobiernos del PP y Vox, centrada en los derechos laborales, los servicios públicos y el derecho al aborto.",
+        "Mientras tanto, ya se prepara el traspaso de poderes. Los equipos del Gobierno en funciones y de Alberto Núñez Feijóo, que se perfila como próximo presidente, volvieron a reunirse el sábado en un clima \"correcto e institucional\". El PP pidió formalmente \"neutralidad institucional\": que el Gobierno saliente se limite a los asuntos ordinarios y no adquiera compromisos de gasto ni haga nombramientos que condicionen al nuevo Ejecutivo. Además, enviará un documento de diez folios en el que solicita un informe de situación de cada ministerio y una actualización del cuadro macroeconómico.",
+        "Sánchez, por su parte, ha ofrecido un equipo de transición ministerial, coordinado por Diego Rubio y el ministro Félix Bolaños, para que los nuevos altos cargos reciban información de primera mano sobre las cuentas y los proyectos pendientes. Un gesto que contrasta con la tensión de 2018, cuando Sánchez llegó a la Moncloa gracias a una moción de censura."
       ],
       "vocab": [
         {
-          "mot": "el batacazo",
-          "trad": "la claque, la lourde défaite"
+          "mot": "pasar página",
+          "trad": "tourner la page"
         },
         {
-          "mot": "concurrir (a unas elecciones)",
-          "trad": "se présenter (à des élections)"
+          "mot": "la comisión gestora",
+          "trad": "la direction provisoire (d'un parti)"
         },
         {
-          "mot": "el escaño",
-          "trad": "le siège (de député)"
+          "mot": "a puerta cerrada",
+          "trad": "à huis clos"
         },
         {
-          "mot": "la comparecencia",
-          "trad": "la déclaration publique, l'intervention"
+          "mot": "cerrar filas",
+          "trad": "serrer les rangs"
         },
         {
-          "mot": "a pie de calle",
-          "trad": "sur le terrain, au contact des gens"
+          "mot": "el traspaso de poderes",
+          "trad": "la passation de pouvoirs"
         },
         {
-          "mot": "la militancia",
-          "trad": "les militants, la base"
+          "mot": "en funciones",
+          "trad": "par intérim, chargé des affaires courantes"
         },
         {
-          "mot": "redoblar",
-          "trad": "redoubler, intensifier"
+          "mot": "perfilarse como",
+          "trad": "se profiler comme"
+        },
+        {
+          "mot": "los altos cargos",
+          "trad": "les hauts responsables (nommés par le gouvernement)"
         }
       ]
     }

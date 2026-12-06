@@ -1,197 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-11-28",
-      "en": {
-        "titre": "Révision : temps du passé, -ed, conditionnels et expressions pro",
-        "mots": [
-          {
-            "mot": "a forecast",
-            "trad": "une prévision",
-            "exemple": "The sales forecast for next year is very optimistic."
-          },
-          {
-            "mot": "a competitor",
-            "trad": "un concurrent",
-            "exemple": "Our main competitor has just lowered its prices."
-          },
-          {
-            "mot": "lead time",
-            "trad": "le délai (entre la commande et la livraison)",
-            "exemple": "The lead time for this product is six weeks."
-          },
-          {
-            "mot": "a bottleneck",
-            "trad": "un goulot d'étranglement, un point de blocage",
-            "exemple": "The port has become a bottleneck for our exports."
-          },
-          {
-            "mot": "to negotiate",
-            "trad": "négocier",
-            "exemple": "We managed to negotiate a better price with the supplier."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "We ___ three new clients since September.",
-            "choix": [
-              "have signed",
-              "signed",
-              "sign"
-            ],
-            "reponse": 0,
-            "explication": "« since September » = lien avec le présent → present perfect."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment se prononce le -ed de « worked » ?",
-            "choix": [
-              "/t/",
-              "/d/",
-              "/ɪd/ (une syllabe en plus)"
-            ],
-            "reponse": 0,
-            "explication": "Le k est un son sourd → /t/ : workt."
-          },
-          {
-            "type": "trou",
-            "phrase": "If they ___ (lower) the price, we will place a bulk order.",
-            "reponse": [
-              "lower"
-            ],
-            "explication": "1er conditionnel : if + présent (they lower), puis will."
-          },
-          {
-            "type": "trou",
-            "phrase": "If I ___ (have) more time, I would learn Chinese.",
-            "reponse": [
-              "had"
-            ],
-            "explication": "Hypothèse → if + prétérit (had), puis would."
-          },
-          {
-            "type": "qcm",
-            "question": "Let's ___ base next Monday to discuss the project.",
-            "choix": [
-              "touch",
-              "call",
-              "get"
-            ],
-            "reponse": 0,
-            "explication": "L'expression figée est to touch base (faire un point)."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous avons déjà envoyé la facture.",
-            "mots": [
-              "invoice",
-              "already",
-              "We",
-              "the",
-              "sent",
-              "have"
-            ],
-            "reponse": "We have already sent the invoice"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Révision : subjonctif, tildes, por/para et expressions du bureau",
-        "mots": [
-          {
-            "mot": "la competencia",
-            "trad": "la concurrence",
-            "exemple": "La competencia en el sector textil es muy fuerte."
-          },
-          {
-            "mot": "el beneficio",
-            "trad": "le bénéfice, le profit",
-            "exemple": "La empresa ha duplicado sus beneficios este año."
-          },
-          {
-            "mot": "la previsión",
-            "trad": "la prévision",
-            "exemple": "Las previsiones de ventas para 2027 son positivas."
-          },
-          {
-            "mot": "el cuello de botella",
-            "trad": "le goulot d'étranglement",
-            "exemple": "El puerto se ha convertido en un cuello de botella."
-          },
-          {
-            "mot": "la feria comercial",
-            "trad": "le salon professionnel",
-            "exemple": "Conocimos a nuestro socio en una feria comercial en Madrid."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Espero que el cliente ___ pronto.",
-            "choix": [
-              "contesta",
-              "conteste",
-              "contestar"
-            ],
-            "reponse": 1,
-            "explication": "Espero que + autre sujet → subjonctif : contestar → conteste."
-          },
-          {
-            "type": "qcm",
-            "question": "El tren sale ___ Madrid a las ocho.",
-            "choix": [
-              "por",
-              "para"
-            ],
-            "reponse": 1,
-            "explication": "Destination → para."
-          },
-          {
-            "type": "trou",
-            "phrase": "¿___ (combien) cuesta el envío?",
-            "reponse": [
-              "Cuánto",
-              "cuánto"
-            ],
-            "explication": "Mot interrogatif → tilde : cuánto."
-          },
-          {
-            "type": "trou",
-            "phrase": "Es necesario que ustedes ___ (tener) el pasaporte en regla.",
-            "reponse": [
-              "tengan"
-            ],
-            "explication": "tener → tengo → tenga, ustedes → tengan."
-          },
-          {
-            "type": "qcm",
-            "question": "Estamos a dos días del plazo: tenemos que ___.",
-            "choix": [
-              "ponernos las pilas",
-              "meter la pata",
-              "dar el visto bueno"
-            ],
-            "reponse": 0,
-            "explication": "Ponerse las pilas = se bouger, se mettre au travail."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je veux qu'il signe le contrat.",
-            "mots": [
-              "firme",
-              "Quiero",
-              "contrato",
-              "él",
-              "el",
-              "que"
-            ],
-            "reponse": "Quiero que él firme el contrato"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-11-29",
       "en": {
         "titre": "Révision légère : les 5 réflexes de la semaine",
@@ -1353,6 +1162,204 @@
             ],
             "reponse": 1,
             "explication": "Estar listo = être prêt (état). Ser listo = être malin."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "en": {
+        "titre": "Révision légère : raconter l'actu avec les outils de la semaine",
+        "mots": [
+          {
+            "mot": "turnover",
+            "trad": "le chiffre d'affaires (UK) ; aussi la rotation du personnel",
+            "exemple": "Our turnover reached two million euros last year."
+          },
+          {
+            "mot": "a stakeholder",
+            "trad": "une partie prenante",
+            "exemple": "All the stakeholders were consulted before the decision was made."
+          },
+          {
+            "mot": "a handover",
+            "trad": "une passation (de pouvoir, de dossier)",
+            "exemple": "The handover to the new sales manager took two weeks."
+          },
+          {
+            "mot": "a fine",
+            "trad": "une amende",
+            "exemple": "Meta could face a fine of up to 6% of its global turnover."
+          },
+          {
+            "mot": "a stake",
+            "trad": "une participation (au capital)",
+            "exemple": "He bought a minority stake in the company in 2024."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "The match ___ (delay) by 95 minutes because of the protests.",
+            "reponse": [
+              "was delayed"
+            ],
+            "explication": "Voix passive au prétérit : was + participe passé (delayed)."
+          },
+          {
+            "type": "qcm",
+            "question": "« We will stay calm », the manager said. → The manager said they…",
+            "choix": [
+              "will stay calm.",
+              "would stay calm.",
+              "stayed calm tomorrow."
+            ],
+            "reponse": 1,
+            "explication": "Au discours indirect, will recule en would."
+          },
+          {
+            "type": "qcm",
+            "question": "« The club wants to increase its revenue. » Comment prononcer increase ici ?",
+            "choix": [
+              "IN-crease (accent au début)",
+              "in-CREASE (accent à la fin)",
+              "Les deux formes se disent pareil"
+            ],
+            "reponse": 1,
+            "explication": "C'est un verbe (to increase) : l'accent tombe sur la fin."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le club a été racheté par la famille Glazer en 2005",
+            "mots": [
+              "was",
+              "bought",
+              "2005",
+              "the",
+              "Glazer",
+              "family",
+              "in",
+              "by",
+              "The",
+              "club"
+            ],
+            "reponse": "The club was bought by the Glazer family in 2005"
+          },
+          {
+            "type": "trou",
+            "phrase": "The fans told the journalist that they ___ (be) angry with the owners.",
+            "reponse": [
+              "were"
+            ],
+            "explication": "Recul des temps au discours indirect : are → were."
+          },
+          {
+            "type": "qcm",
+            "question": "« The invoice is overdue » signifie…",
+            "choix": [
+              "La facture est payée d'avance.",
+              "La facture est en retard de paiement.",
+              "La facture a été annulée."
+            ],
+            "reponse": 1,
+            "explication": "Overdue = en retard (paiement non reçu à l'échéance)."
+          }
+        ]
+      },
+      "es": {
+        "titre": "Révision légère : parler de la politique espagnole avec les outils de la semaine",
+        "mots": [
+          {
+            "mot": "la facturación",
+            "trad": "le chiffre d'affaires",
+            "exemple": "La facturación de la empresa creció un 8 % el año pasado."
+          },
+          {
+            "mot": "la multa",
+            "trad": "l'amende",
+            "exemple": "Bruselas podría imponer a Meta una multa millonaria."
+          },
+          {
+            "mot": "el traspaso",
+            "trad": "la passation, le transfert",
+            "exemple": "El traspaso de la cartera de clientes se hará en enero."
+          },
+          {
+            "mot": "la plantilla",
+            "trad": "l'effectif, le personnel",
+            "exemple": "La plantilla de la filial española tiene 120 empleados."
+          },
+          {
+            "mot": "el socio",
+            "trad": "l'associé, le partenaire",
+            "exemple": "Buscamos un socio local para entrar en el mercado mexicano."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "Si el PSOE ___ (tener) un líder claro, no necesitaría una gestora.",
+            "reponse": [
+              "tuviera",
+              "tuviese"
+            ],
+            "explication": "Si + subjonctif imparfait (tuviera / tuviese), puis conditionnel (necesitaría)."
+          },
+          {
+            "type": "qcm",
+            "question": "El Gobierno ___ en funciones hasta la investidura.",
+            "choix": [
+              "es",
+              "está",
+              "hay"
+            ],
+            "reponse": 1,
+            "explication": "Estar en funciones : situation temporaire, donc estar."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle forme est correcte ?",
+            "choix": [
+              "la transicion",
+              "la transición",
+              "la tránsicion"
+            ],
+            "reponse": 1,
+            "explication": "Mot aigu (accent sur la dernière syllabe) terminé par -n : il prend une tilde sur le o."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le PP a demandé un rapport sur chaque ministère",
+            "mots": [
+              "pidió",
+              "un",
+              "cada",
+              "informe",
+              "sobre",
+              "ministerio",
+              "El",
+              "PP"
+            ],
+            "reponse": "El PP pidió un informe sobre cada ministerio"
+          },
+          {
+            "type": "trou",
+            "phrase": "La reunión del Comité Federal ___ (ser) el sábado en Madrid.",
+            "reponse": [
+              "fue"
+            ],
+            "explication": "Le lieu ou la date d'un événement se dit avec ser : la reunión fue en Madrid."
+          },
+          {
+            "type": "qcm",
+            "question": "« El cliente lleva tres meses sin pagar » : c'est un cas de…",
+            "choix": [
+              "impago",
+              "anticipo",
+              "presupuesto"
+            ],
+            "reponse": 0,
+            "explication": "El impago = le défaut de paiement. El anticipo = l'acompte, el presupuesto = le devis / budget."
           }
         ]
       }

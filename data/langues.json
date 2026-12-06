@@ -1,287 +1,286 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "en": {
     "lecon": {
-      "type": "Révision",
-      "titre": "Révision : voix passive, discours indirect, accent des mots et vocabulaire du paiement",
+      "type": "Révision légère",
+      "titre": "Révision légère : raconter l'actu avec les outils de la semaine",
       "explication": [
-        "Cette semaine, tu as vu quatre points. Aujourd'hui, on les mélange pour vérifier qu'ils sont acquis. **1. La voix passive** : be (au bon temps) + participe passé. « They shipped the goods » → « The goods **were shipped** ». On l'utilise quand l'action compte plus que la personne, ce qui est très fréquent dans les e-mails professionnels.",
-        "**2. Le discours indirect** : après said / told, on recule d'un temps (is → **was**, will → **would**, can → **could**). Rappel : **tell + personne** (« she told **me** »), **say sans personne** (« she said that… »). Pour une question : **asked if** + ordre sujet-verbe.",
-        "**3. L'accent qui change le sens** : nom accentué au début (an **IM**port, a **RE**cord, an **IN**crease), verbe accentué à la fin (to im**PORT**, to re**CORD**, to in**CREASE**). Prononcer le mauvais accent, c'est souvent dire un autre mot.",
-        "**4. Le vocabulaire du paiement** : **payment terms** (conditions de paiement), **overdue** (en retard de paiement), **a wire transfer** (un virement), **cash flow** (la trésorerie). **Astuce** : relis tes exemples de la semaine à voix haute avant de faire les exercices."
+        "Dimanche, on révise en douceur en appliquant les points de la semaine à un vrai sujet d'actu : les supporters de Manchester United qui ont bloqué le bus de leur équipe. Pour raconter un fait divers, la **voix passive** est ton meilleur outil : « The match **was delayed** by 95 minutes », « One man **was arrested** ». On insiste sur ce qui s'est passé, pas sur qui l'a fait.",
+        "Pour rapporter ce que les gens ont dit, utilise le **discours indirect** avec recul des temps : « We want them out » → « The fans **said** they **wanted** the owners out ». Et rappelle-toi : **told + personne** (« he told **reporters** »), **said** sans personne.",
+        "Enfin, attention à l'**accent des mots** quand tu parles de chiffres : « Ticket prices will in**CREASE** » (verbe, accent à la fin) mais « an **IN**crease in debt » (nom, accent au début). **Conseil du jour** : lis à voix haute les 4 exemples ci-dessous, puis fais les exercices sans regarder l'explication."
       ],
       "exemples": [
         {
-          "vo": "The invoice was paid by wire transfer on Monday.",
-          "fr": "La facture a été payée par virement lundi."
+          "vo": "The team coach was blocked by protesters at the training ground.",
+          "fr": "Le car de l'équipe a été bloqué par des manifestants au centre d'entraînement."
         },
         {
-          "vo": "The client told us that the payment would be overdue.",
-          "fr": "Le client nous a dit que le paiement serait en retard."
+          "vo": "The manager said he wanted to build bridges with the fans.",
+          "fr": "L'entraîneur a dit qu'il voulait renouer le dialogue avec les supporters."
         },
         {
-          "vo": "We import coffee, but our imports fell last year.",
-          "fr": "Nous importons du café, mais nos importations ont baissé l'an dernier."
+          "vo": "The club was bought in 2005 with borrowed money.",
+          "fr": "Le club a été racheté en 2005 avec de l'argent emprunté."
         },
         {
-          "vo": "She asked if the payment terms could be extended to 60 days.",
-          "fr": "Elle a demandé si les conditions de paiement pouvaient être prolongées à 60 jours."
+          "vo": "There has been a sharp INcrease in the club's debt.",
+          "fr": "La dette du club a fortement augmenté (nom : accent au début)."
         }
       ],
       "exercices": [
         {
           "type": "trou",
-          "phrase": "The contract ___ (sign) yesterday by both companies.",
+          "phrase": "The match ___ (delay) by 95 minutes because of the protests.",
           "reponse": [
-            "was signed"
+            "was delayed"
           ],
-          "explication": "Voix passive au prétérit : was/were + participe passé (signed)."
+          "explication": "Voix passive au prétérit : was + participe passé (delayed)."
         },
         {
           "type": "qcm",
-          "question": "« I will send the quote today. » → She said she…",
+          "question": "« We will stay calm », the manager said. → The manager said they…",
           "choix": [
-            "will send the quote that day.",
-            "would send the quote that day.",
-            "sends the quote today."
+            "will stay calm.",
+            "would stay calm.",
+            "stayed calm tomorrow."
           ],
           "reponse": 1,
-          "explication": "Au discours indirect, will devient would et today devient that day."
+          "explication": "Au discours indirect, will recule en would."
         },
         {
           "type": "qcm",
-          "question": "Où est l'accent dans « Our exports increased » (le verbe) ?",
+          "question": "« The club wants to increase its revenue. » Comment prononcer increase ici ?",
           "choix": [
-            "IN-creased",
-            "in-CREASED",
-            "les deux se disent"
+            "IN-crease (accent au début)",
+            "in-CREASE (accent à la fin)",
+            "Les deux formes se disent pareil"
           ],
           "reponse": 1,
-          "explication": "Verbe → accent à la fin : to in-CREASE. Le nom se dit an IN-crease."
-        },
-        {
-          "type": "trou",
-          "phrase": "The payment is two weeks late: the invoice is ___ (en retard de paiement).",
-          "reponse": [
-            "overdue"
-          ],
-          "explication": "Overdue = qui n'a pas été payé à l'échéance."
+          "explication": "C'est un verbe (to increase) : l'accent tombe sur la fin."
         },
         {
           "type": "ordre",
-          "fr": "Le client a demandé si les marchandises avaient été expédiées",
+          "fr": "Le club a été racheté par la famille Glazer en 2005",
           "mots": [
-            "asked",
+            "was",
+            "bought",
+            "2005",
             "the",
-            "goods",
+            "Glazer",
+            "family",
+            "in",
+            "by",
             "The",
-            "client",
-            "if",
-            "had",
-            "been",
-            "shipped"
+            "club"
           ],
-          "reponse": "The client asked if the goods had been shipped"
+          "reponse": "The club was bought by the Glazer family in 2005"
+        },
+        {
+          "type": "trou",
+          "phrase": "The fans told the journalist that they ___ (be) angry with the owners.",
+          "reponse": [
+            "were"
+          ],
+          "explication": "Recul des temps au discours indirect : are → were."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase est correcte ?",
+          "question": "« The invoice is overdue » signifie…",
           "choix": [
-            "He said me that the transfer was made.",
-            "He told that the transfer was made.",
-            "He told me that the transfer had been made."
+            "La facture est payée d'avance.",
+            "La facture est en retard de paiement.",
+            "La facture a été annulée."
           ],
-          "reponse": 2,
-          "explication": "Tell + personne (told me), recul du temps et passif : had been made."
+          "reponse": 1,
+          "explication": "Overdue = en retard (paiement non reçu à l'échéance)."
         }
       ]
     },
     "mots": [
       {
-        "mot": "a quote",
-        "trad": "un devis",
-        "exemple": "Could you send us a quote for 500 units?"
+        "mot": "turnover",
+        "trad": "le chiffre d'affaires (UK) ; aussi la rotation du personnel",
+        "exemple": "Our turnover reached two million euros last year."
       },
       {
-        "mot": "a shortage",
-        "trad": "une pénurie",
-        "exemple": "The chip shortage delayed our deliveries by two months."
+        "mot": "a stakeholder",
+        "trad": "une partie prenante",
+        "exemple": "All the stakeholders were consulted before the decision was made."
       },
       {
-        "mot": "a surplus",
-        "trad": "un excédent",
-        "exemple": "Germany has a large trade surplus with the rest of the world."
+        "mot": "a handover",
+        "trad": "une passation (de pouvoir, de dossier)",
+        "exemple": "The handover to the new sales manager took two weeks."
       },
       {
-        "mot": "to cut costs",
-        "trad": "réduire les coûts",
-        "exemple": "The company moved production to Portugal to cut costs."
+        "mot": "a fine",
+        "trad": "une amende",
+        "exemple": "Meta could face a fine of up to 6% of its global turnover."
       },
       {
-        "mot": "a bill of lading",
-        "trad": "un connaissement (document de transport maritime)",
-        "exemple": "The bank will only pay once it receives the bill of lading."
+        "mot": "a stake",
+        "trad": "une participation (au capital)",
+        "exemple": "He bought a minority stake in the company in 2024."
       }
     ],
     "oral": {
       "repeter": [
-        "The goods were shipped last week.",
-        "She told me the invoice was overdue.",
-        "We import more than we export."
+        "The game was delayed by the protests.",
+        "The fans said they wanted the owners to sell.",
+        "Our turnover increased last year."
       ],
-      "question": "Tell me about a problem you had this week, at university or at work. What happened, what were you told, and what was done to fix it?",
-      "aide": "Mélange les points de la semaine : une phrase au passif (« The meeting was cancelled »), une au discours indirect (« My teacher told me that… »). Attention à l'accent : a PROject mais to proJECT. Parle lentement, 30 à 45 secondes suffisent."
+      "question": "Think of a piece of news you heard this week. What happened, and what did people say about it?",
+      "aide": "Utilise au moins une phrase au passif (« A new law was passed… ») et une au discours indirect (« The minister said that… »). Fais attention à l'accent : an INcrease / to inCREASE. 30 secondes suffisent, l'important est de parler sans t'arrêter."
     },
     "ecrit": {
-      "sujet": "Un client britannique n'a toujours pas payé une facture de 12 000 €, due depuis trois semaines. Écris-lui un e-mail de relance poli mais ferme (80 à 100 mots) : rappelle les conditions de paiement, dis que ton service comptable t'a indiqué que rien n'avait été reçu, et demande un virement avant vendredi.",
+      "sujet": "Ton maître de stage britannique te demande un court compte rendu (80 à 100 mots) d'une réunion avec un fournisseur : dis ce qui a été décidé, ce que le fournisseur a dit sur les délais de livraison, et rappelle qu'une de ses factures est en retard de paiement de notre côté.",
       "mots_imposes": [
-        "overdue",
-        "was told",
-        "a wire transfer"
+        "was agreed",
+        "said that",
+        "overdue"
       ],
-      "conseils": "Commence par « Dear Mr Smith, I am writing regarding invoice n°… ». Utilise le passif (« the invoice was issued on… ») et le discours indirect (« our accounting team told me that no payment had been received »). Termine par « I look forward to receiving your payment by Friday. Kind regards, »."
+      "conseils": "Commence par « Dear Sarah, here is a short summary of this morning's meeting with… ». Mets les décisions au passif (« It was agreed that… »), rapporte les propos au discours indirect (« The supplier said that deliveries would be… ») et termine par « Best regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision",
-      "titre": "Révision : si tuviera, ser/estar, tildes et vocabulaire du paiement",
+      "type": "Révision légère",
+      "titre": "Révision légère : parler de la politique espagnole avec les outils de la semaine",
       "explication": [
-        "Révision des quatre points de la semaine. **1. L'hypothèse** : **si + subjonctif imparfait, conditionnel**. « Si **tuviéramos** más presupuesto, **contrataríamos** a otra persona. » Jamais de conditionnel après si : on ne dit pas « si tendríamos ».",
-        "**2. Ser ou estar** : **ser** pour l'identité, l'origine, la matière, l'heure, le lieu d'un événement (« La reunión **es** en Madrid »). **Estar** pour un état, une situation, le lieu d'une chose ou d'une personne (« El pedido **está** listo »). Piège : **ser listo** = être malin, **estar listo** = être prêt.",
-        "**3. Les accents écrits** : une **aguda** (accent sur la dernière syllabe) prend une tilde si elle finit par une voyelle, n ou s (**gestión**, **además**). Une **llana** (avant-dernière syllabe) prend une tilde si elle NE finit PAS par une voyelle, n ou s (**fácil**, **déficit**). Une **esdrújula** en prend toujours une (**teléfono**, **económico**).",
-        "**4. Cobrar y pagar** : **el plazo de pago** (délai de paiement), **el impago** (l'impayé), **la transferencia bancaria** (le virement), **el anticipo** (l'acompte), **el tipo de cambio** (le taux de change)."
+        "Dimanche, on révise en douceur avec l'actualité espagnole : le PSOE a choisi une direction provisoire et le PP prépare son arrivée au pouvoir. C'est le moment de réutiliser l'**hypothèse avec le subjonctif imparfait** : « **Si** el PSOE **tuviera** un líder claro, no **necesitaría** una gestora » (si + subjonctif imparfait, puis conditionnel).",
+        "**Ser ou estar** : on dit « el Gobierno **está** en funciones » (situation temporaire) mais « Armengol **es** la presidenta de la gestora » (identité, fonction). Piège classique : le lieu d'un **événement** se dit avec **ser** : « La reunión **fue** en Ferraz ».",
+        "**Les accents écrits** : les mots **agudos** terminés par -n, -s ou voyelle prennent une tilde (transi**ción**, re**unión**, tam**bién**) ; les **esdrújulos** en prennent toujours une (**pú**blico, e**co**nómico, **pá**gina). **Conseil du jour** : lis les exemples à voix haute en marquant bien la syllabe accentuée."
       ],
       "exemples": [
         {
-          "vo": "Si el cliente pagara a tiempo, no tendríamos problemas de tesorería.",
-          "fr": "Si le client payait à temps, nous n'aurions pas de problèmes de trésorerie."
+          "vo": "Si el PSOE tuviera un líder claro, no necesitaría una gestora.",
+          "fr": "Si le PSOE avait un chef clair, il n'aurait pas besoin d'une direction provisoire."
         },
         {
-          "vo": "La factura está pendiente desde hace un mes.",
-          "fr": "La facture est en attente depuis un mois."
+          "vo": "El Gobierno está en funciones hasta la investidura.",
+          "fr": "Le gouvernement expédie les affaires courantes jusqu'à l'investiture."
         },
         {
-          "vo": "El anticipo es del treinta por ciento del pedido.",
-          "fr": "L'acompte est de trente pour cent de la commande."
+          "vo": "La reunión fue en la sede del partido.",
+          "fr": "La réunion a eu lieu au siège du parti."
         },
         {
-          "vo": "La gestión de los impagos es fundamental para una pyme.",
-          "fr": "La gestion des impayés est essentielle pour une PME."
+          "vo": "El PP pidió un informe económico de cada ministerio.",
+          "fr": "Le PP a demandé un rapport économique sur chaque ministère."
         }
       ],
       "exercices": [
         {
           "type": "trou",
-          "phrase": "Si ___ (tener, nosotros) más stock, aceptaríamos el pedido.",
+          "phrase": "Si el PSOE ___ (tener) un líder claro, no necesitaría una gestora.",
           "reponse": [
-            "tuviéramos",
-            "tuviésemos"
+            "tuviera",
+            "tuviese"
           ],
-          "explication": "Si + subjonctif imparfait : tuviéramos (ou tuviésemos)."
+          "explication": "Si + subjonctif imparfait (tuviera / tuviese), puis conditionnel (necesitaría)."
         },
         {
           "type": "qcm",
-          "question": "Choisis la bonne forme : « La feria ___ en Valencia el mes que viene. »",
+          "question": "El Gobierno ___ en funciones hasta la investidura.",
           "choix": [
-            "está",
             "es",
-            "esté"
+            "está",
+            "hay"
           ],
           "reponse": 1,
-          "explication": "Pour le lieu d'un événement, on utilise ser : la feria es en Valencia."
+          "explication": "Estar en funciones : situation temporaire, donc estar."
         },
         {
           "type": "qcm",
-          "question": "Quel mot est bien accentué ?",
+          "question": "Quelle forme est correcte ?",
           "choix": [
-            "economico",
-            "económico",
-            "económicó"
+            "la transicion",
+            "la transición",
+            "la tránsicion"
           ],
           "reponse": 1,
-          "explication": "E-co-nó-mi-co est une esdrújula : elle prend toujours une tilde."
-        },
-        {
-          "type": "trou",
-          "phrase": "El cliente no ha pagado: tenemos un ___ (impayé) de 8.000 euros.",
-          "reponse": [
-            "impago"
-          ],
-          "explication": "El impago = l'impayé, une facture non réglée."
+          "explication": "Mot aigu (accent sur la dernière syllabe) terminé par -n : il prend une tilde sur le o."
         },
         {
           "type": "ordre",
-          "fr": "Si le taux de change baissait nous exporterions davantage",
+          "fr": "Le PP a demandé un rapport sur chaque ministère",
           "mots": [
-            "Si",
-            "el",
-            "tipo",
-            "de",
-            "cambio",
-            "bajara",
-            "exportaríamos",
-            "más"
+            "pidió",
+            "un",
+            "cada",
+            "informe",
+            "sobre",
+            "ministerio",
+            "El",
+            "PP"
           ],
-          "reponse": "Si el tipo de cambio bajara exportaríamos más"
+          "reponse": "El PP pidió un informe sobre cada ministerio"
+        },
+        {
+          "type": "trou",
+          "phrase": "La reunión del Comité Federal ___ (ser) el sábado en Madrid.",
+          "reponse": [
+            "fue"
+          ],
+          "explication": "Le lieu ou la date d'un événement se dit avec ser : la reunión fue en Madrid."
         },
         {
           "type": "qcm",
-          "question": "« Le rapport est prêt » se dit :",
+          "question": "« El cliente lleva tres meses sin pagar » : c'est un cas de…",
           "choix": [
-            "El informe es listo.",
-            "El informe está listo.",
-            "El informe esté listo."
+            "impago",
+            "anticipo",
+            "presupuesto"
           ],
-          "reponse": 1,
-          "explication": "Estar listo = être prêt (état). Ser listo = être malin."
+          "reponse": 0,
+          "explication": "El impago = le défaut de paiement. El anticipo = l'acompte, el presupuesto = le devis / budget."
         }
       ]
     },
     "mots": [
       {
-        "mot": "el proveedor",
-        "trad": "le fournisseur",
-        "exemple": "Hemos cambiado de proveedor para reducir los plazos de entrega."
+        "mot": "la facturación",
+        "trad": "le chiffre d'affaires",
+        "exemple": "La facturación de la empresa creció un 8 % el año pasado."
       },
       {
-        "mot": "la escasez",
-        "trad": "la pénurie",
-        "exemple": "La escasez de chips frenó la producción de coches."
+        "mot": "la multa",
+        "trad": "l'amende",
+        "exemple": "Bruselas podría imponer a Meta una multa millonaria."
       },
       {
-        "mot": "el albarán",
-        "trad": "le bon de livraison",
-        "exemple": "Firme el albarán cuando reciba la mercancía, por favor."
+        "mot": "el traspaso",
+        "trad": "la passation, le transfert",
+        "exemple": "El traspaso de la cartera de clientes se hará en enero."
       },
       {
-        "mot": "el excedente",
-        "trad": "l'excédent",
-        "exemple": "España registró un excedente comercial con Francia."
+        "mot": "la plantilla",
+        "trad": "l'effectif, le personnel",
+        "exemple": "La plantilla de la filial española tiene 120 empleados."
       },
       {
-        "mot": "abaratar costes",
-        "trad": "réduire les coûts",
-        "exemple": "La empresa automatizó el almacén para abaratar costes."
+        "mot": "el socio",
+        "trad": "l'associé, le partenaire",
+        "exemple": "Buscamos un socio local para entrar en el mercado mexicano."
       }
     ],
     "oral": {
       "repeter": [
-        "Si tuviera más tiempo, viajaría a México.",
-        "El pedido está listo, pero la factura es de ayer.",
-        "El anticipo se paga por transferencia bancaria."
+        "Si tuviera más tiempo, aprendería otro idioma.",
+        "El Gobierno está en funciones hasta la investidura.",
+        "La transición será rápida y ordenada."
       ],
-      "question": "Si pudieras crear tu propia empresa de exportación, ¿qué venderías y a qué país? ¿Por qué?",
-      "aide": "Utilise si + subjonctif imparfait puis le conditionnel (« Si pudiera, vendería… »). Glisse un ser et un estar, et un mot de la semaine (proveedor, anticipo, tipo de cambio). Vise 45 secondes à 1 minute."
+      "question": "¿Qué harías tú si fueras el nuevo líder de un partido en crisis?",
+      "aide": "Réponds avec « Si fuera el líder, yo… » + conditionnel (haría, hablaría, propondría). Donne deux ou trois idées concrètes. Soigne l'accent tonique des mots en -ción."
     },
     "ecrit": {
-      "sujet": "Tu travailles pour une PME bretonne qui veut vendre ses produits en Espagne. Écris un e-mail (80 à 100 mots) à un distributeur de Madrid : présente l'entreprise, explique les conditions (acompte, délai de paiement) et propose un rendez-vous en utilisant une hypothèse (si vous passiez commande avant janvier, nous vous offririons…).",
+      "sujet": "Ton collègue quitte l'entreprise et tu reprends ses dossiers. Écris un e-mail (80 à 100 mots) à un client espagnol : présente-toi, annonce la passation, et rappelle poliment qu'une facture de 4 500 € reste impayée depuis un mois.",
       "mots_imposes": [
-        "el anticipo",
-        "el plazo de pago",
-        "si"
+        "el traspaso",
+        "está pendiente",
+        "si tuviera"
       ],
-      "conseils": "Commence par « Estimado señor García: » (avec deux-points). Utilise « Le escribo en nombre de… », une phrase avec si + subjonctif imparfait + conditionnel, et vérifie les tildes (gestión, económico, envío). Termine par « Quedo a la espera de su respuesta. Un cordial saludo, »."
+      "conseils": "Commence par « Estimado señor García: ». Utilise estar pour la situation de la facture (« la factura está pendiente de pago ») et termine par « Si tuviera cualquier duda, no dude en contactarme. Un cordial saludo, »."
     }
   }
 }
