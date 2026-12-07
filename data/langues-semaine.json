@@ -1,198 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-11-29",
-      "en": {
-        "titre": "Révision légère : les 5 réflexes de la semaine",
-        "mots": [
-          {
-            "mot": "a shipment",
-            "trad": "une expédition, un envoi (de marchandises)",
-            "exemple": "The shipment left the port of Le Havre this morning."
-          },
-          {
-            "mot": "a refund",
-            "trad": "un remboursement",
-            "exemple": "The customer asked for a full refund."
-          },
-          {
-            "mot": "a warranty",
-            "trad": "une garantie (sur un produit)",
-            "exemple": "This machine comes with a two-year warranty."
-          },
-          {
-            "mot": "to postpone",
-            "trad": "reporter, repousser",
-            "exemple": "We had to postpone the delivery by one week."
-          },
-          {
-            "mot": "a trade fair",
-            "trad": "un salon professionnel",
-            "exemple": "We met our new distributor at a trade fair in Barcelona."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "I have worked here ___ 2023.",
-            "choix": [
-              "for",
-              "since",
-              "during"
-            ],
-            "reponse": 1,
-            "explication": "2023 est un point de départ → since."
-          },
-          {
-            "type": "qcm",
-            "question": "« Actuellement, je cherche un stage » se dit :",
-            "choix": [
-              "Actually, I am looking for an internship.",
-              "Currently, I am looking for an internship.",
-              "Eventually, I am looking for an internship."
-            ],
-            "reponse": 1,
-            "explication": "Actuellement = currently. Actually = en fait : c'est un faux ami."
-          },
-          {
-            "type": "trou",
-            "phrase": "If the client ___ (call) back, I will send the documents.",
-            "reponse": [
-              "calls"
-            ],
-            "explication": "Après if, présent simple (calls avec le -s de la 3e personne), jamais will."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans quel mot le -ed ajoute-t-il une syllabe (/ɪd/) ?",
-            "choix": [
-              "shipped",
-              "needed",
-              "called"
-            ],
-            "reponse": 1,
-            "explication": "needed se termine par d → /ɪd/ : « nee-did ». shipped = /t/, called = /d/."
-          },
-          {
-            "type": "trou",
-            "phrase": "We have known each other ___ ten years.",
-            "reponse": [
-              "for"
-            ],
-            "explication": "ten years est une durée → for."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous avons reporté la réunion à lundi.",
-            "mots": [
-              "to",
-              "postponed",
-              "have",
-              "the",
-              "We",
-              "meeting",
-              "Monday"
-            ],
-            "reponse": "We have postponed the meeting to Monday"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Révision légère : les 5 pièges à éviter",
-        "mots": [
-          {
-            "mot": "el reembolso",
-            "trad": "le remboursement",
-            "exemple": "El cliente ha pedido el reembolso completo."
-          },
-          {
-            "mot": "la garantía",
-            "trad": "la garantie",
-            "exemple": "La garantía cubre cualquier defecto de fabricación."
-          },
-          {
-            "mot": "aplazar",
-            "trad": "reporter, repousser",
-            "exemple": "Hemos tenido que aplazar la reunión hasta el martes."
-          },
-          {
-            "mot": "el embalaje",
-            "trad": "l'emballage",
-            "exemple": "El embalaje debe proteger la mercancía durante el transporte."
-          },
-          {
-            "mot": "la entrevista de trabajo",
-            "trad": "l'entretien d'embauche",
-            "exemple": "Tengo una entrevista de trabajo el jueves por la mañana."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Cuando ___ el pedido, te llamaré.",
-            "choix": [
-              "llegará",
-              "llegue",
-              "llega"
-            ],
-            "reponse": 1,
-            "explication": "Cuando + action future → subjonctif présent : llegue."
-          },
-          {
-            "type": "qcm",
-            "question": "« Le succès du produit » se dit :",
-            "choix": [
-              "la salida del producto",
-              "el éxito del producto",
-              "el suceso del producto"
-            ],
-            "reponse": 1,
-            "explication": "El éxito = le succès. La salida = la sortie ; el suceso = un fait divers."
-          },
-          {
-            "type": "trou",
-            "phrase": "Necesito el informe ___ el lunes.",
-            "reponse": [
-              "para"
-            ],
-            "explication": "Échéance → para."
-          },
-          {
-            "type": "trou",
-            "phrase": "No sé ___ (où) está la oficina.",
-            "reponse": [
-              "dónde"
-            ],
-            "explication": "Interrogatif indirect → tilde quand même : dónde."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans un e-mail à un client, quelle formule choisir ?",
-            "choix": [
-              "¿Puedes mandarme el contrato?",
-              "¿Podría usted enviarnos el contrato?",
-              "Mándame el contrato, porfa."
-            ],
-            "reponse": 1,
-            "explication": "Avec un client, on vouvoie : usted + 3e personne (podría)."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous avons dû reporter la livraison.",
-            "mots": [
-              "la",
-              "aplazar",
-              "Hemos",
-              "entrega",
-              "tenido",
-              "que"
-            ],
-            "reponse": "Hemos tenido que aplazar la entrega"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-11-30",
       "en": {
         "titre": "La voix passive : « The goods were shipped »",
@@ -1360,6 +1168,201 @@
             ],
             "reponse": 0,
             "explication": "El impago = le défaut de paiement. El anticipo = l'acompte, el presupuesto = le devis / budget."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "en": {
+        "titre": "Present perfect ou prétérit : « We have shipped » ou « We shipped » ?",
+        "mots": [
+          {
+            "mot": "an invoice",
+            "trad": "une facture",
+            "exemple": "We have sent the invoice to your accounts department."
+          },
+          {
+            "mot": "lead time",
+            "trad": "le délai (de livraison, de fabrication)",
+            "exemple": "The lead time for this product is three weeks."
+          },
+          {
+            "mot": "a down payment",
+            "trad": "un acompte",
+            "exemple": "The customer paid a 30% down payment when he signed the order."
+          },
+          {
+            "mot": "a forecast",
+            "trad": "une prévision",
+            "exemple": "Our sales forecast for next year looks very positive."
+          },
+          {
+            "mot": "to negotiate",
+            "trad": "négocier",
+            "exemple": "We have negotiated a better price with our supplier."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "We ___ (send) you the invoice yesterday.",
+            "reponse": [
+              "sent"
+            ],
+            "explication": "« Yesterday » = moment précis et terminé → prétérit (send → sent)."
+          },
+          {
+            "type": "trou",
+            "phrase": "I ___ (already / attach) the price list to this email.",
+            "reponse": [
+              "have already attached",
+              "'ve already attached"
+            ],
+            "explication": "« Already » + résultat visible maintenant → present perfect : have + already + participe passé."
+          },
+          {
+            "type": "qcm",
+            "question": "Choisis la bonne phrase :",
+            "choix": [
+              "I have met the sales manager last week.",
+              "I met the sales manager last week.",
+              "I have meet the sales manager last week."
+            ],
+            "reponse": 1,
+            "explication": "« Last week » est un moment terminé : on ne peut pas utiliser le present perfect avec, donc prétérit."
+          },
+          {
+            "type": "qcm",
+            "question": "« Je travaille dans cette entreprise depuis 2024 » (et j'y suis encore) se dit…",
+            "choix": [
+              "I work for this company since 2024.",
+              "I worked for this company since 2024.",
+              "I have worked for this company since 2024."
+            ],
+            "reponse": 2,
+            "explication": "Action commencée dans le passé et qui dure encore + since → present perfect. Jamais de présent simple avec since en anglais."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le fournisseur n'a pas encore confirmé la date de livraison",
+            "mots": [
+              "confirmed",
+              "The",
+              "supplier",
+              "delivery",
+              "yet",
+              "date",
+              "hasn't",
+              "the"
+            ],
+            "reponse": "The supplier hasn't confirmed the delivery date yet"
+          },
+          {
+            "type": "qcm",
+            "question": "« When ___ the contract? » (Quand avez-vous signé le contrat ?)",
+            "choix": [
+              "have you signed",
+              "did you sign",
+              "you signed"
+            ],
+            "reponse": 1,
+            "explication": "Une question avec « When » porte sur un moment précis → prétérit : did you sign."
+          }
+        ]
+      },
+      "es": {
+        "titre": "Por ou para : la paire qui trahit les francophones",
+        "mots": [
+          {
+            "mot": "la factura",
+            "trad": "la facture",
+            "exemple": "Le adjunto la factura correspondiente al pedido de noviembre."
+          },
+          {
+            "mot": "el plazo de entrega",
+            "trad": "le délai de livraison",
+            "exemple": "El plazo de entrega es de quince días laborables."
+          },
+          {
+            "mot": "la previsión de ventas",
+            "trad": "la prévision des ventes",
+            "exemple": "La previsión de ventas para 2027 es muy optimista."
+          },
+          {
+            "mot": "el descuento por volumen",
+            "trad": "la remise sur quantité",
+            "exemple": "Ofrecemos un descuento por volumen a partir de mil unidades."
+          },
+          {
+            "mot": "el beneficio",
+            "trad": "le bénéfice",
+            "exemple": "La empresa duplicó su beneficio el año pasado."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "Gracias ___ su respuesta tan rápida.",
+            "reponse": [
+              "por"
+            ],
+            "explication": "Gracias por = remercier en échange de quelque chose → por."
+          },
+          {
+            "type": "trou",
+            "phrase": "El informe tiene que estar listo ___ el viernes.",
+            "reponse": [
+              "para"
+            ],
+            "explication": "Date limite → para."
+          },
+          {
+            "type": "qcm",
+            "question": "« Je pars pour Barcelone demain. »",
+            "choix": [
+              "Salgo por Barcelona mañana.",
+              "Salgo para Barcelona mañana.",
+              "Salgo a por Barcelona mañana."
+            ],
+            "reponse": 1,
+            "explication": "Destination → para. « Salgo por Barcelona » voudrait dire « je passe par Barcelone »."
+          },
+          {
+            "type": "qcm",
+            "question": "« Le contrat a été signé par les deux parties. »",
+            "choix": [
+              "El contrato fue firmado para las dos partes.",
+              "El contrato fue firmado por las dos partes.",
+              "El contrato fue firmado de las dos partes."
+            ],
+            "reponse": 1,
+            "explication": "L'agent du passif (par qui ?) se construit avec por."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous avons acheté le stock pour dix mille euros",
+            "mots": [
+              "diez",
+              "Compramos",
+              "el",
+              "euros",
+              "stock",
+              "mil",
+              "por"
+            ],
+            "reponse": "Compramos el stock por diez mil euros"
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase exprime le BUT ?",
+            "choix": [
+              "Lo hago por mi familia.",
+              "Trabajo para ahorrar dinero.",
+              "Pasé por tu oficina."
+            ],
+            "reponse": 1,
+            "explication": "Para + infinitif = but (afin d'économiser). « Por mi familia » = à cause de / pour le bien de ma famille (motivation), « pasé por » = lieu de passage."
           }
         ]
       }

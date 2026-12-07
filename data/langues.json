@@ -1,286 +1,285 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "en": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Révision légère : raconter l'actu avec les outils de la semaine",
+      "type": "Grammaire",
+      "titre": "Present perfect ou prétérit : « We have shipped » ou « We shipped » ?",
       "explication": [
-        "Dimanche, on révise en douceur en appliquant les points de la semaine à un vrai sujet d'actu : les supporters de Manchester United qui ont bloqué le bus de leur équipe. Pour raconter un fait divers, la **voix passive** est ton meilleur outil : « The match **was delayed** by 95 minutes », « One man **was arrested** ». On insiste sur ce qui s'est passé, pas sur qui l'a fait.",
-        "Pour rapporter ce que les gens ont dit, utilise le **discours indirect** avec recul des temps : « We want them out » → « The fans **said** they **wanted** the owners out ». Et rappelle-toi : **told + personne** (« he told **reporters** »), **said** sans personne.",
-        "Enfin, attention à l'**accent des mots** quand tu parles de chiffres : « Ticket prices will in**CREASE** » (verbe, accent à la fin) mais « an **IN**crease in debt » (nom, accent au début). **Conseil du jour** : lis à voix haute les 4 exemples ci-dessous, puis fais les exercices sans regarder l'explication."
+        "En français, « nous avons expédié » sert à tout. En anglais, il faut choisir entre deux temps. Le **prétérit** (*shipped*, *sent*, *signed*) parle d'une action **terminée à un moment précis du passé** : yesterday, last week, in 2025, two days ago. « We **signed** the contract **last Monday**. »",
+        "Le **present perfect** (*have / has + participe passé*) relie le passé au **présent** : le moment n'est pas précisé, ou le résultat compte maintenant. « We **have received** your order » = on l'a reçue, elle est là. C'est le temps des e-mails pro : « I **have attached** the invoice », « The goods **have** just **left** the warehouse ».",
+        "Les **mots-signaux** t'aident : avec *yesterday, ago, last…, in + année, when…?* → prétérit. Avec *just, already, yet, ever, never, so far, since, for* (période qui dure encore) → present perfect. Exemple de piège : « I **have worked** here **for** two years » (j'y travaille toujours) ≠ « I **worked** there **for** two years » (c'est fini).",
+        "**Conseil du jour** : dans l'article sur le SIPRI, *revenue **has grown** by 31% over the past decade* (période jusqu'à aujourd'hui) mais *sales **rose** 7.7% **in 2025*** (année terminée). Regarde toujours si la période est finie ou non."
       ],
       "exemples": [
         {
-          "vo": "The team coach was blocked by protesters at the training ground.",
-          "fr": "Le car de l'équipe a été bloqué par des manifestants au centre d'entraînement."
+          "vo": "We have just received your purchase order.",
+          "fr": "Nous venons de recevoir votre bon de commande."
         },
         {
-          "vo": "The manager said he wanted to build bridges with the fans.",
-          "fr": "L'entraîneur a dit qu'il voulait renouer le dialogue avec les supporters."
+          "vo": "We shipped the goods two days ago.",
+          "fr": "Nous avons expédié la marchandise il y a deux jours."
         },
         {
-          "vo": "The club was bought in 2005 with borrowed money.",
-          "fr": "Le club a été racheté en 2005 avec de l'argent emprunté."
+          "vo": "Arsenal haven't won a game since 7 November.",
+          "fr": "Arsenal n'a pas gagné un match depuis le 7 novembre."
         },
         {
-          "vo": "There has been a sharp INcrease in the club's debt.",
-          "fr": "La dette du club a fortement augmenté (nom : accent au début)."
+          "vo": "Global arms revenue rose by 7.7% in 2025.",
+          "fr": "Le chiffre d'affaires mondial de l'armement a augmenté de 7,7 % en 2025."
         }
       ],
       "exercices": [
         {
           "type": "trou",
-          "phrase": "The match ___ (delay) by 95 minutes because of the protests.",
+          "phrase": "We ___ (send) you the invoice yesterday.",
           "reponse": [
-            "was delayed"
+            "sent"
           ],
-          "explication": "Voix passive au prétérit : was + participe passé (delayed)."
-        },
-        {
-          "type": "qcm",
-          "question": "« We will stay calm », the manager said. → The manager said they…",
-          "choix": [
-            "will stay calm.",
-            "would stay calm.",
-            "stayed calm tomorrow."
-          ],
-          "reponse": 1,
-          "explication": "Au discours indirect, will recule en would."
-        },
-        {
-          "type": "qcm",
-          "question": "« The club wants to increase its revenue. » Comment prononcer increase ici ?",
-          "choix": [
-            "IN-crease (accent au début)",
-            "in-CREASE (accent à la fin)",
-            "Les deux formes se disent pareil"
-          ],
-          "reponse": 1,
-          "explication": "C'est un verbe (to increase) : l'accent tombe sur la fin."
-        },
-        {
-          "type": "ordre",
-          "fr": "Le club a été racheté par la famille Glazer en 2005",
-          "mots": [
-            "was",
-            "bought",
-            "2005",
-            "the",
-            "Glazer",
-            "family",
-            "in",
-            "by",
-            "The",
-            "club"
-          ],
-          "reponse": "The club was bought by the Glazer family in 2005"
+          "explication": "« Yesterday » = moment précis et terminé → prétérit (send → sent)."
         },
         {
           "type": "trou",
-          "phrase": "The fans told the journalist that they ___ (be) angry with the owners.",
+          "phrase": "I ___ (already / attach) the price list to this email.",
           "reponse": [
-            "were"
+            "have already attached",
+            "'ve already attached"
           ],
-          "explication": "Recul des temps au discours indirect : are → were."
+          "explication": "« Already » + résultat visible maintenant → present perfect : have + already + participe passé."
         },
         {
           "type": "qcm",
-          "question": "« The invoice is overdue » signifie…",
+          "question": "Choisis la bonne phrase :",
           "choix": [
-            "La facture est payée d'avance.",
-            "La facture est en retard de paiement.",
-            "La facture a été annulée."
+            "I have met the sales manager last week.",
+            "I met the sales manager last week.",
+            "I have meet the sales manager last week."
           ],
           "reponse": 1,
-          "explication": "Overdue = en retard (paiement non reçu à l'échéance)."
+          "explication": "« Last week » est un moment terminé : on ne peut pas utiliser le present perfect avec, donc prétérit."
+        },
+        {
+          "type": "qcm",
+          "question": "« Je travaille dans cette entreprise depuis 2024 » (et j'y suis encore) se dit…",
+          "choix": [
+            "I work for this company since 2024.",
+            "I worked for this company since 2024.",
+            "I have worked for this company since 2024."
+          ],
+          "reponse": 2,
+          "explication": "Action commencée dans le passé et qui dure encore + since → present perfect. Jamais de présent simple avec since en anglais."
+        },
+        {
+          "type": "ordre",
+          "fr": "Le fournisseur n'a pas encore confirmé la date de livraison",
+          "mots": [
+            "confirmed",
+            "The",
+            "supplier",
+            "delivery",
+            "yet",
+            "date",
+            "hasn't",
+            "the"
+          ],
+          "reponse": "The supplier hasn't confirmed the delivery date yet"
+        },
+        {
+          "type": "qcm",
+          "question": "« When ___ the contract? » (Quand avez-vous signé le contrat ?)",
+          "choix": [
+            "have you signed",
+            "did you sign",
+            "you signed"
+          ],
+          "reponse": 1,
+          "explication": "Une question avec « When » porte sur un moment précis → prétérit : did you sign."
         }
       ]
     },
     "mots": [
       {
-        "mot": "turnover",
-        "trad": "le chiffre d'affaires (UK) ; aussi la rotation du personnel",
-        "exemple": "Our turnover reached two million euros last year."
+        "mot": "an invoice",
+        "trad": "une facture",
+        "exemple": "We have sent the invoice to your accounts department."
       },
       {
-        "mot": "a stakeholder",
-        "trad": "une partie prenante",
-        "exemple": "All the stakeholders were consulted before the decision was made."
+        "mot": "lead time",
+        "trad": "le délai (de livraison, de fabrication)",
+        "exemple": "The lead time for this product is three weeks."
       },
       {
-        "mot": "a handover",
-        "trad": "une passation (de pouvoir, de dossier)",
-        "exemple": "The handover to the new sales manager took two weeks."
+        "mot": "a down payment",
+        "trad": "un acompte",
+        "exemple": "The customer paid a 30% down payment when he signed the order."
       },
       {
-        "mot": "a fine",
-        "trad": "une amende",
-        "exemple": "Meta could face a fine of up to 6% of its global turnover."
+        "mot": "a forecast",
+        "trad": "une prévision",
+        "exemple": "Our sales forecast for next year looks very positive."
       },
       {
-        "mot": "a stake",
-        "trad": "une participation (au capital)",
-        "exemple": "He bought a minority stake in the company in 2024."
+        "mot": "to negotiate",
+        "trad": "négocier",
+        "exemple": "We have negotiated a better price with our supplier."
       }
     ],
     "oral": {
       "repeter": [
-        "The game was delayed by the protests.",
-        "The fans said they wanted the owners to sell.",
-        "Our turnover increased last year."
+        "We have just received your order.",
+        "We shipped the goods two days ago.",
+        "I have worked on this project since September."
       ],
-      "question": "Think of a piece of news you heard this week. What happened, and what did people say about it?",
-      "aide": "Utilise au moins une phrase au passif (« A new law was passed… ») et une au discours indirect (« The minister said that… »). Fais attention à l'accent : an INcrease / to inCREASE. 30 secondes suffisent, l'important est de parler sans t'arrêter."
+      "question": "What have you done this week to prepare your internship, and what did you do last weekend?",
+      "aide": "Première partie de la question = present perfect (« This week I have sent three applications… »), deuxième partie = prétérit (« Last weekend I cut my friends' hair… »). Prononce bien le « -ed » : shipped = « shipt », received = « ri-sivd ». Vise 30 à 45 secondes."
     },
     "ecrit": {
-      "sujet": "Ton maître de stage britannique te demande un court compte rendu (80 à 100 mots) d'une réunion avec un fournisseur : dis ce qui a été décidé, ce que le fournisseur a dit sur les délais de livraison, et rappelle qu'une de ses factures est en retard de paiement de notre côté.",
+      "sujet": "Tu es stagiaire au service export. Un client irlandais demande où en est sa commande. Écris-lui un e-mail de 80 à 100 mots : dis que la commande a bien été reçue, qu'elle a été préparée mais pas encore expédiée, indique le délai de livraison et rappelle que l'acompte a été réglé la semaine dernière.",
       "mots_imposes": [
-        "was agreed",
-        "said that",
-        "overdue"
+        "have received",
+        "lead time",
+        "last week"
       ],
-      "conseils": "Commence par « Dear Sarah, here is a short summary of this morning's meeting with… ». Mets les décisions au passif (« It was agreed that… »), rapporte les propos au discours indirect (« The supplier said that deliveries would be… ») et termine par « Best regards, »."
+      "conseils": "Commence par « Dear Mr Byrne, thank you for your email. ». Utilise le present perfect pour l'état actuel (« We have received… », « It hasn't been shipped yet ») et le prétérit pour les moments précis (« You paid the down payment last week »). Termine par « Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Révision légère : parler de la politique espagnole avec les outils de la semaine",
+      "type": "Grammaire",
+      "titre": "Por ou para : la paire qui trahit les francophones",
       "explication": [
-        "Dimanche, on révise en douceur avec l'actualité espagnole : le PSOE a choisi une direction provisoire et le PP prépare son arrivée au pouvoir. C'est le moment de réutiliser l'**hypothèse avec le subjonctif imparfait** : « **Si** el PSOE **tuviera** un líder claro, no **necesitaría** una gestora » (si + subjonctif imparfait, puis conditionnel).",
-        "**Ser ou estar** : on dit « el Gobierno **está** en funciones » (situation temporaire) mais « Armengol **es** la presidenta de la gestora » (identité, fonction). Piège classique : le lieu d'un **événement** se dit avec **ser** : « La reunión **fue** en Ferraz ».",
-        "**Les accents écrits** : les mots **agudos** terminés par -n, -s ou voyelle prennent une tilde (transi**ción**, re**unión**, tam**bién**) ; les **esdrújulos** en prennent toujours une (**pú**blico, e**co**nómico, **pá**gina). **Conseil du jour** : lis les exemples à voix haute en marquant bien la syllabe accentuée."
+        "Les deux se traduisent souvent par « pour », mais leur logique est opposée. **Para** regarde vers l'**avant** : le **but** (*estudio **para** trabajar en el extranjero*), le **destinataire** (*este informe es **para** el director*), la **date limite** (*lo necesito **para** el viernes*) et la **destination** (*salgo **para** Madrid*).",
+        "**Por** regarde vers l'**arrière** ou le **moyen** : la **cause** (*cancelaron el vuelo **por** la huelga*), le **moyen** (*te lo envío **por** correo electrónico*), l'**échange / le prix** (*lo compré **por** 50 euros*, *gracias **por** tu ayuda*), le **lieu de passage** (*pasamos **por** Bilbao*) et la **durée approximative** (*por la mañana*). Il introduit aussi l'agent du passif : *firmado **por** el presidente*.",
+        "Astuce : remplace mentalement par « afin de / à destination de / pour (une date) » → **para**. Par « à cause de / grâce à / par / en échange de » → **por**. Attention aux expressions figées : ***por** fin*, ***por** lo tanto*, ***por** cierto*, ***para** siempre*.",
+        "**Conseil du jour** : dans l'article sur Feijóo, *preguntado **por** los periodistas* (agent : par les journalistes) et *un acuerdo **antes de** Nochebuena*. On dirait aussi *el acuerdo debe estar listo **para** el 23 de diciembre* (date limite)."
       ],
       "exemples": [
         {
-          "vo": "Si el PSOE tuviera un líder claro, no necesitaría una gestora.",
-          "fr": "Si le PSOE avait un chef clair, il n'aurait pas besoin d'une direction provisoire."
+          "vo": "Le envío el presupuesto por correo electrónico.",
+          "fr": "Je vous envoie le devis par e-mail."
         },
         {
-          "vo": "El Gobierno está en funciones hasta la investidura.",
-          "fr": "Le gouvernement expédie les affaires courantes jusqu'à l'investiture."
+          "vo": "Necesitamos la mercancía para el lunes.",
+          "fr": "Nous avons besoin de la marchandise pour lundi."
         },
         {
-          "vo": "La reunión fue en la sede del partido.",
-          "fr": "La réunion a eu lieu au siège du parti."
+          "vo": "El envío se retrasó por la huelga de transportistas.",
+          "fr": "L'envoi a été retardé à cause de la grève des transporteurs."
         },
         {
-          "vo": "El PP pidió un informe económico de cada ministerio.",
-          "fr": "Le PP a demandé un rapport économique sur chaque ministère."
+          "vo": "Estudio comercio internacional para trabajar en América Latina.",
+          "fr": "J'étudie le commerce international pour travailler en Amérique latine."
         }
       ],
       "exercices": [
         {
           "type": "trou",
-          "phrase": "Si el PSOE ___ (tener) un líder claro, no necesitaría una gestora.",
+          "phrase": "Gracias ___ su respuesta tan rápida.",
           "reponse": [
-            "tuviera",
-            "tuviese"
+            "por"
           ],
-          "explication": "Si + subjonctif imparfait (tuviera / tuviese), puis conditionnel (necesitaría)."
-        },
-        {
-          "type": "qcm",
-          "question": "El Gobierno ___ en funciones hasta la investidura.",
-          "choix": [
-            "es",
-            "está",
-            "hay"
-          ],
-          "reponse": 1,
-          "explication": "Estar en funciones : situation temporaire, donc estar."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle forme est correcte ?",
-          "choix": [
-            "la transicion",
-            "la transición",
-            "la tránsicion"
-          ],
-          "reponse": 1,
-          "explication": "Mot aigu (accent sur la dernière syllabe) terminé par -n : il prend une tilde sur le o."
-        },
-        {
-          "type": "ordre",
-          "fr": "Le PP a demandé un rapport sur chaque ministère",
-          "mots": [
-            "pidió",
-            "un",
-            "cada",
-            "informe",
-            "sobre",
-            "ministerio",
-            "El",
-            "PP"
-          ],
-          "reponse": "El PP pidió un informe sobre cada ministerio"
+          "explication": "Gracias por = remercier en échange de quelque chose → por."
         },
         {
           "type": "trou",
-          "phrase": "La reunión del Comité Federal ___ (ser) el sábado en Madrid.",
+          "phrase": "El informe tiene que estar listo ___ el viernes.",
           "reponse": [
-            "fue"
+            "para"
           ],
-          "explication": "Le lieu ou la date d'un événement se dit avec ser : la reunión fue en Madrid."
+          "explication": "Date limite → para."
         },
         {
           "type": "qcm",
-          "question": "« El cliente lleva tres meses sin pagar » : c'est un cas de…",
+          "question": "« Je pars pour Barcelone demain. »",
           "choix": [
-            "impago",
-            "anticipo",
-            "presupuesto"
+            "Salgo por Barcelona mañana.",
+            "Salgo para Barcelona mañana.",
+            "Salgo a por Barcelona mañana."
           ],
-          "reponse": 0,
-          "explication": "El impago = le défaut de paiement. El anticipo = l'acompte, el presupuesto = le devis / budget."
+          "reponse": 1,
+          "explication": "Destination → para. « Salgo por Barcelona » voudrait dire « je passe par Barcelone »."
+        },
+        {
+          "type": "qcm",
+          "question": "« Le contrat a été signé par les deux parties. »",
+          "choix": [
+            "El contrato fue firmado para las dos partes.",
+            "El contrato fue firmado por las dos partes.",
+            "El contrato fue firmado de las dos partes."
+          ],
+          "reponse": 1,
+          "explication": "L'agent du passif (par qui ?) se construit avec por."
+        },
+        {
+          "type": "ordre",
+          "fr": "Nous avons acheté le stock pour dix mille euros",
+          "mots": [
+            "diez",
+            "Compramos",
+            "el",
+            "euros",
+            "stock",
+            "mil",
+            "por"
+          ],
+          "reponse": "Compramos el stock por diez mil euros"
+        },
+        {
+          "type": "qcm",
+          "question": "Quelle phrase exprime le BUT ?",
+          "choix": [
+            "Lo hago por mi familia.",
+            "Trabajo para ahorrar dinero.",
+            "Pasé por tu oficina."
+          ],
+          "reponse": 1,
+          "explication": "Para + infinitif = but (afin d'économiser). « Por mi familia » = à cause de / pour le bien de ma famille (motivation), « pasé por » = lieu de passage."
         }
       ]
     },
     "mots": [
       {
-        "mot": "la facturación",
-        "trad": "le chiffre d'affaires",
-        "exemple": "La facturación de la empresa creció un 8 % el año pasado."
+        "mot": "la factura",
+        "trad": "la facture",
+        "exemple": "Le adjunto la factura correspondiente al pedido de noviembre."
       },
       {
-        "mot": "la multa",
-        "trad": "l'amende",
-        "exemple": "Bruselas podría imponer a Meta una multa millonaria."
+        "mot": "el plazo de entrega",
+        "trad": "le délai de livraison",
+        "exemple": "El plazo de entrega es de quince días laborables."
       },
       {
-        "mot": "el traspaso",
-        "trad": "la passation, le transfert",
-        "exemple": "El traspaso de la cartera de clientes se hará en enero."
+        "mot": "la previsión de ventas",
+        "trad": "la prévision des ventes",
+        "exemple": "La previsión de ventas para 2027 es muy optimista."
       },
       {
-        "mot": "la plantilla",
-        "trad": "l'effectif, le personnel",
-        "exemple": "La plantilla de la filial española tiene 120 empleados."
+        "mot": "el descuento por volumen",
+        "trad": "la remise sur quantité",
+        "exemple": "Ofrecemos un descuento por volumen a partir de mil unidades."
       },
       {
-        "mot": "el socio",
-        "trad": "l'associé, le partenaire",
-        "exemple": "Buscamos un socio local para entrar en el mercado mexicano."
+        "mot": "el beneficio",
+        "trad": "le bénéfice",
+        "exemple": "La empresa duplicó su beneficio el año pasado."
       }
     ],
     "oral": {
       "repeter": [
-        "Si tuviera más tiempo, aprendería otro idioma.",
-        "El Gobierno está en funciones hasta la investidura.",
-        "La transición será rápida y ordenada."
+        "Le envío la factura por correo electrónico.",
+        "Necesito el informe para el viernes.",
+        "Estudio idiomas para trabajar en el extranjero."
       ],
-      "question": "¿Qué harías tú si fueras el nuevo líder de un partido en crisis?",
-      "aide": "Réponds avec « Si fuera el líder, yo… » + conditionnel (haría, hablaría, propondría). Donne deux ou trois idées concrètes. Soigne l'accent tonique des mots en -ción."
+      "question": "¿Para qué estudias comercio internacional y por qué elegiste esta carrera?",
+      "aide": "La question elle-même oppose les deux : « para qué » = dans quel but (réponds avec para + infinitif), « por qué » = pour quelle raison (réponds avec porque… / por…). Essaie d'utiliser au moins trois por et trois para en 45 secondes."
     },
     "ecrit": {
-      "sujet": "Ton collègue quitte l'entreprise et tu reprends ses dossiers. Écris un e-mail (80 à 100 mots) à un client espagnol : présente-toi, annonce la passation, et rappelle poliment qu'une facture de 4 500 € reste impayée depuis un mois.",
+      "sujet": "Tu travailles pour une PME bretonne qui exporte des biscuits. Un distributeur mexicain veut passer commande. Écris-lui un e-mail de 80 à 100 mots : remercie-le pour son intérêt, envoie le devis en pièce jointe, indique le délai de livraison et propose une remise sur quantité pour une commande passée avant le 31 décembre.",
       "mots_imposes": [
-        "el traspaso",
-        "está pendiente",
-        "si tuviera"
+        "por",
+        "para",
+        "el plazo de entrega"
       ],
-      "conseils": "Commence par « Estimado señor García: ». Utilise estar pour la situation de la facture (« la factura está pendiente de pago ») et termine par « Si tuviera cualquier duda, no dude en contactarme. Un cordial saludo, »."
+      "conseils": "Commence par « Estimado señor Ramírez: » (deux-points, pas de virgule). Utilise « gracias por su interés », « le envío por correo » et « para pedidos realizados antes del… ». Termine par « Un cordial saludo, » et ton prénom."
     }
   }
 }
