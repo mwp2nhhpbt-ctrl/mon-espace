@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-07",
-  "synthese": "Ce lundi, l'économie de la guerre domine : selon le SIPRI, les ventes des 100 plus grands fabricants d'armes ont atteint un record de 766 milliards de dollars en 2025, portées par l'Europe qui réarme trois fois plus vite que les États-Unis. Au Moyen-Orient, la guerre entre Washington et Téhéran continue avec la perte d'un F-16 près du détroit d'Ormuz, tandis qu'en Israël l'opposition tente de renverser Netanyahu. En Espagne, le PP de Feijóo veut boucler un accord de gouvernement avec Vox avant Noël. En France et en Europe, la présidentielle 2027 se prépare (programme européen de Retailleau), Mario Draghi appelle l'UE à ne pas se résigner au déclin, et l'IRIS rappelle que la mondialisation est devenue une arme économique. En sport, Arsenal reste leader mais enchaîne cinq matchs sans victoire.",
+  "date": "2026-12-08",
+  "synthese": "Ce mardi, l'Europe se regarde dans le miroir : un grand sondage du Grand Continent dans les 27 pays montre que les Européens veulent rester dans l'Union et voient majoritairement Donald Trump comme un ennemi de l'Europe. En France, la présidentielle 2027 s'anime : un modèle donne 73 % de chances de victoire à Marine Le Pen, qui plaide à Rome avec Giorgia Meloni pour une alliance des droites, tandis que David Lisnard grimpe dans les sondages. En Espagne, le PP de Feijóo envoie 93 exigences au gouvernement sortant de Pedro Sánchez pour préparer la passation de pouvoir. Côté défense, l'armée américaine en Europe appelle l'OTAN à une réponse commune face aux attaques « hybrides » attribuées à la Russie. En foot, le rapport complet sur Manchester City accable les dirigeants du club, à la veille de grosses affiches de Ligue des champions (Real Madrid–Arsenal, Barça–City).",
   "rubriques": [
     {
       "id": "politique",
@@ -27,133 +27,125 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Intelligence artificielle : les data centers relancent le gaz fossile en France",
-      "resume": "Un centre de données prévu à Béthune fonctionnera en grande partie avec des générateurs au gaz, et la plupart des projets similaires en France demandent aussi du gaz. C'est important car le boom de l'IA risque de freiner la sortie des énergies fossiles alors que la France mise sur son électricité nucléaire bas carbone.",
+      "titre": "Data centers : la colère monte dans les Hauts-de-France",
+      "resume": "Plusieurs collectifs opposés aux centres de données se sont réunis dans le Pas-de-Calais, où un immense « campus » dédié à l'intelligence artificielle est prévu. C'est important car la France attire ces projets grâce à son électricité, mais les habitants dénoncent la consommation d'eau, de terres et d'énergie, et se sentent sacrifiés.",
       "source": "Reporterre",
       "bord": "gauche",
-      "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des"
+      "url": "https://reporterre.net/C-est-toujours-sur-nous-qu-on-s-essuie-les-pieds-la-colere-des-Hauts-de-France-contre-les"
     },
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : l'« Europe des États » de Bruno Retailleau",
-      "resume": "Le programme en préparation de Bruno Retailleau permettrait à la France d'écarter le droit européen jugé contraire à la Constitution ou hors des compétences de l'UE. C'est la ligne de la droite LR pour 2027 : reprendre la main sur Bruxelles, au risque d'un bras de fer avec les partenaires européens.",
-      "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/"
+      "titre": "Vie chère : à la campagne, on cultive ses légumes pour s'en sortir",
+      "resume": "À La Réole (Gironde), de plus en plus d'habitants font leur potager pour reprendre la main sur un budget serré. Ce reportage montre comment l'inflation, au cœur du mouvement contre la vie chère, change concrètement les habitudes des ménages modestes.",
+      "source": "Reporterre",
+      "bord": "gauche",
+      "url": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour"
     },
     {
       "rubrique": "politique",
-      "titre": "Canicules, sécheresses, inondations : l'été 2026 pourrait coûter 112 milliards d'euros à l'UE",
-      "resume": "Une étude chiffre à environ 112 milliards d'euros la perte de production liée aux événements météo extrêmes de l'été, la France étant le pays le plus touché. Le climat devient un sujet économique : il pèse sur la croissance, les assurances et les budgets publics.",
+      "titre": "Présidentielle 2027 : David Lisnard au niveau de Mélenchon et de Le Pen",
+      "resume": "Selon un sondage Toluna-Harris Interactive, le maire de Cannes fait jeu égal avec Jean-Luc Mélenchon au premier tour et avec Marine Le Pen au second. Le même jour, un modèle du Grand Continent donne pourtant 73 % de chances de victoire à Marine Le Pen : la course à droite pour l'affronter est lancée.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/environnement/canicule-secheresse-inondations-les-phenomenes-meteorologiques-extremes-de-l-ete-2026-pourraient-couter-112-milliards-d-euros-a-l-ue/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "À Rome, Marine Le Pen et Giorgia Meloni veulent rapprocher les droites européennes",
+      "resume": "Invitée par le parti de Meloni, Marine Le Pen a appelé à une alliance des « nations latines » et à repenser l'Union européenne. Mais les deux femmes restent divisées sur l'Ukraine et siègent dans des groupes différents au Parlement européen, ce qui limite cette alliance.",
+      "source": "Toute l'Europe",
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/"
     },
     {
       "rubrique": "geo",
-      "titre": "Mario Draghi : « La partie est encore ouverte » pour l'Europe",
-      "resume": "Dans un discours à Hambourg, l'ancien patron de la BCE appelle l'Europe à affronter ses retards de croissance et de technologie au lieu de se résigner au déclin. Draghi est l'auteur du rapport de référence sur la compétitivité européenne : sa voix pèse à Bruxelles.",
+      "titre": "Sondage géant : les Européens veulent rester dans l'UE et se méfient de Trump",
+      "resume": "Une enquête Cluster17 auprès de plus de 6 000 personnes dans les 27 pays montre une majorité attachée à l'Union, favorable à une IA développée en Europe, et 56 % qui voient Trump comme un ennemi de l'Europe. C'est important car cela montre qu'une « opinion publique européenne » existe au-delà des frontières nationales.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/06/la-partie-est-encore-ouverte-mario-draghi/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/"
     },
     {
       "rubrique": "geo",
-      "titre": "La mondialisation est devenue une arme de guerre économique",
-      "resume": "Un chercheur de l'IRIS explique comment les États utilisent les dépendances commerciales (matières premières, puces, sanctions) comme instruments de puissance. Pour le commerce international, cela veut dire diversifier ses fournisseurs et penser « souveraineté » autant que « coûts ».",
+      "titre": "Ukraine : l'UE parle de possibles « crimes de guerre » russes",
+      "resume": "Kaja Kallas, cheffe de la diplomatie européenne, estime que les attaques russes systématiques contre les civils pourraient être des crimes de guerre. Volodymyr Zelensky était à Londres pour chercher du soutien avant un sommet sur la Crimée, signe que Kiev compte de plus en plus sur les Européens.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/guerre-en-ukraine-l-ue-voit-dans-les-attaques-russes-contre-des-civils-de-possibles-crimes-de-guerre-volodymyr-zelensky-en-quete-de-soutien-a-londres/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Géorgie : un pays candidat à l'UE coincé dans une crise politique",
+      "resume": "L'IRIS revient sur la Géorgie, dont la candidature à l'Union est gelée depuis 2024 après une loi sur les « agents étrangers » inspirée du modèle russe. C'est un cas d'école de la rivalité entre Bruxelles et Moscou dans le Caucase.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/la-mondialisation-est-elle-devenue-une-arme-de-guerre-economique/"
+      "url": "https://www.iris-france.org/la-georgie-et-son-avenir/"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : Feijóo espère un accord de gouvernement avec Vox avant Noël",
-      "resume": "Le PP, vainqueur des élections du 29 novembre, négocie un programme commun avec l'extrême droite avant la constitution des Cortes le 23 décembre ; l'investiture n'est pas attendue avant mi-janvier. Ce serait le premier gouvernement de coalition avec Vox au niveau national.",
+      "titre": "Espagne : le PP envoie 93 exigences au gouvernement sortant de Sánchez",
+      "resume": "Vainqueur des élections du 29 novembre, le Parti populaire demande au gouvernement en fonctions de geler les dépenses, les nominations et les grâces, et de lui transmettre les dossiers sensibles (budget 2027, OTAN, Maroc). Le gouvernement répond qu'il refusera les demandes « illégales », alors que Feijóo négocie avec Vox avant une investiture prévue en janvier.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Israël : Gadi Eisenkot tente de renverser Netanyahu",
-      "resume": "Le chef de l'opposition va demander un vote d'investiture à la Knesset pour remplacer le gouvernement Netanyahu, sans avoir encore tous les soutiens nécessaires. Un pari risqué qui montre la fragilité de la majorité actuelle.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/eisenkot-anuncia-sometera-investidura-pese-no-apoyos-asegurados_1_13720212.html",
+      "url": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
       "vo": "es"
     },
     {
       "rubrique": "defense",
-      "titre": "Industrie de l'armement : chiffre d'affaires record de 766 milliards de dollars",
-      "resume": "Selon le SIPRI, les 100 plus grands fabricants d'armes ont vu leurs ventes bondir de 7,7 % en 2025, et les Européens progressent trois fois plus vite que les Américains (+13 %). La guerre en Ukraine et le réarmement européen tirent la croissance, et les entreprises d'IA comme Anduril et Palantir explosent.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "titre": "Attaques hybrides : l'armée américaine en Europe appelle l'OTAN à faire bloc",
+      "resume": "Le général Curtis Taylor (EUCOM) demande aux alliés d'attribuer clairement les sabotages et incidents suspects, puis d'y répondre ensemble, car leur but est de diviser l'OTAN. Il réclame aussi plus d'anti-drones et des stocks de munitions reconstitués, alors que les alliés ne s'entendent pas sur l'abattage des missiles russes près de leurs frontières.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Détroit d'Ormuz : un F-16 américain abattu, le pilote sauvé par un drone naval",
-      "resume": "Un F-16 s'est écrasé près du détroit d'Ormuz le 4 décembre ; un responsable américain parle d'un tir de missile, l'Iran évoque un tir ami. Le pilote a été récupéré par un bateau-drone, signe de l'usage croissant des engins autonomes dans la guerre entre les États-Unis et l'Iran.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "titre": "Suède : le nouveau gouvernement garde le cap sur l'Ukraine et le réarmement",
+      "resume": "Le nouveau cabinet suédois maintient son soutien à Kiev et l'augmentation de ses forces armées, juste après un vote du Parlement pour un rôle accru dans l'OTAN. Membre de l'Alliance depuis 2024 seulement, la Suède est devenue un pilier de la défense du Nord de l'Europe.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "La Russie renforce ses bases militaires près de la Finlande",
-      "resume": "Des images satellites montrent l'agrandissement rapide de cinq sites militaires russes le long de la frontière finlandaise depuis l'entrée de la Finlande et de la Suède dans l'OTAN. Le flanc nord-est de l'Alliance devient une nouvelle ligne de tension.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Défense antiaérienne : le SAMP/T NG franco-italien a le vent en poupe",
-      "resume": "Le système sol-air SAMP/T NG attire plusieurs pays européens, dont le Luxembourg qui doit choisir en 2028. Un enjeu industriel majeur pour la France face aux systèmes américains comme le Patriot.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Arsenal : cinq matchs sans victoire, Arteta défend ses joueurs",
-      "resume": "Arsenal a fait 1-1 à Tottenham et n'a plus gagné depuis le 7 novembre, mais reste en tête de la Premier League. Arteta rappelle qu'une seule défaite en championnat depuis août, c'est rare en Europe ; certains réclament déjà une recrue en janvier.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+      "titre": "Course aux armements dans l'espace : les discussions à l'ONU bloquées",
+      "resume": "Les négociations pour empêcher une guerre dans l'espace n'avancent plus, tant les grandes puissances sont divisées. C'est important car satellites de communication, GPS et renseignement sont désormais des cibles militaires potentielles.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Ronaldo marque encore et se rapproche des 1 000 buts",
-      "resume": "Cristiano Ronaldo a offert la victoire 1-0 à Al Nassr contre Al Qadsiah. À 41 ans, il poursuit un objectif historique : devenir le premier joueur à atteindre 1 000 buts en carrière.",
+      "titre": "Manchester City : le rapport complet accable les dirigeants du club",
+      "resume": "Le rapport de 958 pages publié par la Premier League estime que le président Khaldoon Al Mubarak a approuvé un système de faux sponsorings cachant environ 900 millions de livres de pertes, et que le directeur général Ferran Soriano a cherché à « tromper » la commission. City conteste et son appel doit être examiné ce mois-ci : la sanction pourrait être historique.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals",
+      "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Golf : Scheffler gagne, Tiger Woods termine dernier pour son retour",
-      "resume": "Scottie Scheffler a remporté le Hero World Challenge pour la troisième fois en quatre ans. Tiger Woods, de retour sur le circuit, finit dernier mais dit vouloir « remonter » : l'événement compte surtout pour son retour.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/golf/news/12040/13621008/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish",
+      "titre": "Ligue des champions : Real Madrid–Arsenal et Barça–City sans leurs stars ?",
+      "resume": "Mbappé est incertain pour recevoir Arsenal après une blessure musculaire, et Pedri manquera Barcelone–Manchester City ce mardi. Pour Arsenal, qui enchaîne cinq nuls, Mikel Arteta voit ce match comme la meilleure occasion de relancer sa saison.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Cardi B poursuivie pour 10 millions de dollars après un concert annulé en Jamaïque",
-      "resume": "L'organisateur d'un concert en Jamaïque réclame 10 millions de dollars à Cardi B, qui ne s'est pas présentée. Ces procès rappellent que les tournées sont avant tout des contrats commerciaux, avec de lourdes pénalités.",
+      "titre": "Drake bat un record avec un concert dans Fortnite",
+      "resume": "Drake a joué cinq de ses plus grands tubes, dont « God's Plan » et « Hotline Bling », dans le jeu vidéo, un concert record. Les jeux vidéo deviennent une vraie scène pour les rappeurs, avec des audiences que peu de stades peuvent offrir.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/cardi-b-10-million-lawsuit-jamaica-show/",
+      "url": "https://www.xxlmag.com/drake-fortnite-concert-record/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Suge Knight : les cassettes de Tupac auraient pu réconcilier Biggie et Diddy",
-      "resume": "L'ancien patron de Death Row affirme que des enregistrements de Tupac auraient ouvert la voie à une paix entre Biggie et Diddy. Trente ans après, la rivalité côte Est / côte Ouest continue d'alimenter le rap.",
+      "titre": "Cardi B récompensée par Variety, malgré un procès à 10 millions",
+      "resume": "La rappeuse a reçu le Global Innovator Award de Variety des mains de Kelly Rowland. Quelques jours plus tôt, elle était poursuivie pour 10 millions de dollars après un concert annulé en Jamaïque, qu'elle promet de contester preuves à l'appui.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/suge-knight-biggie-diddy-peace-talk-tupac-tapes/",
+      "url": "https://www.xxlmag.com/cardi-b-variety-innovator-award-speech/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Senyor Oca mélange rap et psytrance dans « Còsmic »",
-      "resume": "Le rappeur catalan Senyor Oca et la productrice Dea Dama sortent « Còsmic », morceau introspectif et deuxième extrait de son prochain projet. La scène rap catalane continue d'explorer l'électro.",
+      "titre": "Senyor Oca mélange rap et psytrance avec « Còsmic »",
+      "resume": "Le rappeur catalan s'associe au producteur Dea Dama pour un morceau introspectif, deuxième extrait de son prochain projet. Un exemple de la scène rap en catalan, qui ose les croisements avec la musique électronique.",
       "source": "Mondo Sonoro",
       "url": "https://www.mondosonoro.com/noticias-actualidad-musical/senyor-oca-cosmic/",
       "vo": "es"
@@ -163,94 +155,47 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "Europe's arms makers are growing three times faster than America's",
-      "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "source": "Rédigé d'après Breaking Defense",
+      "titre": "US general urges NATO to answer 'hybrid attacks' as one",
+      "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
       "texte": [
-        "The global arms industry has just had its best year on record. According to a new report by the Stockholm International Peace Research Institute (SIPRI), the world's 100 largest defence companies generated combined arms revenue of $766 billion in 2025, a rise of 7.7% compared with the previous year. Eighty-five of those firms increased their sales, and revenue across the top 100 has grown by 31% over the past decade.",
-        "The most striking shift is happening in Europe. All 27 European companies on the list posted higher revenue, and their combined sales jumped 13% to $182 billion, more than three times the pace of their American competitors. Europe now accounts for 24% of the total, its highest share since at least 2015, while the United States, although still dominant with 38 firms and $352 billion, has seen its share slip to a record low of 46%.",
-        "SIPRI points to two main drivers: Russia's full-scale invasion of Ukraine and pressure from Washington for Europeans to take more responsibility for their own security. Land systems and ammunition are booming. The Czechoslovak Group increased its sales by 54% and Rheinmetall by 28%, while Norway's Nammo grew by 34%. In Russia, the state conglomerate Rostec is estimated to have boosted revenue by 24%.",
-        "Another trend is the rise of artificial intelligence. Newcomers Anduril and Palantir recorded the fastest growth on the list, and established giants are investing in or acquiring AI start-ups. With at least 39 companies expanding production capacity, analysts expect the boom to continue, despite persistent supply-chain bottlenecks."
+        "A senior American commander has warned that Europe is facing a deliberate campaign designed to split the NATO alliance. Speaking at the LandEuro conference in Wiesbaden, Germany, Lt. Gen. Curtis Taylor, deputy commander of U.S. European Command (EUCOM), addressed the wave of suspicious incidents across the continent that officials now call \"hybrid attacks\": sabotage, drone flights over military sites, cyber intrusions and disinformation that stay below the threshold of open war.",
+        "According to Taylor, allies need a response in two stages. First, they must establish credible attribution, so that citizens clearly understand who is behind each incident. Second, they must deliver a unified response, because the very purpose of these operations is to weaken trust between member states. He did not name Russia, but European governments have repeatedly blamed Moscow, which denies any involvement.",
+        "His comments come at an awkward moment for the alliance. NATO Secretary General Mark Rutte has admitted there is \"no consensus\" on whether allies should shoot down Russian missiles flying over Ukraine towards allied territory. Poland requested such a policy after two Russian cruise missiles landed on its soil last month.",
+        "Taylor also listed concrete priorities to help NATO be ready to \"fight tonight\": a fully interoperable communication network shared by all allies, stronger counter-drone capabilities for land forces, and replenished weapon stockpiles. Above all, he urged Europe to strengthen its defence industrial base so that low-cost interceptors can be produced at scale. For European manufacturers, the message is clear: demand is not going away, and speed now matters as much as quality."
       ],
       "vocab": [
         {
-          "mot": "revenue",
-          "trad": "le chiffre d'affaires"
+          "mot": "to split",
+          "trad": "diviser"
         },
         {
-          "mot": "to post higher revenue",
-          "trad": "afficher un chiffre d'affaires en hausse"
+          "mot": "below the threshold of",
+          "trad": "en dessous du seuil de"
         },
         {
-          "mot": "a share (of the market)",
-          "trad": "une part (de marché)"
+          "mot": "attribution",
+          "trad": "l'attribution (identifier l'auteur d'une attaque)"
         },
         {
-          "mot": "a record low",
-          "trad": "un plus bas historique"
+          "mot": "to deny any involvement",
+          "trad": "nier toute implication"
         },
         {
-          "mot": "a driver",
-          "trad": "un moteur (de croissance)"
+          "mot": "an awkward moment",
+          "trad": "un moment délicat"
         },
         {
-          "mot": "to boost",
-          "trad": "stimuler, faire grimper"
+          "mot": "stockpiles",
+          "trad": "les stocks (d'armes, de munitions)"
         },
         {
-          "mot": "production capacity",
-          "trad": "la capacité de production"
+          "mot": "the defence industrial base",
+          "trad": "la base industrielle de défense"
         },
         {
-          "mot": "a supply-chain bottleneck",
-          "trad": "un goulet d'étranglement dans la chaîne d'approvisionnement"
-        }
-      ]
-    },
-    {
-      "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Arteta defends Arsenal after a five-game winless run",
-      "url": "https://www.skysports.com/football/news/12040/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
-      "texte": [
-        "Arsenal remain top of the Premier League, but the mood around the club has changed. Sunday's 1-1 draw at Tottenham extended the champions' winless run to five matches in all competitions; their last victory came on 7 November. Mohammed Kudus gave Spurs the lead with a spectacular scissor kick before half-time, Gabriel equalised from a Declan Rice free kick, and Pedro Porro hit both the post and the crossbar late on.",
-        "Mikel Arteta has refused to accept the criticism. The Spanish manager pointed out that his side have lost only one league game since August and challenged critics to name a European team with a better record. Anyone who thinks they can do better, he said, should \"put the boots on\". He also admitted that his players were disappointed with a single point.",
-        "The statistics, however, suggest that the attack has lost some of its sharpness. Arsenal are creating fewer shots and fewer big chances per game than last season, and forwards such as Kai Havertz and Viktor Gyökeres struggled to threaten the Tottenham goal. Former striker Ian Wright believes the club should invest in a major signing when the transfer window opens in January.",
-        "The fixture list offers no rest: Arsenal host Real Madrid in the Champions League on Wednesday before facing Bournemouth on Sunday. The return of Bukayo Saka from injury could be the boost they need. For now, Arsenal's lead at the top has survived only because Manchester City also drew and Liverpool were beaten, but their rivals will not keep dropping points forever."
-      ],
-      "vocab": [
-        {
-          "mot": "a winless run",
-          "trad": "une série sans victoire"
-        },
-        {
-          "mot": "to equalise",
-          "trad": "égaliser"
-        },
-        {
-          "mot": "the crossbar",
-          "trad": "la barre transversale"
-        },
-        {
-          "mot": "a side",
-          "trad": "une équipe"
-        },
-        {
-          "mot": "sharpness",
-          "trad": "le tranchant, l'efficacité"
-        },
-        {
-          "mot": "a signing",
-          "trad": "une recrue"
-        },
-        {
-          "mot": "the transfer window",
-          "trad": "le mercato"
-        },
-        {
-          "mot": "the fixture list",
-          "trad": "le calendrier des matchs"
+          "mot": "at scale",
+          "trad": "à grande échelle"
         }
       ]
     },
@@ -258,46 +203,46 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Feijóo quiere cerrar su acuerdo con Vox antes de Nochebuena",
-      "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
+      "titre": "Las 93 exigencias del PP para el traspaso de poderes",
+      "url": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
       "texte": [
-        "Una semana después de ganar las elecciones generales del 29 de noviembre, Alberto Núñez Feijóo acelera las negociaciones con Vox. El líder del Partido Popular confía en firmar un acuerdo programático de Gobierno antes de Nochebuena. Preguntado por los periodistas en el Congreso, durante los actos del Día de la Constitución, respondió con prudencia: «Espero que sí».",
-        "La fecha clave es el 23 de diciembre, cuando se constituirán las nuevas Cortes Generales. Para entonces, ambos partidos deberán haber pactado al menos el reparto de las mesas del Congreso y del Senado. La sesión de investidura, sin embargo, no se espera hasta mediados o finales de enero. Aunque el PP ha obtenido menos diputados que en 2023, el fuerte avance de Vox permite a la derecha superar con holgura la mayoría absoluta.",
-        "Según Feijóo, las conversaciones se centran en el programa y todavía no se ha hablado de cargos. El líder popular prefiere un Gobierno de coalición, que en su opinión ofrece más estabilidad, y promete que todo quedará por escrito. Reconoce, eso sí, que el reto consiste en «cruzar dos culturas» políticas distintas.",
-        "La inmigración será uno de los puntos más delicados. Santiago Abascal defiende la llamada «remigración», mientras que Feijóo se remite al Pacto Europeo de Retorno. Mientras tanto, Pedro Sánchez, presidente en funciones, prometió una transición ordenada y defendió su legado. Los próximos días dirán si el PP y Vox son capaces de convertir su mayoría parlamentaria en un proyecto de Gobierno común y estable para los próximos cuatro años."
+        "Apenas una semana después de ganar las elecciones generales del 29 de noviembre, el Partido Popular ha enviado al Gobierno en funciones de Pedro Sánchez un documento con 93 exigencias para organizar el traspaso de poderes. El texto, dividido en ocho apartados, pretende que el Ejecutivo saliente no tome decisiones de calado antes de la investidura de Alberto Núñez Feijóo, prevista para mediados o finales de enero.",
+        "En materia económica, los populares piden frenar los compromisos de gasto extraordinarios o plurianuales y conocer los detalles de la prórroga presupuestaria para 2027. También quieren información sobre el margen fiscal, los avales concedidos a través del ICO y la exposición de organismos como la Sareb. Además, reclaman que no se aprueben nombramientos, indultos ni nuevas subvenciones directas, y que se congelen las operaciones societarias extraordinarias de la SEPI.",
+        "El documento incluye asimismo un protocolo para transmitir la información clasificada del CNI y el estado de las negociaciones europeas, desde el Marco Financiero 2028-2034 hasta la Política Agrícola Común, así como los compromisos de gasto en defensa con la OTAN y la relación con Marruecos.",
+        "La respuesta del Gobierno no se ha hecho esperar: el Ejecutivo asegura que no aceptará exigencias \"ilegales o insidiosas\", aunque preparará un dosier para facilitar el relevo. Mientras tanto, Feijóo intenta cerrar antes de Navidad un acuerdo de coalición con Vox, cuyo líder, Santiago Abascal, no acudió al acto del Día de la Constitución. Las próximas semanas dirán si la transición será tranquila o el primer pulso de una legislatura tensa."
       ],
       "vocab": [
         {
-          "mot": "acelerar las negociaciones",
-          "trad": "accélérer les négociations"
+          "mot": "el Gobierno en funciones",
+          "trad": "le gouvernement sortant (qui expédie les affaires courantes)"
         },
         {
-          "mot": "Nochebuena",
-          "trad": "le réveillon de Noël (24 décembre)"
+          "mot": "el traspaso de poderes",
+          "trad": "la passation de pouvoir"
         },
         {
-          "mot": "el reparto",
-          "trad": "la répartition"
+          "mot": "de calado",
+          "trad": "d'envergure, importantes"
         },
         {
-          "mot": "la sesión de investidura",
-          "trad": "la séance d'investiture"
+          "mot": "plurianual",
+          "trad": "pluriannuel"
         },
         {
-          "mot": "con holgura",
-          "trad": "largement, avec de la marge"
+          "mot": "la prórroga presupuestaria",
+          "trad": "la reconduction du budget"
         },
         {
-          "mot": "los cargos",
-          "trad": "les postes"
+          "mot": "los avales",
+          "trad": "les garanties (bancaires, de l'État)"
         },
         {
-          "mot": "quedar por escrito",
-          "trad": "être mis par écrit"
+          "mot": "no se ha hecho esperar",
+          "trad": "ne s'est pas fait attendre"
         },
         {
-          "mot": "en funciones",
-          "trad": "par intérim, sortant (gouvernement)"
+          "mot": "el pulso",
+          "trad": "le bras de fer"
         }
       ]
     }

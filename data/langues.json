@@ -1,285 +1,293 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Present perfect ou prétérit : « We have shipped » ou « We shipped » ?",
+      "type": "Vocabulaire thématique",
+      "titre": "Prospecter sur un salon professionnel : trade fair, booth, lead…",
       "explication": [
-        "En français, « nous avons expédié » sert à tout. En anglais, il faut choisir entre deux temps. Le **prétérit** (*shipped*, *sent*, *signed*) parle d'une action **terminée à un moment précis du passé** : yesterday, last week, in 2025, two days ago. « We **signed** the contract **last Monday**. »",
-        "Le **present perfect** (*have / has + participe passé*) relie le passé au **présent** : le moment n'est pas précisé, ou le résultat compte maintenant. « We **have received** your order » = on l'a reçue, elle est là. C'est le temps des e-mails pro : « I **have attached** the invoice », « The goods **have** just **left** the warehouse ».",
-        "Les **mots-signaux** t'aident : avec *yesterday, ago, last…, in + année, when…?* → prétérit. Avec *just, already, yet, ever, never, so far, since, for* (période qui dure encore) → present perfect. Exemple de piège : « I **have worked** here **for** two years » (j'y travaille toujours) ≠ « I **worked** there **for** two years » (c'est fini).",
-        "**Conseil du jour** : dans l'article sur le SIPRI, *revenue **has grown** by 31% over the past decade* (période jusqu'à aujourd'hui) mais *sales **rose** 7.7% **in 2025*** (année terminée). Regarde toujours si la période est finie ou non."
+        "Pour un stage en **business development**, les **salons professionnels** sont un terrain clé : on y rencontre des clients, des distributeurs et des concurrents en deux jours. En anglais, un salon se dit **a trade fair** ou **a trade show**, le stand **a booth** (US) ou **a stand** (UK), et l'entreprise qui expose est **an exhibitor**.",
+        "Le mot le plus important du commercial est **a lead** : un contact qui pourrait devenir client (un prospect). On dit *to generate leads* (générer des contacts), *to qualify a lead* (vérifier s'il est sérieux) et *a hot lead* (un prospect très intéressé). Attention : **a prospect** existe aussi en anglais, mais *lead* est beaucoup plus courant en entreprise.",
+        "Sur le stand, tu dois savoir **to pitch** : présenter ton produit en 30 secondes (*an elevator pitch*). Les phrases utiles : « **What brings you to the show?** » (pour lancer la conversation), « **Would you like a brochure?** », « **Can I scan your badge?** » et, à la fin, « **I'll send you our price list after the show.** »",
+        "**Piège de faux ami** : *a stand* au Royaume-Uni = un stand, mais *a booth* aux États-Unis. Et **un salon** ne se traduit jamais par *a salon* (qui est un salon de coiffure ou de beauté !). D'ailleurs, pour ton activité de barbier, *a barber shop* ou *a grooming salon*."
       ],
       "exemples": [
         {
-          "vo": "We have just received your purchase order.",
-          "fr": "Nous venons de recevoir votre bon de commande."
+          "vo": "We are exhibiting at a trade fair in Frankfurt next month.",
+          "fr": "Nous exposons sur un salon à Francfort le mois prochain."
         },
         {
-          "vo": "We shipped the goods two days ago.",
-          "fr": "Nous avons expédié la marchandise il y a deux jours."
+          "vo": "Come and visit us at booth B12 in Hall 3.",
+          "fr": "Venez nous voir au stand B12, hall 3."
         },
         {
-          "vo": "Arsenal haven't won a game since 7 November.",
-          "fr": "Arsenal n'a pas gagné un match depuis le 7 novembre."
+          "vo": "The show generated more than eighty leads for our sales team.",
+          "fr": "Le salon a généré plus de quatre-vingts contacts pour notre équipe commerciale."
         },
         {
-          "vo": "Global arms revenue rose by 7.7% in 2025.",
-          "fr": "Le chiffre d'affaires mondial de l'armement a augmenté de 7,7 % en 2025."
+          "vo": "She pitched our new product to a buyer from a Canadian retail chain.",
+          "fr": "Elle a présenté notre nouveau produit à un acheteur d'une chaîne de distribution canadienne."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "We ___ (send) you the invoice yesterday.",
-          "reponse": [
-            "sent"
-          ],
-          "explication": "« Yesterday » = moment précis et terminé → prétérit (send → sent)."
-        },
-        {
-          "type": "trou",
-          "phrase": "I ___ (already / attach) the price list to this email.",
-          "reponse": [
-            "have already attached",
-            "'ve already attached"
-          ],
-          "explication": "« Already » + résultat visible maintenant → present perfect : have + already + participe passé."
-        },
-        {
           "type": "qcm",
-          "question": "Choisis la bonne phrase :",
+          "question": "Comment dit-on « un salon professionnel » en anglais ?",
           "choix": [
-            "I have met the sales manager last week.",
-            "I met the sales manager last week.",
-            "I have meet the sales manager last week."
+            "a professional salon",
+            "a trade fair",
+            "a business room"
           ],
           "reponse": 1,
-          "explication": "« Last week » est un moment terminé : on ne peut pas utiliser le present perfect avec, donc prétérit."
+          "explication": "« A trade fair » ou « a trade show ». « A salon » désigne un salon de coiffure ou de beauté : c'est un faux ami."
+        },
+        {
+          "type": "trou",
+          "phrase": "Our company will have a ___ (stand, US English) at the Paris show.",
+          "reponse": [
+            "booth"
+          ],
+          "explication": "En anglais américain, un stand de salon se dit « a booth » (en anglais britannique, on dit aussi « a stand »)."
         },
         {
           "type": "qcm",
-          "question": "« Je travaille dans cette entreprise depuis 2024 » (et j'y suis encore) se dit…",
+          "question": "Un « hot lead », c'est…",
           "choix": [
-            "I work for this company since 2024.",
-            "I worked for this company since 2024.",
-            "I have worked for this company since 2024."
+            "un produit qui se vend très bien",
+            "un prospect très intéressé, prêt à acheter",
+            "un concurrent dangereux"
           ],
-          "reponse": 2,
-          "explication": "Action commencée dans le passé et qui dure encore + since → present perfect. Jamais de présent simple avec since en anglais."
+          "reponse": 1,
+          "explication": "« A lead » = un contact commercial qui pourrait devenir client. « Hot » = très chaud, très intéressé."
+        },
+        {
+          "type": "trou",
+          "phrase": "More than 2,000 ___ (exposants) attended the fair this year.",
+          "reponse": [
+            "exhibitors"
+          ],
+          "explication": "« An exhibitor » = une entreprise qui expose. Au pluriel : exhibitors. (Le visiteur, lui, c'est « a visitor » ou « an attendee ».)"
         },
         {
           "type": "ordre",
-          "fr": "Le fournisseur n'a pas encore confirmé la date de livraison",
+          "fr": "Qu'est-ce qui vous amène au salon ?",
           "mots": [
-            "confirmed",
-            "The",
-            "supplier",
-            "delivery",
-            "yet",
-            "date",
-            "hasn't",
-            "the"
+            "What",
+            "brings",
+            "you",
+            "to",
+            "the",
+            "show"
           ],
-          "reponse": "The supplier hasn't confirmed the delivery date yet"
+          "reponse": "What brings you to the show"
         },
         {
-          "type": "qcm",
-          "question": "« When ___ the contract? » (Quand avez-vous signé le contrat ?)",
-          "choix": [
-            "have you signed",
-            "did you sign",
-            "you signed"
+          "type": "ordre",
+          "fr": "Je vous enverrai notre liste de prix après le salon",
+          "mots": [
+            "I'll",
+            "send",
+            "you",
+            "our",
+            "price",
+            "list",
+            "after",
+            "the",
+            "show"
           ],
-          "reponse": 1,
-          "explication": "Une question avec « When » porte sur un moment précis → prétérit : did you sign."
+          "reponse": "I'll send you our price list after the show"
         }
       ]
     },
     "mots": [
       {
-        "mot": "an invoice",
-        "trad": "une facture",
-        "exemple": "We have sent the invoice to your accounts department."
+        "mot": "a trade fair",
+        "trad": "un salon professionnel",
+        "exemple": "The biggest food trade fair in Europe takes place in Cologne."
       },
       {
-        "mot": "lead time",
-        "trad": "le délai (de livraison, de fabrication)",
-        "exemple": "The lead time for this product is three weeks."
+        "mot": "a booth",
+        "trad": "un stand (de salon)",
+        "exemple": "Our booth was busy all day long."
       },
       {
-        "mot": "a down payment",
-        "trad": "un acompte",
-        "exemple": "The customer paid a 30% down payment when he signed the order."
+        "mot": "an exhibitor",
+        "trad": "un exposant",
+        "exemple": "Exhibitors must set up their stands the day before the opening."
       },
       {
-        "mot": "a forecast",
-        "trad": "une prévision",
-        "exemple": "Our sales forecast for next year looks very positive."
+        "mot": "a lead",
+        "trad": "un contact commercial, un prospect",
+        "exemple": "We collected forty new leads on the first day."
       },
       {
-        "mot": "to negotiate",
-        "trad": "négocier",
-        "exemple": "We have negotiated a better price with our supplier."
+        "mot": "to pitch",
+        "trad": "présenter (un produit, une idée) pour convaincre",
+        "exemple": "You have thirty seconds to pitch your product to the buyer."
       }
     ],
     "oral": {
       "repeter": [
-        "We have just received your order.",
-        "We shipped the goods two days ago.",
-        "I have worked on this project since September."
+        "Hello! What brings you to the show today?",
+        "Come and visit us at booth B12.",
+        "I'll send you our price list after the show."
       ],
-      "question": "What have you done this week to prepare your internship, and what did you do last weekend?",
-      "aide": "Première partie de la question = present perfect (« This week I have sent three applications… »), deuxième partie = prétérit (« Last weekend I cut my friends' hair… »). Prononce bien le « -ed » : shipped = « shipt », received = « ri-sivd ». Vise 30 à 45 secondes."
+      "question": "Imagine you are on your company's booth at a trade fair. A buyer stops in front of you. Pitch your product (or your barber services!) in 30 seconds.",
+      "aide": "Structure ton pitch en 3 temps : qui tu es (« I work for… / I'm a barber based in Rennes »), ce que tu proposes et ce qui te rend différent (« What makes us different is… »), puis une question pour garder le contact (« Can I get your business card? »). Parle lentement et souris : à l'oral, la clarté compte plus que la vitesse."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire au service export. Un client irlandais demande où en est sa commande. Écris-lui un e-mail de 80 à 100 mots : dis que la commande a bien été reçue, qu'elle a été préparée mais pas encore expédiée, indique le délai de livraison et rappelle que l'acompte a été réglé la semaine dernière.",
+      "sujet": "Tu as rencontré une acheteuse irlandaise, Ms O'Brien, sur le stand de ton entreprise (une PME bretonne qui fabrique des cidres) au salon SIAL à Paris. Écris-lui un e-mail de 80 à 100 mots : remercie-la de sa visite, rappelle ce qui l'intéressait, envoie la liste de prix en pièce jointe et propose un appel la semaine prochaine.",
       "mots_imposes": [
-        "have received",
-        "lead time",
-        "last week"
+        "booth",
+        "trade fair",
+        "to follow up"
       ],
-      "conseils": "Commence par « Dear Mr Byrne, thank you for your email. ». Utilise le present perfect pour l'état actuel (« We have received… », « It hasn't been shipped yet ») et le prétérit pour les moments précis (« You paid the down payment last week »). Termine par « Kind regards, »."
+      "conseils": "Commence par « Dear Ms O'Brien, ». Phrases utiles : « Thank you for visiting our booth at… », « As promised, please find attached… », « I would like to follow up with a short call next week. ». Termine par « Best regards, » et ton nom."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Por ou para : la paire qui trahit les francophones",
+      "type": "Vocabulaire thématique",
+      "titre": "Prospectar en una feria comercial : el stand, el expositor, captar clientes…",
       "explication": [
-        "Les deux se traduisent souvent par « pour », mais leur logique est opposée. **Para** regarde vers l'**avant** : le **but** (*estudio **para** trabajar en el extranjero*), le **destinataire** (*este informe es **para** el director*), la **date limite** (*lo necesito **para** el viernes*) et la **destination** (*salgo **para** Madrid*).",
-        "**Por** regarde vers l'**arrière** ou le **moyen** : la **cause** (*cancelaron el vuelo **por** la huelga*), le **moyen** (*te lo envío **por** correo electrónico*), l'**échange / le prix** (*lo compré **por** 50 euros*, *gracias **por** tu ayuda*), le **lieu de passage** (*pasamos **por** Bilbao*) et la **durée approximative** (*por la mañana*). Il introduit aussi l'agent du passif : *firmado **por** el presidente*.",
-        "Astuce : remplace mentalement par « afin de / à destination de / pour (une date) » → **para**. Par « à cause de / grâce à / par / en échange de » → **por**. Attention aux expressions figées : ***por** fin*, ***por** lo tanto*, ***por** cierto*, ***para** siempre*.",
-        "**Conseil du jour** : dans l'article sur Feijóo, *preguntado **por** los periodistas* (agent : par les journalistes) et *un acuerdo **antes de** Nochebuena*. On dirait aussi *el acuerdo debe estar listo **para** el 23 de diciembre* (date limite)."
+        "En espagnol, un salon professionnel se dit **una feria comercial** (ou **una feria de muestras**, ou simplement **un salón** pour certains secteurs : *el Salón del Automóvil*). Les grands rendez-vous ont lieu dans **el recinto ferial** (le parc des expositions), comme IFEMA à Madrid ou Fira de Barcelona.",
+        "Les acteurs : **el expositor** (l'entreprise qui expose, mais aussi le présentoir !), **el visitante profesional** et **el comprador**. Sur le stand (**el stand** ou **el puesto**), on distribue **folletos** (brochures) et on échange des **tarjetas de visita**. Attention : en Amérique latine, on dit souvent **tarjeta de presentación**.",
+        "Le but d'une feria est de **captar clientes** (attirer, gagner des clients) et de **cerrar acuerdos** (conclure des accords). Après le salon, on **hace un seguimiento** (on relance) des contacts. Pour engager la conversation : « **¿Conoce ya nuestros productos?** » ou « **¿Qué le trae por la feria?** »",
+        "**Piège** : *el expositor* n'est pas « l'exposé » (qui se dit *la presentación* ou *la ponencia*). Et *una feria* ne veut pas dire seulement « une fête foraine » : dans un contexte pro, c'est toujours un salon."
       ],
       "exemples": [
         {
-          "vo": "Le envío el presupuesto por correo electrónico.",
-          "fr": "Je vous envoie le devis par e-mail."
+          "vo": "Este año vamos a participar como expositores en Fruit Attraction, en Madrid.",
+          "fr": "Cette année, nous allons participer en tant qu'exposants à Fruit Attraction, à Madrid."
         },
         {
-          "vo": "Necesitamos la mercancía para el lunes.",
-          "fr": "Nous avons besoin de la marchandise pour lundi."
+          "vo": "Nuestro stand está en el pabellón 8 del recinto ferial.",
+          "fr": "Notre stand se trouve dans le hall 8 du parc des expositions."
         },
         {
-          "vo": "El envío se retrasó por la huelga de transportistas.",
-          "fr": "L'envoi a été retardé à cause de la grève des transporteurs."
+          "vo": "En dos días conseguimos más de cien tarjetas de visita.",
+          "fr": "En deux jours, nous avons récupéré plus de cent cartes de visite."
         },
         {
-          "vo": "Estudio comercio internacional para trabajar en América Latina.",
-          "fr": "J'étudie le commerce international pour travailler en Amérique latine."
+          "vo": "Las ferias siguen siendo la mejor forma de captar clientes en el extranjero.",
+          "fr": "Les salons restent le meilleur moyen de gagner des clients à l'étranger."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "Gracias ___ su respuesta tan rápida.",
-          "reponse": [
-            "por"
+          "type": "qcm",
+          "question": "Comment dit-on « le parc des expositions » ?",
+          "choix": [
+            "el parque de exposición",
+            "el recinto ferial",
+            "la sala de muestras"
           ],
-          "explication": "Gracias por = remercier en échange de quelque chose → por."
+          "reponse": 1,
+          "explication": "« El recinto ferial » = le lieu où se tiennent les ferias (IFEMA à Madrid, Fira de Barcelona…)."
         },
         {
           "type": "trou",
-          "phrase": "El informe tiene que estar listo ___ el viernes.",
+          "phrase": "Más de 500 ___ (exposants) presentan sus productos en la feria.",
           "reponse": [
-            "para"
+            "expositores"
           ],
-          "explication": "Date limite → para."
+          "explication": "« El expositor » = l'exposant. Pluriel : los expositores. (Ce n'est pas « l'exposé », qui se dit la presentación.)"
         },
         {
           "type": "qcm",
-          "question": "« Je pars pour Barcelone demain. »",
+          "question": "Au Mexique, ta « carte de visite » s'appelle souvent…",
           "choix": [
-            "Salgo por Barcelona mañana.",
-            "Salgo para Barcelona mañana.",
-            "Salgo a por Barcelona mañana."
+            "la tarjeta de presentación",
+            "la carta de visita",
+            "el billete de negocios"
           ],
-          "reponse": 1,
-          "explication": "Destination → para. « Salgo por Barcelona » voudrait dire « je passe par Barcelone »."
+          "reponse": 0,
+          "explication": "En Espagne : la tarjeta de visita. En Amérique latine (Mexique, Colombie…) : la tarjeta de presentación. « Carta » = lettre, à éviter ici."
         },
         {
-          "type": "qcm",
-          "question": "« Le contrat a été signé par les deux parties. »",
-          "choix": [
-            "El contrato fue firmado para las dos partes.",
-            "El contrato fue firmado por las dos partes.",
-            "El contrato fue firmado de las dos partes."
+          "type": "trou",
+          "phrase": "El objetivo de la feria es ___ (attirer) nuevos clientes en Latinoamérica.",
+          "reponse": [
+            "captar",
+            "atraer"
           ],
-          "reponse": 1,
-          "explication": "L'agent du passif (par qui ?) se construit avec por."
+          "explication": "« Captar clientes » est l'expression la plus courante en commerce. « Atraer » est aussi correct."
         },
         {
           "type": "ordre",
-          "fr": "Nous avons acheté le stock pour dix mille euros",
+          "fr": "Notre stand se trouve dans le hall 8",
           "mots": [
-            "diez",
-            "Compramos",
+            "Nuestro",
+            "stand",
+            "está",
+            "en",
             "el",
-            "euros",
-            "stock",
-            "mil",
-            "por"
+            "pabellón",
+            "8"
           ],
-          "reponse": "Compramos el stock por diez mil euros"
+          "reponse": "Nuestro stand está en el pabellón 8"
         },
         {
-          "type": "qcm",
-          "question": "Quelle phrase exprime le BUT ?",
-          "choix": [
-            "Lo hago por mi familia.",
-            "Trabajo para ahorrar dinero.",
-            "Pasé por tu oficina."
+          "type": "ordre",
+          "fr": "Je vous laisse notre brochure et ma carte de visite",
+          "mots": [
+            "Le",
+            "dejo",
+            "nuestro",
+            "folleto",
+            "y",
+            "mi",
+            "tarjeta",
+            "de",
+            "visita"
           ],
-          "reponse": 1,
-          "explication": "Para + infinitif = but (afin d'économiser). « Por mi familia » = à cause de / pour le bien de ma famille (motivation), « pasé por » = lieu de passage."
+          "reponse": "Le dejo nuestro folleto y mi tarjeta de visita"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la factura",
-        "trad": "la facture",
-        "exemple": "Le adjunto la factura correspondiente al pedido de noviembre."
+        "mot": "la feria comercial",
+        "trad": "le salon professionnel",
+        "exemple": "La feria comercial de Valencia reúne a empresas de todo el Mediterráneo."
       },
       {
-        "mot": "el plazo de entrega",
-        "trad": "le délai de livraison",
-        "exemple": "El plazo de entrega es de quince días laborables."
+        "mot": "el expositor",
+        "trad": "l'exposant (ou le présentoir)",
+        "exemple": "Los expositores deben montar su stand el día anterior."
       },
       {
-        "mot": "la previsión de ventas",
-        "trad": "la prévision des ventes",
-        "exemple": "La previsión de ventas para 2027 es muy optimista."
+        "mot": "la tarjeta de visita",
+        "trad": "la carte de visite",
+        "exemple": "¿Me da su tarjeta de visita? Le escribiré la semana que viene."
       },
       {
-        "mot": "el descuento por volumen",
-        "trad": "la remise sur quantité",
-        "exemple": "Ofrecemos un descuento por volumen a partir de mil unidades."
+        "mot": "el folleto",
+        "trad": "la brochure, le dépliant",
+        "exemple": "Hemos impreso quinientos folletos en español para la feria."
       },
       {
-        "mot": "el beneficio",
-        "trad": "le bénéfice",
-        "exemple": "La empresa duplicó su beneficio el año pasado."
+        "mot": "captar clientes",
+        "trad": "attirer, gagner des clients",
+        "exemple": "Nuestra prioridad este año es captar clientes en Chile y Perú."
       }
     ],
     "oral": {
       "repeter": [
-        "Le envío la factura por correo electrónico.",
-        "Necesito el informe para el viernes.",
-        "Estudio idiomas para trabajar en el extranjero."
+        "Buenos días, ¿qué le trae por la feria?",
+        "Le dejo nuestro folleto y mi tarjeta de visita.",
+        "Nuestro objetivo es captar clientes en Latinoamérica."
       ],
-      "question": "¿Para qué estudias comercio internacional y por qué elegiste esta carrera?",
-      "aide": "La question elle-même oppose les deux : « para qué » = dans quel but (réponds avec para + infinitif), « por qué » = pour quelle raison (réponds avec porque… / por…). Essaie d'utiliser au moins trois por et trois para en 45 secondes."
+      "question": "Imagina que estás en el stand de tu empresa en una feria comercial en Madrid. Un comprador mexicano se acerca. ¿Cómo le presentas tu producto y cómo consigues sus datos de contacto?",
+      "aide": "Utilise le vouvoiement (usted) avec un acheteur : « ¿Conoce usted nuestra marca? ». Enchaîne présentation du produit, un avantage concret (precio, calidad, plazo de entrega) puis demande sa carte : « ¿Me permite su tarjeta? ». Vise 45 secondes sans t'arrêter."
     },
     "ecrit": {
-      "sujet": "Tu travailles pour une PME bretonne qui exporte des biscuits. Un distributeur mexicain veut passer commande. Écris-lui un e-mail de 80 à 100 mots : remercie-le pour son intérêt, envoie le devis en pièce jointe, indique le délai de livraison et propose une remise sur quantité pour une commande passée avant le 31 décembre.",
+      "sujet": "Après la feria Alimentaria de Barcelone, écris un e-mail de 80 à 100 mots à Doña Lucía Herrera, acheteuse d'une chaîne de supermarchés colombienne, rencontrée sur le stand de ton entreprise de galettes bretonnes. Remercie-la de sa visite, joins le catalogue et les prix, et propose un appel vidéo pour parler d'une première commande.",
       "mots_imposes": [
-        "por",
-        "para",
-        "el plazo de entrega"
+        "la feria",
+        "el stand",
+        "captar"
       ],
-      "conseils": "Commence par « Estimado señor Ramírez: » (deux-points, pas de virgule). Utilise « gracias por su interés », « le envío por correo » et « para pedidos realizados antes del… ». Termine par « Un cordial saludo, » et ton prénom."
+      "conseils": "Commence par « Estimada señora Herrera: ». Phrases utiles : « Le agradezco su visita a nuestro stand durante la feria… », « Le adjunto nuestro catálogo y la lista de precios », « ¿Le vendría bien una videollamada el próximo martes? ». Termine par « Atentamente, »."
     }
   }
 }
