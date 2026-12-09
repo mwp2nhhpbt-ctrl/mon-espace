@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-08",
-  "synthese": "Ce mardi, l'Europe se regarde dans le miroir : un grand sondage du Grand Continent dans les 27 pays montre que les Européens veulent rester dans l'Union et voient majoritairement Donald Trump comme un ennemi de l'Europe. En France, la présidentielle 2027 s'anime : un modèle donne 73 % de chances de victoire à Marine Le Pen, qui plaide à Rome avec Giorgia Meloni pour une alliance des droites, tandis que David Lisnard grimpe dans les sondages. En Espagne, le PP de Feijóo envoie 93 exigences au gouvernement sortant de Pedro Sánchez pour préparer la passation de pouvoir. Côté défense, l'armée américaine en Europe appelle l'OTAN à une réponse commune face aux attaques « hybrides » attribuées à la Russie. En foot, le rapport complet sur Manchester City accable les dirigeants du club, à la veille de grosses affiches de Ligue des champions (Real Madrid–Arsenal, Barça–City).",
+  "date": "2026-12-09",
+  "synthese": "Le pessimisme gagne l'Europe : selon l'Eurobaromètre, 59 % des Européens craignent l'avenir, et les Français s'inquiètent surtout pour leur niveau de vie. En Allemagne, l'extrême droite prend pour la première fois depuis 1945 la tête d'une région, la Saxe-Anhalt, tandis qu'en France Marine Le Pen détaille un projet qui l'opposerait au Conseil constitutionnel et à l'UE. De l'autre côté de l'Atlantique, Donald Trump menace de retirer ses troupes d'Europe pour faire pression sur les démocrates, et les États-Unis reconnaissent tester des armes dans l'espace. Face aux drones, l'Allemagne recrée en urgence sa défense antiaérienne et la France produit ses propres intercepteurs. Côté sport, la FA Cup offre un choc Manchester United–Chelsea, et Messi confirme qu'il reste à Miami.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,127 +27,128 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Data centers : la colère monte dans les Hauts-de-France",
-      "resume": "Plusieurs collectifs opposés aux centres de données se sont réunis dans le Pas-de-Calais, où un immense « campus » dédié à l'intelligence artificielle est prévu. C'est important car la France attire ces projets grâce à son électricité, mais les habitants dénoncent la consommation d'eau, de terres et d'énergie, et se sentent sacrifiés.",
+      "titre": "Nucléaire : Macron veut 8 nouveaux réacteurs EPR2, sur des sites déjà fragiles",
+      "resume": "Le président s'apprête à confirmer la construction de huit réacteurs EPR2 et le choix de leurs sites. Reporterre alerte : ces centrales sont déjà exposées aux sécheresses, aux canicules et aux crues, alors qu'un réacteur a besoin d'eau pour être refroidi.",
       "source": "Reporterre",
       "bord": "gauche",
-      "url": "https://reporterre.net/C-est-toujours-sur-nous-qu-on-s-essuie-les-pieds-la-colere-des-Hauts-de-France-contre-les"
+      "url": "https://reporterre.net/Un-choix-irraisonne-Macron-veut-creer-8-EPR2-sur-des-sites-deja-vulnerables-au-chaos"
     },
     {
       "rubrique": "politique",
-      "titre": "Vie chère : à la campagne, on cultive ses légumes pour s'en sortir",
-      "resume": "À La Réole (Gironde), de plus en plus d'habitants font leur potager pour reprendre la main sur un budget serré. Ce reportage montre comment l'inflation, au cœur du mouvement contre la vie chère, change concrètement les habitudes des ménages modestes.",
-      "source": "Reporterre",
-      "bord": "gauche",
-      "url": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Présidentielle 2027 : David Lisnard au niveau de Mélenchon et de Le Pen",
-      "resume": "Selon un sondage Toluna-Harris Interactive, le maire de Cannes fait jeu égal avec Jean-Luc Mélenchon au premier tour et avec Marine Le Pen au second. Le même jour, un modèle du Grand Continent donne pourtant 73 % de chances de victoire à Marine Le Pen : la course à droite pour l'affronter est lancée.",
+      "titre": "Eurobaromètre : les Européens n'ont jamais été aussi pessimistes",
+      "resume": "59 % des Européens se disent pessimistes pour l'avenir, et les Français sont parmi les plus inquiets pour leur niveau de vie. C'est un signal politique fort avant la présidentielle de 2027, où le pouvoir d'achat sera au cœur de la campagne.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/"
+      "url": "https://www.touteleurope.eu/institutions/eurobarometre-le-pessimisme-face-a-l-avenir-au-plus-haut-les-francais-particulierement-inquiets-concernant-leur-niveau-de-vie/"
     },
     {
       "rubrique": "politique",
-      "titre": "À Rome, Marine Le Pen et Giorgia Meloni veulent rapprocher les droites européennes",
-      "resume": "Invitée par le parti de Meloni, Marine Le Pen a appelé à une alliance des « nations latines » et à repenser l'Union européenne. Mais les deux femmes restent divisées sur l'Ukraine et siègent dans des groupes différents au Parlement européen, ce qui limite cette alliance.",
+      "titre": "Chômage des jeunes : 15,9 % dans l'UE, la France au-dessus de la moyenne",
+      "resume": "Selon Eurostat, près d'un jeune Européen de moins de 25 ans sur six est au chômage, avec de forts écarts entre l'Allemagne (le plus bas) et la Roumanie (le plus haut). Pour un étudiant qui cherche un stage, ces chiffres montrent pourquoi l'expérience et les langues font la différence.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/"
+      "url": "https://www.touteleurope.eu/economie-et-social/le-taux-de-chomage-des-jeunes-en-europe/"
     },
     {
-      "rubrique": "geo",
-      "titre": "Sondage géant : les Européens veulent rester dans l'UE et se méfient de Trump",
-      "resume": "Une enquête Cluster17 auprès de plus de 6 000 personnes dans les 27 pays montre une majorité attachée à l'Union, favorable à une IA développée en Europe, et 56 % qui voient Trump comme un ennemi de l'Europe. C'est important car cela montre qu'une « opinion publique européenne » existe au-delà des frontières nationales.",
+      "rubrique": "politique",
+      "titre": "Marine Le Pen détaille comment elle veut présider la France",
+      "resume": "Dans un long entretien, la candidate propose plus de référendums, la proportionnelle avec prime au premier et l'inscription de la « priorité nationale » dans la Constitution, même contre l'avis du Conseil constitutionnel. Elle veut aussi que la Constitution passe avant les traités européens, ce qui ouvrirait un conflit avec l'UE.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/"
+      "bord": "centre",
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : l'UE parle de possibles « crimes de guerre » russes",
-      "resume": "Kaja Kallas, cheffe de la diplomatie européenne, estime que les attaques russes systématiques contre les civils pourraient être des crimes de guerre. Volodymyr Zelensky était à Londres pour chercher du soutien avant un sommet sur la Crimée, signe que Kiev compte de plus en plus sur les Européens.",
-      "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/guerre-en-ukraine-l-ue-voit-dans-les-attaques-russes-contre-des-civils-de-possibles-crimes-de-guerre-volodymyr-zelensky-en-quete-de-soutien-a-londres/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Géorgie : un pays candidat à l'UE coincé dans une crise politique",
-      "resume": "L'IRIS revient sur la Géorgie, dont la candidature à l'Union est gelée depuis 2024 après une loi sur les « agents étrangers » inspirée du modèle russe. C'est un cas d'école de la rivalité entre Bruxelles et Moscou dans le Caucase.",
-      "source": "IRIS",
-      "url": "https://www.iris-france.org/la-georgie-et-son-avenir/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Espagne : le PP envoie 93 exigences au gouvernement sortant de Sánchez",
-      "resume": "Vainqueur des élections du 29 novembre, le Parti populaire demande au gouvernement en fonctions de geler les dépenses, les nominations et les grâces, et de lui transmettre les dossiers sensibles (budget 2027, OTAN, Maroc). Le gouvernement répond qu'il refusera les demandes « illégales », alors que Feijóo négocie avec Vox avant une investiture prévue en janvier.",
+      "titre": "Allemagne : l'extrême droite dirige une région pour la première fois depuis 1945",
+      "resume": "Ulrich Siegmund (AfD) a été élu à la tête de la Saxe-Anhalt au second tour, avec 44 voix sur 83, malgré des manifestations devant le Parlement régional. C'est un tournant historique : jusqu'ici, tous les partis allemands refusaient de laisser l'AfD gouverner.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
+      "url": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html",
       "vo": "es"
     },
     {
+      "rubrique": "geo",
+      "titre": "Trump menace de retirer ses troupes d'Europe et l'aide à l'Ukraine",
+      "resume": "Le président américain fait pression sur les démocrates pour qu'ils votent le budget et évitent la paralysie de l'État fédéral (« shutdown ») vendredi. Les Européens, eux, découvrent que leur sécurité peut devenir une monnaie d'échange dans la politique intérieure américaine.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "La Cour pénale internationale face à l'ultimatum américain",
+      "resume": "L'administration Trump menace la CPI de nouvelles sanctions d'ici avril 2027, au moment où ses États membres se réunissent à La Haye. L'enjeu : savoir si une justice internationale peut survivre sans (et contre) la première puissance mondiale.",
+      "source": "IRIS",
+      "url": "https://www.iris-france.org/la-cour-penale-internationale-face-a-lultimatum-americain/"
+    },
+    {
       "rubrique": "defense",
-      "titre": "Attaques hybrides : l'armée américaine en Europe appelle l'OTAN à faire bloc",
-      "resume": "Le général Curtis Taylor (EUCOM) demande aux alliés d'attribuer clairement les sabotages et incidents suspects, puis d'y répondre ensemble, car leur but est de diviser l'OTAN. Il réclame aussi plus d'anti-drones et des stocks de munitions reconstitués, alors que les alliés ne s'entendent pas sur l'abattage des missiles russes près de leurs frontières.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
+      "titre": "L'Allemagne recrée sa défense antiaérienne de l'armée de terre, 14 ans après",
+      "resume": "Supprimée en 2012 par économie, cette arme renaît pour protéger les soldats contre les drones, la grande leçon de la guerre en Ukraine. Mais ses blindés Skyranger 30 ne sont pas encore livrés : Berlin préfère une capacité partielle tout de suite plutôt que parfaite dans six ans.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Suède : le nouveau gouvernement garde le cap sur l'Ukraine et le réarmement",
-      "resume": "Le nouveau cabinet suédois maintient son soutien à Kiev et l'augmentation de ses forces armées, juste après un vote du Parlement pour un rôle accru dans l'OTAN. Membre de l'Alliance depuis 2024 seulement, la Suède est devenue un pilier de la défense du Nord de l'Europe.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/",
+      "titre": "Les États-Unis confirment tester des armes spatiales",
+      "resume": "Le secrétaire à l'Air Force, Troy Meink, a reconnu que les États-Unis testent des armes dans l'espace, en invoquant les progrès rapides de la Chine. L'espace devient un champ de bataille à part entière, alors que les discussions à l'ONU pour l'éviter sont bloquées.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Course aux armements dans l'espace : les discussions à l'ONU bloquées",
-      "resume": "Les négociations pour empêcher une guerre dans l'espace n'avancent plus, tant les grandes puissances sont divisées. C'est important car satellites de communication, GPS et renseignement sont désormais des cibles militaires potentielles.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
+      "titre": "Le drone « chasseur de drones » Blaze sera produit en Alsace",
+      "resume": "L'entreprise DSV va fabriquer à Ribeauvillé ce drone intercepteur destiné aux armées françaises. C'est un exemple de la course européenne à la production locale d'armes anti-drones, devenues indispensables.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "FA Cup : choc Manchester United–Chelsea, Liverpool contre Forest",
+      "resume": "Le tirage du 3e tour de la Coupe d'Angleterre offre une affiche de prestige à United, entraîné désormais par Mauricio Pochettino. La FA Cup reste la plus vieille compétition de foot du monde, et ces chocs dès janvier font sa réputation.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester City : le rapport complet accable les dirigeants du club",
-      "resume": "Le rapport de 958 pages publié par la Premier League estime que le président Khaldoon Al Mubarak a approuvé un système de faux sponsorings cachant environ 900 millions de livres de pertes, et que le directeur général Ferran Soriano a cherché à « tromper » la commission. City conteste et son appel doit être examiné ce mois-ci : la sanction pourrait être historique.",
+      "titre": "Messi reste à l'Inter Miami pour la saison 2027",
+      "resume": "Malgré des rumeurs de départ, l'Argentin confirme qu'il jouera la courte saison de MLS en 2027 et vise deux trophées. Il a aussi confié avoir eu du mal à retrouver le plaisir de jouer après la mort de son père en août.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
+      "url": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Ligue des champions : Real Madrid–Arsenal et Barça–City sans leurs stars ?",
-      "resume": "Mbappé est incertain pour recevoir Arsenal après une blessure musculaire, et Pedri manquera Barcelone–Manchester City ce mardi. Pour Arsenal, qui enchaîne cinq nuls, Mikel Arteta voit ce match comme la meilleure occasion de relancer sa saison.",
+      "titre": "Arsenal prolonge Declan Rice sur le long terme",
+      "resume": "Le milieu anglais, pilier du jeu des Gunners, a signé un nouveau contrat. Arsenal sécurise ainsi un joueur clé alors qu'il vise un deuxième titre de Premier League.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
+      "url": "https://www.espn.com/soccer/story/_/id/50130964/declan-rice-arsenal-contract-premier-league",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Drake bat un record avec un concert dans Fortnite",
-      "resume": "Drake a joué cinq de ses plus grands tubes, dont « God's Plan » et « Hotline Bling », dans le jeu vidéo, un concert record. Les jeux vidéo deviennent une vraie scène pour les rappeurs, avec des audiences que peu de stades peuvent offrir.",
+      "titre": "Cardi B annonce un album et une tournée pour 2027",
+      "resume": "La rappeuse américaine promet un nouveau projet l'an prochain et ferme la porte au cinéma. Après un premier album très attendu, elle veut capitaliser sur la scène, où se fait aujourd'hui l'essentiel des revenus des artistes.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/drake-fortnite-concert-record/",
+      "url": "https://www.xxlmag.com/cardi-b-album-tour-2027-no-acting/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Cardi B récompensée par Variety, malgré un procès à 10 millions",
-      "resume": "La rappeuse a reçu le Global Innovator Award de Variety des mains de Kelly Rowland. Quelques jours plus tôt, elle était poursuivie pour 10 millions de dollars après un concert annulé en Jamaïque, qu'elle promet de contester preuves à l'appui.",
+      "titre": "Snoop Dogg paie 10 000 dollars par mois une goûteuse de glaces",
+      "resume": "Annabelle Traves a été choisie parmi plus de 350 000 candidats pour goûter les glaces de la marque du rappeur. Un coup de communication typique de Snoop Dogg, devenu un véritable homme d'affaires.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/cardi-b-variety-innovator-award-speech/",
+      "url": "https://www.xxlmag.com/snoop-dogg-10000-dollars-ice-cream-tester/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Senyor Oca mélange rap et psytrance avec « Còsmic »",
-      "resume": "Le rappeur catalan s'associe au producteur Dea Dama pour un morceau introspectif, deuxième extrait de son prochain projet. Un exemple de la scène rap en catalan, qui ose les croisements avec la musique électronique.",
+      "titre": "Les meilleurs albums de rap de 2026 selon Mondo Sonoro",
+      "resume": "Le magazine espagnol publie son classement des meilleurs disques de rap internationaux de l'année. Une bonne liste pour découvrir des albums et entendre de l'espagnol et de l'anglais en musique.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/senyor-oca-cosmic/",
+      "url": "https://www.mondosonoro.com/blog-musica/mejores-discos-2026-rap/",
       "vo": "es"
     }
   ],
@@ -155,94 +156,94 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Breaking Defense",
-      "titre": "US general urges NATO to answer 'hybrid attacks' as one",
-      "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
+      "source": "Rédigé d'après Defense News",
+      "titre": "Germany brings back its army air defence after 14 years",
+      "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
       "texte": [
-        "A senior American commander has warned that Europe is facing a deliberate campaign designed to split the NATO alliance. Speaking at the LandEuro conference in Wiesbaden, Germany, Lt. Gen. Curtis Taylor, deputy commander of U.S. European Command (EUCOM), addressed the wave of suspicious incidents across the continent that officials now call \"hybrid attacks\": sabotage, drone flights over military sites, cyber intrusions and disinformation that stay below the threshold of open war.",
-        "According to Taylor, allies need a response in two stages. First, they must establish credible attribution, so that citizens clearly understand who is behind each incident. Second, they must deliver a unified response, because the very purpose of these operations is to weaken trust between member states. He did not name Russia, but European governments have repeatedly blamed Moscow, which denies any involvement.",
-        "His comments come at an awkward moment for the alliance. NATO Secretary General Mark Rutte has admitted there is \"no consensus\" on whether allies should shoot down Russian missiles flying over Ukraine towards allied territory. Poland requested such a policy after two Russian cruise missiles landed on its soil last month.",
-        "Taylor also listed concrete priorities to help NATO be ready to \"fight tonight\": a fully interoperable communication network shared by all allies, stronger counter-drone capabilities for land forces, and replenished weapon stockpiles. Above all, he urged Europe to strengthen its defence industrial base so that low-cost interceptors can be produced at scale. For European manufacturers, the message is clear: demand is not going away, and speed now matters as much as quality."
+        "Germany has officially revived its army air defence branch, almost fourteen years after scrapping it. At a ceremony in Lüneburg, in the north of the country, the Bundeswehr reactivated a force that had been disbanded in 2012 as part of a cost-cutting drive. At the time, Berlin's priority was peacekeeping missions abroad, and a large-scale conventional war in Europe seemed highly unlikely.",
+        "Russia's full-scale invasion of Ukraine changed that assessment. The war has shown that drones now dominate the lower airspace, where soldiers can be spotted and attacked almost around the clock. Defence Minister Boris Pistorius summed up the challenge with a simple question: how can troops move and resupply if they are constantly watched from above?",
+        "There is, however, a catch. The branch's flagship system, Rheinmetall's Skyranger 30 anti-aircraft vehicle, has not been delivered yet. Germany has ordered nineteen units, with an option for thirty more, and the chief of defence, General Carsten Breuer, admits that this will not be enough. His argument is pragmatic: it is better to field a limited capability today than to wait five or six years for a perfect one. \"Don't get it perfect, get it done,\" Pistorius said.",
+        "In the meantime, the army has inherited lighter systems from the air force and has set up a first counter-drone battery. The new army chief plans to create counter-drone platoons across all units. For European defence companies, the message is clear: demand for air defence is booming, and governments are ready to sign contracts quickly, even for systems that are still being tested."
       ],
       "vocab": [
         {
-          "mot": "to split",
-          "trad": "diviser"
+          "mot": "to revive",
+          "trad": "faire renaître, relancer"
         },
         {
-          "mot": "below the threshold of",
-          "trad": "en dessous du seuil de"
+          "mot": "to scrap",
+          "trad": "supprimer, abandonner"
         },
         {
-          "mot": "attribution",
-          "trad": "l'attribution (identifier l'auteur d'une attaque)"
+          "mot": "a cost-cutting drive",
+          "trad": "une campagne de réduction des coûts"
         },
         {
-          "mot": "to deny any involvement",
-          "trad": "nier toute implication"
+          "mot": "a full-scale invasion",
+          "trad": "une invasion à grande échelle"
         },
         {
-          "mot": "an awkward moment",
-          "trad": "un moment délicat"
+          "mot": "around the clock",
+          "trad": "24 heures sur 24"
         },
         {
-          "mot": "stockpiles",
-          "trad": "les stocks (d'armes, de munitions)"
+          "mot": "a catch",
+          "trad": "un hic, un piège"
         },
         {
-          "mot": "the defence industrial base",
-          "trad": "la base industrielle de défense"
+          "mot": "to field (a capability)",
+          "trad": "déployer, mettre en service"
         },
         {
-          "mot": "at scale",
-          "trad": "à grande échelle"
+          "mot": "to be booming",
+          "trad": "être en plein essor"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "geo",
+      "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Las 93 exigencias del PP para el traspaso de poderes",
-      "url": "https://www.eldiario.es/politica/pp-exige-gobierno-funciones-frenar-gastos-no-aprobar-nombramientos-indultos-detalles-cuentas-2027_1_13720711.html",
+      "titre": "Vox contra la patronal: la inmigración divide a la derecha española",
+      "url": "https://www.eldiario.es/politica/ataques-vox-patronal-contratacion-inmigrantes-primer-escollo-entendimiento-pp_1_13716364.html",
       "texte": [
-        "Apenas una semana después de ganar las elecciones generales del 29 de noviembre, el Partido Popular ha enviado al Gobierno en funciones de Pedro Sánchez un documento con 93 exigencias para organizar el traspaso de poderes. El texto, dividido en ocho apartados, pretende que el Ejecutivo saliente no tome decisiones de calado antes de la investidura de Alberto Núñez Feijóo, prevista para mediados o finales de enero.",
-        "En materia económica, los populares piden frenar los compromisos de gasto extraordinarios o plurianuales y conocer los detalles de la prórroga presupuestaria para 2027. También quieren información sobre el margen fiscal, los avales concedidos a través del ICO y la exposición de organismos como la Sareb. Además, reclaman que no se aprueben nombramientos, indultos ni nuevas subvenciones directas, y que se congelen las operaciones societarias extraordinarias de la SEPI.",
-        "El documento incluye asimismo un protocolo para transmitir la información clasificada del CNI y el estado de las negociaciones europeas, desde el Marco Financiero 2028-2034 hasta la Política Agrícola Común, así como los compromisos de gasto en defensa con la OTAN y la relación con Marruecos.",
-        "La respuesta del Gobierno no se ha hecho esperar: el Ejecutivo asegura que no aceptará exigencias \"ilegales o insidiosas\", aunque preparará un dosier para facilitar el relevo. Mientras tanto, Feijóo intenta cerrar antes de Navidad un acuerdo de coalición con Vox, cuyo líder, Santiago Abascal, no acudió al acto del Día de la Constitución. Las próximas semanas dirán si la transición será tranquila o el primer pulso de una legislatura tensa."
+        "Las negociaciones entre el PP y Vox para formar Gobierno tras las elecciones del 29 de noviembre tropiezan con un obstáculo inesperado: la patronal. En las últimas semanas, Vox ha endurecido sus críticas contra los empresarios, a los que acusa de favorecer la llegada de mano de obra barata procedente de la inmigración para frenar la subida de los salarios.",
+        "El presidente de la CEOE, Antonio Garamendi, había pedido \"dar una oportunidad\" al partido de extrema derecha justo después de los comicios. Ahora, sin embargo, rechaza abiertamente su \"populismo\" y defiende que la inmigración es imprescindible para sectores como la construcción, la hostelería o el campo, que sufren una grave escasez de trabajadores. La patronal incluso apoyó la regularización extraordinaria de migrantes, una medida que en su momento también respaldó el PP.",
+        "Vox, por su parte, intenta seducir al voto obrero. Promueve su propio sindicato, Solidaridad, y defiende la llamada \"remigración\", una propuesta que, según el diario, podría afectar a millones de personas, incluidos españoles nacionalizados. Desde el PP, en cambio, aseguran que ambos partidos tienen políticas migratorias muy parecidas y que el acuerdo \"será muy sencillo\".",
+        "Para el politólogo Lluís Orriols, los ataques de Vox a los empresarios son sobre todo defensivos: buscan proteger su electorado trabajador. De hecho, su programa económico, basado en bajar impuestos y reducir el gasto público, coincide en gran parte con las demandas de la patronal. El reto del futuro Gobierno será conciliar ese discurso con las necesidades reales del mercado laboral, en un país donde muchas empresas ya no encuentran trabajadores."
       ],
       "vocab": [
         {
-          "mot": "el Gobierno en funciones",
-          "trad": "le gouvernement sortant (qui expédie les affaires courantes)"
+          "mot": "la patronal",
+          "trad": "le patronat"
         },
         {
-          "mot": "el traspaso de poderes",
-          "trad": "la passation de pouvoir"
+          "mot": "tropezar con",
+          "trad": "se heurter à, buter sur"
         },
         {
-          "mot": "de calado",
-          "trad": "d'envergure, importantes"
+          "mot": "la mano de obra",
+          "trad": "la main-d'œuvre"
         },
         {
-          "mot": "plurianual",
-          "trad": "pluriannuel"
+          "mot": "los comicios",
+          "trad": "les élections"
         },
         {
-          "mot": "la prórroga presupuestaria",
-          "trad": "la reconduction du budget"
+          "mot": "la escasez",
+          "trad": "la pénurie"
         },
         {
-          "mot": "los avales",
-          "trad": "les garanties (bancaires, de l'État)"
+          "mot": "respaldar",
+          "trad": "soutenir, appuyer"
         },
         {
-          "mot": "no se ha hecho esperar",
-          "trad": "ne s'est pas fait attendre"
+          "mot": "el voto obrero",
+          "trad": "le vote ouvrier"
         },
         {
-          "mot": "el pulso",
-          "trad": "le bras de fer"
+          "mot": "conciliar",
+          "trad": "concilier"
         }
       ]
     }

@@ -1,293 +1,284 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "en": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Prospecter sur un salon professionnel : trade fair, booth, lead…",
+      "type": "Orthographe et prononciation",
+      "titre": "Le -ed du passé : /t/, /d/ ou /ɪd/ ? « shipped », « ordered », « exported »",
       "explication": [
-        "Pour un stage en **business development**, les **salons professionnels** sont un terrain clé : on y rencontre des clients, des distributeurs et des concurrents en deux jours. En anglais, un salon se dit **a trade fair** ou **a trade show**, le stand **a booth** (US) ou **a stand** (UK), et l'entreprise qui expose est **an exhibitor**.",
-        "Le mot le plus important du commercial est **a lead** : un contact qui pourrait devenir client (un prospect). On dit *to generate leads* (générer des contacts), *to qualify a lead* (vérifier s'il est sérieux) et *a hot lead* (un prospect très intéressé). Attention : **a prospect** existe aussi en anglais, mais *lead* est beaucoup plus courant en entreprise.",
-        "Sur le stand, tu dois savoir **to pitch** : présenter ton produit en 30 secondes (*an elevator pitch*). Les phrases utiles : « **What brings you to the show?** » (pour lancer la conversation), « **Would you like a brochure?** », « **Can I scan your badge?** » et, à la fin, « **I'll send you our price list after the show.** »",
-        "**Piège de faux ami** : *a stand* au Royaume-Uni = un stand, mais *a booth* aux États-Unis. Et **un salon** ne se traduit jamais par *a salon* (qui est un salon de coiffure ou de beauté !). D'ailleurs, pour ton activité de barbier, *a barber shop* ou *a grooming salon*."
+        "Au prétérit et au participe passé, la terminaison **-ed** s'écrit toujours pareil, mais se prononce de **trois façons**. C'est une des erreurs qui se remarquent le plus à l'oral chez les francophones : on a tendance à prononcer « ship-ède » ou « or-dé-rède », alors que l'anglais ajoute rarement une syllabe.",
+        "**Règle 1 : /ɪd/ (une syllabe en plus)** seulement après un son **t** ou **d** : *exported* (ex-POR-tid), *wanted*, *needed*, *decided*. Attention : *delivered* finit par un son r, donc pas de syllabe en plus. Retiens : **t ou d → « id »**.",
+        "**Règle 2 : /t/** après un son **sourd** (p, k, f, s, sh, ch, x) : *shipped* (« shipt »), *worked* (« workt »), *checked*, *discussed*, *finished*, *faxed*. **Règle 3 : /d/** dans tous les autres cas (voyelles, l, m, n, r, v, z, g, b) : *ordered* (« orderd »), *signed*, *called*, *delivered*, *agreed*, *received*.",
+        "**Astuce pour l'oral** : enchaîne le -ed avec le mot suivant, sans pause : « We shipped_it yesterday » se dit presque « shiptit ». En réunion, ces petites terminaisons montrent si tu parles du passé ou du présent : *We ship* ≠ *We shipped*. Si tu les avales, ton interlocuteur peut se tromper de temps."
       ],
       "exemples": [
         {
-          "vo": "We are exhibiting at a trade fair in Frankfurt next month.",
-          "fr": "Nous exposons sur un salon à Francfort le mois prochain."
+          "vo": "We shipped the goods on Monday.",
+          "fr": "Nous avons expédié la marchandise lundi."
         },
         {
-          "vo": "Come and visit us at booth B12 in Hall 3.",
-          "fr": "Venez nous voir au stand B12, hall 3."
+          "vo": "The client ordered two hundred units.",
+          "fr": "Le client a commandé deux cents unités."
         },
         {
-          "vo": "The show generated more than eighty leads for our sales team.",
-          "fr": "Le salon a généré plus de quatre-vingts contacts pour notre équipe commerciale."
+          "vo": "Last year, the company exported to twelve countries.",
+          "fr": "L'an dernier, l'entreprise a exporté vers douze pays."
         },
         {
-          "vo": "She pitched our new product to a buyer from a Canadian retail chain.",
-          "fr": "Elle a présenté notre nouveau produit à un acheteur d'une chaîne de distribution canadienne."
+          "vo": "I checked the invoice and called the supplier.",
+          "fr": "J'ai vérifié la facture et appelé le fournisseur."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment dit-on « un salon professionnel » en anglais ?",
+          "question": "Comment se prononce le -ed de « shipped » ?",
           "choix": [
-            "a professional salon",
-            "a trade fair",
-            "a business room"
+            "/t/ (« shipt »)",
+            "/d/ (« shipd »)",
+            "/ɪd/ (« ship-id »)"
           ],
-          "reponse": 1,
-          "explication": "« A trade fair » ou « a trade show ». « A salon » désigne un salon de coiffure ou de beauté : c'est un faux ami."
-        },
-        {
-          "type": "trou",
-          "phrase": "Our company will have a ___ (stand, US English) at the Paris show.",
-          "reponse": [
-            "booth"
-          ],
-          "explication": "En anglais américain, un stand de salon se dit « a booth » (en anglais britannique, on dit aussi « a stand »)."
+          "reponse": 0,
+          "explication": "« Ship » finit par le son sourd p, donc -ed se prononce /t/, sans syllabe en plus."
         },
         {
           "type": "qcm",
-          "question": "Un « hot lead », c'est…",
+          "question": "Dans quel mot le -ed ajoute-t-il une syllabe ?",
           "choix": [
-            "un produit qui se vend très bien",
-            "un prospect très intéressé, prêt à acheter",
-            "un concurrent dangereux"
+            "worked",
+            "exported",
+            "signed"
           ],
           "reponse": 1,
-          "explication": "« A lead » = un contact commercial qui pourrait devenir client. « Hot » = très chaud, très intéressé."
+          "explication": "« Export » finit par un t : après t ou d, -ed se prononce /ɪd/ (ex-POR-tid). « Worked » = /t/, « signed » = /d/."
         },
         {
           "type": "trou",
-          "phrase": "More than 2,000 ___ (exposants) attended the fair this year.",
+          "phrase": "Yesterday we ___ (order) 500 units from our supplier.",
           "reponse": [
-            "exhibitors"
+            "ordered"
           ],
-          "explication": "« An exhibitor » = une entreprise qui expose. Au pluriel : exhibitors. (Le visiteur, lui, c'est « a visitor » ou « an attendee ».)"
+          "explication": "Prétérit régulier : order → ordered. Après le son r, le -ed se prononce /d/ : « orderd », en deux syllabes seulement."
+        },
+        {
+          "type": "qcm",
+          "question": "Comment se prononce le -ed de « needed » ?",
+          "choix": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "reponse": 2,
+          "explication": "« Need » finit par un d : on ajoute une syllabe, « nee-did »."
+        },
+        {
+          "type": "trou",
+          "phrase": "She ___ (discuss) the price with the buyer this morning.",
+          "reponse": [
+            "discussed"
+          ],
+          "explication": "Discuss → discussed. Après le son s, le -ed se prononce /t/ : « discust »."
         },
         {
           "type": "ordre",
-          "fr": "Qu'est-ce qui vous amène au salon ?",
+          "fr": "Nous avons livré la commande hier",
           "mots": [
-            "What",
-            "brings",
-            "you",
-            "to",
+            "yesterday",
             "the",
-            "show"
+            "delivered",
+            "We",
+            "order"
           ],
-          "reponse": "What brings you to the show"
-        },
-        {
-          "type": "ordre",
-          "fr": "Je vous enverrai notre liste de prix après le salon",
-          "mots": [
-            "I'll",
-            "send",
-            "you",
-            "our",
-            "price",
-            "list",
-            "after",
-            "the",
-            "show"
-          ],
-          "reponse": "I'll send you our price list after the show"
+          "reponse": "We delivered the order yesterday"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a trade fair",
-        "trad": "un salon professionnel",
-        "exemple": "The biggest food trade fair in Europe takes place in Cologne."
+        "mot": "a warehouse",
+        "trad": "un entrepôt",
+        "exemple": "The goods are stored in a warehouse near the port."
       },
       {
-        "mot": "a booth",
-        "trad": "un stand (de salon)",
-        "exemple": "Our booth was busy all day long."
+        "mot": "a receipt",
+        "trad": "un reçu, un justificatif (le p est muet)",
+        "exemple": "Please keep the receipt for your expense report."
       },
       {
-        "mot": "an exhibitor",
-        "trad": "un exposant",
-        "exemple": "Exhibitors must set up their stands the day before the opening."
+        "mot": "a debt",
+        "trad": "une dette (le b est muet)",
+        "exemple": "The company paid off its debt in three years."
       },
       {
-        "mot": "a lead",
-        "trad": "un contact commercial, un prospect",
-        "exemple": "We collected forty new leads on the first day."
+        "mot": "a schedule",
+        "trad": "un planning, un calendrier",
+        "exemple": "The delivery schedule has changed because of the strike."
       },
       {
-        "mot": "to pitch",
-        "trad": "présenter (un produit, une idée) pour convaincre",
-        "exemple": "You have thirty seconds to pitch your product to the buyer."
+        "mot": "a business",
+        "trad": "une entreprise, une activité (2 syllabes : BIZ-ness)",
+        "exemple": "I run a small barber business on the side."
       }
     ],
     "oral": {
       "repeter": [
-        "Hello! What brings you to the show today?",
-        "Come and visit us at booth B12.",
-        "I'll send you our price list after the show."
+        "We shipped the order on Monday.",
+        "I checked the receipt and called the warehouse.",
+        "Last year, we exported to twelve countries."
       ],
-      "question": "Imagine you are on your company's booth at a trade fair. A buyer stops in front of you. Pitch your product (or your barber services!) in 30 seconds.",
-      "aide": "Structure ton pitch en 3 temps : qui tu es (« I work for… / I'm a barber based in Rennes »), ce que tu proposes et ce qui te rend différent (« What makes us different is… »), puis une question pour garder le contact (« Can I get your business card? »). Parle lentement et souris : à l'oral, la clarté compte plus que la vitesse."
+      "question": "Tell me about something you finished or decided recently: a project, an application, a new haircut style… What did you do, step by step?",
+      "aide": "Raconte au prétérit et concentre-toi sur les terminaisons : « I applied… » (/d/), « I worked… » (/t/), « I decided… » (/ɪd/). Exagère un peu le -ed au début, puis enchaîne naturellement. Enregistre-toi et vérifie que l'on entend bien le passé."
     },
     "ecrit": {
-      "sujet": "Tu as rencontré une acheteuse irlandaise, Ms O'Brien, sur le stand de ton entreprise (une PME bretonne qui fabrique des cidres) au salon SIAL à Paris. Écris-lui un e-mail de 80 à 100 mots : remercie-la de sa visite, rappelle ce qui l'intéressait, envoie la liste de prix en pièce jointe et propose un appel la semaine prochaine.",
+      "sujet": "Tu fais ton stage dans une PME bretonne qui exporte des biscuits. Un client canadien, Mr Taylor, se plaint de ne pas avoir reçu sa commande. Écris-lui un e-mail de 80 à 100 mots : explique ce que tu as vérifié, ce qui s'est passé (retard à l'entrepôt), quand la commande a été expédiée et quand elle arrivera.",
       "mots_imposes": [
-        "booth",
-        "trade fair",
-        "to follow up"
+        "warehouse",
+        "shipped",
+        "schedule"
       ],
-      "conseils": "Commence par « Dear Ms O'Brien, ». Phrases utiles : « Thank you for visiting our booth at… », « As promised, please find attached… », « I would like to follow up with a short call next week. ». Termine par « Best regards, » et ton nom."
+      "conseils": "Utilise le prétérit pour raconter ce qui s'est passé : « I checked… », « The order was delayed at our warehouse… », « It was shipped on… ». Commence par « Dear Mr Taylor, », excuse-toi une fois (« We apologise for the delay »), puis termine par « Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Prospectar en una feria comercial : el stand, el expositor, captar clientes…",
+      "type": "Orthographe et prononciation",
+      "titre": "La tilde diacrítica : él/el, sí/si, más/mas, aún/aun, por qué/porque",
       "explication": [
-        "En espagnol, un salon professionnel se dit **una feria comercial** (ou **una feria de muestras**, ou simplement **un salón** pour certains secteurs : *el Salón del Automóvil*). Les grands rendez-vous ont lieu dans **el recinto ferial** (le parc des expositions), comme IFEMA à Madrid ou Fira de Barcelona.",
-        "Les acteurs : **el expositor** (l'entreprise qui expose, mais aussi le présentoir !), **el visitante profesional** et **el comprador**. Sur le stand (**el stand** ou **el puesto**), on distribue **folletos** (brochures) et on échange des **tarjetas de visita**. Attention : en Amérique latine, on dit souvent **tarjeta de presentación**.",
-        "Le but d'une feria est de **captar clientes** (attirer, gagner des clients) et de **cerrar acuerdos** (conclure des accords). Après le salon, on **hace un seguimiento** (on relance) des contacts. Pour engager la conversation : « **¿Conoce ya nuestros productos?** » ou « **¿Qué le trae por la feria?** »",
-        "**Piège** : *el expositor* n'est pas « l'exposé » (qui se dit *la presentación* ou *la ponencia*). Et *una feria* ne veut pas dire seulement « une fête foraine » : dans un contexte pro, c'est toujours un salon."
+        "La semaine dernière, tu as vu les règles générales de l'accent écrit (agudas, llanas, esdrújulas). Aujourd'hui, l'exception : la **tilde diacrítica**. Elle ne change pas la prononciation, elle sert à **distinguer deux mots qui s'écrivent pareil** mais n'ont pas le même sens. Même à un bon niveau, c'est la faute qui saute aux yeux dans un e-mail professionnel.",
+        "Les paires essentielles : **él** (il, lui) / **el** (le) ; **tú** (tu, toi) / **tu** (ton, ta) ; **mí** (moi) / **mi** (mon, ma) ; **sí** (oui, soi) / **si** (si) ; **más** (plus) / **mas** (mais, littéraire) ; **té** (thé) / **te** (te) ; **sé** (je sais, sois) / **se** (se). Attention : **ti** ne prend **jamais** d'accent (*para ti*).",
+        "**Aún / aun** : *aún* = **todavía** (encore, toujours) → *Aún no ha llegado el pedido*. *aun* = **incluso** (même) → *Aun así, firmaremos*. Astuce : si tu peux remplacer par *todavía*, mets l'accent.",
+        "**Por qué / porque / porqué / por que** : **por qué** pour la question, directe ou indirecte (*¿Por qué no ha pagado? / No sé por qué no ha pagado*) ; **porque** pour la réponse (parce que) ; **el porqué** = la raison (nom, avec article). Depuis 2010, la RAE recommande aussi d'écrire **solo** sans accent, même quand il signifie *solamente*."
       ],
       "exemples": [
         {
-          "vo": "Este año vamos a participar como expositores en Fruit Attraction, en Madrid.",
-          "fr": "Cette année, nous allons participer en tant qu'exposants à Fruit Attraction, à Madrid."
+          "vo": "Él firmó el contrato ayer.",
+          "fr": "Il a signé le contrat hier."
         },
         {
-          "vo": "Nuestro stand está en el pabellón 8 del recinto ferial.",
-          "fr": "Notre stand se trouve dans le hall 8 du parc des expositions."
+          "vo": "Le pregunté si aceptaba el descuento y me dijo que sí.",
+          "fr": "Je lui ai demandé s'il acceptait la remise et il m'a dit que oui."
         },
         {
-          "vo": "En dos días conseguimos más de cien tarjetas de visita.",
-          "fr": "En deux jours, nous avons récupéré plus de cent cartes de visite."
+          "vo": "Aún no hemos recibido el pago.",
+          "fr": "Nous n'avons toujours pas reçu le paiement."
         },
         {
-          "vo": "Las ferias siguen siendo la mejor forma de captar clientes en el extranjero.",
-          "fr": "Les salons restent le meilleur moyen de gagner des clients à l'étranger."
+          "vo": "No sé por qué el envío llega tarde, pero te explicaré el porqué mañana.",
+          "fr": "Je ne sais pas pourquoi la livraison arrive en retard, mais je t'expliquerai la raison demain."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment dit-on « le parc des expositions » ?",
+          "question": "No sé ___ el envío llega tarde.",
           "choix": [
-            "el parque de exposición",
-            "el recinto ferial",
-            "la sala de muestras"
+            "porque",
+            "por qué",
+            "porqué"
           ],
           "reponse": 1,
-          "explication": "« El recinto ferial » = le lieu où se tiennent les ferias (IFEMA à Madrid, Fira de Barcelona…)."
+          "explication": "C'est une question indirecte (« je ne sais pas pourquoi ») : on écrit « por qué », en deux mots avec accent."
         },
         {
           "type": "trou",
-          "phrase": "Más de 500 ___ (exposants) presentan sus productos en la feria.",
+          "phrase": "Le pregunté si estaba de acuerdo y me dijo que ___ (oui).",
           "reponse": [
-            "expositores"
+            "sí"
           ],
-          "explication": "« El expositor » = l'exposant. Pluriel : los expositores. (Ce n'est pas « l'exposé », qui se dit la presentación.)"
+          "explication": "« Sí » (oui) prend un accent, contrairement à « si » (conjonction : si, au cas où)."
         },
         {
           "type": "qcm",
-          "question": "Au Mexique, ta « carte de visite » s'appelle souvent…",
+          "question": "Este pedido es para ___ (toi).",
           "choix": [
-            "la tarjeta de presentación",
-            "la carta de visita",
-            "el billete de negocios"
+            "tí",
+            "ti",
+            "tu"
           ],
-          "reponse": 0,
-          "explication": "En Espagne : la tarjeta de visita. En Amérique latine (Mexique, Colombie…) : la tarjeta de presentación. « Carta » = lettre, à éviter ici."
+          "reponse": 1,
+          "explication": "« Ti » ne prend jamais d'accent : il n'existe pas d'autre mot « ti » à distinguer. « Tu » = ton, ta."
         },
         {
           "type": "trou",
-          "phrase": "El objetivo de la feria es ___ (attirer) nuevos clientes en Latinoamérica.",
+          "phrase": "___ (lui) es el responsable de exportación.",
           "reponse": [
-            "captar",
-            "atraer"
+            "Él",
+            "él"
           ],
-          "explication": "« Captar clientes » est l'expression la plus courante en commerce. « Atraer » est aussi correct."
+          "explication": "Pronom personnel « él » (il, lui) avec accent, à distinguer de l'article « el »."
+        },
+        {
+          "type": "qcm",
+          "question": "Comment écrire « Le camion n'est toujours pas arrivé » ?",
+          "choix": [
+            "Aun no ha llegado el camión.",
+            "Aún no ha llegado el camión.",
+            "Aún no a llegado el camión."
+          ],
+          "reponse": 1,
+          "explication": "« Aún » = todavía (toujours, encore) → accent. Et « ha llegado » s'écrit avec h (verbe haber)."
         },
         {
           "type": "ordre",
-          "fr": "Notre stand se trouve dans le hall 8",
+          "fr": "Je ne sais pas pourquoi le client n'a pas payé",
           "mots": [
-            "Nuestro",
-            "stand",
-            "está",
-            "en",
+            "cliente",
+            "sé",
+            "pagado",
+            "No",
+            "qué",
+            "ha",
             "el",
-            "pabellón",
-            "8"
+            "no",
+            "por"
           ],
-          "reponse": "Nuestro stand está en el pabellón 8"
-        },
-        {
-          "type": "ordre",
-          "fr": "Je vous laisse notre brochure et ma carte de visite",
-          "mots": [
-            "Le",
-            "dejo",
-            "nuestro",
-            "folleto",
-            "y",
-            "mi",
-            "tarjeta",
-            "de",
-            "visita"
-          ],
-          "reponse": "Le dejo nuestro folleto y mi tarjeta de visita"
+          "reponse": "No sé por qué el cliente no ha pagado"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la feria comercial",
-        "trad": "le salon professionnel",
-        "exemple": "La feria comercial de Valencia reúne a empresas de todo el Mediterráneo."
+        "mot": "el almacén",
+        "trad": "l'entrepôt",
+        "exemple": "La mercancía está en el almacén del puerto de Valencia."
       },
       {
-        "mot": "el expositor",
-        "trad": "l'exposant (ou le présentoir)",
-        "exemple": "Los expositores deben montar su stand el día anterior."
+        "mot": "el recibo",
+        "trad": "le reçu",
+        "exemple": "Guarda el recibo para la nota de gastos."
       },
       {
-        "mot": "la tarjeta de visita",
-        "trad": "la carte de visite",
-        "exemple": "¿Me da su tarjeta de visita? Le escribiré la semana que viene."
+        "mot": "la deuda",
+        "trad": "la dette",
+        "exemple": "La empresa ha reducido su deuda a la mitad."
       },
       {
-        "mot": "el folleto",
-        "trad": "la brochure, le dépliant",
-        "exemple": "Hemos impreso quinientos folletos en español para la feria."
+        "mot": "el pedido",
+        "trad": "la commande",
+        "exemple": "Aún no hemos recibido el pedido de la semana pasada."
       },
       {
-        "mot": "captar clientes",
-        "trad": "attirer, gagner des clients",
-        "exemple": "Nuestra prioridad este año es captar clientes en Chile y Perú."
+        "mot": "la cotización",
+        "trad": "la cotation (en Bourse) ; les cotisations sociales",
+        "exemple": "La cotización de la empresa subió un 3 % tras el anuncio."
       }
     ],
     "oral": {
       "repeter": [
-        "Buenos días, ¿qué le trae por la feria?",
-        "Le dejo nuestro folleto y mi tarjeta de visita.",
-        "Nuestro objetivo es captar clientes en Latinoamérica."
+        "Él dice que sí, pero aún no ha firmado.",
+        "No sé por qué el pedido llega tarde.",
+        "Este recibo es para ti."
       ],
-      "question": "Imagina que estás en el stand de tu empresa en una feria comercial en Madrid. Un comprador mexicano se acerca. ¿Cómo le presentas tu producto y cómo consigues sus datos de contacto?",
-      "aide": "Utilise le vouvoiement (usted) avec un acheteur : « ¿Conoce usted nuestra marca? ». Enchaîne présentation du produit, un avantage concret (precio, calidad, plazo de entrega) puis demande sa carte : « ¿Me permite su tarjeta? ». Vise 45 secondes sans t'arrêter."
+      "question": "¿Por qué elegiste estudiar LEA y qué te gustaría hacer después? Explica tus razones con «porque».",
+      "aide": "Réponds en deux ou trois idées, chacune avec « porque » (« Elegí LEA porque… »). Pour gagner en fluidité, utilise des connecteurs : « además », « sin embargo », « por eso ». Tu peux finir par ton projet de stage ou ton activité de barbier."
     },
     "ecrit": {
-      "sujet": "Après la feria Alimentaria de Barcelone, écris un e-mail de 80 à 100 mots à Doña Lucía Herrera, acheteuse d'une chaîne de supermarchés colombienne, rencontrée sur le stand de ton entreprise de galettes bretonnes. Remercie-la de sa visite, joins le catalogue et les prix, et propose un appel vidéo pour parler d'une première commande.",
+      "sujet": "Tu fais ton stage chez un exportateur breton. Un client de Séville, Sr. Ruiz, demande pourquoi sa commande n'est pas encore arrivée. Écris-lui un e-mail de 80 à 100 mots : explique la raison du retard (problème à l'entrepôt), confirme la nouvelle date de livraison et propose une petite compensation.",
       "mots_imposes": [
-        "la feria",
-        "el stand",
-        "captar"
+        "aún",
+        "por qué",
+        "el pedido"
       ],
-      "conseils": "Commence par « Estimada señora Herrera: ». Phrases utiles : « Le agradezco su visita a nuestro stand durante la feria… », « Le adjunto nuestro catálogo y la lista de precios », « ¿Le vendría bien una videollamada el próximo martes? ». Termine par « Atentamente, »."
+      "conseils": "Commence par « Estimado Sr. Ruiz: » (deux-points en espagnol). Phrases utiles : « Le escribo para explicarle por qué… », « Aún no ha salido de nuestro almacén porque… », « Como compensación, le ofrecemos… ». Termine par « Atentamente, ». Relis chaque él/el, sí/si, aún/aun."
     }
   }
 }

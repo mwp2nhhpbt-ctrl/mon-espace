@@ -1,202 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-01",
-      "en": {
-        "titre": "Se faire payer à l'international : payment terms, overdue, wire transfer…",
-        "mots": [
-          {
-            "mot": "payment terms",
-            "trad": "les conditions de paiement",
-            "exemple": "We offer payment terms of 60 days to our regular customers."
-          },
-          {
-            "mot": "overdue",
-            "trad": "en retard (paiement)",
-            "exemple": "Three invoices are still overdue."
-          },
-          {
-            "mot": "a wire transfer",
-            "trad": "un virement bancaire",
-            "exemple": "The wire transfer should reach your account tomorrow."
-          },
-          {
-            "mot": "a letter of credit",
-            "trad": "un crédit documentaire",
-            "exemple": "For this new market, we require a letter of credit."
-          },
-          {
-            "mot": "cash flow",
-            "trad": "la trésorerie, les flux de trésorerie",
-            "exemple": "Late payments hurt a small company's cash flow."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Net 30 » sur une facture veut dire…",
-            "choix": [
-              "30 % de remise",
-              "à payer sous 30 jours",
-              "30 euros de frais"
-            ],
-            "reponse": 1,
-            "explication": "Net 30 = le montant total est à payer dans les 30 jours."
-          },
-          {
-            "type": "trou",
-            "phrase": "The invoice was due on 15 November, so it is now ___ (en retard).",
-            "reponse": [
-              "overdue",
-              "past due"
-            ],
-            "explication": "Overdue (ou past due) = non payé après la date d'échéance."
-          },
-          {
-            "type": "qcm",
-            "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
-            "choix": [
-              "a letter of credit",
-              "a purchase order",
-              "a receipt"
-            ],
-            "reponse": 0,
-            "explication": "A letter of credit (crédit documentaire) : la banque s'engage à payer si les documents sont conformes."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous facturons des frais de retard de 2 %",
-            "mots": [
-              "a",
-              "We",
-              "late",
-              "charge",
-              "2%",
-              "fee"
-            ],
-            "reponse": "We charge a 2% late fee"
-          },
-          {
-            "type": "trou",
-            "phrase": "Please send the remaining ___ (solde dû) by Friday.",
-            "reponse": [
-              "outstanding balance",
-              "balance"
-            ],
-            "explication": "The outstanding balance = la somme qui reste à payer."
-          },
-          {
-            "type": "qcm",
-            "question": "« Our cash flow is tight this month » signifie…",
-            "choix": [
-              "Nos ventes explosent ce mois-ci",
-              "Notre trésorerie est tendue ce mois-ci",
-              "Nos prix sont trop bas ce mois-ci"
-            ],
-            "reponse": 1,
-            "explication": "Cash flow = les entrées et sorties d'argent, la trésorerie. Tight = serré, tendu."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Cobrar y pagar en una empresa : el plazo de pago, el impago, la transferencia…",
-        "mots": [
-          {
-            "mot": "el plazo de pago",
-            "trad": "le délai de paiement",
-            "exemple": "Negociamos un plazo de pago de 45 días."
-          },
-          {
-            "mot": "la transferencia bancaria",
-            "trad": "le virement bancaire",
-            "exemple": "La transferencia bancaria tarda uno o dos días."
-          },
-          {
-            "mot": "el impago",
-            "trad": "l'impayé, le non-paiement",
-            "exemple": "Un solo impago puede poner en peligro a una pyme."
-          },
-          {
-            "mot": "el anticipo",
-            "trad": "l'acompte",
-            "exemple": "El cliente ya ha pagado el anticipo."
-          },
-          {
-            "mot": "el tipo de cambio",
-            "trad": "le taux de change",
-            "exemple": "El tipo de cambio entre el euro y el dólar ha bajado."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Todavía no hemos cobrado » signifie…",
-            "choix": [
-              "Nous n'avons pas encore payé",
-              "Nous n'avons pas encore été payés",
-              "Nous n'avons pas encore commandé"
-            ],
-            "reponse": 1,
-            "explication": "Cobrar = recevoir l'argent, encaisser. Pagar = payer."
-          },
-          {
-            "type": "trou",
-            "phrase": "Le enviaremos el dinero por ___ (virement) bancaria.",
-            "reponse": [
-              "transferencia"
-            ],
-            "explication": "La transferencia bancaria = le virement bancaire."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment dit-on « un impayé » ?",
-            "choix": [
-              "un impago",
-              "un despago",
-              "un sinpago"
-            ],
-            "reponse": 0,
-            "explication": "El impago = le non-paiement. Le verbe correspondant : no pagar / dejar de pagar."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le délai de paiement est de soixante jours",
-            "mots": [
-              "de",
-              "El",
-              "es",
-              "plazo",
-              "sesenta",
-              "pago",
-              "días",
-              "de"
-            ],
-            "reponse": "El plazo de pago es de sesenta días"
-          },
-          {
-            "type": "trou",
-            "phrase": "Antes de fabricar, pedimos un ___ (acompte) del 30 %.",
-            "reponse": [
-              "anticipo",
-              "adelanto"
-            ],
-            "explication": "El anticipo (ou el adelanto) = l'acompte versé à l'avance."
-          },
-          {
-            "type": "qcm",
-            "question": "« La empresa facturó 3 millones de euros » veut dire…",
-            "choix": [
-              "L'entreprise a envoyé 3 millions de factures",
-              "L'entreprise a réalisé 3 millions d'euros de chiffre d'affaires",
-              "L'entreprise doit 3 millions d'euros"
-            ],
-            "reponse": 1,
-            "explication": "Facturar = réaliser un chiffre d'affaires (la facturación)."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-02",
       "en": {
         "titre": "Nom ou verbe ? L'accent qui change tout : an IMport / to imPORT",
@@ -1370,6 +1174,200 @@
               "visita"
             ],
             "reponse": "Le dejo nuestro folleto y mi tarjeta de visita"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "en": {
+        "titre": "Le -ed du passé : /t/, /d/ ou /ɪd/ ? « shipped », « ordered », « exported »",
+        "mots": [
+          {
+            "mot": "a warehouse",
+            "trad": "un entrepôt",
+            "exemple": "The goods are stored in a warehouse near the port."
+          },
+          {
+            "mot": "a receipt",
+            "trad": "un reçu, un justificatif (le p est muet)",
+            "exemple": "Please keep the receipt for your expense report."
+          },
+          {
+            "mot": "a debt",
+            "trad": "une dette (le b est muet)",
+            "exemple": "The company paid off its debt in three years."
+          },
+          {
+            "mot": "a schedule",
+            "trad": "un planning, un calendrier",
+            "exemple": "The delivery schedule has changed because of the strike."
+          },
+          {
+            "mot": "a business",
+            "trad": "une entreprise, une activité (2 syllabes : BIZ-ness)",
+            "exemple": "I run a small barber business on the side."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Comment se prononce le -ed de « shipped » ?",
+            "choix": [
+              "/t/ (« shipt »)",
+              "/d/ (« shipd »)",
+              "/ɪd/ (« ship-id »)"
+            ],
+            "reponse": 0,
+            "explication": "« Ship » finit par le son sourd p, donc -ed se prononce /t/, sans syllabe en plus."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quel mot le -ed ajoute-t-il une syllabe ?",
+            "choix": [
+              "worked",
+              "exported",
+              "signed"
+            ],
+            "reponse": 1,
+            "explication": "« Export » finit par un t : après t ou d, -ed se prononce /ɪd/ (ex-POR-tid). « Worked » = /t/, « signed » = /d/."
+          },
+          {
+            "type": "trou",
+            "phrase": "Yesterday we ___ (order) 500 units from our supplier.",
+            "reponse": [
+              "ordered"
+            ],
+            "explication": "Prétérit régulier : order → ordered. Après le son r, le -ed se prononce /d/ : « orderd », en deux syllabes seulement."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment se prononce le -ed de « needed » ?",
+            "choix": [
+              "/t/",
+              "/d/",
+              "/ɪd/"
+            ],
+            "reponse": 2,
+            "explication": "« Need » finit par un d : on ajoute une syllabe, « nee-did »."
+          },
+          {
+            "type": "trou",
+            "phrase": "She ___ (discuss) the price with the buyer this morning.",
+            "reponse": [
+              "discussed"
+            ],
+            "explication": "Discuss → discussed. Après le son s, le -ed se prononce /t/ : « discust »."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous avons livré la commande hier",
+            "mots": [
+              "yesterday",
+              "the",
+              "delivered",
+              "We",
+              "order"
+            ],
+            "reponse": "We delivered the order yesterday"
+          }
+        ]
+      },
+      "es": {
+        "titre": "La tilde diacrítica : él/el, sí/si, más/mas, aún/aun, por qué/porque",
+        "mots": [
+          {
+            "mot": "el almacén",
+            "trad": "l'entrepôt",
+            "exemple": "La mercancía está en el almacén del puerto de Valencia."
+          },
+          {
+            "mot": "el recibo",
+            "trad": "le reçu",
+            "exemple": "Guarda el recibo para la nota de gastos."
+          },
+          {
+            "mot": "la deuda",
+            "trad": "la dette",
+            "exemple": "La empresa ha reducido su deuda a la mitad."
+          },
+          {
+            "mot": "el pedido",
+            "trad": "la commande",
+            "exemple": "Aún no hemos recibido el pedido de la semana pasada."
+          },
+          {
+            "mot": "la cotización",
+            "trad": "la cotation (en Bourse) ; les cotisations sociales",
+            "exemple": "La cotización de la empresa subió un 3 % tras el anuncio."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "No sé ___ el envío llega tarde.",
+            "choix": [
+              "porque",
+              "por qué",
+              "porqué"
+            ],
+            "reponse": 1,
+            "explication": "C'est une question indirecte (« je ne sais pas pourquoi ») : on écrit « por qué », en deux mots avec accent."
+          },
+          {
+            "type": "trou",
+            "phrase": "Le pregunté si estaba de acuerdo y me dijo que ___ (oui).",
+            "reponse": [
+              "sí"
+            ],
+            "explication": "« Sí » (oui) prend un accent, contrairement à « si » (conjonction : si, au cas où)."
+          },
+          {
+            "type": "qcm",
+            "question": "Este pedido es para ___ (toi).",
+            "choix": [
+              "tí",
+              "ti",
+              "tu"
+            ],
+            "reponse": 1,
+            "explication": "« Ti » ne prend jamais d'accent : il n'existe pas d'autre mot « ti » à distinguer. « Tu » = ton, ta."
+          },
+          {
+            "type": "trou",
+            "phrase": "___ (lui) es el responsable de exportación.",
+            "reponse": [
+              "Él",
+              "él"
+            ],
+            "explication": "Pronom personnel « él » (il, lui) avec accent, à distinguer de l'article « el »."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment écrire « Le camion n'est toujours pas arrivé » ?",
+            "choix": [
+              "Aun no ha llegado el camión.",
+              "Aún no ha llegado el camión.",
+              "Aún no a llegado el camión."
+            ],
+            "reponse": 1,
+            "explication": "« Aún » = todavía (toujours, encore) → accent. Et « ha llegado » s'écrit avec h (verbe haber)."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je ne sais pas pourquoi le client n'a pas payé",
+            "mots": [
+              "cliente",
+              "sé",
+              "pagado",
+              "No",
+              "qué",
+              "ha",
+              "el",
+              "no",
+              "por"
+            ],
+            "reponse": "No sé por qué el cliente no ha pagado"
           }
         ]
       }
