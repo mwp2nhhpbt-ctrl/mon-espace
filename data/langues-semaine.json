@@ -1,199 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-02",
-      "en": {
-        "titre": "Nom ou verbe ? L'accent qui change tout : an IMport / to imPORT",
-        "mots": [
-          {
-            "mot": "a tariff",
-            "trad": "un droit de douane",
-            "exemple": "The new tariff makes our products more expensive in the US."
-          },
-          {
-            "mot": "a trade deficit",
-            "trad": "un déficit commercial",
-            "exemple": "The country imports more than it exports, so it has a trade deficit."
-          },
-          {
-            "mot": "a contract",
-            "trad": "un contrat",
-            "exemple": "We signed a three-year contract with a German distributor."
-          },
-          {
-            "mot": "a discount",
-            "trad": "une remise, une réduction",
-            "exemple": "We can offer a 10% discount on orders over 500 units."
-          },
-          {
-            "mot": "an increase",
-            "trad": "une hausse, une augmentation",
-            "exemple": "The increase in energy prices hit our margins."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Dans « We need to import more steel », où est l'accent de import ?",
-            "choix": [
-              "IM-port",
-              "im-PORT",
-              "les deux syllabes pareil"
-            ],
-            "reponse": 1,
-            "explication": "Ici import est un verbe (to import), donc l'accent est derrière : im-PORT."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans « a 5% increase in sales », comment prononce-t-on increase ?",
-            "choix": [
-              "IN-crease",
-              "in-CREASE",
-              "ça dépend de l'accent britannique ou américain"
-            ],
-            "reponse": 0,
-            "explication": "An increase est un nom : accent devant, IN-crease. Le verbe se dit in-CREASE."
-          },
-          {
-            "type": "trou",
-            "phrase": "Sales ___ (augmenter, au passé) by 12% last quarter.",
-            "reponse": [
-              "increased",
-              "rose",
-              "went up"
-            ],
-            "explication": "Increased est un verbe : on dit in-CREASED. Rose et went up sont aussi corrects."
-          },
-          {
-            "type": "qcm",
-            "question": "Où tombe l'accent dans « economic » ?",
-            "choix": [
-              "E-co-no-mic",
-              "e-CO-no-mic",
-              "e-co-NO-mic"
-            ],
-            "reponse": 2,
-            "explication": "Avec le suffixe -ic, l'accent tombe sur la syllabe juste avant : eco-NO-mic. Mais e-CO-nomy pour le nom."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous exportons la moitié de notre production",
-            "mots": [
-              "half",
-              "We",
-              "our",
-              "export",
-              "production",
-              "of"
-            ],
-            "reponse": "We export half of our production"
-          },
-          {
-            "type": "trou",
-            "phrase": "Our main ___ (produits exportés, nom au pluriel) are wine and cheese.",
-            "reponse": [
-              "exports"
-            ],
-            "explication": "Exports est ici un nom : accent devant, EX-ports. Le verbe se dit ex-PORT."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Agudas, llanas, esdrújulas : savoir où mettre l'accent écrit",
-        "mots": [
-          {
-            "mot": "el arancel",
-            "trad": "le droit de douane",
-            "exemple": "El nuevo arancel encarece nuestros productos en Estados Unidos."
-          },
-          {
-            "mot": "el déficit comercial",
-            "trad": "le déficit commercial",
-            "exemple": "El país importa más de lo que exporta y tiene un déficit comercial."
-          },
-          {
-            "mot": "el balance",
-            "trad": "le bilan (comptable)",
-            "exemple": "El balance del año muestra una buena situación financiera."
-          },
-          {
-            "mot": "la licitación",
-            "trad": "l'appel d'offres",
-            "exemple": "Nos presentamos a una licitación pública en Valencia."
-          },
-          {
-            "mot": "el crédito",
-            "trad": "le crédit, le prêt",
-            "exemple": "El banco nos concedió un crédito para comprar maquinaria."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Quel mot est mal écrit ?",
-            "choix": [
-              "el camion",
-              "la canción",
-              "el café"
-            ],
-            "reponse": 0,
-            "explication": "Camión est une aguda qui finit par -n : elle prend une tilde."
-          },
-          {
-            "type": "trou",
-            "phrase": "Los ___ (examen, au pluriel) de aduana son más estrictos este año.",
-            "reponse": [
-              "exámenes"
-            ],
-            "explication": "Examen est une llana en -n (pas de tilde), mais exámenes devient esdrújula : tilde obligatoire."
-          },
-          {
-            "type": "qcm",
-            "question": "Pourquoi « licitación » porte une tilde, mais pas « licitaciones » ?",
-            "choix": [
-              "Le pluriel n'a jamais de tilde",
-              "Au pluriel, le mot devient une llana terminée par -s",
-              "C'est une exception à apprendre par cœur"
-            ],
-            "reponse": 1,
-            "explication": "Li-ci-ta-CIO-nes : l'accent est sur l'avant-dernière syllabe et le mot finit par -s, donc pas de tilde."
-          },
-          {
-            "type": "trou",
-            "phrase": "Nuestra empresa exporta a más de veinte ___ (pays).",
-            "reponse": [
-              "países"
-            ],
-            "explication": "Pa-Í-ses : le i accentué à côté du a forme un hiatus, il garde sa tilde comme dans país."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le chiffre d'affaires a augmenté le trimestre dernier",
-            "mots": [
-              "trimestre",
-              "La",
-              "aumentó",
-              "pasado",
-              "facturación",
-              "el"
-            ],
-            "reponse": "La facturación aumentó el trimestre pasado"
-          },
-          {
-            "type": "qcm",
-            "question": "Lequel de ces mots est une esdrújula ?",
-            "choix": [
-              "el arancel",
-              "el balance",
-              "el crédito"
-            ],
-            "reponse": 2,
-            "explication": "CRÉ-di-to : accent sur l'antépénultième, donc esdrújula avec tilde. Arancel est aguda, balance est llana."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-03",
       "en": {
         "titre": "Rapporter ce qu'on t'a dit : « She said the order was late »",
@@ -1368,6 +1175,199 @@
               "por"
             ],
             "reponse": "No sé por qué el cliente no ha pagado"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "en": {
+        "titre": "Must, have to, don't have to, mustn't : obligation ou interdiction ?",
+        "mots": [
+          {
+            "mot": "a requirement",
+            "trad": "une exigence, une condition requise",
+            "exemple": "Fluent Spanish is a requirement for this internship."
+          },
+          {
+            "mot": "compliance",
+            "trad": "la conformité (aux règles)",
+            "exemple": "The compliance team checks every new contract."
+          },
+          {
+            "mot": "a customs declaration",
+            "trad": "une déclaration en douane",
+            "exemple": "You have to fill in a customs declaration for goods leaving the EU."
+          },
+          {
+            "mot": "a penalty",
+            "trad": "une pénalité, une sanction financière",
+            "exemple": "The contract includes a penalty for late delivery."
+          },
+          {
+            "mot": "a warranty",
+            "trad": "une garantie (sur un produit)",
+            "exemple": "The machine comes with a two-year warranty."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Vous n'êtes pas obligé de venir à la réunion. »",
+            "choix": [
+              "You mustn't come to the meeting.",
+              "You don't have to come to the meeting.",
+              "You haven't to come to the meeting."
+            ],
+            "reponse": 1,
+            "explication": "Absence d'obligation = don't have to. « Mustn't » serait une interdiction, et « haven't to » n'existe pas."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase exprime une INTERDICTION ?",
+            "choix": [
+              "Visitors mustn't take photos in the factory.",
+              "Visitors don't have to take photos in the factory.",
+              "Visitors should take photos in the factory."
+            ],
+            "reponse": 0,
+            "explication": "Mustn't = il est interdit de. Don't have to = ce n'est pas obligatoire."
+          },
+          {
+            "type": "trou",
+            "phrase": "Last year, the company ___ (devoir) pay a penalty for late delivery.",
+            "reponse": [
+              "had to"
+            ],
+            "explication": "Must n'a pas de passé : on utilise had to."
+          },
+          {
+            "type": "qcm",
+            "question": "Choisis la forme correcte : « She ___ renew her visa before March. »",
+            "choix": [
+              "have to",
+              "has to",
+              "musts"
+            ],
+            "reponse": 1,
+            "explication": "À la 3e personne du singulier, have devient has. Must, lui, ne prend jamais de -s."
+          },
+          {
+            "type": "trou",
+            "phrase": "From next year, exporters ___ (devront) comply with the new rules.",
+            "reponse": [
+              "will have to"
+            ],
+            "explication": "Pour le futur, must devient will have to."
+          },
+          {
+            "type": "ordre",
+            "fr": "Tu devrais vérifier la garantie avant de signer",
+            "mots": [
+              "check",
+              "signing",
+              "You",
+              "the",
+              "before",
+              "should",
+              "warranty"
+            ],
+            "reponse": "You should check the warranty before signing"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Cuando, en cuanto, antes de que + subjonctif : parler du futur",
+        "mots": [
+          {
+            "mot": "la aduana",
+            "trad": "la douane",
+            "exemple": "La mercancía está bloqueada en la aduana de Algeciras."
+          },
+          {
+            "mot": "el requisito",
+            "trad": "l'exigence, la condition requise",
+            "exemple": "Hablar inglés es un requisito para el puesto."
+          },
+          {
+            "mot": "la garantía",
+            "trad": "la garantie",
+            "exemple": "El producto tiene una garantía de dos años."
+          },
+          {
+            "mot": "el transportista",
+            "trad": "le transporteur",
+            "exemple": "El transportista confirmará la fecha de recogida mañana."
+          },
+          {
+            "mot": "la mercancía",
+            "trad": "la marchandise",
+            "exemple": "Revisamos la mercancía en cuanto llega al almacén."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Quand j'aurai mon diplôme, je chercherai un emploi à l'étranger. »",
+            "choix": [
+              "Cuando tendré mi título, buscaré trabajo en el extranjero.",
+              "Cuando tenga mi título, buscaré trabajo en el extranjero.",
+              "Cuando tengo mi título, buscaré trabajo en el extranjero."
+            ],
+            "reponse": 1,
+            "explication": "Action future après cuando → subjonctif présent (tenga), jamais le futur."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase décrit une HABITUDE ?",
+            "choix": [
+              "Cuando llega un pedido, lo revisamos.",
+              "Cuando llegue un pedido, lo revisaremos.",
+              "Cuando llegara un pedido, lo revisaríamos."
+            ],
+            "reponse": 0,
+            "explication": "Pour une habitude (à chaque fois que), on garde l'indicatif présent : llega."
+          },
+          {
+            "type": "trou",
+            "phrase": "En cuanto ___ (recibir, nosotros) el pago, enviaremos la factura.",
+            "reponse": [
+              "recibamos"
+            ],
+            "explication": "En cuanto + action future → subjonctif présent : recibamos."
+          },
+          {
+            "type": "trou",
+            "phrase": "No podemos cargar el camión hasta que el transportista ___ (llegar).",
+            "reponse": [
+              "llegue"
+            ],
+            "explication": "Hasta que + action pas encore réalisée → subjonctif : llegue."
+          },
+          {
+            "type": "qcm",
+            "question": "Complète : « Llámame antes de que el director ___ la reunión. »",
+            "choix": [
+              "empieza",
+              "empezará",
+              "empiece"
+            ],
+            "reponse": 2,
+            "explication": "Antes de que est toujours suivi du subjonctif : empiece."
+          },
+          {
+            "type": "ordre",
+            "fr": "Quand la marchandise arrivera nous vérifierons la garantie",
+            "mots": [
+              "la",
+              "revisaremos",
+              "llegue",
+              "garantía",
+              "Cuando",
+              "mercancía",
+              "la"
+            ],
+            "reponse": "Cuando llegue la mercancía revisaremos la garantía"
           }
         ]
       }

@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-09",
-  "synthese": "Le pessimisme gagne l'Europe : selon l'Eurobaromètre, 59 % des Européens craignent l'avenir, et les Français s'inquiètent surtout pour leur niveau de vie. En Allemagne, l'extrême droite prend pour la première fois depuis 1945 la tête d'une région, la Saxe-Anhalt, tandis qu'en France Marine Le Pen détaille un projet qui l'opposerait au Conseil constitutionnel et à l'UE. De l'autre côté de l'Atlantique, Donald Trump menace de retirer ses troupes d'Europe pour faire pression sur les démocrates, et les États-Unis reconnaissent tester des armes dans l'espace. Face aux drones, l'Allemagne recrée en urgence sa défense antiaérienne et la France produit ses propres intercepteurs. Côté sport, la FA Cup offre un choc Manchester United–Chelsea, et Messi confirme qu'il reste à Miami.",
+  "date": "2026-12-10",
+  "synthese": "En France, Emmanuel Macron a dévoilé les sites des huit futurs réacteurs nucléaires EPR2, dont Creys-Malville, un lieu chargé d'histoire pour les antinucléaires, et Bruxelles a donné un premier feu vert à leur financement. À Bruxelles, la Commission présente « DiversifyEU », un plan pour réduire la dépendance de l'Europe envers la Chine et réagir plus vite aux pressions commerciales. En Espagne, la passation de pouvoir se prépare : Pedro Sánchez et Alberto Núñez Feijóo se verront lundi, pendant que Vox conteste toujours le vote des Espagnols de l'étranger. Côté défense, le Danemark choisit une mitrailleuse belge et la France lance la production d'un drone anti-drones. En sport, soirée noire pour les Anglais en Ligue des champions : Arsenal a pris 4-2 contre le Real Madrid et Liverpool a été battu par Porto.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,223 +27,212 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Nucléaire : Macron veut 8 nouveaux réacteurs EPR2, sur des sites déjà fragiles",
-      "resume": "Le président s'apprête à confirmer la construction de huit réacteurs EPR2 et le choix de leurs sites. Reporterre alerte : ces centrales sont déjà exposées aux sécheresses, aux canicules et aux crues, alors qu'un réacteur a besoin d'eau pour être refroidi.",
+      "titre": "Nucléaire : Macron dévoile les sites des 8 nouveaux réacteurs EPR2",
+      "resume": "Les huit EPR2 seront construits à Chinon, Nogent-sur-Seine, au Blayais et à Creys-Malville, et le président évoque jusqu'à 11 à 14 réacteurs au total. Le choix de Creys-Malville, où un militant antinucléaire est mort en 1977 lors d'une manifestation, est vécu comme une provocation par les opposants.",
       "source": "Reporterre",
       "bord": "gauche",
-      "url": "https://reporterre.net/Un-choix-irraisonne-Macron-veut-creer-8-EPR2-sur-des-sites-deja-vulnerables-au-chaos"
+      "url": "https://reporterre.net/C-est-de-la-provocation-Macron-veut-construire-ses-EPR2-la-ou-l-Etat-a-tue-Vital-Michalon"
     },
     {
       "rubrique": "politique",
-      "titre": "Eurobaromètre : les Européens n'ont jamais été aussi pessimistes",
-      "resume": "59 % des Européens se disent pessimistes pour l'avenir, et les Français sont parmi les plus inquiets pour leur niveau de vie. C'est un signal politique fort avant la présidentielle de 2027, où le pouvoir d'achat sera au cœur de la campagne.",
+      "titre": "Bruxelles donne un premier feu vert au financement du nucléaire français",
+      "resume": "La Commission européenne a indiqué que le plan de financement des EPR2 semble respecter les règles européennes sur les aides d'État. C'est une étape clé, car sans cet accord l'État ne pourrait pas soutenir EDF avec des prêts et des prix garantis.",
+      "source": "Reporterre",
+      "bord": "gauche",
+      "url": "https://reporterre.net/Bruxelles-donne-un-premier-feu-vert-au-programme-de-relance-du-nucleaire-francais"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "« DiversifyEU » : l'UE veut moins dépendre de la Chine",
+      "resume": "La Commission a recensé 941 produits pour lesquels l'Europe dépend trop de pays tiers, dont la moitié viennent de Chine (aimants, onduleurs…), et propose de pouvoir répliquer plus vite aux pressions commerciales. Le déficit commercial avec la Chine atteint environ un milliard d'euros par jour, ce qui rend le sujet central pour l'industrie européenne.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/institutions/eurobarometre-le-pessimisme-face-a-l-avenir-au-plus-haut-les-francais-particulierement-inquiets-concernant-leur-niveau-de-vie/"
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/dependances-strategiques-la-commission-europeenne-presente-un-plan-pour-diversifier-les-approvisionnements-de-l-ue-et-reagir-aux-menaces-commerciales/"
     },
     {
       "rubrique": "politique",
-      "titre": "Chômage des jeunes : 15,9 % dans l'UE, la France au-dessus de la moyenne",
-      "resume": "Selon Eurostat, près d'un jeune Européen de moins de 25 ans sur six est au chômage, avec de forts écarts entre l'Allemagne (le plus bas) et la Roumanie (le plus haut). Pour un étudiant qui cherche un stage, ces chiffres montrent pourquoi l'expérience et les langues font la différence.",
-      "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/economie-et-social/le-taux-de-chomage-des-jeunes-en-europe/"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Marine Le Pen détaille comment elle veut présider la France",
-      "resume": "Dans un long entretien, la candidate propose plus de référendums, la proportionnelle avec prime au premier et l'inscription de la « priorité nationale » dans la Constitution, même contre l'avis du Conseil constitutionnel. Elle veut aussi que la Constitution passe avant les traités européens, ce qui ouvrirait un conflit avec l'UE.",
+      "titre": "Marine Le Pen détaille comment elle présiderait la France",
+      "resume": "Dans un long entretien, la cheffe du RN expose ses idées sur la Ve République : référendums, mode de scrutin, procédure budgétaire et usage de l'article 16. Utile pour comprendre ce que le RN changerait dans les institutions s'il gagnait la présidentielle.",
       "source": "Le Grand Continent",
       "bord": "centre",
       "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
     },
     {
       "rubrique": "geo",
-      "titre": "Allemagne : l'extrême droite dirige une région pour la première fois depuis 1945",
-      "resume": "Ulrich Siegmund (AfD) a été élu à la tête de la Saxe-Anhalt au second tour, avec 44 voix sur 83, malgré des manifestations devant le Parlement régional. C'est un tournant historique : jusqu'ici, tous les partis allemands refusaient de laisser l'AfD gouverner.",
+      "titre": "Espagne : Sánchez et Feijóo se rencontrent lundi pour la passation de pouvoir",
+      "resume": "Après les législatives, le gouvernement sortant de Pedro Sánchez promet une transition « transparente » mais refuse les 93 demandes du PP, accusé de vouloir gouverner « par anticipation ». En parallèle, les recours de Vox sur le vote de l'étranger ont retardé la remise des mandats aux nouveaux députés.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html",
+      "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Trump menace de retirer ses troupes d'Europe et l'aide à l'Ukraine",
-      "resume": "Le président américain fait pression sur les démocrates pour qu'ils votent le budget et évitent la paralysie de l'État fédéral (« shutdown ») vendredi. Les Européens, eux, découvrent que leur sécurité peut devenir une monnaie d'échange dans la politique intérieure américaine.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
-      "vo": "es"
+      "titre": "70 % des Européens veulent le retour du Royaume-Uni dans l'UE",
+      "resume": "Un sondage Cluster17 montre un large soutien à un retour britannique, surtout au Portugal, alors que la France fait partie des pays les plus hésitants. Dix ans après le référendum du Brexit, l'idée d'une réintégration n'est plus taboue.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/"
     },
     {
       "rubrique": "geo",
       "titre": "La Cour pénale internationale face à l'ultimatum américain",
-      "resume": "L'administration Trump menace la CPI de nouvelles sanctions d'ici avril 2027, au moment où ses États membres se réunissent à La Haye. L'enjeu : savoir si une justice internationale peut survivre sans (et contre) la première puissance mondiale.",
+      "resume": "L'administration Trump menace de démanteler la CPI par des sanctions, alors que son Assemblée se réunit à La Haye. Les États membres répondent en ordre dispersé, ce qui fragilise la justice internationale.",
       "source": "IRIS",
       "url": "https://www.iris-france.org/la-cour-penale-internationale-face-a-lultimatum-americain/"
     },
     {
       "rubrique": "defense",
-      "titre": "L'Allemagne recrée sa défense antiaérienne de l'armée de terre, 14 ans après",
-      "resume": "Supprimée en 2012 par économie, cette arme renaît pour protéger les soldats contre les drones, la grande leçon de la guerre en Ukraine. Mais ses blindés Skyranger 30 ne sont pas encore livrés : Berlin préfère une capacité partielle tout de suite plutôt que parfaite dans six ans.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
-      "vo": "en"
+      "titre": "Le Danemark choisit la mitrailleuse belge FN Evolys",
+      "resume": "Les forces danoises ont signé pour cette mitrailleuse légère de FN Herstal, avec des premières livraisons attendues bientôt. Un succès pour l'industrie européenne de l'armement, au moment où les pays nordiques se réarment.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/victoire-au-danemark-pour-la-mitrailleuse-fn-evolys/"
     },
     {
       "rubrique": "defense",
-      "titre": "Les États-Unis confirment tester des armes spatiales",
-      "resume": "Le secrétaire à l'Air Force, Troy Meink, a reconnu que les États-Unis testent des armes dans l'espace, en invoquant les progrès rapides de la Chine. L'espace devient un champ de bataille à part entière, alors que les discussions à l'ONU pour l'éviter sont bloquées.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le drone « chasseur de drones » Blaze sera produit en Alsace",
-      "resume": "L'entreprise DSV va fabriquer à Ribeauvillé ce drone intercepteur destiné aux armées françaises. C'est un exemple de la course européenne à la production locale d'armes anti-drones, devenues indispensables.",
+      "titre": "Le drone intercepteur Blaze sera produit en Alsace",
+      "resume": "L'entreprise DSV va fabriquer à Ribeauvillé ce drone qui chasse les autres drones, pour les armées françaises. La guerre en Ukraine a montré que se protéger des drones bon marché est devenu une priorité.",
       "source": "FOB",
       "url": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/"
     },
     {
+      "rubrique": "defense",
+      "titre": "Défense ou État-providence : le dilemme qui attend l'Europe",
+      "resume": "Pour le président du Parti socialiste belge, Paul Magnette, financer le réarmement sans couper dans les dépenses sociales deviendra un grand sujet de dispute politique. Avec des budgets contraints, chaque euro pour l'armée pose la question de ce qu'on retire ailleurs.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/larbitrage-entre-defense-et-etat-providence-pourrait-devenir-un-defi-majeur-de-la-politique-europeenne-selon-le-president-du-parti-socialiste-belge/"
+    },
+    {
       "rubrique": "sport",
-      "titre": "FA Cup : choc Manchester United–Chelsea, Liverpool contre Forest",
-      "resume": "Le tirage du 3e tour de la Coupe d'Angleterre offre une affiche de prestige à United, entraîné désormais par Mauricio Pochettino. La FA Cup reste la plus vieille compétition de foot du monde, et ces chocs dès janvier font sa réputation.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
+      "titre": "Ligue des champions : le Real Madrid de Mourinho écrase Arsenal (4-2)",
+      "resume": "Mbappé (doublé), Diomande et Bellingham ont marqué quatre buts en première mi-temps à l'Emirates, une première pour un club anglais à domicile en Coupe d'Europe. Arsenal, 9e, devra gagner ses deux derniers matchs pour finir dans le top 8.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Messi reste à l'Inter Miami pour la saison 2027",
-      "resume": "Malgré des rumeurs de départ, l'Argentin confirme qu'il jouera la courte saison de MLS en 2027 et vise deux trophées. Il a aussi confié avoir eu du mal à retrouver le plaisir de jouer après la mort de son père en août.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
+      "titre": "Liverpool battu à Anfield par Porto (1-2)",
+      "resume": "Les Portugais ont renversé le match en fin de rencontre. Mauvaise soirée pour les clubs anglais, qui se compliquent la qualification directe.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Arsenal prolonge Declan Rice sur le long terme",
-      "resume": "Le milieu anglais, pilier du jeu des Gunners, a signé un nouveau contrat. Arsenal sécurise ainsi un joueur clé alors qu'il vise un deuxième titre de Premier League.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50130964/declan-rice-arsenal-contract-premier-league",
+      "titre": "Snooker : Bai Yulu, première femme à battre un numéro 1 mondial",
+      "resume": "La Chinoise a battu le champion du monde Wu Yize lors du Shoot Out 2026. Un moment historique dans un sport où les femmes affrontent rarement les meilleurs hommes.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/snooker/news/12040/13622089/bai-yulu-makes-snooker-history-as-first-woman-to-beat-world-no-1-or-reigning-world-champion",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Cardi B annonce un album et une tournée pour 2027",
-      "resume": "La rappeuse américaine promet un nouveau projet l'an prochain et ferme la porte au cinéma. Après un premier album très attendu, elle veut capitaliser sur la scène, où se fait aujourd'hui l'essentiel des revenus des artistes.",
+      "titre": "Don Toliver, BossMan Dlow et Vince Staples dans les sons préférés d'Obama",
+      "resume": "Comme chaque fin d'année, Barack Obama publie sa playlist de l'année, avec aussi Thundercat, Mac Miller et Gunna. Une liste très suivie qui offre souvent un coup de projecteur aux artistes cités.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/cardi-b-album-tour-2027-no-acting/",
+      "url": "https://www.xxlmag.com/barack-obama-2026-favorite-songs-bossman-dlow-don-toliver-vince-staples/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Snoop Dogg paie 10 000 dollars par mois une goûteuse de glaces",
-      "resume": "Annabelle Traves a été choisie parmi plus de 350 000 candidats pour goûter les glaces de la marque du rappeur. Un coup de communication typique de Snoop Dogg, devenu un véritable homme d'affaires.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/snoop-dogg-10000-dollars-ice-cream-tester/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Les meilleurs albums de rap de 2026 selon Mondo Sonoro",
-      "resume": "Le magazine espagnol publie son classement des meilleurs disques de rap internationaux de l'année. Une bonne liste pour découvrir des albums et entendre de l'espagnol et de l'anglais en musique.",
+      "titre": "RATA annonce sa tournée 2027 et affiche déjà complet",
+      "resume": "Après le succès de son premier album, le groupe espagnol dévoile ses dates et plusieurs villes sont déjà sold out. Un exemple de la vitalité de la nouvelle scène espagnole.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/blog-musica/mejores-discos-2026-rap/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/rata-tour-2027/",
       "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "Germany brings back its army air defence after 14 years",
-      "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+      "rubrique": "sport",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Mourinho's Real Madrid hand Arsenal a Champions League lesson",
+      "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
       "texte": [
-        "Germany has officially revived its army air defence branch, almost fourteen years after scrapping it. At a ceremony in Lüneburg, in the north of the country, the Bundeswehr reactivated a force that had been disbanded in 2012 as part of a cost-cutting drive. At the time, Berlin's priority was peacekeeping missions abroad, and a large-scale conventional war in Europe seemed highly unlikely.",
-        "Russia's full-scale invasion of Ukraine changed that assessment. The war has shown that drones now dominate the lower airspace, where soldiers can be spotted and attacked almost around the clock. Defence Minister Boris Pistorius summed up the challenge with a simple question: how can troops move and resupply if they are constantly watched from above?",
-        "There is, however, a catch. The branch's flagship system, Rheinmetall's Skyranger 30 anti-aircraft vehicle, has not been delivered yet. Germany has ordered nineteen units, with an option for thirty more, and the chief of defence, General Carsten Breuer, admits that this will not be enough. His argument is pragmatic: it is better to field a limited capability today than to wait five or six years for a perfect one. \"Don't get it perfect, get it done,\" Pistorius said.",
-        "In the meantime, the army has inherited lighter systems from the air force and has set up a first counter-drone battery. The new army chief plans to create counter-drone platoons across all units. For European defence companies, the message is clear: demand for air defence is booming, and governments are ready to sign contracts quickly, even for systems that are still being tested."
+        "Real Madrid produced one of the most ruthless first halves of the European season on Wednesday night, beating Arsenal 4-2 at the Emirates Stadium in the Champions League. José Mourinho's side scored four times before the break, making Arsenal the first English club ever to concede four first-half goals at home in a major European competition.",
+        "The visitors struck almost immediately. Kylian Mbappé opened the scoring after just 86 seconds, and Yan Diomande doubled the lead on a lightning counter-attack two minutes later. Martin Ødegaard pulled one back with a low finish, but Mbappé restored the two-goal cushion with a stunning solo run, leaving defender Ezri Konsa trailing in his wake. Viktor Gyökeres headed in from a corner to give the home fans hope, only for Jude Bellingham to punish another defensive lapse in stoppage time.",
+        "The second half was a different story, but not a better one for Arsenal: the hosts failed to register a single shot on target, and substitute Max Dowman's late effort came back off the post. Mikel Arteta admitted that the start had been almost impossible to predict and that his team had contributed to the result through their own errors.",
+        "Mourinho, meanwhile, praised his players and claimed they had exploited Arsenal's tendencies, singling out Mbappé's second goal as exceptional. The defeat leaves Arsenal ninth in the league phase table, just outside the top eight that guarantees direct qualification for the knockout stage. They now face Real Betis away and Sabah at home in January, and they are on a run of six games without a win in all competitions. For a club with title ambitions, the pressure is mounting."
       ],
       "vocab": [
         {
-          "mot": "to revive",
-          "trad": "faire renaître, relancer"
+          "mot": "ruthless",
+          "trad": "impitoyable, sans pitié"
         },
         {
-          "mot": "to scrap",
-          "trad": "supprimer, abandonner"
+          "mot": "to concede a goal",
+          "trad": "encaisser un but"
         },
         {
-          "mot": "a cost-cutting drive",
-          "trad": "une campagne de réduction des coûts"
+          "mot": "to pull one back",
+          "trad": "réduire l'écart"
         },
         {
-          "mot": "a full-scale invasion",
-          "trad": "une invasion à grande échelle"
+          "mot": "a cushion",
+          "trad": "une marge d'avance"
         },
         {
-          "mot": "around the clock",
-          "trad": "24 heures sur 24"
+          "mot": "in his wake",
+          "trad": "dans son sillage (laissé sur place)"
         },
         {
-          "mot": "a catch",
-          "trad": "un hic, un piège"
+          "mot": "a defensive lapse",
+          "trad": "une erreur d'inattention défensive"
         },
         {
-          "mot": "to field (a capability)",
-          "trad": "déployer, mettre en service"
+          "mot": "stoppage time",
+          "trad": "le temps additionnel"
         },
         {
-          "mot": "to be booming",
-          "trad": "être en plein essor"
+          "mot": "the pressure is mounting",
+          "trad": "la pression monte"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "politique",
+      "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Vox contra la patronal: la inmigración divide a la derecha española",
-      "url": "https://www.eldiario.es/politica/ataques-vox-patronal-contratacion-inmigrantes-primer-escollo-entendimiento-pp_1_13716364.html",
+      "titre": "Sánchez y Feijóo preparan un traspaso de poder lleno de tensiones",
+      "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
       "texte": [
-        "Las negociaciones entre el PP y Vox para formar Gobierno tras las elecciones del 29 de noviembre tropiezan con un obstáculo inesperado: la patronal. En las últimas semanas, Vox ha endurecido sus críticas contra los empresarios, a los que acusa de favorecer la llegada de mano de obra barata procedente de la inmigración para frenar la subida de los salarios.",
-        "El presidente de la CEOE, Antonio Garamendi, había pedido \"dar una oportunidad\" al partido de extrema derecha justo después de los comicios. Ahora, sin embargo, rechaza abiertamente su \"populismo\" y defiende que la inmigración es imprescindible para sectores como la construcción, la hostelería o el campo, que sufren una grave escasez de trabajadores. La patronal incluso apoyó la regularización extraordinaria de migrantes, una medida que en su momento también respaldó el PP.",
-        "Vox, por su parte, intenta seducir al voto obrero. Promueve su propio sindicato, Solidaridad, y defiende la llamada \"remigración\", una propuesta que, según el diario, podría afectar a millones de personas, incluidos españoles nacionalizados. Desde el PP, en cambio, aseguran que ambos partidos tienen políticas migratorias muy parecidas y que el acuerdo \"será muy sencillo\".",
-        "Para el politólogo Lluís Orriols, los ataques de Vox a los empresarios son sobre todo defensivos: buscan proteger su electorado trabajador. De hecho, su programa económico, basado en bajar impuestos y reducir el gasto público, coincide en gran parte con las demandas de la patronal. El reto del futuro Gobierno será conciliar ese discurso con las necesidades reales del mercado laboral, en un país donde muchas empresas ya no encuentran trabajadores."
+        "España se prepara para un cambio de Gobierno tras unas elecciones generales que han dejado al Partido Popular en condiciones de gobernar con el apoyo de Vox. El presidente en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se reunirán el próximo lunes en el Palacio de la Moncloa para poner en marcha el traspaso de poderes, una práctica habitual en las democracias pero que esta vez llega rodeada de polémica.",
+        "El motivo de la tensión es un documento de diez folios que el PP envió al Ejecutivo con 93 peticiones. Entre ellas, los populares exigen que el Gobierno saliente frene el gasto, no apruebe indultos ni nombramientos y facilite información detallada sobre las cuentas públicas de 2027. La portavoz en funciones, Elma Saiz, respondió que la ley obliga a facilitar el traspaso y que el proceso será transparente, pero subrayó que ninguna norma concede a un partido el derecho a gobernar \"de forma anticipada\".",
+        "Al mismo tiempo, el recuento sigue dando que hablar. Vox ha recurrido el escrutinio del voto exterior en todas las provincias, lo que paralizó durante varios días la entrega de credenciales a los nuevos diputados. La Junta Electoral Provincial de Madrid rechazó por unanimidad la reclamación y recordó que los representantes del partido habían firmado las actas sin presentar quejas.",
+        "En el bando socialista, la derrota ha abierto un periodo de reflexión. Una comisión gestora, presidida por Francina Armengol, dirige ahora el partido, aunque por el momento prefiere centrarse en las elecciones de mayo antes que en el debate sobre la sucesión de Sánchez."
       ],
       "vocab": [
         {
-          "mot": "la patronal",
-          "trad": "le patronat"
+          "mot": "el presidente en funciones",
+          "trad": "le président par intérim (gouvernement sortant)"
         },
         {
-          "mot": "tropezar con",
-          "trad": "se heurter à, buter sur"
+          "mot": "el traspaso de poderes",
+          "trad": "la passation de pouvoir"
         },
         {
-          "mot": "la mano de obra",
-          "trad": "la main-d'œuvre"
+          "mot": "el indulto",
+          "trad": "la grâce (judiciaire)"
         },
         {
-          "mot": "los comicios",
-          "trad": "les élections"
+          "mot": "el nombramiento",
+          "trad": "la nomination"
         },
         {
-          "mot": "la escasez",
-          "trad": "la pénurie"
+          "mot": "el escrutinio",
+          "trad": "le dépouillement des votes"
         },
         {
-          "mot": "respaldar",
-          "trad": "soutenir, appuyer"
+          "mot": "recurrir",
+          "trad": "faire un recours, contester en justice"
         },
         {
-          "mot": "el voto obrero",
-          "trad": "le vote ouvrier"
+          "mot": "las credenciales",
+          "trad": "les lettres de créance (mandat officiel de député)"
         },
         {
-          "mot": "conciliar",
-          "trad": "concilier"
+          "mot": "la comisión gestora",
+          "trad": "la direction provisoire (d'un parti)"
         }
       ]
     }

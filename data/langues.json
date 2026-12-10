@@ -1,284 +1,283 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "en": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Le -ed du passé : /t/, /d/ ou /ɪd/ ? « shipped », « ordered », « exported »",
+      "type": "Grammaire",
+      "titre": "Must, have to, don't have to, mustn't : obligation ou interdiction ?",
       "explication": [
-        "Au prétérit et au participe passé, la terminaison **-ed** s'écrit toujours pareil, mais se prononce de **trois façons**. C'est une des erreurs qui se remarquent le plus à l'oral chez les francophones : on a tendance à prononcer « ship-ède » ou « or-dé-rède », alors que l'anglais ajoute rarement une syllabe.",
-        "**Règle 1 : /ɪd/ (une syllabe en plus)** seulement après un son **t** ou **d** : *exported* (ex-POR-tid), *wanted*, *needed*, *decided*. Attention : *delivered* finit par un son r, donc pas de syllabe en plus. Retiens : **t ou d → « id »**.",
-        "**Règle 2 : /t/** après un son **sourd** (p, k, f, s, sh, ch, x) : *shipped* (« shipt »), *worked* (« workt »), *checked*, *discussed*, *finished*, *faxed*. **Règle 3 : /d/** dans tous les autres cas (voyelles, l, m, n, r, v, z, g, b) : *ordered* (« orderd »), *signed*, *called*, *delivered*, *agreed*, *received*.",
-        "**Astuce pour l'oral** : enchaîne le -ed avec le mot suivant, sans pause : « We shipped_it yesterday » se dit presque « shiptit ». En réunion, ces petites terminaisons montrent si tu parles du passé ou du présent : *We ship* ≠ *We shipped*. Si tu les avales, ton interlocuteur peut se tromper de temps."
+        "Pour exprimer l'**obligation**, l'anglais a deux outils proches : **must** et **have to**. *Must* exprime une obligation qui vient de celui qui parle (« je pense que c'est nécessaire ») : *I must call the client today.* *Have to* exprime une obligation qui vient de l'extérieur (règle, loi, patron) : *We have to fill in a customs declaration.* Dans la pratique, *have to* est beaucoup plus courant à l'oral.",
+        "**Le piège n°1 des francophones** : à la forme négative, les deux ne veulent plus du tout dire la même chose. **mustn't** = interdiction (« il ne faut surtout pas ») : *You mustn't share the price list.* **don't have to** = absence d'obligation (« ce n'est pas nécessaire ») : *You don't have to come to the meeting.* Si tu confonds les deux en stage, tu peux interdire quelque chose au lieu de dire que c'est facultatif !",
+        "**Must** n'a pas de passé ni de futur. Pour le passé, on utilise **had to** : *Last year, we had to pay higher tariffs.* Pour le futur : **will have to** : *You will have to sign the contract before Friday.* Et à la 3e personne, attention au -s : *She **has** to* (mais *She must*, sans -s).",
+        "**Pour le conseil**, on adoucit avec **should** (« tu devrais ») : *You should check the warranty.* En e-mail professionnel, *should* et *need to* sont souvent plus polis que *must*, qui peut sembler autoritaire."
       ],
       "exemples": [
         {
-          "vo": "We shipped the goods on Monday.",
-          "fr": "Nous avons expédié la marchandise lundi."
+          "vo": "We have to fill in a customs declaration for every shipment.",
+          "fr": "Nous devons remplir une déclaration en douane pour chaque envoi."
         },
         {
-          "vo": "The client ordered two hundred units.",
-          "fr": "Le client a commandé deux cents unités."
+          "vo": "You mustn't share this price list with competitors.",
+          "fr": "Il ne faut surtout pas transmettre cette liste de prix aux concurrents."
         },
         {
-          "vo": "Last year, the company exported to twelve countries.",
-          "fr": "L'an dernier, l'entreprise a exporté vers douze pays."
+          "vo": "You don't have to pay now: the invoice is due in thirty days.",
+          "fr": "Vous n'êtes pas obligé de payer maintenant : la facture est à 30 jours."
         },
         {
-          "vo": "I checked the invoice and called the supplier.",
-          "fr": "J'ai vérifié la facture et appelé le fournisseur."
+          "vo": "Last month, we had to delay the shipment because of the strike.",
+          "fr": "Le mois dernier, nous avons dû retarder l'envoi à cause de la grève."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment se prononce le -ed de « shipped » ?",
+          "question": "« Vous n'êtes pas obligé de venir à la réunion. »",
           "choix": [
-            "/t/ (« shipt »)",
-            "/d/ (« shipd »)",
-            "/ɪd/ (« ship-id »)"
-          ],
-          "reponse": 0,
-          "explication": "« Ship » finit par le son sourd p, donc -ed se prononce /t/, sans syllabe en plus."
-        },
-        {
-          "type": "qcm",
-          "question": "Dans quel mot le -ed ajoute-t-il une syllabe ?",
-          "choix": [
-            "worked",
-            "exported",
-            "signed"
+            "You mustn't come to the meeting.",
+            "You don't have to come to the meeting.",
+            "You haven't to come to the meeting."
           ],
           "reponse": 1,
-          "explication": "« Export » finit par un t : après t ou d, -ed se prononce /ɪd/ (ex-POR-tid). « Worked » = /t/, « signed » = /d/."
-        },
-        {
-          "type": "trou",
-          "phrase": "Yesterday we ___ (order) 500 units from our supplier.",
-          "reponse": [
-            "ordered"
-          ],
-          "explication": "Prétérit régulier : order → ordered. Après le son r, le -ed se prononce /d/ : « orderd », en deux syllabes seulement."
+          "explication": "Absence d'obligation = don't have to. « Mustn't » serait une interdiction, et « haven't to » n'existe pas."
         },
         {
           "type": "qcm",
-          "question": "Comment se prononce le -ed de « needed » ?",
+          "question": "Quelle phrase exprime une INTERDICTION ?",
           "choix": [
-            "/t/",
-            "/d/",
-            "/ɪd/"
+            "Visitors mustn't take photos in the factory.",
+            "Visitors don't have to take photos in the factory.",
+            "Visitors should take photos in the factory."
           ],
-          "reponse": 2,
-          "explication": "« Need » finit par un d : on ajoute une syllabe, « nee-did »."
+          "reponse": 0,
+          "explication": "Mustn't = il est interdit de. Don't have to = ce n'est pas obligatoire."
         },
         {
           "type": "trou",
-          "phrase": "She ___ (discuss) the price with the buyer this morning.",
+          "phrase": "Last year, the company ___ (devoir) pay a penalty for late delivery.",
           "reponse": [
-            "discussed"
+            "had to"
           ],
-          "explication": "Discuss → discussed. Après le son s, le -ed se prononce /t/ : « discust »."
+          "explication": "Must n'a pas de passé : on utilise had to."
+        },
+        {
+          "type": "qcm",
+          "question": "Choisis la forme correcte : « She ___ renew her visa before March. »",
+          "choix": [
+            "have to",
+            "has to",
+            "musts"
+          ],
+          "reponse": 1,
+          "explication": "À la 3e personne du singulier, have devient has. Must, lui, ne prend jamais de -s."
+        },
+        {
+          "type": "trou",
+          "phrase": "From next year, exporters ___ (devront) comply with the new rules.",
+          "reponse": [
+            "will have to"
+          ],
+          "explication": "Pour le futur, must devient will have to."
         },
         {
           "type": "ordre",
-          "fr": "Nous avons livré la commande hier",
+          "fr": "Tu devrais vérifier la garantie avant de signer",
           "mots": [
-            "yesterday",
+            "check",
+            "signing",
+            "You",
             "the",
-            "delivered",
-            "We",
-            "order"
+            "before",
+            "should",
+            "warranty"
           ],
-          "reponse": "We delivered the order yesterday"
+          "reponse": "You should check the warranty before signing"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a warehouse",
-        "trad": "un entrepôt",
-        "exemple": "The goods are stored in a warehouse near the port."
+        "mot": "a requirement",
+        "trad": "une exigence, une condition requise",
+        "exemple": "Fluent Spanish is a requirement for this internship."
       },
       {
-        "mot": "a receipt",
-        "trad": "un reçu, un justificatif (le p est muet)",
-        "exemple": "Please keep the receipt for your expense report."
+        "mot": "compliance",
+        "trad": "la conformité (aux règles)",
+        "exemple": "The compliance team checks every new contract."
       },
       {
-        "mot": "a debt",
-        "trad": "une dette (le b est muet)",
-        "exemple": "The company paid off its debt in three years."
+        "mot": "a customs declaration",
+        "trad": "une déclaration en douane",
+        "exemple": "You have to fill in a customs declaration for goods leaving the EU."
       },
       {
-        "mot": "a schedule",
-        "trad": "un planning, un calendrier",
-        "exemple": "The delivery schedule has changed because of the strike."
+        "mot": "a penalty",
+        "trad": "une pénalité, une sanction financière",
+        "exemple": "The contract includes a penalty for late delivery."
       },
       {
-        "mot": "a business",
-        "trad": "une entreprise, une activité (2 syllabes : BIZ-ness)",
-        "exemple": "I run a small barber business on the side."
+        "mot": "a warranty",
+        "trad": "une garantie (sur un produit)",
+        "exemple": "The machine comes with a two-year warranty."
       }
     ],
     "oral": {
       "repeter": [
-        "We shipped the order on Monday.",
-        "I checked the receipt and called the warehouse.",
-        "Last year, we exported to twelve countries."
+        "We have to fill in a customs declaration.",
+        "You mustn't share the price list.",
+        "You don't have to pay now."
       ],
-      "question": "Tell me about something you finished or decided recently: a project, an application, a new haircut style… What did you do, step by step?",
-      "aide": "Raconte au prétérit et concentre-toi sur les terminaisons : « I applied… » (/d/), « I worked… » (/t/), « I decided… » (/ɪd/). Exagère un peu le -ed au début, puis enchaîne naturellement. Enregistre-toi et vérifie que l'on entend bien le passé."
+      "question": "Think about your internship search or your barber activity. What do you have to do every week, and what don't you have to do? Is there anything you mustn't forget?",
+      "aide": "Fais au moins une phrase avec chaque forme : « I have to… », « I don't have to… », « I mustn't… ». Prononce bien « have to » comme « HAF-tu » (le v devient f) et « has to » comme « HAS-tu ». Parle lentement, l'important est la bonne forme négative."
     },
     "ecrit": {
-      "sujet": "Tu fais ton stage dans une PME bretonne qui exporte des biscuits. Un client canadien, Mr Taylor, se plaint de ne pas avoir reçu sa commande. Écris-lui un e-mail de 80 à 100 mots : explique ce que tu as vérifié, ce qui s'est passé (retard à l'entrepôt), quand la commande a été expédiée et quand elle arrivera.",
+      "sujet": "Tu es en stage dans une entreprise rennaise qui exporte du cidre vers le Royaume-Uni. Un nouveau client britannique, Ms Clarke, te demande ce qu'elle doit faire pour sa première commande depuis le Brexit. Écris-lui un e-mail de 80 à 100 mots : ce qu'elle doit fournir, ce qui n'est pas obligatoire, et une chose à ne surtout pas oublier.",
       "mots_imposes": [
-        "warehouse",
-        "shipped",
-        "schedule"
+        "requirement",
+        "customs declaration",
+        "warranty"
       ],
-      "conseils": "Utilise le prétérit pour raconter ce qui s'est passé : « I checked… », « The order was delayed at our warehouse… », « It was shipped on… ». Commence par « Dear Mr Taylor, », excuse-toi une fois (« We apologise for the delay »), puis termine par « Kind regards, »."
+      "conseils": "Utilise have to pour les obligations (« You will have to provide… »), don't have to pour ce qui est facultatif, et mustn't pour l'interdiction. Commence par « Dear Ms Clarke, », reste poli avec « you will need to » ou « you should », et termine par « Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "La tilde diacrítica : él/el, sí/si, más/mas, aún/aun, por qué/porque",
+      "type": "Grammaire",
+      "titre": "Cuando, en cuanto, antes de que + subjonctif : parler du futur",
       "explication": [
-        "La semaine dernière, tu as vu les règles générales de l'accent écrit (agudas, llanas, esdrújulas). Aujourd'hui, l'exception : la **tilde diacrítica**. Elle ne change pas la prononciation, elle sert à **distinguer deux mots qui s'écrivent pareil** mais n'ont pas le même sens. Même à un bon niveau, c'est la faute qui saute aux yeux dans un e-mail professionnel.",
-        "Les paires essentielles : **él** (il, lui) / **el** (le) ; **tú** (tu, toi) / **tu** (ton, ta) ; **mí** (moi) / **mi** (mon, ma) ; **sí** (oui, soi) / **si** (si) ; **más** (plus) / **mas** (mais, littéraire) ; **té** (thé) / **te** (te) ; **sé** (je sais, sois) / **se** (se). Attention : **ti** ne prend **jamais** d'accent (*para ti*).",
-        "**Aún / aun** : *aún* = **todavía** (encore, toujours) → *Aún no ha llegado el pedido*. *aun* = **incluso** (même) → *Aun así, firmaremos*. Astuce : si tu peux remplacer par *todavía*, mets l'accent.",
-        "**Por qué / porque / porqué / por que** : **por qué** pour la question, directe ou indirecte (*¿Por qué no ha pagado? / No sé por qué no ha pagado*) ; **porque** pour la réponse (parce que) ; **el porqué** = la raison (nom, avec article). Depuis 2010, la RAE recommande aussi d'écrire **solo** sans accent, même quand il signifie *solamente*."
+        "En français, on dit « Quand le client **paiera**, nous enverrons la marchandise » (futur). En espagnol, c'est un piège classique : après **cuando** suivi d'une action **future**, on n'utilise **jamais** le futur mais le **subjonctif présent** : *Cuando el cliente **pague**, enviaremos la mercancía.* Dire *cuando pagará* est une faute typique de francophone, même à un bon niveau.",
+        "**La règle** : si l'action après *cuando* n'a pas encore eu lieu → subjonctif. Si c'est une habitude ou un fait passé → indicatif. Compare : *Cuando **llega** el pedido, lo revisamos* (habitude, à chaque fois) / *Cuando **llegue** el pedido, lo revisaremos* (une fois, dans le futur) / *Cuando **llegó** el pedido, lo revisamos* (passé).",
+        "La même règle vaut pour d'autres conjonctions de temps : **en cuanto** (dès que), **hasta que** (jusqu'à ce que), **mientras** (tant que), **después de que** (après que) : *En cuanto **recibamos** el pago, le enviaremos la factura.* / *No firmaremos hasta que el transportista **confirme** la fecha.*",
+        "**Cas particulier** : **antes de que** est **toujours** suivi du subjonctif, même au passé (*antes de que llegara*). Et si le sujet est le même dans les deux parties, on préfère l'infinitif : *Revisa el contrato **antes de firmar**.* Retiens le réflexe : futur après cuando ? → subjonctif !"
       ],
       "exemples": [
         {
-          "vo": "Él firmó el contrato ayer.",
-          "fr": "Il a signé le contrat hier."
+          "vo": "Cuando el cliente pague, enviaremos la mercancía.",
+          "fr": "Quand le client paiera, nous enverrons la marchandise."
         },
         {
-          "vo": "Le pregunté si aceptaba el descuento y me dijo que sí.",
-          "fr": "Je lui ai demandé s'il acceptait la remise et il m'a dit que oui."
+          "vo": "En cuanto la mercancía pase la aduana, te aviso.",
+          "fr": "Dès que la marchandise aura passé la douane, je te préviens."
         },
         {
-          "vo": "Aún no hemos recibido el pago.",
-          "fr": "Nous n'avons toujours pas reçu le paiement."
+          "vo": "No firmaremos hasta que el transportista confirme la fecha.",
+          "fr": "Nous ne signerons pas tant que le transporteur n'aura pas confirmé la date."
         },
         {
-          "vo": "No sé por qué el envío llega tarde, pero te explicaré el porqué mañana.",
-          "fr": "Je ne sais pas pourquoi la livraison arrive en retard, mais je t'expliquerai la raison demain."
+          "vo": "Tienes que enviar los documentos antes de que cierre la aduana.",
+          "fr": "Tu dois envoyer les documents avant que la douane ferme."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "No sé ___ el envío llega tarde.",
+          "question": "« Quand j'aurai mon diplôme, je chercherai un emploi à l'étranger. »",
           "choix": [
-            "porque",
-            "por qué",
-            "porqué"
+            "Cuando tendré mi título, buscaré trabajo en el extranjero.",
+            "Cuando tenga mi título, buscaré trabajo en el extranjero.",
+            "Cuando tengo mi título, buscaré trabajo en el extranjero."
           ],
           "reponse": 1,
-          "explication": "C'est une question indirecte (« je ne sais pas pourquoi ») : on écrit « por qué », en deux mots avec accent."
-        },
-        {
-          "type": "trou",
-          "phrase": "Le pregunté si estaba de acuerdo y me dijo que ___ (oui).",
-          "reponse": [
-            "sí"
-          ],
-          "explication": "« Sí » (oui) prend un accent, contrairement à « si » (conjonction : si, au cas où)."
+          "explication": "Action future après cuando → subjonctif présent (tenga), jamais le futur."
         },
         {
           "type": "qcm",
-          "question": "Este pedido es para ___ (toi).",
+          "question": "Quelle phrase décrit une HABITUDE ?",
           "choix": [
-            "tí",
-            "ti",
-            "tu"
+            "Cuando llega un pedido, lo revisamos.",
+            "Cuando llegue un pedido, lo revisaremos.",
+            "Cuando llegara un pedido, lo revisaríamos."
           ],
-          "reponse": 1,
-          "explication": "« Ti » ne prend jamais d'accent : il n'existe pas d'autre mot « ti » à distinguer. « Tu » = ton, ta."
+          "reponse": 0,
+          "explication": "Pour une habitude (à chaque fois que), on garde l'indicatif présent : llega."
         },
         {
           "type": "trou",
-          "phrase": "___ (lui) es el responsable de exportación.",
+          "phrase": "En cuanto ___ (recibir, nosotros) el pago, enviaremos la factura.",
           "reponse": [
-            "Él",
-            "él"
+            "recibamos"
           ],
-          "explication": "Pronom personnel « él » (il, lui) avec accent, à distinguer de l'article « el »."
+          "explication": "En cuanto + action future → subjonctif présent : recibamos."
+        },
+        {
+          "type": "trou",
+          "phrase": "No podemos cargar el camión hasta que el transportista ___ (llegar).",
+          "reponse": [
+            "llegue"
+          ],
+          "explication": "Hasta que + action pas encore réalisée → subjonctif : llegue."
         },
         {
           "type": "qcm",
-          "question": "Comment écrire « Le camion n'est toujours pas arrivé » ?",
+          "question": "Complète : « Llámame antes de que el director ___ la reunión. »",
           "choix": [
-            "Aun no ha llegado el camión.",
-            "Aún no ha llegado el camión.",
-            "Aún no a llegado el camión."
+            "empieza",
+            "empezará",
+            "empiece"
           ],
-          "reponse": 1,
-          "explication": "« Aún » = todavía (toujours, encore) → accent. Et « ha llegado » s'écrit avec h (verbe haber)."
+          "reponse": 2,
+          "explication": "Antes de que est toujours suivi du subjonctif : empiece."
         },
         {
           "type": "ordre",
-          "fr": "Je ne sais pas pourquoi le client n'a pas payé",
+          "fr": "Quand la marchandise arrivera nous vérifierons la garantie",
           "mots": [
-            "cliente",
-            "sé",
-            "pagado",
-            "No",
-            "qué",
-            "ha",
-            "el",
-            "no",
-            "por"
+            "la",
+            "revisaremos",
+            "llegue",
+            "garantía",
+            "Cuando",
+            "mercancía",
+            "la"
           ],
-          "reponse": "No sé por qué el cliente no ha pagado"
+          "reponse": "Cuando llegue la mercancía revisaremos la garantía"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el almacén",
-        "trad": "l'entrepôt",
-        "exemple": "La mercancía está en el almacén del puerto de Valencia."
+        "mot": "la aduana",
+        "trad": "la douane",
+        "exemple": "La mercancía está bloqueada en la aduana de Algeciras."
       },
       {
-        "mot": "el recibo",
-        "trad": "le reçu",
-        "exemple": "Guarda el recibo para la nota de gastos."
+        "mot": "el requisito",
+        "trad": "l'exigence, la condition requise",
+        "exemple": "Hablar inglés es un requisito para el puesto."
       },
       {
-        "mot": "la deuda",
-        "trad": "la dette",
-        "exemple": "La empresa ha reducido su deuda a la mitad."
+        "mot": "la garantía",
+        "trad": "la garantie",
+        "exemple": "El producto tiene una garantía de dos años."
       },
       {
-        "mot": "el pedido",
-        "trad": "la commande",
-        "exemple": "Aún no hemos recibido el pedido de la semana pasada."
+        "mot": "el transportista",
+        "trad": "le transporteur",
+        "exemple": "El transportista confirmará la fecha de recogida mañana."
       },
       {
-        "mot": "la cotización",
-        "trad": "la cotation (en Bourse) ; les cotisations sociales",
-        "exemple": "La cotización de la empresa subió un 3 % tras el anuncio."
+        "mot": "la mercancía",
+        "trad": "la marchandise",
+        "exemple": "Revisamos la mercancía en cuanto llega al almacén."
       }
     ],
     "oral": {
       "repeter": [
-        "Él dice que sí, pero aún no ha firmado.",
-        "No sé por qué el pedido llega tarde.",
-        "Este recibo es para ti."
+        "Cuando el cliente pague, enviaremos la mercancía.",
+        "En cuanto llegue el transportista, te aviso.",
+        "Revisa el contrato antes de firmar."
       ],
-      "question": "¿Por qué elegiste estudiar LEA y qué te gustaría hacer después? Explica tus razones con «porque».",
-      "aide": "Réponds en deux ou trois idées, chacune avec « porque » (« Elegí LEA porque… »). Pour gagner en fluidité, utilise des connecteurs : « además », « sin embargo », « por eso ». Tu peux finir par ton projet de stage ou ton activité de barbier."
+      "question": "¿Qué harás cuando termines la carrera? Habla de tus planes: el trabajo, el país donde quieres vivir, tu proyecto de negocio…",
+      "aide": "Enchaîne au moins trois phrases avec « Cuando termine… », « En cuanto encuentre… », « Hasta que tenga… ». Le verbe après cuando est au subjonctif, celui de l'autre partie au futur (« trabajaré », « viviré »). Fais attention au réflexe français du futur après cuando."
     },
     "ecrit": {
-      "sujet": "Tu fais ton stage chez un exportateur breton. Un client de Séville, Sr. Ruiz, demande pourquoi sa commande n'est pas encore arrivée. Écris-lui un e-mail de 80 à 100 mots : explique la raison du retard (problème à l'entrepôt), confirme la nouvelle date de livraison et propose une petite compensation.",
+      "sujet": "Tu fais ton stage dans une entreprise bretonne qui vend des crêpes surgelées à un distributeur de Valence. Le client, Sr. Martínez, demande quand il recevra sa commande. Écris-lui un e-mail de 80 à 100 mots expliquant les étapes : quand vous recevrez le paiement, quand la marchandise passera la douane et quand le transporteur la livrera.",
       "mots_imposes": [
-        "aún",
-        "por qué",
-        "el pedido"
+        "la aduana",
+        "el transportista",
+        "en cuanto"
       ],
-      "conseils": "Commence par « Estimado Sr. Ruiz: » (deux-points en espagnol). Phrases utiles : « Le escribo para explicarle por qué… », « Aún no ha salido de nuestro almacén porque… », « Como compensación, le ofrecemos… ». Termine par « Atentamente, ». Relis chaque él/el, sí/si, aún/aun."
+      "conseils": "Utilise cuando, en cuanto et hasta que + subjonctif pour les étapes futures (« En cuanto recibamos el pago… »), et le futur dans l'autre partie de la phrase (« …prepararemos el envío »). Commence par « Estimado Sr. Martínez: » et termine par « Un cordial saludo, »."
     }
   }
 }
