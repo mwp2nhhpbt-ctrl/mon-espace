@@ -1,198 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-03",
-      "en": {
-        "titre": "Rapporter ce qu'on t'a dit : « She said the order was late »",
-        "mots": [
-          {
-            "mot": "a deadline",
-            "trad": "une date limite, une échéance",
-            "exemple": "The deadline for the tender is next Monday."
-          },
-          {
-            "mot": "a supplier",
-            "trad": "un fournisseur",
-            "exemple": "We are looking for a new supplier in Vietnam."
-          },
-          {
-            "mot": "to follow up",
-            "trad": "relancer, assurer le suivi",
-            "exemple": "I'll follow up with the client if he doesn't answer by Friday."
-          },
-          {
-            "mot": "a merger",
-            "trad": "une fusion (d'entreprises)",
-            "exemple": "The merger of the two companies created a European leader."
-          },
-          {
-            "mot": "market share",
-            "trad": "la part de marché",
-            "exemple": "Our market share in Spain grew to 12% this year."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "He said me that the order was late.",
-              "He told me that the order was late.",
-              "He told that the order was late."
-            ],
-            "reponse": 1,
-            "explication": "Tell est toujours suivi de la personne (told me). Say ne prend pas de personne directement : he said that…"
-          },
-          {
-            "type": "trou",
-            "phrase": "« We will call you. » → They said they ___ (will) call us.",
-            "reponse": [
-              "would"
-            ],
-            "explication": "Au discours indirect après said, will devient would."
-          },
-          {
-            "type": "qcm",
-            "question": "« Where is the warehouse? » → She asked…",
-            "choix": [
-              "where was the warehouse.",
-              "where the warehouse was.",
-              "where is the warehouse."
-            ],
-            "reponse": 1,
-            "explication": "Dans une question rapportée, on remet l'ordre sujet + verbe (the warehouse was) et on recule le temps."
-          },
-          {
-            "type": "trou",
-            "phrase": "« I can't come to the meeting. » → Tom said he ___ (can't) come to the meeting.",
-            "reponse": [
-              "couldn't",
-              "could not"
-            ],
-            "explication": "Can devient could : can't → couldn't."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le client a demandé si nous pouvions livrer lundi",
-            "mots": [
-              "asked",
-              "if",
-              "The",
-              "client",
-              "could",
-              "we",
-              "deliver",
-              "on",
-              "Monday"
-            ],
-            "reponse": "The client asked if we could deliver on Monday"
-          },
-          {
-            "type": "trou",
-            "phrase": "« We shipped the goods yesterday. » → They told us they had shipped the goods the day ___ (la veille).",
-            "reponse": [
-              "before"
-            ],
-            "explication": "Yesterday devient the day before (la veille) au discours indirect."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Ser ou estar : les cas qui piègent même à un bon niveau",
-        "mots": [
-          {
-            "mot": "el presupuesto",
-            "trad": "le budget ; le devis",
-            "exemple": "Necesitamos el presupuesto antes del viernes para aprobar la compra."
-          },
-          {
-            "mot": "la cuota de mercado",
-            "trad": "la part de marché",
-            "exemple": "La empresa ha aumentado su cuota de mercado en México."
-          },
-          {
-            "mot": "la fusión",
-            "trad": "la fusion (d'entreprises)",
-            "exemple": "La fusión de los dos bancos se cerró en noviembre."
-          },
-          {
-            "mot": "el envío",
-            "trad": "l'envoi, l'expédition",
-            "exemple": "El envío sale mañana desde el puerto de Valencia."
-          },
-          {
-            "mot": "el cliente potencial",
-            "trad": "le client potentiel, le prospect",
-            "exemple": "En la feria contactamos a veinte clientes potenciales."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« La feria comercial ___ en Barcelona en marzo. »",
-            "choix": [
-              "está",
-              "es",
-              "son"
-            ],
-            "reponse": 1,
-            "explication": "Une foire est un événement : pour dire où et quand il a lieu, on utilise ser."
-          },
-          {
-            "type": "qcm",
-            "question": "« Este informe ___ muy aburrido, nadie lo ha leído entero. »",
-            "choix": [
-              "es",
-              "está"
-            ],
-            "reponse": 0,
-            "explication": "Ser aburrido = être ennuyeux (caractéristique du rapport). Estar aburrido = s'ennuyer, ce qui ne marche pas pour un document."
-          },
-          {
-            "type": "trou",
-            "phrase": "Los documentos ya ___ (estar) firmados, podemos enviarlos.",
-            "reponse": [
-              "están"
-            ],
-            "explication": "Estar + participe exprime le résultat : les documents sont signés (état final)."
-          },
-          {
-            "type": "trou",
-            "phrase": "El nuevo almacén ___ (estar) a diez kilómetros del puerto.",
-            "reponse": [
-              "está"
-            ],
-            "explication": "La localisation d'un lieu ou d'un objet se fait avec estar."
-          },
-          {
-            "type": "ordre",
-            "fr": "La commande est prête depuis lundi",
-            "mots": [
-              "está",
-              "El",
-              "listo",
-              "desde",
-              "pedido",
-              "el",
-              "lunes"
-            ],
-            "reponse": "El pedido está listo desde el lunes"
-          },
-          {
-            "type": "qcm",
-            "question": "« El cliente ___ malo, no vendrá a la reunión. »",
-            "choix": [
-              "es",
-              "está",
-              "fue"
-            ],
-            "reponse": 1,
-            "explication": "Estar malo = être malade. Es malo voudrait dire qu'il est méchant ou mauvais."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-05",
       "en": {
         "titre": "Révision : voix passive, discours indirect, accent des mots et vocabulaire du paiement",
@@ -1368,6 +1176,202 @@
               "la"
             ],
             "reponse": "Cuando llegue la mercancía revisaremos la garantía"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "en": {
+        "titre": "Parler comme en réunion : touch base, ballpark figure, get the ball rolling…",
+        "mots": [
+          {
+            "mot": "a shortlist",
+            "trad": "une liste restreinte (de candidats, de fournisseurs)",
+            "exemple": "Your application is on our shortlist for the internship."
+          },
+          {
+            "mot": "a bid",
+            "trad": "une offre (dans un appel d'offres), une enchère",
+            "exemple": "Three companies submitted a bid for the contract."
+          },
+          {
+            "mot": "a margin",
+            "trad": "une marge (bénéficiaire)",
+            "exemple": "Our margin on this product is only 12 percent."
+          },
+          {
+            "mot": "a refund",
+            "trad": "un remboursement",
+            "exemple": "The customer asked for a refund because the goods were damaged."
+          },
+          {
+            "mot": "a commission",
+            "trad": "une commission (sur une vente)",
+            "exemple": "Our sales agent earns a 5 percent commission on every order."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Le client écrit : « Could you give me a ballpark figure? » Que veut-il ?",
+            "choix": [
+              "Un prix exact et définitif",
+              "Un ordre de grandeur approximatif",
+              "Le prix d'une place au stade"
+            ],
+            "reponse": 1,
+            "explication": "A ballpark figure = un chiffre approximatif, une estimation (le « ballpark » est le terrain de baseball : on est « dans la zone »)."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle expression veut dire « bâcler, rogner sur la qualité » ?",
+            "choix": [
+              "to cut corners",
+              "to go the extra mile",
+              "to touch base"
+            ],
+            "reponse": 0,
+            "explication": "To cut corners est négatif. To go the extra mile, c'est l'inverse : en faire plus que prévu."
+          },
+          {
+            "type": "trou",
+            "phrase": "Please keep me in the ___ (boucle) about the negotiations.",
+            "reponse": [
+              "loop"
+            ],
+            "explication": "To keep someone in the loop = tenir quelqu'un informé."
+          },
+          {
+            "type": "trou",
+            "phrase": "Let's ___ (lancer) the ball rolling with a short presentation.",
+            "reponse": [
+              "get",
+              "set"
+            ],
+            "explication": "To get (ou set) the ball rolling = lancer, démarrer quelque chose."
+          },
+          {
+            "type": "ordre",
+            "fr": "Faisons un point lundi prochain",
+            "mots": [
+              "base",
+              "Let's",
+              "next",
+              "touch",
+              "Monday"
+            ],
+            "reponse": "Let's touch base next Monday"
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous sommes sur la même longueur d'onde",
+            "mots": [
+              "page",
+              "We",
+              "the",
+              "are",
+              "same",
+              "on"
+            ],
+            "reponse": "We are on the same page"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Expresiones para la oficina : ir al grano, ponerse las pilas, dar luz verde…",
+        "mots": [
+          {
+            "mot": "el arancel",
+            "trad": "le droit de douane",
+            "exemple": "El acuerdo con el Mercosur reduce los aranceles sobre el vino europeo."
+          },
+          {
+            "mot": "la licitación",
+            "trad": "l'appel d'offres",
+            "exemple": "La empresa se presentó a una licitación pública en Chile."
+          },
+          {
+            "mot": "el reembolso",
+            "trad": "le remboursement",
+            "exemple": "El cliente pidió el reembolso porque la mercancía llegó dañada."
+          },
+          {
+            "mot": "la comisión",
+            "trad": "la commission (sur une vente)",
+            "exemple": "El agente comercial cobra una comisión del cinco por ciento."
+          },
+          {
+            "mot": "el margen",
+            "trad": "la marge (bénéficiaire)",
+            "exemple": "Con estos costes, nuestro margen es demasiado bajo."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Il faut qu'on se bouge pour finir le devis. »",
+            "choix": [
+              "Tenemos que ponernos las pilas para terminar el presupuesto.",
+              "Tenemos que movernos las pilas para terminar el presupuesto.",
+              "Tenemos que ponernos las baterías para terminar el presupuesto."
+            ],
+            "reponse": 0,
+            "explication": "L'expression figée est ponerse las pilas (« mettre ses piles »)."
+          },
+          {
+            "type": "qcm",
+            "question": "« Je me suis rendu compte de l'erreur. »",
+            "choix": [
+              "Realicé el error.",
+              "Me di cuenta del error.",
+              "Me realicé del error."
+            ],
+            "reponse": 1,
+            "explication": "Réaliser (comprendre) = darse cuenta de. Realizar = effectuer, réaliser un projet."
+          },
+          {
+            "type": "trou",
+            "phrase": "Vamos a ___ (aller) al grano: ¿cuál es su precio final?",
+            "reponse": [
+              "ir"
+            ],
+            "explication": "Ir al grano = aller droit au but."
+          },
+          {
+            "type": "trou",
+            "phrase": "La dirección ha dado luz ___ (vert) al proyecto de exportación.",
+            "reponse": [
+              "verde"
+            ],
+            "explication": "Dar luz verde = donner le feu vert."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je te donne un coup de main avec la commande",
+            "mots": [
+              "mano",
+              "Te",
+              "con",
+              "echo",
+              "el",
+              "una",
+              "pedido"
+            ],
+            "reponse": "Te echo una mano con el pedido"
+          },
+          {
+            "type": "ordre",
+            "fr": "Tiens-moi au courant des négociations",
+            "mots": [
+              "las",
+              "Mantenme",
+              "negociaciones",
+              "al",
+              "de",
+              "tanto"
+            ],
+            "reponse": "Mantenme al tanto de las negociaciones"
           }
         ]
       }

@@ -1,283 +1,286 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Must, have to, don't have to, mustn't : obligation ou interdiction ?",
+      "type": "Expressions idiomatiques et langue professionnelle",
+      "titre": "Parler comme en réunion : touch base, ballpark figure, get the ball rolling…",
       "explication": [
-        "Pour exprimer l'**obligation**, l'anglais a deux outils proches : **must** et **have to**. *Must* exprime une obligation qui vient de celui qui parle (« je pense que c'est nécessaire ») : *I must call the client today.* *Have to* exprime une obligation qui vient de l'extérieur (règle, loi, patron) : *We have to fill in a customs declaration.* Dans la pratique, *have to* est beaucoup plus courant à l'oral.",
-        "**Le piège n°1 des francophones** : à la forme négative, les deux ne veulent plus du tout dire la même chose. **mustn't** = interdiction (« il ne faut surtout pas ») : *You mustn't share the price list.* **don't have to** = absence d'obligation (« ce n'est pas nécessaire ») : *You don't have to come to the meeting.* Si tu confonds les deux en stage, tu peux interdire quelque chose au lieu de dire que c'est facultatif !",
-        "**Must** n'a pas de passé ni de futur. Pour le passé, on utilise **had to** : *Last year, we had to pay higher tariffs.* Pour le futur : **will have to** : *You will have to sign the contract before Friday.* Et à la 3e personne, attention au -s : *She **has** to* (mais *She must*, sans -s).",
-        "**Pour le conseil**, on adoucit avec **should** (« tu devrais ») : *You should check the warranty.* En e-mail professionnel, *should* et *need to* sont souvent plus polis que *must*, qui peut sembler autoritaire."
+        "En réunion, au téléphone ou dans les e-mails, les anglophones utilisent beaucoup d'**expressions imagées**. Les comprendre t'évite de décrocher pendant un appel ; en placer une ou deux au bon moment montre que tu es à l'aise. L'objectif n'est pas d'en mettre partout, mais de reconnaître les plus courantes du monde de l'entreprise.",
+        "**Pour lancer et suivre un projet** : **to get the ball rolling** = lancer, démarrer (*Let's get the ball rolling with a quick presentation*). **to touch base** = faire un petit point, reprendre contact (*Let's touch base next week*). **to keep someone in the loop** = tenir quelqu'un informé (*Please keep me in the loop*). **to go the extra mile** = faire un effort supplémentaire pour le client.",
+        "**Pour négocier et se mettre d'accord** : **a ballpark figure** = un ordre de grandeur, un chiffre approximatif (*Can you give me a ballpark figure?*). **to be on the same page** = être sur la même longueur d'onde, d'accord sur les points. **to seal the deal** = conclure l'affaire. **a win-win situation** = une situation gagnant-gagnant.",
+        "**Attention aux pièges** : **to cut corners** est négatif (= bâcler, faire des économies au détriment de la qualité) : *We can't cut corners on safety.* Et on ne traduit jamais mot à mot : « on the same page » ne parle pas d'une page ! En e-mail formel, limite-toi aux expressions les plus neutres (*touch base*, *keep you in the loop*, *ballpark figure*) ; garde les autres pour l'oral."
       ],
       "exemples": [
         {
-          "vo": "We have to fill in a customs declaration for every shipment.",
-          "fr": "Nous devons remplir une déclaration en douane pour chaque envoi."
+          "vo": "Let's get the ball rolling: who wants to start?",
+          "fr": "Lançons-nous : qui veut commencer ?"
         },
         {
-          "vo": "You mustn't share this price list with competitors.",
-          "fr": "Il ne faut surtout pas transmettre cette liste de prix aux concurrents."
+          "vo": "Could you give me a ballpark figure for 5,000 units?",
+          "fr": "Pourriez-vous me donner un ordre de grandeur pour 5 000 unités ?"
         },
         {
-          "vo": "You don't have to pay now: the invoice is due in thirty days.",
-          "fr": "Vous n'êtes pas obligé de payer maintenant : la facture est à 30 jours."
+          "vo": "I'll keep you in the loop about the shipment.",
+          "fr": "Je vous tiendrai informé au sujet de l'envoi."
         },
         {
-          "vo": "Last month, we had to delay the shipment because of the strike.",
-          "fr": "Le mois dernier, nous avons dû retarder l'envoi à cause de la grève."
+          "vo": "Before we seal the deal, let's make sure we're on the same page.",
+          "fr": "Avant de conclure, assurons-nous que nous sommes bien d'accord."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Vous n'êtes pas obligé de venir à la réunion. »",
+          "question": "Le client écrit : « Could you give me a ballpark figure? » Que veut-il ?",
           "choix": [
-            "You mustn't come to the meeting.",
-            "You don't have to come to the meeting.",
-            "You haven't to come to the meeting."
+            "Un prix exact et définitif",
+            "Un ordre de grandeur approximatif",
+            "Le prix d'une place au stade"
           ],
           "reponse": 1,
-          "explication": "Absence d'obligation = don't have to. « Mustn't » serait une interdiction, et « haven't to » n'existe pas."
+          "explication": "A ballpark figure = un chiffre approximatif, une estimation (le « ballpark » est le terrain de baseball : on est « dans la zone »)."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase exprime une INTERDICTION ?",
+          "question": "Quelle expression veut dire « bâcler, rogner sur la qualité » ?",
           "choix": [
-            "Visitors mustn't take photos in the factory.",
-            "Visitors don't have to take photos in the factory.",
-            "Visitors should take photos in the factory."
+            "to cut corners",
+            "to go the extra mile",
+            "to touch base"
           ],
           "reponse": 0,
-          "explication": "Mustn't = il est interdit de. Don't have to = ce n'est pas obligatoire."
+          "explication": "To cut corners est négatif. To go the extra mile, c'est l'inverse : en faire plus que prévu."
         },
         {
           "type": "trou",
-          "phrase": "Last year, the company ___ (devoir) pay a penalty for late delivery.",
+          "phrase": "Please keep me in the ___ (boucle) about the negotiations.",
           "reponse": [
-            "had to"
+            "loop"
           ],
-          "explication": "Must n'a pas de passé : on utilise had to."
-        },
-        {
-          "type": "qcm",
-          "question": "Choisis la forme correcte : « She ___ renew her visa before March. »",
-          "choix": [
-            "have to",
-            "has to",
-            "musts"
-          ],
-          "reponse": 1,
-          "explication": "À la 3e personne du singulier, have devient has. Must, lui, ne prend jamais de -s."
+          "explication": "To keep someone in the loop = tenir quelqu'un informé."
         },
         {
           "type": "trou",
-          "phrase": "From next year, exporters ___ (devront) comply with the new rules.",
+          "phrase": "Let's ___ (lancer) the ball rolling with a short presentation.",
           "reponse": [
-            "will have to"
+            "get",
+            "set"
           ],
-          "explication": "Pour le futur, must devient will have to."
+          "explication": "To get (ou set) the ball rolling = lancer, démarrer quelque chose."
         },
         {
           "type": "ordre",
-          "fr": "Tu devrais vérifier la garantie avant de signer",
+          "fr": "Faisons un point lundi prochain",
           "mots": [
-            "check",
-            "signing",
-            "You",
-            "the",
-            "before",
-            "should",
-            "warranty"
+            "base",
+            "Let's",
+            "next",
+            "touch",
+            "Monday"
           ],
-          "reponse": "You should check the warranty before signing"
+          "reponse": "Let's touch base next Monday"
+        },
+        {
+          "type": "ordre",
+          "fr": "Nous sommes sur la même longueur d'onde",
+          "mots": [
+            "page",
+            "We",
+            "the",
+            "are",
+            "same",
+            "on"
+          ],
+          "reponse": "We are on the same page"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a requirement",
-        "trad": "une exigence, une condition requise",
-        "exemple": "Fluent Spanish is a requirement for this internship."
+        "mot": "a shortlist",
+        "trad": "une liste restreinte (de candidats, de fournisseurs)",
+        "exemple": "Your application is on our shortlist for the internship."
       },
       {
-        "mot": "compliance",
-        "trad": "la conformité (aux règles)",
-        "exemple": "The compliance team checks every new contract."
+        "mot": "a bid",
+        "trad": "une offre (dans un appel d'offres), une enchère",
+        "exemple": "Three companies submitted a bid for the contract."
       },
       {
-        "mot": "a customs declaration",
-        "trad": "une déclaration en douane",
-        "exemple": "You have to fill in a customs declaration for goods leaving the EU."
+        "mot": "a margin",
+        "trad": "une marge (bénéficiaire)",
+        "exemple": "Our margin on this product is only 12 percent."
       },
       {
-        "mot": "a penalty",
-        "trad": "une pénalité, une sanction financière",
-        "exemple": "The contract includes a penalty for late delivery."
+        "mot": "a refund",
+        "trad": "un remboursement",
+        "exemple": "The customer asked for a refund because the goods were damaged."
       },
       {
-        "mot": "a warranty",
-        "trad": "une garantie (sur un produit)",
-        "exemple": "The machine comes with a two-year warranty."
+        "mot": "a commission",
+        "trad": "une commission (sur une vente)",
+        "exemple": "Our sales agent earns a 5 percent commission on every order."
       }
     ],
     "oral": {
       "repeter": [
-        "We have to fill in a customs declaration.",
-        "You mustn't share the price list.",
-        "You don't have to pay now."
+        "Let's get the ball rolling.",
+        "Can you give me a ballpark figure?",
+        "I'll keep you in the loop."
       ],
-      "question": "Think about your internship search or your barber activity. What do you have to do every week, and what don't you have to do? Is there anything you mustn't forget?",
-      "aide": "Fais au moins une phrase avec chaque forme : « I have to… », « I don't have to… », « I mustn't… ». Prononce bien « have to » comme « HAF-tu » (le v devient f) et « has to » comme « HAS-tu ». Parle lentement, l'important est la bonne forme négative."
+      "question": "Tell me about a time when you went the extra mile, at university, in a job or with a client of your barber activity. What did you do, and what was the result?",
+      "aide": "Raconte au prétérit (I decided, I stayed, I offered…) et place au moins une expression du jour (« I went the extra mile when… », « we were on the same page »). Prononce bien « ballpark » (BOL-park) et « loop » avec un « ou » long. Deux ou trois phrases simples suffisent, l'essentiel est de parler sans t'arrêter."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise rennaise qui exporte du cidre vers le Royaume-Uni. Un nouveau client britannique, Ms Clarke, te demande ce qu'elle doit faire pour sa première commande depuis le Brexit. Écris-lui un e-mail de 80 à 100 mots : ce qu'elle doit fournir, ce qui n'est pas obligatoire, et une chose à ne surtout pas oublier.",
+      "sujet": "Tu es stagiaire chez un fabricant breton de biscuits qui veut exporter en Irlande. Après un premier appel avec un acheteur, Mr Byrne, écris-lui un e-mail de suivi de 80 à 100 mots : remercie-le, résume les points sur lesquels vous êtes d'accord, donne un ordre de grandeur de prix et propose de refaire un point la semaine prochaine.",
       "mots_imposes": [
-        "requirement",
-        "customs declaration",
-        "warranty"
+        "ballpark figure",
+        "touch base",
+        "margin"
       ],
-      "conseils": "Utilise have to pour les obligations (« You will have to provide… »), don't have to pour ce qui est facultatif, et mustn't pour l'interdiction. Commence par « Dear Ms Clarke, », reste poli avec « you will need to » ou « you should », et termine par « Kind regards, »."
+      "conseils": "Commence par « Dear Mr Byrne, » et « Thank you for your time on the phone today. » Utilise « As discussed, … » pour résumer, « a ballpark figure would be around… » pour le prix, et « Could we touch base next week? » pour la suite. Termine par « Kind regards, ». Évite les expressions trop familières (cut corners) dans un premier e-mail."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Cuando, en cuanto, antes de que + subjonctif : parler du futur",
+      "type": "Expresiones idiomáticas y lenguaje profesional",
+      "titre": "Expresiones para la oficina : ir al grano, ponerse las pilas, dar luz verde…",
       "explication": [
-        "En français, on dit « Quand le client **paiera**, nous enverrons la marchandise » (futur). En espagnol, c'est un piège classique : après **cuando** suivi d'une action **future**, on n'utilise **jamais** le futur mais le **subjonctif présent** : *Cuando el cliente **pague**, enviaremos la mercancía.* Dire *cuando pagará* est une faute typique de francophone, même à un bon niveau.",
-        "**La règle** : si l'action après *cuando* n'a pas encore eu lieu → subjonctif. Si c'est une habitude ou un fait passé → indicatif. Compare : *Cuando **llega** el pedido, lo revisamos* (habitude, à chaque fois) / *Cuando **llegue** el pedido, lo revisaremos* (une fois, dans le futur) / *Cuando **llegó** el pedido, lo revisamos* (passé).",
-        "La même règle vaut pour d'autres conjonctions de temps : **en cuanto** (dès que), **hasta que** (jusqu'à ce que), **mientras** (tant que), **después de que** (après que) : *En cuanto **recibamos** el pago, le enviaremos la factura.* / *No firmaremos hasta que el transportista **confirme** la fecha.*",
-        "**Cas particulier** : **antes de que** est **toujours** suivi du subjonctif, même au passé (*antes de que llegara*). Et si le sujet est le même dans les deux parties, on préfère l'infinitif : *Revisa el contrato **antes de firmar**.* Retiens le réflexe : futur après cuando ? → subjonctif !"
+        "En espagnol, la langue du travail est souvent plus imagée et plus directe qu'en français, surtout à l'oral. Avec ton niveau, l'enjeu n'est plus de comprendre, mais de **placer ces expressions naturellement** et d'éviter les calques du français qui trahissent un francophone.",
+        "**Pour agir** : **ponerse las pilas** = se bouger, se mettre sérieusement au travail (*Tenemos que ponernos las pilas*). **ir al grano** = aller droit au but. **echar una mano** = donner un coup de main (*¿Me echas una mano?*). **¡Manos a la obra!** = au travail !",
+        "**Pour négocier et décider** : **dar luz verde** = donner le feu vert (*Bruselas dio luz verde al acuerdo*). **cerrar un trato** = conclure une affaire. **el tira y afloja** = le bras de fer, la négociation serrée. **estar al tanto de** = être au courant de ; **mantener al tanto** = tenir informé (*Te mantengo al tanto*).",
+        "**Les pièges des francophones** : « réaliser que » se dit **darse cuenta de que**, jamais *realizar* (qui veut dire « effectuer ») : *Me di cuenta del error*. On dit **tomar una decisión** (pas *hacer*), et **en cuanto a** pour « en ce qui concerne ». Enfin, n'oublie pas la préposition : *estar al tanto **de** algo*."
       ],
       "exemples": [
         {
-          "vo": "Cuando el cliente pague, enviaremos la mercancía.",
-          "fr": "Quand le client paiera, nous enverrons la marchandise."
+          "vo": "Vamos a ir al grano: ¿cuál es su mejor precio?",
+          "fr": "Allons droit au but : quel est votre meilleur prix ?"
         },
         {
-          "vo": "En cuanto la mercancía pase la aduana, te aviso.",
-          "fr": "Dès que la marchandise aura passé la douane, je te préviens."
+          "vo": "El Consejo dio luz verde al acuerdo con el Mercosur.",
+          "fr": "Le Conseil a donné son feu vert à l'accord avec le Mercosur."
         },
         {
-          "vo": "No firmaremos hasta que el transportista confirme la fecha.",
-          "fr": "Nous ne signerons pas tant que le transporteur n'aura pas confirmé la date."
+          "vo": "Si queremos cerrar el trato antes de Navidad, tenemos que ponernos las pilas.",
+          "fr": "Si nous voulons conclure l'affaire avant Noël, il faut qu'on se bouge."
         },
         {
-          "vo": "Tienes que enviar los documentos antes de que cierre la aduana.",
-          "fr": "Tu dois envoyer les documents avant que la douane ferme."
+          "vo": "Me di cuenta de que faltaba una factura y te mantengo al tanto.",
+          "fr": "Je me suis rendu compte qu'il manquait une facture et je te tiens au courant."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Quand j'aurai mon diplôme, je chercherai un emploi à l'étranger. »",
+          "question": "« Il faut qu'on se bouge pour finir le devis. »",
           "choix": [
-            "Cuando tendré mi título, buscaré trabajo en el extranjero.",
-            "Cuando tenga mi título, buscaré trabajo en el extranjero.",
-            "Cuando tengo mi título, buscaré trabajo en el extranjero."
-          ],
-          "reponse": 1,
-          "explication": "Action future après cuando → subjonctif présent (tenga), jamais le futur."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle phrase décrit une HABITUDE ?",
-          "choix": [
-            "Cuando llega un pedido, lo revisamos.",
-            "Cuando llegue un pedido, lo revisaremos.",
-            "Cuando llegara un pedido, lo revisaríamos."
+            "Tenemos que ponernos las pilas para terminar el presupuesto.",
+            "Tenemos que movernos las pilas para terminar el presupuesto.",
+            "Tenemos que ponernos las baterías para terminar el presupuesto."
           ],
           "reponse": 0,
-          "explication": "Pour une habitude (à chaque fois que), on garde l'indicatif présent : llega."
-        },
-        {
-          "type": "trou",
-          "phrase": "En cuanto ___ (recibir, nosotros) el pago, enviaremos la factura.",
-          "reponse": [
-            "recibamos"
-          ],
-          "explication": "En cuanto + action future → subjonctif présent : recibamos."
-        },
-        {
-          "type": "trou",
-          "phrase": "No podemos cargar el camión hasta que el transportista ___ (llegar).",
-          "reponse": [
-            "llegue"
-          ],
-          "explication": "Hasta que + action pas encore réalisée → subjonctif : llegue."
+          "explication": "L'expression figée est ponerse las pilas (« mettre ses piles »)."
         },
         {
           "type": "qcm",
-          "question": "Complète : « Llámame antes de que el director ___ la reunión. »",
+          "question": "« Je me suis rendu compte de l'erreur. »",
           "choix": [
-            "empieza",
-            "empezará",
-            "empiece"
+            "Realicé el error.",
+            "Me di cuenta del error.",
+            "Me realicé del error."
           ],
-          "reponse": 2,
-          "explication": "Antes de que est toujours suivi du subjonctif : empiece."
+          "reponse": 1,
+          "explication": "Réaliser (comprendre) = darse cuenta de. Realizar = effectuer, réaliser un projet."
+        },
+        {
+          "type": "trou",
+          "phrase": "Vamos a ___ (aller) al grano: ¿cuál es su precio final?",
+          "reponse": [
+            "ir"
+          ],
+          "explication": "Ir al grano = aller droit au but."
+        },
+        {
+          "type": "trou",
+          "phrase": "La dirección ha dado luz ___ (vert) al proyecto de exportación.",
+          "reponse": [
+            "verde"
+          ],
+          "explication": "Dar luz verde = donner le feu vert."
         },
         {
           "type": "ordre",
-          "fr": "Quand la marchandise arrivera nous vérifierons la garantie",
+          "fr": "Je te donne un coup de main avec la commande",
           "mots": [
-            "la",
-            "revisaremos",
-            "llegue",
-            "garantía",
-            "Cuando",
-            "mercancía",
-            "la"
+            "mano",
+            "Te",
+            "con",
+            "echo",
+            "el",
+            "una",
+            "pedido"
           ],
-          "reponse": "Cuando llegue la mercancía revisaremos la garantía"
+          "reponse": "Te echo una mano con el pedido"
+        },
+        {
+          "type": "ordre",
+          "fr": "Tiens-moi au courant des négociations",
+          "mots": [
+            "las",
+            "Mantenme",
+            "negociaciones",
+            "al",
+            "de",
+            "tanto"
+          ],
+          "reponse": "Mantenme al tanto de las negociaciones"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la aduana",
-        "trad": "la douane",
-        "exemple": "La mercancía está bloqueada en la aduana de Algeciras."
+        "mot": "el arancel",
+        "trad": "le droit de douane",
+        "exemple": "El acuerdo con el Mercosur reduce los aranceles sobre el vino europeo."
       },
       {
-        "mot": "el requisito",
-        "trad": "l'exigence, la condition requise",
-        "exemple": "Hablar inglés es un requisito para el puesto."
+        "mot": "la licitación",
+        "trad": "l'appel d'offres",
+        "exemple": "La empresa se presentó a una licitación pública en Chile."
       },
       {
-        "mot": "la garantía",
-        "trad": "la garantie",
-        "exemple": "El producto tiene una garantía de dos años."
+        "mot": "el reembolso",
+        "trad": "le remboursement",
+        "exemple": "El cliente pidió el reembolso porque la mercancía llegó dañada."
       },
       {
-        "mot": "el transportista",
-        "trad": "le transporteur",
-        "exemple": "El transportista confirmará la fecha de recogida mañana."
+        "mot": "la comisión",
+        "trad": "la commission (sur une vente)",
+        "exemple": "El agente comercial cobra una comisión del cinco por ciento."
       },
       {
-        "mot": "la mercancía",
-        "trad": "la marchandise",
-        "exemple": "Revisamos la mercancía en cuanto llega al almacén."
+        "mot": "el margen",
+        "trad": "la marge (bénéficiaire)",
+        "exemple": "Con estos costes, nuestro margen es demasiado bajo."
       }
     ],
     "oral": {
       "repeter": [
-        "Cuando el cliente pague, enviaremos la mercancía.",
-        "En cuanto llegue el transportista, te aviso.",
-        "Revisa el contrato antes de firmar."
+        "Vamos a ir al grano.",
+        "Tenemos que ponernos las pilas.",
+        "La empresa ha dado luz verde al proyecto."
       ],
-      "question": "¿Qué harás cuando termines la carrera? Habla de tus planes: el trabajo, el país donde quieres vivir, tu proyecto de negocio…",
-      "aide": "Enchaîne au moins trois phrases avec « Cuando termine… », « En cuanto encuentre… », « Hasta que tenga… ». Le verbe après cuando est au subjonctif, celui de l'autre partie au futur (« trabajaré », « viviré »). Fais attention au réflexe français du futur après cuando."
+      "question": "¿Qué opinas del acuerdo entre la Unión Europea y el Mercosur? ¿Crees que es una oportunidad para las empresas exportadoras o una amenaza para los agricultores?",
+      "aide": "Donne ton avis avec « A mi juicio… », « Por un lado… por otro lado… » et termine par une conclusion (« En definitiva… »). Réutilise au moins un mot du jour (arancel, margen) et une expression (dar luz verde). Vise une minute de parole sans revenir au français."
     },
     "ecrit": {
-      "sujet": "Tu fais ton stage dans une entreprise bretonne qui vend des crêpes surgelées à un distributeur de Valence. Le client, Sr. Martínez, demande quand il recevra sa commande. Écris-lui un e-mail de 80 à 100 mots expliquant les étapes : quand vous recevrez le paiement, quand la marchandise passera la douane et quand le transporteur la livrera.",
+      "sujet": "Tu es stagiaire dans une entreprise rennaise qui vend du matériel agricole. Grâce à l'accord UE-Mercosur, les droits de douane vers l'Argentine baissent. Écris un e-mail de 80 à 100 mots à un distributeur argentin, el Sr. Gómez : annonce la bonne nouvelle, propose un nouveau tarif, demande s'il est intéressé et dis que tu le tiendras au courant.",
       "mots_imposes": [
-        "la aduana",
-        "el transportista",
-        "en cuanto"
+        "arancel",
+        "dar luz verde",
+        "estar al tanto"
       ],
-      "conseils": "Utilise cuando, en cuanto et hasta que + subjonctif pour les étapes futures (« En cuanto recibamos el pago… »), et le futur dans l'autre partie de la phrase (« …prepararemos el envío »). Commence par « Estimado Sr. Martínez: » et termine par « Un cordial saludo, »."
+      "conseils": "Commence par « Estimado Sr. Gómez: » (avec deux-points, pas de virgule). Utilise « Le escribo para informarle de que… » et le vouvoiement (usted). Pour finir : « Quedo a la espera de su respuesta. Un cordial saludo, ». Attention : informar de que, et pas informar que."
     }
   }
 }

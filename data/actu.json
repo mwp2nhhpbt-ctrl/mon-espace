@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-10",
-  "synthese": "En France, Emmanuel Macron a dévoilé les sites des huit futurs réacteurs nucléaires EPR2, dont Creys-Malville, un lieu chargé d'histoire pour les antinucléaires, et Bruxelles a donné un premier feu vert à leur financement. À Bruxelles, la Commission présente « DiversifyEU », un plan pour réduire la dépendance de l'Europe envers la Chine et réagir plus vite aux pressions commerciales. En Espagne, la passation de pouvoir se prépare : Pedro Sánchez et Alberto Núñez Feijóo se verront lundi, pendant que Vox conteste toujours le vote des Espagnols de l'étranger. Côté défense, le Danemark choisit une mitrailleuse belge et la France lance la production d'un drone anti-drones. En sport, soirée noire pour les Anglais en Ligue des champions : Arsenal a pris 4-2 contre le Real Madrid et Liverpool a été battu par Porto.",
+  "date": "2026-12-11",
+  "synthese": "En Israël, une page se tourne : l'ancien général Gadi Eisenkot a été investi Premier ministre à la tête d'un gouvernement minoritaire, et Benyamin Netanyahu passe dans l'opposition. En Europe, l'UE s'est mise d'accord sur un « Schengen militaire » pour faire circuler troupes et matériel en quelques jours au lieu de plusieurs semaines. Côté commerce, l'accord UE-Mercosur s'applique déjà mais sa ratification reste suspendue à la Cour de justice, et le dossier des importations agricoles brésiliennes divise toujours. En Espagne, le sommet européen sur le budget est reporté à janvier pour que Feijóo, futur chef du gouvernement, puisse y participer. En sport, soirée difficile pour les clubs anglais en Coupe d'Europe, et Christian Eriksen raccroche les crampons.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,165 +27,169 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Nucléaire : Macron dévoile les sites des 8 nouveaux réacteurs EPR2",
-      "resume": "Les huit EPR2 seront construits à Chinon, Nogent-sur-Seine, au Blayais et à Creys-Malville, et le président évoque jusqu'à 11 à 14 réacteurs au total. Le choix de Creys-Malville, où un militant antinucléaire est mort en 1977 lors d'une manifestation, est vécu comme une provocation par les opposants.",
-      "source": "Reporterre",
-      "bord": "gauche",
-      "url": "https://reporterre.net/C-est-de-la-provocation-Macron-veut-construire-ses-EPR2-la-ou-l-Etat-a-tue-Vital-Michalon"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Bruxelles donne un premier feu vert au financement du nucléaire français",
-      "resume": "La Commission européenne a indiqué que le plan de financement des EPR2 semble respecter les règles européennes sur les aides d'État. C'est une étape clé, car sans cet accord l'État ne pourrait pas soutenir EDF avec des prêts et des prix garantis.",
-      "source": "Reporterre",
-      "bord": "gauche",
-      "url": "https://reporterre.net/Bruxelles-donne-un-premier-feu-vert-au-programme-de-relance-du-nucleaire-francais"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "« DiversifyEU » : l'UE veut moins dépendre de la Chine",
-      "resume": "La Commission a recensé 941 produits pour lesquels l'Europe dépend trop de pays tiers, dont la moitié viennent de Chine (aimants, onduleurs…), et propose de pouvoir répliquer plus vite aux pressions commerciales. Le déficit commercial avec la Chine atteint environ un milliard d'euros par jour, ce qui rend le sujet central pour l'industrie européenne.",
+      "titre": "UE-Mercosur : l'accord s'applique déjà, mais sa ratification reste bloquée",
+      "resume": "Signé en janvier et appliqué provisoirement depuis mai, l'accord de libre-échange attend toujours l'avis de la Cour de justice de l'UE avant le vote du Parlement européen. Mardi, les Vingt-Sept n'ont pas réussi à rétablir les importations de volaille et de miel brésiliens, la France s'étant abstenue : un dossier clé pour le commerce international et pour les agriculteurs.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/dependances-strategiques-la-commission-europeenne-presente-un-plan-pour-diversifier-les-approvisionnements-de-l-ue-et-reagir-aux-menaces-commerciales/"
+      "url": "https://www.touteleurope.eu/agriculture-et-peche/ue-mercosur-tout-comprendre-aux-ultimes-negociations-en-vue-de-la-signature-de-l-accord/"
     },
     {
       "rubrique": "politique",
-      "titre": "Marine Le Pen détaille comment elle présiderait la France",
-      "resume": "Dans un long entretien, la cheffe du RN expose ses idées sur la Ve République : référendums, mode de scrutin, procédure budgétaire et usage de l'article 16. Utile pour comprendre ce que le RN changerait dans les institutions s'il gagnait la présidentielle.",
+      "titre": "La BCE alerte : l'IA pourrait casser le chiffrement des banques",
+      "resume": "Frank Elderson, membre du directoire de la Banque centrale européenne, prévient que l'IA et l'informatique quantique menacent la cryptographie qui protège les paiements. Il demande aux banques de s'y préparer dès maintenant, car une faille toucherait toute l'économie.",
       "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/lia-pourrait-devenir-une-arme-contre-le-chiffrement-des-banques-selon-frank-elderson/"
     },
     {
-      "rubrique": "geo",
-      "titre": "Espagne : Sánchez et Feijóo se rencontrent lundi pour la passation de pouvoir",
-      "resume": "Après les législatives, le gouvernement sortant de Pedro Sánchez promet une transition « transparente » mais refuse les 93 demandes du PP, accusé de vouloir gouverner « par anticipation ». En parallèle, les recours de Vox sur le vote de l'étranger ont retardé la remise des mandats aux nouveaux députés.",
+      "rubrique": "politique",
+      "titre": "Le sommet européen sur le budget reporté à janvier pour attendre Feijóo",
+      "resume": "À la demande de Pedro Sánchez, dont le gouvernement n'expédie plus que les affaires courantes, António Costa repousse à janvier le Conseil européen consacré au budget de l'UE. Ainsi, c'est Alberto Núñez Feijóo, futur chef du gouvernement espagnol, qui négociera pour Madrid.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "70 % des Européens veulent le retour du Royaume-Uni dans l'UE",
-      "resume": "Un sondage Cluster17 montre un large soutien à un retour britannique, surtout au Portugal, alors que la France fait partie des pays les plus hésitants. Dix ans après le référendum du Brexit, l'idée d'une réintégration n'est plus taboue.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/"
+      "titre": "Israël : Gadi Eisenkot devient Premier ministre, Netanyahu passe dans l'opposition",
+      "resume": "L'ancien chef d'état-major a été investi par la Knesset avec 58 voix contre 50, à la tête d'un gouvernement minoritaire soutenu de l'extérieur par un parti arabe israélien. C'est la fin de près de 17 ans de pouvoir quasi continu pour Benyamin Netanyahu.",
+      "source": "elDiario.es",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html",
+      "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "La Cour pénale internationale face à l'ultimatum américain",
-      "resume": "L'administration Trump menace de démanteler la CPI par des sanctions, alors que son Assemblée se réunit à La Haye. Les États membres répondent en ordre dispersé, ce qui fragilise la justice internationale.",
+      "titre": "Ukraine : Zelensky ne sait plus où se situe Trump",
+      "resume": "Le président ukrainien accuse Washington de faire davantage pression sur Kyiv que sur Moscou. Les démocrates, qui prendront le contrôle de la Chambre des représentants en janvier, promettent une nouvelle politique américaine envers l'Ukraine.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Haïti : pourquoi le Salvador de Bukele envoie des soldats",
+      "resume": "Après la disparition de quatre aviateurs salvadoriens près de Port-au-Prince, où les gangs contrôlent une grande partie de la capitale, le Salvador déploie des troupes en Haïti. L'IRIS y voit le signe des ambitions régionales de Nayib Bukele.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/la-cour-penale-internationale-face-a-lultimatum-americain/"
+      "url": "https://www.iris-france.org/haiti-que-cherche-m-bukele-le-president-du-salvador/"
     },
     {
       "rubrique": "defense",
-      "titre": "Le Danemark choisit la mitrailleuse belge FN Evolys",
-      "resume": "Les forces danoises ont signé pour cette mitrailleuse légère de FN Herstal, avec des premières livraisons attendues bientôt. Un succès pour l'industrie européenne de l'armement, au moment où les pays nordiques se réarment.",
+      "titre": "L'UE s'accorde sur un « Schengen militaire »",
+      "resume": "Parlement et États membres ont conclu un accord pour que les troupes et le matériel traversent l'Europe beaucoup plus vite : formulaires communs, réponse aux demandes en 5 jours au lieu de 45, et pool partagé de camions, trains et navires. Aujourd'hui, un convoi français met environ 60 jours pour rejoindre la Roumanie.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Le Tigre transformé en chasseur de drones grâce à l'armée française",
+      "resume": "Au Moyen-Orient, les militaires français ont rapidement équipé leurs hélicoptères Tigre de la liaison de données Link 16 et de missiles Mistral pour abattre des drones. Airbus veut maintenant vendre cette nouvelle mission à d'autres armées.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Défense du territoire : un « sursaut budgétaire » réclamé",
+      "resume": "Les moyens consacrés à la défense opérationnelle du territoire (protéger la France sur son propre sol) sont jugés insuffisants face aux nouvelles menaces. Rien que pour équiper la Gendarmerie, il faudrait plusieurs centaines de millions d'euros d'ici 2030.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/victoire-au-danemark-pour-la-mitrailleuse-fn-evolys/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le drone intercepteur Blaze sera produit en Alsace",
-      "resume": "L'entreprise DSV va fabriquer à Ribeauvillé ce drone qui chasse les autres drones, pour les armées françaises. La guerre en Ukraine a montré que se protéger des drones bon marché est devenu une priorité.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Défense ou État-providence : le dilemme qui attend l'Europe",
-      "resume": "Pour le président du Parti socialiste belge, Paul Magnette, financer le réarmement sans couper dans les dépenses sociales deviendra un grand sujet de dispute politique. Avec des budgets contraints, chaque euro pour l'armée pose la question de ce qu'on retire ailleurs.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/09/larbitrage-entre-defense-et-etat-providence-pourrait-devenir-un-defi-majeur-de-la-politique-europeenne-selon-le-president-du-parti-socialiste-belge/"
+      "url": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/"
     },
     {
       "rubrique": "sport",
-      "titre": "Ligue des champions : le Real Madrid de Mourinho écrase Arsenal (4-2)",
-      "resume": "Mbappé (doublé), Diomande et Bellingham ont marqué quatre buts en première mi-temps à l'Emirates, une première pour un club anglais à domicile en Coupe d'Europe. Arsenal, 9e, devra gagner ses deux derniers matchs pour finir dans le top 8.",
+      "titre": "Soirée noire pour les clubs anglais en Coupe d'Europe",
+      "resume": "Bournemouth a été battu 3-2 par le Viktoria Plzen, Sunderland s'est incliné 3-0 à Milan, et Crystal Palace comme Brighton (face à Monaco) ont laissé filer leur avance pour finir sur un 2-2. Une soirée qui montre que la richesse de la Premier League ne garantit rien en Europe.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
+      "url": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/report/577836",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Liverpool battu à Anfield par Porto (1-2)",
-      "resume": "Les Portugais ont renversé le match en fin de rencontre. Mauvaise soirée pour les clubs anglais, qui se compliquent la qualification directe.",
+      "titre": "Boxe : Fury et Joshua à couteaux tirés avant leur combat",
+      "resume": "Lors de la pesée, Tyson Fury affichait 18 livres (environ 8 kg) de plus qu'Anthony Joshua et a refusé de lui serrer la main. Ce choc entre les deux poids lourds britanniques est attendu depuis des années.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+      "url": "https://www.skysports.com/boxing/news/12040/13622437/tyson-fury-outweighs-anthony-joshua-by-18lbs-ahead-of-heavyweight-grudge-match",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Snooker : Bai Yulu, première femme à battre un numéro 1 mondial",
-      "resume": "La Chinoise a battu le champion du monde Wu Yize lors du Shoot Out 2026. Un moment historique dans un sport où les femmes affrontent rarement les meilleurs hommes.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/snooker/news/12040/13622089/bai-yulu-makes-snooker-history-as-first-woman-to-beat-world-no-1-or-reigning-world-champion",
+      "titre": "Christian Eriksen prend sa retraite à 34 ans",
+      "resume": "Le milieu danois, passé par Tottenham et Manchester United, arrête sa carrière et précise que c'est « sa propre décision », pas celle d'un médecin. Il avait été victime d'un arrêt cardiaque en plein match à l'Euro 2021 avant de revenir au plus haut niveau.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Don Toliver, BossMan Dlow et Vince Staples dans les sons préférés d'Obama",
-      "resume": "Comme chaque fin d'année, Barack Obama publie sa playlist de l'année, avec aussi Thundercat, Mac Miller et Gunna. Une liste très suivie qui offre souvent un coup de projecteur aux artistes cités.",
+      "titre": "Travis Scott décroche sa première nomination aux Golden Globes",
+      "resume": "Son titre qui accompagne le générique de fin du film The Odyssey lui vaut une nomination dans la catégorie chanson originale. Une nouvelle preuve que les rappeurs s'imposent aussi à Hollywood.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/barack-obama-2026-favorite-songs-bossman-dlow-don-toliver-vince-staples/",
+      "url": "https://www.xxlmag.com/travis-scott-first-golden-globe-nomination-the-odyssey/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "RATA annonce sa tournée 2027 et affiche déjà complet",
-      "resume": "Après le succès de son premier album, le groupe espagnol dévoile ses dates et plusieurs villes sont déjà sold out. Un exemple de la vitalité de la nouvelle scène espagnole.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/rata-tour-2027/",
-      "vo": "es"
+      "titre": "« Rapper's Delight » du Sugarhill Gang va être envoyé dans l'espace",
+      "resume": "Le morceau de 1979, souvent considéré comme le premier grand tube du rap, fait partie du projet Hip-Hop Deep Space Monument. Un clin d'œil symbolique aux origines du genre.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/sugarhill-gang-rappers-delight-going-to-space/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Errol Holden, protégé de Roc Marciano, revient avec « Supreme Magnetic 3 »",
+      "resume": "L'Abcdr du Son chronique ce nouvel album aux productions cinématographiques, qui rend hommage au Harlem d'autrefois. Une sortie pour les amateurs de rap new-yorkais à l'ancienne.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/chroniques/supreme-magnetic-3/"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Mourinho's Real Madrid hand Arsenal a Champions League lesson",
-      "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
+      "rubrique": "defense",
+      "source": "Rédigé d'après Defense News",
+      "titre": "Europe agrees on a 'military Schengen' to move troops faster",
+      "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
       "texte": [
-        "Real Madrid produced one of the most ruthless first halves of the European season on Wednesday night, beating Arsenal 4-2 at the Emirates Stadium in the Champions League. José Mourinho's side scored four times before the break, making Arsenal the first English club ever to concede four first-half goals at home in a major European competition.",
-        "The visitors struck almost immediately. Kylian Mbappé opened the scoring after just 86 seconds, and Yan Diomande doubled the lead on a lightning counter-attack two minutes later. Martin Ødegaard pulled one back with a low finish, but Mbappé restored the two-goal cushion with a stunning solo run, leaving defender Ezri Konsa trailing in his wake. Viktor Gyökeres headed in from a corner to give the home fans hope, only for Jude Bellingham to punish another defensive lapse in stoppage time.",
-        "The second half was a different story, but not a better one for Arsenal: the hosts failed to register a single shot on target, and substitute Max Dowman's late effort came back off the post. Mikel Arteta admitted that the start had been almost impossible to predict and that his team had contributed to the result through their own errors.",
-        "Mourinho, meanwhile, praised his players and claimed they had exploited Arsenal's tendencies, singling out Mbappé's second goal as exceptional. The defeat leaves Arsenal ninth in the league phase table, just outside the top eight that guarantees direct qualification for the knockout stage. They now face Real Betis away and Sabah at home in January, and they are on a run of six games without a win in all competitions. For a club with title ambitions, the pressure is mounting."
+        "European Union negotiators have struck a political deal on new rules designed to move troops and military equipment across the bloc far more quickly. The agreement, reached this week between the European Parliament and member states, still needs formal approval, but its supporters are already calling it a major step towards a \"military Schengen\" area.",
+        "The problem is not new. Moving a convoy across Europe means dealing with a patchwork of national rules, separate paperwork in every country, and roads, bridges and tunnels that were never built for heavy military loads. According to French defence staff estimates, a convoy travelling from mainland France to a NATO base in Romania took around 60 days on average. Yet the European Commission warns that more than 100,000 troops might need to be moved within ten days of a crisis.",
+        "Under the deal, member states will use standardised forms and will have to answer ad hoc requests within five days, compared with up to 45 days today. Permissions will eventually be handled through a secure digital system. A shared pool of trucks, ships, trains and medical units will be coordinated by the Commission, although governments will keep the final say over their own assets. In an emergency, a crisis mechanism could give military transport priority access to infrastructure for up to six months.",
+        "Non-EU NATO allies, as well as Ukraine and Moldova, will be able to take part in some of the procedures. For countries on the eastern flank, where reaction time is critical, the reform is above all about deterrence. As Defence Commissioner Andrius Kubilius put it, delays caused by red tape or transport shortages come at a price: they cost Europe its readiness."
       ],
       "vocab": [
         {
-          "mot": "ruthless",
-          "trad": "impitoyable, sans pitié"
+          "mot": "to strike a deal",
+          "trad": "conclure un accord"
         },
         {
-          "mot": "to concede a goal",
-          "trad": "encaisser un but"
+          "mot": "a patchwork of rules",
+          "trad": "une mosaïque de règles disparates"
         },
         {
-          "mot": "to pull one back",
-          "trad": "réduire l'écart"
+          "mot": "paperwork",
+          "trad": "les formalités administratives, les papiers"
         },
         {
-          "mot": "a cushion",
-          "trad": "une marge d'avance"
+          "mot": "heavy loads",
+          "trad": "des charges lourdes"
         },
         {
-          "mot": "in his wake",
-          "trad": "dans son sillage (laissé sur place)"
+          "mot": "to keep the final say",
+          "trad": "garder le dernier mot"
         },
         {
-          "mot": "a defensive lapse",
-          "trad": "une erreur d'inattention défensive"
+          "mot": "red tape",
+          "trad": "la paperasse, la lourdeur administrative"
         },
         {
-          "mot": "stoppage time",
-          "trad": "le temps additionnel"
+          "mot": "deterrence",
+          "trad": "la dissuasion"
         },
         {
-          "mot": "the pressure is mounting",
-          "trad": "la pression monte"
+          "mot": "readiness",
+          "trad": "l'état de préparation (à agir)"
         }
       ]
     },
@@ -193,46 +197,46 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Sánchez y Feijóo preparan un traspaso de poder lleno de tensiones",
-      "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
+      "titre": "Eisenkot desaloja a Netanyahu del poder en Israel",
+      "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html",
       "texte": [
-        "España se prepara para un cambio de Gobierno tras unas elecciones generales que han dejado al Partido Popular en condiciones de gobernar con el apoyo de Vox. El presidente en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se reunirán el próximo lunes en el Palacio de la Moncloa para poner en marcha el traspaso de poderes, una práctica habitual en las democracias pero que esta vez llega rodeada de polémica.",
-        "El motivo de la tensión es un documento de diez folios que el PP envió al Ejecutivo con 93 peticiones. Entre ellas, los populares exigen que el Gobierno saliente frene el gasto, no apruebe indultos ni nombramientos y facilite información detallada sobre las cuentas públicas de 2027. La portavoz en funciones, Elma Saiz, respondió que la ley obliga a facilitar el traspaso y que el proceso será transparente, pero subrayó que ninguna norma concede a un partido el derecho a gobernar \"de forma anticipada\".",
-        "Al mismo tiempo, el recuento sigue dando que hablar. Vox ha recurrido el escrutinio del voto exterior en todas las provincias, lo que paralizó durante varios días la entrega de credenciales a los nuevos diputados. La Junta Electoral Provincial de Madrid rechazó por unanimidad la reclamación y recordó que los representantes del partido habían firmado las actas sin presentar quejas.",
-        "En el bando socialista, la derrota ha abierto un periodo de reflexión. Una comisión gestora, presidida por Francina Armengol, dirige ahora el partido, aunque por el momento prefiere centrarse en las elecciones de mayo antes que en el debate sobre la sucesión de Sánchez."
+        "El exjefe del Estado Mayor Gadi Eisenkot fue investido este jueves primer ministro de Israel, poniendo fin a la larga era de Benjamín Netanyahu, que había gobernado el país casi sin interrupción desde 2009. La Knéset, el Parlamento israelí de 120 escaños, le otorgó su confianza con 58 votos a favor, 50 en contra y 12 abstenciones.",
+        "Aunque el Likud de Netanyahu fue el partido más votado en las elecciones, no logró reunir una mayoría para reeditar su alianza con la extrema derecha. Eisenkot encabeza así un gobierno en minoría formado por su partido, Yashar!, los Demócratas, Israel Beitenu de Avigdor Liberman, el partido ultraortodoxo Judaísmo Unido de la Torá y Yesh Atid de Yair Lapid. Para salir adelante, ha contado además con el apoyo externo de Ra'am, una formación liderada por ciudadanos palestinos de Israel, mientras que la Lista Conjunta se abstuvo.",
+        "El reparto de carteras refleja esa heterogeneidad: Liberman asume Defensa, Lapid será ministro de Exteriores y Yair Golan dirigirá Seguridad Interna, el ministerio que antes ocupaba el ultraderechista Itamar Ben Gvir. En su discurso, Eisenkot prometió restaurar la imagen internacional de Israel, aplicar el plan de Donald Trump para Gaza y reformar el servicio militar para que todos los sectores, incluidos los ultraortodoxos, compartan la carga.",
+        "Ese último punto es precisamente el más delicado, ya que sus socios ultraortodoxos exigen blindar la exención de los estudiantes de la Torá. Con una mayoría tan frágil y un Netanyahu decidido a ejercer una oposición dura, el nuevo primer ministro tendrá que negociar cada votación. Según elDiario.es, en su discurso no mencionó a la población palestina de Gaza ni de Cisjordania."
       ],
       "vocab": [
         {
-          "mot": "el presidente en funciones",
-          "trad": "le président par intérim (gouvernement sortant)"
+          "mot": "ser investido",
+          "trad": "être investi (par le Parlement)"
         },
         {
-          "mot": "el traspaso de poderes",
-          "trad": "la passation de pouvoir"
+          "mot": "desalojar del poder",
+          "trad": "chasser du pouvoir"
         },
         {
-          "mot": "el indulto",
-          "trad": "la grâce (judiciaire)"
+          "mot": "el escaño",
+          "trad": "le siège (de député)"
         },
         {
-          "mot": "el nombramiento",
-          "trad": "la nomination"
+          "mot": "un gobierno en minoría",
+          "trad": "un gouvernement minoritaire"
         },
         {
-          "mot": "el escrutinio",
-          "trad": "le dépouillement des votes"
+          "mot": "salir adelante",
+          "trad": "s'en sortir, passer (un vote)"
         },
         {
-          "mot": "recurrir",
-          "trad": "faire un recours, contester en justice"
+          "mot": "el reparto de carteras",
+          "trad": "la répartition des ministères"
         },
         {
-          "mot": "las credenciales",
-          "trad": "les lettres de créance (mandat officiel de député)"
+          "mot": "compartir la carga",
+          "trad": "partager le fardeau"
         },
         {
-          "mot": "la comisión gestora",
-          "trad": "la direction provisoire (d'un parti)"
+          "mot": "blindar la exención",
+          "trad": "garantir (verrouiller) l'exemption"
         }
       ]
     }
