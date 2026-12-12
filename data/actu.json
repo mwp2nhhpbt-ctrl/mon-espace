@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-11",
-  "synthese": "En Israël, une page se tourne : l'ancien général Gadi Eisenkot a été investi Premier ministre à la tête d'un gouvernement minoritaire, et Benyamin Netanyahu passe dans l'opposition. En Europe, l'UE s'est mise d'accord sur un « Schengen militaire » pour faire circuler troupes et matériel en quelques jours au lieu de plusieurs semaines. Côté commerce, l'accord UE-Mercosur s'applique déjà mais sa ratification reste suspendue à la Cour de justice, et le dossier des importations agricoles brésiliennes divise toujours. En Espagne, le sommet européen sur le budget est reporté à janvier pour que Feijóo, futur chef du gouvernement, puisse y participer. En sport, soirée difficile pour les clubs anglais en Coupe d'Europe, et Christian Eriksen raccroche les crampons.",
+  "date": "2026-12-12",
+  "synthese": "En France, le gouvernement continue de faire passer le budget 2027 à coups de 49.3 après le rejet de deux motions de censure, avec un objectif de déficit de 5 % du PIB. En Espagne, le gouvernement sortant et le PP s'affrontent sur la levée des sanctions européennes contre la présidente vénézuélienne Delcy Rodríguez, votée lundi à Bruxelles. L'Europe continue de se réarmer : l'Allemagne débloque 3 milliards d'euros, surtout pour des missiles Patriot, tandis qu'un ex-ministre ukrainien met en garde contre la dépendance aux États-Unis. Côté sport, Anthony Joshua a battu Tyson Fury à Cardiff au terme d'un combat décevant et devient triple champion du monde des lourds.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,120 +27,117 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "UE-Mercosur : l'accord s'applique déjà, mais sa ratification reste bloquée",
-      "resume": "Signé en janvier et appliqué provisoirement depuis mai, l'accord de libre-échange attend toujours l'avis de la Cour de justice de l'UE avant le vote du Parlement européen. Mardi, les Vingt-Sept n'ont pas réussi à rétablir les importations de volaille et de miel brésiliens, la France s'étant abstenue : un dossier clé pour le commerce international et pour les agriculteurs.",
+      "titre": "Budget 2027 : un nouveau 49.3 après l'échec de deux motions de censure",
+      "resume": "Les deux motions de censure déposées par la gauche ont été rejetées, et le gouvernement engage à nouveau sa responsabilité sur la partie recettes du budget. C'est important car, sans majorité à l'Assemblée, chaque étape du budget passe en force, avec un objectif de déficit ramené à 5 % du PIB en 2027.",
       "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/agriculture-et-peche/ue-mercosur-tout-comprendre-aux-ultimes-negociations-en-vue-de-la-signature-de-l-accord/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/",
+      "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "La BCE alerte : l'IA pourrait casser le chiffrement des banques",
-      "resume": "Frank Elderson, membre du directoire de la Banque centrale européenne, prévient que l'IA et l'informatique quantique menacent la cryptographie qui protège les paiements. Il demande aux banques de s'y préparer dès maintenant, car une faille toucherait toute l'économie.",
+      "titre": "Taxe carbone aux frontières : ce qui change pour l'acier et l'aluminium importés",
+      "resume": "Depuis 2026, l'UE fait payer un prix du carbone sur certaines importations (acier, aluminium, ciment, engrais…) pour que les produits étrangers ne soient pas avantagés par rapport aux usines européennes, soumises à des règles climatiques strictes. Pour une entreprise qui importe ou exporte, c'est désormais un coût à intégrer dans les prix et les contrats.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/environnement/climat-comment-fonctionne-la-taxe-carbone-aux-frontieres-de-l-union-europeenne/",
+      "bord": "centre"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Les jeunes Européens se voient comme une « génération sacrifiée »",
+      "resume": "Selon un sondage Eurobazooka, les 18-34 ans se disent bien plus souvent sacrifiés que les plus de 65 ans (logement, emploi, retraites), même si leurs opinions sur l'UE, la Russie ou Trump sont proches. Ce fossé entre générations pèse de plus en plus sur les votes en Europe.",
       "source": "Le Grand Continent",
-      "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/09/lia-pourrait-devenir-une-arme-contre-le-chiffrement-des-banques-selon-frank-elderson/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/10/les-jeunes-europeens-se-considerent-comme-une-generation-sacrifiee/",
+      "bord": "centre"
     },
     {
-      "rubrique": "politique",
-      "titre": "Le sommet européen sur le budget reporté à janvier pour attendre Feijóo",
-      "resume": "À la demande de Pedro Sánchez, dont le gouvernement n'expédie plus que les affaires courantes, António Costa repousse à janvier le Conseil européen consacré au budget de l'UE. Ainsi, c'est Alberto Núñez Feijóo, futur chef du gouvernement espagnol, qui négociera pour Madrid.",
+      "rubrique": "geo",
+      "titre": "Espagne : bras de fer sur la levée des sanctions contre Delcy Rodríguez",
+      "resume": "L'UE vote lundi pour retirer la présidente vénézuélienne de sa liste de sanctions, tout en gardant l'embargo sur les armes et les sanctions contre 68 dirigeants. Le PP, qui s'apprête à gouverner, demande au gouvernement sortant de Pedro Sánchez de bloquer le vote, ce qui montre une transition du pouvoir tendue à Madrid.",
       "source": "elDiario.es",
-      "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
+      "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Israël : Gadi Eisenkot devient Premier ministre, Netanyahu passe dans l'opposition",
-      "resume": "L'ancien chef d'état-major a été investi par la Knesset avec 58 voix contre 50, à la tête d'un gouvernement minoritaire soutenu de l'extérieur par un parti arabe israélien. C'est la fin de près de 17 ans de pouvoir quasi continu pour Benyamin Netanyahu.",
-      "source": "elDiario.es",
-      "bord": "gauche",
-      "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Ukraine : Zelensky ne sait plus où se situe Trump",
-      "resume": "Le président ukrainien accuse Washington de faire davantage pression sur Kyiv que sur Moscou. Les démocrates, qui prendront le contrôle de la Chambre des représentants en janvier, promettent une nouvelle politique américaine envers l'Ukraine.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
-      "vo": "en"
+      "titre": "« Compter sur l'autre côté de l'océan n'est pas une stratégie », prévient un ex-ministre ukrainien",
+      "resume": "Oleksandr Kamyshin alerte sur la dépendance de l'Europe aux systèmes antiaériens américains, alors que les États-Unis ne produisent pas assez d'intercepteurs pour tout le monde. Son message : l'Europe doit fabriquer elle-même de quoi protéger son ciel.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/10/compter-sur-quelquun-de-lautre-cote-de-locean-nest-pas-une-strategie-oleksandr-kamyshin/"
     },
     {
       "rubrique": "geo",
       "titre": "Haïti : pourquoi le Salvador de Bukele envoie des soldats",
-      "resume": "Après la disparition de quatre aviateurs salvadoriens près de Port-au-Prince, où les gangs contrôlent une grande partie de la capitale, le Salvador déploie des troupes en Haïti. L'IRIS y voit le signe des ambitions régionales de Nayib Bukele.",
+      "resume": "Le président salvadorien, connu pour sa politique très dure contre les gangs, intervient en Haïti où les bandes armées contrôlent une grande partie de Port-au-Prince. L'IRIS analyse ses objectifs : sécurité régionale, mais aussi image et influence internationale.",
       "source": "IRIS",
       "url": "https://www.iris-france.org/haiti-que-cherche-m-bukele-le-president-du-salvador/"
     },
     {
       "rubrique": "defense",
-      "titre": "L'UE s'accorde sur un « Schengen militaire »",
-      "resume": "Parlement et États membres ont conclu un accord pour que les troupes et le matériel traversent l'Europe beaucoup plus vite : formulaires communs, réponse aux demandes en 5 jours au lieu de 45, et pool partagé de camions, trains et navires. Aujourd'hui, un convoi français met environ 60 jours pour rejoindre la Roumanie.",
+      "titre": "L'Allemagne débloque 3 milliards d'euros, surtout pour des missiles Patriot",
+      "resume": "La commission budgétaire du Bundestag a validé environ 2,4 milliards d'euros de missiles Patriot pour remplacer ceux envoyés à l'Ukraine, plus des bombes pour ses futurs F-35 et un contrat ferroviaire militaire. Berlin confirme qu'il est devenu le moteur du réarmement européen.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Le Tigre transformé en chasseur de drones grâce à l'armée française",
-      "resume": "Au Moyen-Orient, les militaires français ont rapidement équipé leurs hélicoptères Tigre de la liaison de données Link 16 et de missiles Mistral pour abattre des drones. Airbus veut maintenant vendre cette nouvelle mission à d'autres armées.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
+      "titre": "Italie : un groupe finlandais veut racheter Avio, Rome craint pour sa souveraineté",
+      "resume": "Le finlandais Iceye propose 2 milliards d'euros pour Avio, fabricant italien de fusées, et Leonardo veut monter à 29,9 % du capital pour garder la main. Le gouvernement peut bloquer l'opération grâce à son « golden power », un outil de contrôle des investissements étrangers dans les secteurs stratégiques.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Défense du territoire : un « sursaut budgétaire » réclamé",
-      "resume": "Les moyens consacrés à la défense opérationnelle du territoire (protéger la France sur son propre sol) sont jugés insuffisants face aux nouvelles menaces. Rien que pour équiper la Gendarmerie, il faudrait plusieurs centaines de millions d'euros d'ici 2030.",
+      "titre": "Défense du territoire : la Gendarmerie manque de moyens",
+      "resume": "FOB estime qu'il faudrait plusieurs centaines de millions d'euros avant 2030 rien que pour équiper la Gendarmerie dans sa mission de défense opérationnelle du territoire. La question : la France peut-elle protéger ses sites sensibles en cas de crise majeure ?",
       "source": "FOB",
       "url": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/"
     },
     {
       "rubrique": "sport",
-      "titre": "Soirée noire pour les clubs anglais en Coupe d'Europe",
-      "resume": "Bournemouth a été battu 3-2 par le Viktoria Plzen, Sunderland s'est incliné 3-0 à Milan, et Crystal Palace comme Brighton (face à Monaco) ont laissé filer leur avance pour finir sur un 2-2. Une soirée qui montre que la richesse de la Premier League ne garantit rien en Europe.",
+      "titre": "Boxe : Joshua bat Fury à Cardiff et devient triple champion du monde",
+      "resume": "Anthony Joshua l'emporte aux points (décision majoritaire) face à Tyson Fury, dans un combat lent et décevant par rapport à l'énorme attente. Il récupère la ceinture WBA « super » des lourds et rejoint Ali, Lewis et Holyfield parmi les triples champions.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/report/577836",
+      "url": "https://www.skysports.com/boxing/news/12040/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Boxe : Fury et Joshua à couteaux tirés avant leur combat",
-      "resume": "Lors de la pesée, Tyson Fury affichait 18 livres (environ 8 kg) de plus qu'Anthony Joshua et a refusé de lui serrer la main. Ce choc entre les deux poids lourds britanniques est attendu depuis des années.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/boxing/news/12040/13622437/tyson-fury-outweighs-anthony-joshua-by-18lbs-ahead-of-heavyweight-grudge-match",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Christian Eriksen prend sa retraite à 34 ans",
-      "resume": "Le milieu danois, passé par Tottenham et Manchester United, arrête sa carrière et précise que c'est « sa propre décision », pas celle d'un médecin. Il avait été victime d'un arrêt cardiaque en plein match à l'Euro 2021 avant de revenir au plus haut niveau.",
+      "titre": "Coupe du monde féminine 2027 : le tirage au sort est tombé",
+      "resume": "Le tirage a fixé les groupes du Mondial organisé au Brésil l'été prochain, avec l'Espagne, tenante du titre, et les États-Unis parmi les favorites. La compétition confirme l'essor rapide du football féminin.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
+      "url": "https://www.espn.com/soccer/story/_/id/50717362/2027-womens-world-cup-draw-live-updates-uswnt",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Barça : Flick ne veut pas de recrue en janvier",
+      "resume": "Hansi Flick laisse entendre que Barcelone ne recrutera pas au mercato d'hiver, malgré les critiques sur sa défense. Le club reste contraint par ses difficultés financières et les règles de fair-play de la Liga.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings",
+      "vo": "en"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Gotye réclame 10 millions de dollars à Doechii pour un sample",
+      "resume": "Le chanteur australien accuse la rappeuse d'avoir utilisé un extrait de son titre « Anxiety » sans accord valable. Encore un procès qui rappelle que l'échantillonnage (sample) coûte cher quand les droits ne sont pas réglés.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
       "titre": "Travis Scott décroche sa première nomination aux Golden Globes",
-      "resume": "Son titre qui accompagne le générique de fin du film The Odyssey lui vaut une nomination dans la catégorie chanson originale. Une nouvelle preuve que les rappeurs s'imposent aussi à Hollywood.",
+      "resume": "Le rappeur est nommé pour un titre de la bande originale de « The Odyssey », le film de Christopher Nolan. Une reconnaissance par le cinéma qui confirme sa place dans la pop culture grand public.",
       "source": "XXL",
       "url": "https://www.xxlmag.com/travis-scott-first-golden-globe-nomination-the-odyssey/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "« Rapper's Delight » du Sugarhill Gang va être envoyé dans l'espace",
-      "resume": "Le morceau de 1979, souvent considéré comme le premier grand tube du rap, fait partie du projet Hip-Hop Deep Space Monument. Un clin d'œil symbolique aux origines du genre.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/sugarhill-gang-rappers-delight-going-to-space/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Errol Holden, protégé de Roc Marciano, revient avec « Supreme Magnetic 3 »",
-      "resume": "L'Abcdr du Son chronique ce nouvel album aux productions cinématographiques, qui rend hommage au Harlem d'autrefois. Une sortie pour les amateurs de rap new-yorkais à l'ancienne.",
+      "titre": "Errol Holden rend hommage au vieux Harlem avec « Supreme Magnetic 3 »",
+      "resume": "L'Abcdr du Son chronique le nouveau projet du protégé de Roc Marciano, dans la veine du rap new-yorkais brut et soigné. Une bonne porte d'entrée vers la scène underground actuelle.",
       "source": "Abcdr du Son",
       "url": "https://www.abcdrduson.com/chroniques/supreme-magnetic-3/"
     }
@@ -150,46 +147,93 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Europe agrees on a 'military Schengen' to move troops faster",
-      "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/",
+      "titre": "Germany signs off on €3 billion to refill its air defence stocks",
+      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
       "texte": [
-        "European Union negotiators have struck a political deal on new rules designed to move troops and military equipment across the bloc far more quickly. The agreement, reached this week between the European Parliament and member states, still needs formal approval, but its supporters are already calling it a major step towards a \"military Schengen\" area.",
-        "The problem is not new. Moving a convoy across Europe means dealing with a patchwork of national rules, separate paperwork in every country, and roads, bridges and tunnels that were never built for heavy military loads. According to French defence staff estimates, a convoy travelling from mainland France to a NATO base in Romania took around 60 days on average. Yet the European Commission warns that more than 100,000 troops might need to be moved within ten days of a crisis.",
-        "Under the deal, member states will use standardised forms and will have to answer ad hoc requests within five days, compared with up to 45 days today. Permissions will eventually be handled through a secure digital system. A shared pool of trucks, ships, trains and medical units will be coordinated by the Commission, although governments will keep the final say over their own assets. In an emergency, a crisis mechanism could give military transport priority access to infrastructure for up to six months.",
-        "Non-EU NATO allies, as well as Ukraine and Moldova, will be able to take part in some of the procedures. For countries on the eastern flank, where reaction time is critical, the reform is above all about deterrence. As Defence Commissioner Andrius Kubilius put it, delays caused by red tape or transport shortages come at a price: they cost Europe its readiness."
+        "Germany's parliament has given the green light to a new wave of military spending. This week, the Bundestag's budget committee approved a package of procurement contracts that the German trade publication Hartpunkt values at around €3 billion. The Defence Ministry confirmed the approvals but, as is often the case, declined to disclose the total figure.",
+        "By far the largest item is a purchase of Patriot interceptors worth roughly €2.4 billion. Berlin has sent a significant share of its own missiles to Ukraine since 2022, and its stockpiles now need to be replenished. The missiles will be bought through NATO's procurement agency, a mechanism that allows allies to pool orders and negotiate better prices. According to Der Spiegel, the deal could cover about 400 missiles, although the ministry has not confirmed that number.",
+        "Lawmakers also cleared precision-guided bombs for the F-35A fighter jets that Germany has ordered from the United States, as well as a framework contract worth about €200 million with the national railway sector. Under this agreement, the armed forces will be able to reserve locomotives, freight cars and track capacity at short notice, both in Germany and abroad. In a crisis, moving tanks and troops quickly towards NATO's eastern flank would depend heavily on rail logistics.",
+        "The decision illustrates a broader shift. Since lifting the constitutional limits on defence borrowing, Germany has become Europe's biggest military spender, and its orders now shape the continent's defence industry. However, critics point out that much of the money still flows to American suppliers, which raises questions about Europe's long-term strategic autonomy."
       ],
       "vocab": [
         {
-          "mot": "to strike a deal",
-          "trad": "conclure un accord"
+          "mot": "to give the green light",
+          "trad": "donner le feu vert"
         },
         {
-          "mot": "a patchwork of rules",
-          "trad": "une mosaïque de règles disparates"
+          "mot": "procurement",
+          "trad": "les achats publics, l'acquisition (de matériel)"
         },
         {
-          "mot": "paperwork",
-          "trad": "les formalités administratives, les papiers"
+          "mot": "to decline to disclose",
+          "trad": "refuser de révéler"
         },
         {
-          "mot": "heavy loads",
-          "trad": "des charges lourdes"
+          "mot": "to replenish stocks",
+          "trad": "reconstituer les stocks"
         },
         {
-          "mot": "to keep the final say",
-          "trad": "garder le dernier mot"
+          "mot": "to pool orders",
+          "trad": "regrouper les commandes"
         },
         {
-          "mot": "red tape",
-          "trad": "la paperasse, la lourdeur administrative"
+          "mot": "a framework contract",
+          "trad": "un contrat-cadre"
         },
         {
-          "mot": "deterrence",
-          "trad": "la dissuasion"
+          "mot": "at short notice",
+          "trad": "dans un bref délai, au pied levé"
         },
         {
-          "mot": "readiness",
-          "trad": "l'état de préparation (à agir)"
+          "mot": "a supplier",
+          "trad": "un fournisseur"
+        }
+      ]
+    },
+    {
+      "langue": "en",
+      "rubrique": "sport",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Joshua beats Fury in Cardiff, but the mega-fight fails to deliver",
+      "url": "https://www.skysports.com/boxing/news/12040/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite",
+      "texte": [
+        "It took almost a decade of negotiations, broken promises and public insults, but British boxing's most anticipated fight finally took place on Friday night. In front of a packed Principality Stadium in Cardiff, Anthony Joshua defeated Tyson Fury by majority decision after twelve rounds.",
+        "The result was clear on two of the three scorecards: judges John Latham and Steve Gray both had Joshua winning 116-112, while Michael Alexander scored the contest a 114-114 draw. With the victory, Joshua claimed the vacant WBA 'super' heavyweight title and became a three-time world heavyweight champion, joining an exclusive club that includes Muhammad Ali, Lennox Lewis and Evander Holyfield.",
+        "Yet the fight itself rarely lived up to the hype. Joshua made the better start, landing a sharp right hand in the opening round, while Fury relied on his jab and frequent clinches to keep his opponent at a distance. For long periods, there was more holding than punching, and the crowd grew restless. The contest only came alive in the eleventh round, when Fury connected with a heavy right that briefly hurt Joshua, but the former champion recovered and saw out the final rounds.",
+        "Fury, often outspoken, was gracious in defeat, admitting that Joshua had been 'the better man on the night'. For the boxing business, however, the evening was a reminder that a lucrative event is not always a great sporting spectacle. With both men now in their late thirties, it remains to be seen whether fans will be willing to pay for a rematch."
+      ],
+      "vocab": [
+        {
+          "mot": "a majority decision",
+          "trad": "une décision majoritaire (2 juges sur 3)"
+        },
+        {
+          "mot": "a scorecard",
+          "trad": "une feuille de pointage (des juges)"
+        },
+        {
+          "mot": "vacant",
+          "trad": "vacant (titre sans détenteur)"
+        },
+        {
+          "mot": "to live up to the hype",
+          "trad": "être à la hauteur de l'attente"
+        },
+        {
+          "mot": "to grow restless",
+          "trad": "s'impatienter"
+        },
+        {
+          "mot": "gracious in defeat",
+          "trad": "beau joueur dans la défaite"
+        },
+        {
+          "mot": "lucrative",
+          "trad": "lucratif, rentable"
+        },
+        {
+          "mot": "a rematch",
+          "trad": "une revanche"
         }
       ]
     },
@@ -197,46 +241,89 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Eisenkot desaloja a Netanyahu del poder en Israel",
-      "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html",
+      "titre": "Pulso entre el Gobierno en funciones y el PP por las sanciones a Delcy Rodríguez",
+      "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html",
       "texte": [
-        "El exjefe del Estado Mayor Gadi Eisenkot fue investido este jueves primer ministro de Israel, poniendo fin a la larga era de Benjamín Netanyahu, que había gobernado el país casi sin interrupción desde 2009. La Knéset, el Parlamento israelí de 120 escaños, le otorgó su confianza con 58 votos a favor, 50 en contra y 12 abstenciones.",
-        "Aunque el Likud de Netanyahu fue el partido más votado en las elecciones, no logró reunir una mayoría para reeditar su alianza con la extrema derecha. Eisenkot encabeza así un gobierno en minoría formado por su partido, Yashar!, los Demócratas, Israel Beitenu de Avigdor Liberman, el partido ultraortodoxo Judaísmo Unido de la Torá y Yesh Atid de Yair Lapid. Para salir adelante, ha contado además con el apoyo externo de Ra'am, una formación liderada por ciudadanos palestinos de Israel, mientras que la Lista Conjunta se abstuvo.",
-        "El reparto de carteras refleja esa heterogeneidad: Liberman asume Defensa, Lapid será ministro de Exteriores y Yair Golan dirigirá Seguridad Interna, el ministerio que antes ocupaba el ultraderechista Itamar Ben Gvir. En su discurso, Eisenkot prometió restaurar la imagen internacional de Israel, aplicar el plan de Donald Trump para Gaza y reformar el servicio militar para que todos los sectores, incluidos los ultraortodoxos, compartan la carga.",
-        "Ese último punto es precisamente el más delicado, ya que sus socios ultraortodoxos exigen blindar la exención de los estudiantes de la Torá. Con una mayoría tan frágil y un Netanyahu decidido a ejercer una oposición dura, el nuevo primer ministro tendrá que negociar cada votación. Según elDiario.es, en su discurso no mencionó a la población palestina de Gaza ni de Cisjordania."
+        "La transición de poder en España ha llegado a Bruselas. El Partido Popular ha pedido formalmente al Gobierno en funciones de Pedro Sánchez que vete el levantamiento de las sanciones de la Unión Europea contra la presidenta venezolana, Delcy Rodríguez. La votación está prevista para el lunes en el Consejo de Asuntos Exteriores y, según fuentes diplomáticas, cuenta con el respaldo de los Veintisiete.",
+        "El argumento del PP es sencillo: si el Ejecutivo saliente ha renunciado a negociar el presupuesto plurianual europeo para dejar esa tarea a Alberto Núñez Feijóo, tampoco debería tomar ahora una decisión de calado en política exterior. Los populares exigen que España mantenga las sanciones mientras sigan encarcelados más de 300 presos políticos en Venezuela.",
+        "Moncloa, por su parte, defiende que se trata de una propuesta legítima de la Alta Representante de la UE, aprobada por unanimidad y preparada antes de la convocatoria electoral. Según el Gobierno, la medida mantiene el embargo de armas y las sanciones contra 68 dirigentes del chavismo, pero excluye a Rodríguez para facilitar una transición democrática y porque no es habitual sancionar a una jefa de Gobierno con la que hay que dialogar.",
+        "Para salir del atolladero, el Ejecutivo ofrece a Feijóo dos opciones: votar a favor y anunciar que su futuro Gobierno pedirá renovar las sanciones, o solicitar un aplazamiento de la votación. Esta segunda vía tiene un riesgo importante: si no hay acuerdo antes del 10 de enero, las sanciones contra los 68 cargos caducarían. El episodio muestra hasta qué punto la política interior española y la diplomacia europea están ya estrechamente ligadas."
       ],
       "vocab": [
         {
-          "mot": "ser investido",
-          "trad": "être investi (par le Parlement)"
+          "mot": "el Gobierno en funciones",
+          "trad": "le gouvernement sortant (chargé des affaires courantes)"
         },
         {
-          "mot": "desalojar del poder",
-          "trad": "chasser du pouvoir"
+          "mot": "vetar",
+          "trad": "opposer son veto, bloquer"
         },
         {
-          "mot": "el escaño",
-          "trad": "le siège (de député)"
+          "mot": "el levantamiento de las sanciones",
+          "trad": "la levée des sanctions"
         },
         {
-          "mot": "un gobierno en minoría",
-          "trad": "un gouvernement minoritaire"
+          "mot": "contar con el respaldo de",
+          "trad": "avoir le soutien de"
         },
         {
-          "mot": "salir adelante",
-          "trad": "s'en sortir, passer (un vote)"
+          "mot": "una decisión de calado",
+          "trad": "une décision d'envergure"
         },
         {
-          "mot": "el reparto de carteras",
-          "trad": "la répartition des ministères"
+          "mot": "el atolladero",
+          "trad": "l'impasse"
         },
         {
-          "mot": "compartir la carga",
-          "trad": "partager le fardeau"
+          "mot": "el aplazamiento",
+          "trad": "le report"
         },
         {
-          "mot": "blindar la exención",
-          "trad": "garantir (verrouiller) l'exemption"
+          "mot": "caducar",
+          "trad": "expirer, devenir caduc"
+        }
+      ]
+    },
+    {
+      "langue": "es",
+      "rubrique": "politique",
+      "source": "Rédigé d'après elDiario.es",
+      "titre": "La Audiencia Nacional frena la disolución de la Fundación Franco",
+      "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
+      "texte": [
+        "La batalla judicial sobre la Fundación Nacional Francisco Franco suma un nuevo capítulo. La Audiencia Nacional ha suspendido de forma cautelar la orden del Ministerio de Cultura, firmada en abril por Ernest Urtasun, que encargaba a la Abogacía del Estado iniciar la extinción de la entidad. Además, el tribunal ha condenado en costas al Ministerio.",
+        "Los magistrados explican su decisión por una cuestión de calendario. La Abogacía del Estado ya ha presentado la demanda de extinción ante un juzgado civil de Madrid y, si la orden no se paralizaba, el proceso civil podría terminar antes de que la Audiencia se pronunciara sobre el recurso de la fundación. En ese caso, su sentencia llegaría demasiado tarde y no tendría ningún efecto práctico.",
+        "La fundación, creada en 1976 con la participación de la viuda del dictador, Carmen Polo, alega un grave daño institucional y reputacional y considera que el expediente está plagado de irregularidades y responde a motivos ideológicos. El tribunal aclara, sin embargo, que solo examinará posibles defectos de procedimiento y no si existen razones suficientes para disolverla.",
+        "El ministro Urtasun sostiene que el expediente es sólido, ya que la Ley de Memoria Democrática de 2022 permite extinguir las entidades que hacen apología del franquismo o humillan a sus víctimas. El debate llega en un momento sensible, en plena transición política tras las elecciones: el PP y Vox han planteado derogar esa misma ley, mientras las asociaciones de víctimas del franquismo les acusan de blanquear la dictadura. Mientras tanto, el procedimiento civil sigue su curso en Madrid."
+      ],
+      "vocab": [
+        {
+          "mot": "de forma cautelar",
+          "trad": "à titre conservatoire, provisoirement"
+        },
+        {
+          "mot": "condenar en costas",
+          "trad": "condamner aux dépens (frais de justice)"
+        },
+        {
+          "mot": "presentar una demanda",
+          "trad": "déposer une plainte / une demande en justice"
+        },
+        {
+          "mot": "el recurso",
+          "trad": "le recours"
+        },
+        {
+          "mot": "plagado de",
+          "trad": "truffé de, plein de"
+        },
+        {
+          "mot": "hacer apología de",
+          "trad": "faire l'apologie de"
+        },
+        {
+          "mot": "derogar una ley",
+          "trad": "abroger une loi"
         }
       ]
     }

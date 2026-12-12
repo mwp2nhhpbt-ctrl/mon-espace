@@ -1,203 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-05",
-      "en": {
-        "titre": "Révision : voix passive, discours indirect, accent des mots et vocabulaire du paiement",
-        "mots": [
-          {
-            "mot": "a quote",
-            "trad": "un devis",
-            "exemple": "Could you send us a quote for 500 units?"
-          },
-          {
-            "mot": "a shortage",
-            "trad": "une pénurie",
-            "exemple": "The chip shortage delayed our deliveries by two months."
-          },
-          {
-            "mot": "a surplus",
-            "trad": "un excédent",
-            "exemple": "Germany has a large trade surplus with the rest of the world."
-          },
-          {
-            "mot": "to cut costs",
-            "trad": "réduire les coûts",
-            "exemple": "The company moved production to Portugal to cut costs."
-          },
-          {
-            "mot": "a bill of lading",
-            "trad": "un connaissement (document de transport maritime)",
-            "exemple": "The bank will only pay once it receives the bill of lading."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "The contract ___ (sign) yesterday by both companies.",
-            "reponse": [
-              "was signed"
-            ],
-            "explication": "Voix passive au prétérit : was/were + participe passé (signed)."
-          },
-          {
-            "type": "qcm",
-            "question": "« I will send the quote today. » → She said she…",
-            "choix": [
-              "will send the quote that day.",
-              "would send the quote that day.",
-              "sends the quote today."
-            ],
-            "reponse": 1,
-            "explication": "Au discours indirect, will devient would et today devient that day."
-          },
-          {
-            "type": "qcm",
-            "question": "Où est l'accent dans « Our exports increased » (le verbe) ?",
-            "choix": [
-              "IN-creased",
-              "in-CREASED",
-              "les deux se disent"
-            ],
-            "reponse": 1,
-            "explication": "Verbe → accent à la fin : to in-CREASE. Le nom se dit an IN-crease."
-          },
-          {
-            "type": "trou",
-            "phrase": "The payment is two weeks late: the invoice is ___ (en retard de paiement).",
-            "reponse": [
-              "overdue"
-            ],
-            "explication": "Overdue = qui n'a pas été payé à l'échéance."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le client a demandé si les marchandises avaient été expédiées",
-            "mots": [
-              "asked",
-              "the",
-              "goods",
-              "The",
-              "client",
-              "if",
-              "had",
-              "been",
-              "shipped"
-            ],
-            "reponse": "The client asked if the goods had been shipped"
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "He said me that the transfer was made.",
-              "He told that the transfer was made.",
-              "He told me that the transfer had been made."
-            ],
-            "reponse": 2,
-            "explication": "Tell + personne (told me), recul du temps et passif : had been made."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Révision : si tuviera, ser/estar, tildes et vocabulaire du paiement",
-        "mots": [
-          {
-            "mot": "el proveedor",
-            "trad": "le fournisseur",
-            "exemple": "Hemos cambiado de proveedor para reducir los plazos de entrega."
-          },
-          {
-            "mot": "la escasez",
-            "trad": "la pénurie",
-            "exemple": "La escasez de chips frenó la producción de coches."
-          },
-          {
-            "mot": "el albarán",
-            "trad": "le bon de livraison",
-            "exemple": "Firme el albarán cuando reciba la mercancía, por favor."
-          },
-          {
-            "mot": "el excedente",
-            "trad": "l'excédent",
-            "exemple": "España registró un excedente comercial con Francia."
-          },
-          {
-            "mot": "abaratar costes",
-            "trad": "réduire les coûts",
-            "exemple": "La empresa automatizó el almacén para abaratar costes."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "Si ___ (tener, nosotros) más stock, aceptaríamos el pedido.",
-            "reponse": [
-              "tuviéramos",
-              "tuviésemos"
-            ],
-            "explication": "Si + subjonctif imparfait : tuviéramos (ou tuviésemos)."
-          },
-          {
-            "type": "qcm",
-            "question": "Choisis la bonne forme : « La feria ___ en Valencia el mes que viene. »",
-            "choix": [
-              "está",
-              "es",
-              "esté"
-            ],
-            "reponse": 1,
-            "explication": "Pour le lieu d'un événement, on utilise ser : la feria es en Valencia."
-          },
-          {
-            "type": "qcm",
-            "question": "Quel mot est bien accentué ?",
-            "choix": [
-              "economico",
-              "económico",
-              "económicó"
-            ],
-            "reponse": 1,
-            "explication": "E-co-nó-mi-co est une esdrújula : elle prend toujours une tilde."
-          },
-          {
-            "type": "trou",
-            "phrase": "El cliente no ha pagado: tenemos un ___ (impayé) de 8.000 euros.",
-            "reponse": [
-              "impago"
-            ],
-            "explication": "El impago = l'impayé, une facture non réglée."
-          },
-          {
-            "type": "ordre",
-            "fr": "Si le taux de change baissait nous exporterions davantage",
-            "mots": [
-              "Si",
-              "el",
-              "tipo",
-              "de",
-              "cambio",
-              "bajara",
-              "exportaríamos",
-              "más"
-            ],
-            "reponse": "Si el tipo de cambio bajara exportaríamos más"
-          },
-          {
-            "type": "qcm",
-            "question": "« Le rapport est prêt » se dit :",
-            "choix": [
-              "El informe es listo.",
-              "El informe está listo.",
-              "El informe esté listo."
-            ],
-            "reponse": 1,
-            "explication": "Estar listo = être prêt (état). Ser listo = être malin."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-06",
       "en": {
         "titre": "Révision légère : raconter l'actu avec les outils de la semaine",
@@ -1372,6 +1175,200 @@
               "tanto"
             ],
             "reponse": "Mantenme al tanto de las negociaciones"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "en": {
+        "titre": "Révision : present perfect ou prétérit, must/have to, le -ed et les expressions de réunion",
+        "mots": [
+          {
+            "mot": "a follow-up",
+            "trad": "une relance, un suivi",
+            "exemple": "I sent a follow-up email two days after the trade fair."
+          },
+          {
+            "mot": "a deadline",
+            "trad": "une date limite, une échéance",
+            "exemple": "The deadline for the bid is next Friday."
+          },
+          {
+            "mot": "a sample",
+            "trad": "un échantillon",
+            "exemple": "Could you send us a free sample before we place an order?"
+          },
+          {
+            "mot": "to outsource",
+            "trad": "sous-traiter, externaliser",
+            "exemple": "Many companies outsource their logistics to specialists."
+          },
+          {
+            "mot": "a market share",
+            "trad": "une part de marché",
+            "exemple": "Our market share in Ireland grew by two points this year."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "We ___ (sign) the contract last Monday.",
+            "reponse": [
+              "signed"
+            ],
+            "explication": "« Last Monday » = moment précis et terminé → prétérit."
+          },
+          {
+            "type": "qcm",
+            "question": "« Je n'ai pas encore reçu le paiement. »",
+            "choix": [
+              "I didn't receive the payment yet.",
+              "I haven't received the payment yet.",
+              "I don't have received the payment yet."
+            ],
+            "reponse": 1,
+            "explication": "« Yet » + résultat qui compte maintenant → present perfect à la forme négative : haven't + participe passé."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase veut dire « Il est interdit de fumer dans l'entrepôt » ?",
+            "choix": [
+              "You don't have to smoke in the warehouse.",
+              "You mustn't smoke in the warehouse.",
+              "You haven't to smoke in the warehouse."
+            ],
+            "reponse": 1,
+            "explication": "Mustn't = interdiction. Don't have to = absence d'obligation."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quel mot le -ed se prononce-t-il /ɪd/ (syllabe en plus) ?",
+            "choix": [
+              "shipped",
+              "ordered",
+              "needed"
+            ],
+            "reponse": 2,
+            "explication": "« Need » finit par un d : après t ou d, -ed se prononce /ɪd/ (NEE-did)."
+          },
+          {
+            "type": "trou",
+            "phrase": "We collected more than fifty ___ (contacts commerciaux) at our booth.",
+            "reponse": [
+              "leads"
+            ],
+            "explication": "A lead = un contact commercial, un prospect."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je vous tiendrai informé de la livraison",
+            "mots": [
+              "loop",
+              "I'll",
+              "the",
+              "keep",
+              "in",
+              "delivery",
+              "you",
+              "about",
+              "the"
+            ],
+            "reponse": "I'll keep you in the loop about the delivery"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso : por/para, cuando + subjonctif, tildes diacríticas y expresiones de la oficina",
+        "mots": [
+          {
+            "mot": "el seguimiento",
+            "trad": "le suivi, la relance",
+            "exemple": "Haré el seguimiento de los contactos de la feria la semana que viene."
+          },
+          {
+            "mot": "la muestra",
+            "trad": "l'échantillon",
+            "exemple": "Le enviamos una muestra gratuita de nuestros productos."
+          },
+          {
+            "mot": "el plazo",
+            "trad": "le délai, l'échéance",
+            "exemple": "El plazo para presentar la oferta termina el viernes."
+          },
+          {
+            "mot": "subcontratar",
+            "trad": "sous-traiter",
+            "exemple": "La empresa decidió subcontratar el transporte internacional."
+          },
+          {
+            "mot": "la cuota de mercado",
+            "trad": "la part de marché",
+            "exemple": "Nuestra cuota de mercado en México ha crecido un dos por ciento."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Merci pour votre commande. »",
+            "choix": [
+              "Gracias para su pedido.",
+              "Gracias por su pedido.",
+              "Gracias de su pedido."
+            ],
+            "reponse": 1,
+            "explication": "On remercie POR quelque chose (cause) : gracias por."
+          },
+          {
+            "type": "trou",
+            "phrase": "Necesito el presupuesto ___ (pour) el viernes.",
+            "reponse": [
+              "para"
+            ],
+            "explication": "Échéance, date limite → para."
+          },
+          {
+            "type": "trou",
+            "phrase": "Te llamaré cuando ___ (llegar) los documentos.",
+            "reponse": [
+              "lleguen"
+            ],
+            "explication": "Cuando + action future → subjonctif présent : lleguen."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correctement accentuée ?",
+            "choix": [
+              "¿Porque no vienes? Por qué estoy cansado.",
+              "¿Por qué no vienes? Porque estoy cansado.",
+              "¿Porqué no vienes? Por que estoy cansado."
+            ],
+            "reponse": 1,
+            "explication": "Question = por qué (deux mots, accent) ; réponse = porque (un mot, sans accent)."
+          },
+          {
+            "type": "qcm",
+            "question": "« Il faut qu'on se bouge avant que le client annule. »",
+            "choix": [
+              "Tenemos que ponernos las pilas antes de que el cliente cancele.",
+              "Tenemos que ponernos las pilas antes de que el cliente cancela.",
+              "Tenemos que ponernos las pilas antes que el cliente cancelará."
+            ],
+            "reponse": 0,
+            "explication": "Antes de que est toujours suivi du subjonctif : cancele."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous voulons attirer des clients au salon",
+            "mots": [
+              "la",
+              "clientes",
+              "Queremos",
+              "en",
+              "captar",
+              "feria"
+            ],
+            "reponse": "Queremos captar clientes en la feria"
           }
         ]
       }

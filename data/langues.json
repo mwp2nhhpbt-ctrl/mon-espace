@@ -1,286 +1,284 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "en": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Parler comme en réunion : touch base, ballpark figure, get the ball rolling…",
+      "type": "Révision des points de la semaine",
+      "titre": "Révision : present perfect ou prétérit, must/have to, le -ed et les expressions de réunion",
       "explication": [
-        "En réunion, au téléphone ou dans les e-mails, les anglophones utilisent beaucoup d'**expressions imagées**. Les comprendre t'évite de décrocher pendant un appel ; en placer une ou deux au bon moment montre que tu es à l'aise. L'objectif n'est pas d'en mettre partout, mais de reconnaître les plus courantes du monde de l'entreprise.",
-        "**Pour lancer et suivre un projet** : **to get the ball rolling** = lancer, démarrer (*Let's get the ball rolling with a quick presentation*). **to touch base** = faire un petit point, reprendre contact (*Let's touch base next week*). **to keep someone in the loop** = tenir quelqu'un informé (*Please keep me in the loop*). **to go the extra mile** = faire un effort supplémentaire pour le client.",
-        "**Pour négocier et se mettre d'accord** : **a ballpark figure** = un ordre de grandeur, un chiffre approximatif (*Can you give me a ballpark figure?*). **to be on the same page** = être sur la même longueur d'onde, d'accord sur les points. **to seal the deal** = conclure l'affaire. **a win-win situation** = une situation gagnant-gagnant.",
-        "**Attention aux pièges** : **to cut corners** est négatif (= bâcler, faire des économies au détriment de la qualité) : *We can't cut corners on safety.* Et on ne traduit jamais mot à mot : « on the same page » ne parle pas d'une page ! En e-mail formel, limite-toi aux expressions les plus neutres (*touch base*, *keep you in the loop*, *ballpark figure*) ; garde les autres pour l'oral."
+        "Samedi, on fait le point sur la semaine. Pas de nouvelle règle : on remet ensemble les **outils vus depuis lundi** pour qu'ils deviennent automatiques à l'oral comme à l'écrit.",
+        "**Present perfect ou prétérit** : si tu donnes un moment précis et terminé (*yesterday, last week, in 2025*), c'est le **prétérit** : *We shipped the order yesterday.* Si le moment n'est pas précisé et que le résultat compte maintenant (*already, yet, just, ever*), c'est le **present perfect** : *I have already sent the invoice.*",
+        "**Obligation** : **must** / **have to** = il faut ; **don't have to** = pas obligé ; **mustn't** = interdit. Et la **prononciation du -ed** : /t/ après un son sourd (*shipped, worked*), /d/ après un son sonore (*ordered, signed*), /ɪd/ seulement après t ou d (*exported, needed*).",
+        "**Vocabulaire et expressions** : sur un salon, on tient **a booth**, on rencontre des **exhibitors** et on récolte des **leads** ; en réunion, on **gets the ball rolling**, on demande **a ballpark figure** et on promet de **keep someone in the loop**. Le bon réflexe : réutiliser ces mots dans tes propres phrases sur ton stage ou ton activité de barber."
       ],
       "exemples": [
         {
-          "vo": "Let's get the ball rolling: who wants to start?",
-          "fr": "Lançons-nous : qui veut commencer ?"
+          "vo": "We met three potential buyers at the trade fair last week.",
+          "fr": "Nous avons rencontré trois acheteurs potentiels au salon la semaine dernière."
         },
         {
-          "vo": "Could you give me a ballpark figure for 5,000 units?",
-          "fr": "Pourriez-vous me donner un ordre de grandeur pour 5 000 unités ?"
+          "vo": "I have already followed up with every lead.",
+          "fr": "J'ai déjà relancé chaque contact."
         },
         {
-          "vo": "I'll keep you in the loop about the shipment.",
-          "fr": "Je vous tiendrai informé au sujet de l'envoi."
+          "vo": "You don't have to pay now, but you mustn't miss the deadline.",
+          "fr": "Vous n'êtes pas obligé de payer maintenant, mais vous ne devez pas rater la date limite."
         },
         {
-          "vo": "Before we seal the deal, let's make sure we're on the same page.",
-          "fr": "Avant de conclure, assurons-nous que nous sommes bien d'accord."
+          "vo": "Could you give me a ballpark figure? I'll keep you in the loop.",
+          "fr": "Pourriez-vous me donner un ordre de grandeur ? Je vous tiendrai informé."
         }
       ],
       "exercices": [
         {
+          "type": "trou",
+          "phrase": "We ___ (sign) the contract last Monday.",
+          "reponse": [
+            "signed"
+          ],
+          "explication": "« Last Monday » = moment précis et terminé → prétérit."
+        },
+        {
           "type": "qcm",
-          "question": "Le client écrit : « Could you give me a ballpark figure? » Que veut-il ?",
+          "question": "« Je n'ai pas encore reçu le paiement. »",
           "choix": [
-            "Un prix exact et définitif",
-            "Un ordre de grandeur approximatif",
-            "Le prix d'une place au stade"
+            "I didn't receive the payment yet.",
+            "I haven't received the payment yet.",
+            "I don't have received the payment yet."
           ],
           "reponse": 1,
-          "explication": "A ballpark figure = un chiffre approximatif, une estimation (le « ballpark » est le terrain de baseball : on est « dans la zone »)."
+          "explication": "« Yet » + résultat qui compte maintenant → present perfect à la forme négative : haven't + participe passé."
         },
         {
           "type": "qcm",
-          "question": "Quelle expression veut dire « bâcler, rogner sur la qualité » ?",
+          "question": "Quelle phrase veut dire « Il est interdit de fumer dans l'entrepôt » ?",
           "choix": [
-            "to cut corners",
-            "to go the extra mile",
-            "to touch base"
+            "You don't have to smoke in the warehouse.",
+            "You mustn't smoke in the warehouse.",
+            "You haven't to smoke in the warehouse."
           ],
-          "reponse": 0,
-          "explication": "To cut corners est négatif. To go the extra mile, c'est l'inverse : en faire plus que prévu."
+          "reponse": 1,
+          "explication": "Mustn't = interdiction. Don't have to = absence d'obligation."
+        },
+        {
+          "type": "qcm",
+          "question": "Dans quel mot le -ed se prononce-t-il /ɪd/ (syllabe en plus) ?",
+          "choix": [
+            "shipped",
+            "ordered",
+            "needed"
+          ],
+          "reponse": 2,
+          "explication": "« Need » finit par un d : après t ou d, -ed se prononce /ɪd/ (NEE-did)."
         },
         {
           "type": "trou",
-          "phrase": "Please keep me in the ___ (boucle) about the negotiations.",
+          "phrase": "We collected more than fifty ___ (contacts commerciaux) at our booth.",
           "reponse": [
-            "loop"
+            "leads"
           ],
-          "explication": "To keep someone in the loop = tenir quelqu'un informé."
-        },
-        {
-          "type": "trou",
-          "phrase": "Let's ___ (lancer) the ball rolling with a short presentation.",
-          "reponse": [
-            "get",
-            "set"
-          ],
-          "explication": "To get (ou set) the ball rolling = lancer, démarrer quelque chose."
+          "explication": "A lead = un contact commercial, un prospect."
         },
         {
           "type": "ordre",
-          "fr": "Faisons un point lundi prochain",
+          "fr": "Je vous tiendrai informé de la livraison",
           "mots": [
-            "base",
-            "Let's",
-            "next",
-            "touch",
-            "Monday"
-          ],
-          "reponse": "Let's touch base next Monday"
-        },
-        {
-          "type": "ordre",
-          "fr": "Nous sommes sur la même longueur d'onde",
-          "mots": [
-            "page",
-            "We",
+            "loop",
+            "I'll",
             "the",
-            "are",
-            "same",
-            "on"
+            "keep",
+            "in",
+            "delivery",
+            "you",
+            "about",
+            "the"
           ],
-          "reponse": "We are on the same page"
+          "reponse": "I'll keep you in the loop about the delivery"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a shortlist",
-        "trad": "une liste restreinte (de candidats, de fournisseurs)",
-        "exemple": "Your application is on our shortlist for the internship."
+        "mot": "a follow-up",
+        "trad": "une relance, un suivi",
+        "exemple": "I sent a follow-up email two days after the trade fair."
       },
       {
-        "mot": "a bid",
-        "trad": "une offre (dans un appel d'offres), une enchère",
-        "exemple": "Three companies submitted a bid for the contract."
+        "mot": "a deadline",
+        "trad": "une date limite, une échéance",
+        "exemple": "The deadline for the bid is next Friday."
       },
       {
-        "mot": "a margin",
-        "trad": "une marge (bénéficiaire)",
-        "exemple": "Our margin on this product is only 12 percent."
+        "mot": "a sample",
+        "trad": "un échantillon",
+        "exemple": "Could you send us a free sample before we place an order?"
       },
       {
-        "mot": "a refund",
-        "trad": "un remboursement",
-        "exemple": "The customer asked for a refund because the goods were damaged."
+        "mot": "to outsource",
+        "trad": "sous-traiter, externaliser",
+        "exemple": "Many companies outsource their logistics to specialists."
       },
       {
-        "mot": "a commission",
-        "trad": "une commission (sur une vente)",
-        "exemple": "Our sales agent earns a 5 percent commission on every order."
+        "mot": "a market share",
+        "trad": "une part de marché",
+        "exemple": "Our market share in Ireland grew by two points this year."
       }
     ],
     "oral": {
       "repeter": [
-        "Let's get the ball rolling.",
-        "Can you give me a ballpark figure?",
-        "I'll keep you in the loop."
+        "We met three buyers at the trade fair.",
+        "I have already sent the samples.",
+        "You don't have to decide today."
       ],
-      "question": "Tell me about a time when you went the extra mile, at university, in a job or with a client of your barber activity. What did you do, and what was the result?",
-      "aide": "Raconte au prétérit (I decided, I stayed, I offered…) et place au moins une expression du jour (« I went the extra mile when… », « we were on the same page »). Prononce bien « ballpark » (BOL-park) et « loop » avec un « ou » long. Deux ou trois phrases simples suffisent, l'essentiel est de parler sans t'arrêter."
+      "question": "What have you done this week to move forward with your internship search? Tell me what you did on specific days, and what you have already achieved.",
+      "aide": "Mélange les deux temps de la semaine : prétérit pour les jours précis (« On Tuesday, I sent… »), present perfect pour le bilan (« I have already contacted… »). Fais attention au -ed : « contacted » (/ɪd/), « worked » (/t/), « applied » (/d/). Parle 45 secondes sans t'arrêter, même avec des erreurs."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire chez un fabricant breton de biscuits qui veut exporter en Irlande. Après un premier appel avec un acheteur, Mr Byrne, écris-lui un e-mail de suivi de 80 à 100 mots : remercie-le, résume les points sur lesquels vous êtes d'accord, donne un ordre de grandeur de prix et propose de refaire un point la semaine prochaine.",
+      "sujet": "Tu as tenu le stand de ton entreprise (cosmétiques bretons) sur un salon à Londres la semaine dernière. Écris un e-mail de relance de 80 à 100 mots à une acheteuse rencontrée sur place, Ms Patel : rappelle votre rencontre, dis ce que tu as déjà fait (envoi d'échantillons), donne une date limite pour une offre spéciale et propose un appel.",
       "mots_imposes": [
-        "ballpark figure",
-        "touch base",
-        "margin"
+        "follow-up",
+        "sample",
+        "deadline"
       ],
-      "conseils": "Commence par « Dear Mr Byrne, » et « Thank you for your time on the phone today. » Utilise « As discussed, … » pour résumer, « a ballpark figure would be around… » pour le prix, et « Could we touch base next week? » pour la suite. Termine par « Kind regards, ». Évite les expressions trop familières (cut corners) dans un premier e-mail."
+      "conseils": "Commence par « Dear Ms Patel, » puis « It was a pleasure meeting you at our booth last week. » (prétérit). Pour ce qui est fait : « I have already sent… » (present perfect). Pour l'offre : « Please note that you don't have to commit now, but the offer ends on… ». Termine par « Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Expresiones idiomáticas y lenguaje profesional",
-      "titre": "Expresiones para la oficina : ir al grano, ponerse las pilas, dar luz verde…",
+      "type": "Révision des points de la semaine",
+      "titre": "Repaso : por/para, cuando + subjonctif, tildes diacríticas y expresiones de la oficina",
       "explication": [
-        "En espagnol, la langue du travail est souvent plus imagée et plus directe qu'en français, surtout à l'oral. Avec ton niveau, l'enjeu n'est plus de comprendre, mais de **placer ces expressions naturellement** et d'éviter les calques du français qui trahissent un francophone.",
-        "**Pour agir** : **ponerse las pilas** = se bouger, se mettre sérieusement au travail (*Tenemos que ponernos las pilas*). **ir al grano** = aller droit au but. **echar una mano** = donner un coup de main (*¿Me echas una mano?*). **¡Manos a la obra!** = au travail !",
-        "**Pour négocier et décider** : **dar luz verde** = donner le feu vert (*Bruselas dio luz verde al acuerdo*). **cerrar un trato** = conclure une affaire. **el tira y afloja** = le bras de fer, la négociation serrée. **estar al tanto de** = être au courant de ; **mantener al tanto** = tenir informé (*Te mantengo al tanto*).",
-        "**Les pièges des francophones** : « réaliser que » se dit **darse cuenta de que**, jamais *realizar* (qui veut dire « effectuer ») : *Me di cuenta del error*. On dit **tomar una decisión** (pas *hacer*), et **en cuanto a** pour « en ce qui concerne ». Enfin, n'oublie pas la préposition : *estar al tanto **de** algo*."
+        "Samedi, on révise. Tu es à l'aise en espagnol : l'objectif est d'**éliminer les dernières erreurs typiques des francophones**, celles qui se voient dans un e-mail ou un entretien de stage.",
+        "**Por ou para** : **para** = but, destination, destinataire, échéance (*Es para el cliente*, *para el lunes*). **Por** = cause, moyen, échange, durée approximative, « par » (*Gracias por su pedido*, *por correo*, *por 500 euros*).",
+        "**Cuando, en cuanto, antes de que + subjonctif** pour parler du futur : *Cuando **llegue** la mercancía, te aviso* (jamais *cuando llegará*). *Antes de que* est **toujours** suivi du subjonctif. Et les **tildes diacríticas** changent le sens : **él** (il) / **el** (le), **sí** (oui) / **si** (si), **más** (plus) / **mas** (mais), **por qué** (pourquoi) / **porque** (parce que).",
+        "**Expressions de la semaine** : sur une **feria comercial**, on tient **el stand** et on cherche à **captar clientes** ; au bureau, on va **al grano**, on **se pone las pilas**, la direction **da luz verde** et on **mantiene al tanto** ses collègues. Réutilise-les dans tes phrases pour qu'elles deviennent naturelles."
       ],
       "exemples": [
         {
-          "vo": "Vamos a ir al grano: ¿cuál es su mejor precio?",
-          "fr": "Allons droit au but : quel est votre meilleur prix ?"
+          "vo": "Gracias por su visita a nuestro stand; le enviaré el catálogo para el lunes.",
+          "fr": "Merci pour votre visite sur notre stand ; je vous enverrai le catalogue pour lundi."
         },
         {
-          "vo": "El Consejo dio luz verde al acuerdo con el Mercosur.",
-          "fr": "Le Conseil a donné son feu vert à l'accord avec le Mercosur."
+          "vo": "En cuanto la dirección dé luz verde, firmaremos el contrato.",
+          "fr": "Dès que la direction donnera son feu vert, nous signerons le contrat."
         },
         {
-          "vo": "Si queremos cerrar el trato antes de Navidad, tenemos que ponernos las pilas.",
-          "fr": "Si nous voulons conclure l'affaire avant Noël, il faut qu'on se bouge."
+          "vo": "¿Por qué no ha llegado el pedido? Porque el transportista está en huelga.",
+          "fr": "Pourquoi la commande n'est-elle pas arrivée ? Parce que le transporteur est en grève."
         },
         {
-          "vo": "Me di cuenta de que faltaba una factura y te mantengo al tanto.",
-          "fr": "Je me suis rendu compte qu'il manquait une facture et je te tiens au courant."
+          "vo": "Él dice que sí, pero el cliente quiere más tiempo.",
+          "fr": "Il dit oui, mais le client veut plus de temps."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Il faut qu'on se bouge pour finir le devis. »",
+          "question": "« Merci pour votre commande. »",
           "choix": [
-            "Tenemos que ponernos las pilas para terminar el presupuesto.",
-            "Tenemos que movernos las pilas para terminar el presupuesto.",
-            "Tenemos que ponernos las baterías para terminar el presupuesto."
+            "Gracias para su pedido.",
+            "Gracias por su pedido.",
+            "Gracias de su pedido."
           ],
-          "reponse": 0,
-          "explication": "L'expression figée est ponerse las pilas (« mettre ses piles »)."
+          "reponse": 1,
+          "explication": "On remercie POR quelque chose (cause) : gracias por."
+        },
+        {
+          "type": "trou",
+          "phrase": "Necesito el presupuesto ___ (pour) el viernes.",
+          "reponse": [
+            "para"
+          ],
+          "explication": "Échéance, date limite → para."
+        },
+        {
+          "type": "trou",
+          "phrase": "Te llamaré cuando ___ (llegar) los documentos.",
+          "reponse": [
+            "lleguen"
+          ],
+          "explication": "Cuando + action future → subjonctif présent : lleguen."
         },
         {
           "type": "qcm",
-          "question": "« Je me suis rendu compte de l'erreur. »",
+          "question": "Quelle phrase est correctement accentuée ?",
           "choix": [
-            "Realicé el error.",
-            "Me di cuenta del error.",
-            "Me realicé del error."
+            "¿Porque no vienes? Por qué estoy cansado.",
+            "¿Por qué no vienes? Porque estoy cansado.",
+            "¿Porqué no vienes? Por que estoy cansado."
           ],
           "reponse": 1,
-          "explication": "Réaliser (comprendre) = darse cuenta de. Realizar = effectuer, réaliser un projet."
+          "explication": "Question = por qué (deux mots, accent) ; réponse = porque (un mot, sans accent)."
         },
         {
-          "type": "trou",
-          "phrase": "Vamos a ___ (aller) al grano: ¿cuál es su precio final?",
-          "reponse": [
-            "ir"
+          "type": "qcm",
+          "question": "« Il faut qu'on se bouge avant que le client annule. »",
+          "choix": [
+            "Tenemos que ponernos las pilas antes de que el cliente cancele.",
+            "Tenemos que ponernos las pilas antes de que el cliente cancela.",
+            "Tenemos que ponernos las pilas antes que el cliente cancelará."
           ],
-          "explication": "Ir al grano = aller droit au but."
-        },
-        {
-          "type": "trou",
-          "phrase": "La dirección ha dado luz ___ (vert) al proyecto de exportación.",
-          "reponse": [
-            "verde"
-          ],
-          "explication": "Dar luz verde = donner le feu vert."
+          "reponse": 0,
+          "explication": "Antes de que est toujours suivi du subjonctif : cancele."
         },
         {
           "type": "ordre",
-          "fr": "Je te donne un coup de main avec la commande",
+          "fr": "Nous voulons attirer des clients au salon",
           "mots": [
-            "mano",
-            "Te",
-            "con",
-            "echo",
-            "el",
-            "una",
-            "pedido"
+            "la",
+            "clientes",
+            "Queremos",
+            "en",
+            "captar",
+            "feria"
           ],
-          "reponse": "Te echo una mano con el pedido"
-        },
-        {
-          "type": "ordre",
-          "fr": "Tiens-moi au courant des négociations",
-          "mots": [
-            "las",
-            "Mantenme",
-            "negociaciones",
-            "al",
-            "de",
-            "tanto"
-          ],
-          "reponse": "Mantenme al tanto de las negociaciones"
+          "reponse": "Queremos captar clientes en la feria"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el arancel",
-        "trad": "le droit de douane",
-        "exemple": "El acuerdo con el Mercosur reduce los aranceles sobre el vino europeo."
+        "mot": "el seguimiento",
+        "trad": "le suivi, la relance",
+        "exemple": "Haré el seguimiento de los contactos de la feria la semana que viene."
       },
       {
-        "mot": "la licitación",
-        "trad": "l'appel d'offres",
-        "exemple": "La empresa se presentó a una licitación pública en Chile."
+        "mot": "la muestra",
+        "trad": "l'échantillon",
+        "exemple": "Le enviamos una muestra gratuita de nuestros productos."
       },
       {
-        "mot": "el reembolso",
-        "trad": "le remboursement",
-        "exemple": "El cliente pidió el reembolso porque la mercancía llegó dañada."
+        "mot": "el plazo",
+        "trad": "le délai, l'échéance",
+        "exemple": "El plazo para presentar la oferta termina el viernes."
       },
       {
-        "mot": "la comisión",
-        "trad": "la commission (sur une vente)",
-        "exemple": "El agente comercial cobra una comisión del cinco por ciento."
+        "mot": "subcontratar",
+        "trad": "sous-traiter",
+        "exemple": "La empresa decidió subcontratar el transporte internacional."
       },
       {
-        "mot": "el margen",
-        "trad": "la marge (bénéficiaire)",
-        "exemple": "Con estos costes, nuestro margen es demasiado bajo."
+        "mot": "la cuota de mercado",
+        "trad": "la part de marché",
+        "exemple": "Nuestra cuota de mercado en México ha crecido un dos por ciento."
       }
     ],
     "oral": {
       "repeter": [
-        "Vamos a ir al grano.",
-        "Tenemos que ponernos las pilas.",
-        "La empresa ha dado luz verde al proyecto."
+        "Gracias por su visita a nuestro stand.",
+        "Cuando llegue el pedido, le aviso.",
+        "¿Por qué no vamos al grano?"
       ],
-      "question": "¿Qué opinas del acuerdo entre la Unión Europea y el Mercosur? ¿Crees que es una oportunidad para las empresas exportadoras o una amenaza para los agricultores?",
-      "aide": "Donne ton avis avec « A mi juicio… », « Por un lado… por otro lado… » et termine par une conclusion (« En definitiva… »). Réutilise au moins un mot du jour (arancel, margen) et une expression (dar luz verde). Vise une minute de parole sans revenir au français."
+      "question": "Imagina que estás en una feria comercial en Madrid. Un posible cliente se acerca a tu stand: preséntale tu empresa y explícale qué harás cuando vuelvas a Francia.",
+      "aide": "Utilise por et para correctement (« gracias por venir », « tenemos un producto para usted ») et au moins deux phrases au futur avec cuando + subjonctif (« Cuando vuelva a Francia, le enviaré… »). Vise une minute avec le vouvoiement (usted)."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire dans une entreprise rennaise qui vend du matériel agricole. Grâce à l'accord UE-Mercosur, les droits de douane vers l'Argentine baissent. Écris un e-mail de 80 à 100 mots à un distributeur argentin, el Sr. Gómez : annonce la bonne nouvelle, propose un nouveau tarif, demande s'il est intéressé et dis que tu le tiendras au courant.",
+      "sujet": "Tu as rencontré un distributeur mexicain, el Sr. Ruiz, sur un salon à Madrid. Écris-lui un e-mail de suivi de 80 à 100 mots : remercie-le de sa visite, annonce l'envoi d'échantillons, précise le délai de l'offre et explique ce que tu feras dès que tu auras sa réponse.",
       "mots_imposes": [
-        "arancel",
-        "dar luz verde",
-        "estar al tanto"
+        "muestra",
+        "plazo",
+        "en cuanto"
       ],
-      "conseils": "Commence par « Estimado Sr. Gómez: » (avec deux-points, pas de virgule). Utilise « Le escribo para informarle de que… » et le vouvoiement (usted). Pour finir : « Quedo a la espera de su respuesta. Un cordial saludo, ». Attention : informar de que, et pas informar que."
+      "conseils": "Commence par « Estimado Sr. Ruiz: ». « Gracias por su visita » (por = cause), « le envío las muestras para que pueda… » (para que + subjonctif), « en cuanto reciba su respuesta, … » (subjonctif). Termine par « Un cordial saludo, ». Vérifie tes tildes (más, sí, él)."
     }
   }
 }
