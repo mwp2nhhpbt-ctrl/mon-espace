@@ -1,204 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-06",
-      "en": {
-        "titre": "Révision légère : raconter l'actu avec les outils de la semaine",
-        "mots": [
-          {
-            "mot": "turnover",
-            "trad": "le chiffre d'affaires (UK) ; aussi la rotation du personnel",
-            "exemple": "Our turnover reached two million euros last year."
-          },
-          {
-            "mot": "a stakeholder",
-            "trad": "une partie prenante",
-            "exemple": "All the stakeholders were consulted before the decision was made."
-          },
-          {
-            "mot": "a handover",
-            "trad": "une passation (de pouvoir, de dossier)",
-            "exemple": "The handover to the new sales manager took two weeks."
-          },
-          {
-            "mot": "a fine",
-            "trad": "une amende",
-            "exemple": "Meta could face a fine of up to 6% of its global turnover."
-          },
-          {
-            "mot": "a stake",
-            "trad": "une participation (au capital)",
-            "exemple": "He bought a minority stake in the company in 2024."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "The match ___ (delay) by 95 minutes because of the protests.",
-            "reponse": [
-              "was delayed"
-            ],
-            "explication": "Voix passive au prétérit : was + participe passé (delayed)."
-          },
-          {
-            "type": "qcm",
-            "question": "« We will stay calm », the manager said. → The manager said they…",
-            "choix": [
-              "will stay calm.",
-              "would stay calm.",
-              "stayed calm tomorrow."
-            ],
-            "reponse": 1,
-            "explication": "Au discours indirect, will recule en would."
-          },
-          {
-            "type": "qcm",
-            "question": "« The club wants to increase its revenue. » Comment prononcer increase ici ?",
-            "choix": [
-              "IN-crease (accent au début)",
-              "in-CREASE (accent à la fin)",
-              "Les deux formes se disent pareil"
-            ],
-            "reponse": 1,
-            "explication": "C'est un verbe (to increase) : l'accent tombe sur la fin."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le club a été racheté par la famille Glazer en 2005",
-            "mots": [
-              "was",
-              "bought",
-              "2005",
-              "the",
-              "Glazer",
-              "family",
-              "in",
-              "by",
-              "The",
-              "club"
-            ],
-            "reponse": "The club was bought by the Glazer family in 2005"
-          },
-          {
-            "type": "trou",
-            "phrase": "The fans told the journalist that they ___ (be) angry with the owners.",
-            "reponse": [
-              "were"
-            ],
-            "explication": "Recul des temps au discours indirect : are → were."
-          },
-          {
-            "type": "qcm",
-            "question": "« The invoice is overdue » signifie…",
-            "choix": [
-              "La facture est payée d'avance.",
-              "La facture est en retard de paiement.",
-              "La facture a été annulée."
-            ],
-            "reponse": 1,
-            "explication": "Overdue = en retard (paiement non reçu à l'échéance)."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Révision légère : parler de la politique espagnole avec les outils de la semaine",
-        "mots": [
-          {
-            "mot": "la facturación",
-            "trad": "le chiffre d'affaires",
-            "exemple": "La facturación de la empresa creció un 8 % el año pasado."
-          },
-          {
-            "mot": "la multa",
-            "trad": "l'amende",
-            "exemple": "Bruselas podría imponer a Meta una multa millonaria."
-          },
-          {
-            "mot": "el traspaso",
-            "trad": "la passation, le transfert",
-            "exemple": "El traspaso de la cartera de clientes se hará en enero."
-          },
-          {
-            "mot": "la plantilla",
-            "trad": "l'effectif, le personnel",
-            "exemple": "La plantilla de la filial española tiene 120 empleados."
-          },
-          {
-            "mot": "el socio",
-            "trad": "l'associé, le partenaire",
-            "exemple": "Buscamos un socio local para entrar en el mercado mexicano."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "Si el PSOE ___ (tener) un líder claro, no necesitaría una gestora.",
-            "reponse": [
-              "tuviera",
-              "tuviese"
-            ],
-            "explication": "Si + subjonctif imparfait (tuviera / tuviese), puis conditionnel (necesitaría)."
-          },
-          {
-            "type": "qcm",
-            "question": "El Gobierno ___ en funciones hasta la investidura.",
-            "choix": [
-              "es",
-              "está",
-              "hay"
-            ],
-            "reponse": 1,
-            "explication": "Estar en funciones : situation temporaire, donc estar."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle forme est correcte ?",
-            "choix": [
-              "la transicion",
-              "la transición",
-              "la tránsicion"
-            ],
-            "reponse": 1,
-            "explication": "Mot aigu (accent sur la dernière syllabe) terminé par -n : il prend une tilde sur le o."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le PP a demandé un rapport sur chaque ministère",
-            "mots": [
-              "pidió",
-              "un",
-              "cada",
-              "informe",
-              "sobre",
-              "ministerio",
-              "El",
-              "PP"
-            ],
-            "reponse": "El PP pidió un informe sobre cada ministerio"
-          },
-          {
-            "type": "trou",
-            "phrase": "La reunión del Comité Federal ___ (ser) el sábado en Madrid.",
-            "reponse": [
-              "fue"
-            ],
-            "explication": "Le lieu ou la date d'un événement se dit avec ser : la reunión fue en Madrid."
-          },
-          {
-            "type": "qcm",
-            "question": "« El cliente lleva tres meses sin pagar » : c'est un cas de…",
-            "choix": [
-              "impago",
-              "anticipo",
-              "presupuesto"
-            ],
-            "reponse": 0,
-            "explication": "El impago = le défaut de paiement. El anticipo = l'acompte, el presupuesto = le devis / budget."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-07",
       "en": {
         "titre": "Present perfect ou prétérit : « We have shipped » ou « We shipped » ?",
@@ -1369,6 +1171,204 @@
               "feria"
             ],
             "reponse": "Queremos captar clientes en la feria"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "en": {
+        "titre": "Révision légère : raconter l'actu de la semaine avec le prétérit, le present perfect et must/have to",
+        "mots": [
+          {
+            "mot": "a supplier",
+            "trad": "un fournisseur",
+            "exemple": "We are looking for a new supplier in Portugal."
+          },
+          {
+            "mot": "a shipment",
+            "trad": "un envoi, une expédition (de marchandises)",
+            "exemple": "The shipment left Le Havre on Monday."
+          },
+          {
+            "mot": "a quote",
+            "trad": "un devis",
+            "exemple": "Could you send me a quote for 300 units?"
+          },
+          {
+            "mot": "overheads",
+            "trad": "les frais généraux",
+            "exemple": "Rising energy prices have pushed up our overheads."
+          },
+          {
+            "mot": "a loan",
+            "trad": "un prêt",
+            "exemple": "The bank agreed to give the company a loan to buy new machines."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "The Senate ___ (pass) the funding bill on Thursday.",
+            "reponse": [
+              "passed"
+            ],
+            "explication": "« On Thursday » = moment précis et terminé → prétérit. Le -ed se prononce /t/ après le son « s »."
+          },
+          {
+            "type": "qcm",
+            "question": "« Le Congrès n'a pas encore voté le budget. »",
+            "choix": [
+              "Congress didn't vote on the budget yet.",
+              "Congress hasn't voted on the budget yet.",
+              "Congress doesn't have voted on the budget yet."
+            ],
+            "reponse": 1,
+            "explication": "« Yet » + résultat qui compte maintenant → present perfect négatif : hasn't + participe passé."
+          },
+          {
+            "type": "qcm",
+            "question": "« Vous n'êtes pas obligé de signer aujourd'hui. »",
+            "choix": [
+              "You mustn't sign today.",
+              "You don't have to sign today.",
+              "You haven't to sign today."
+            ],
+            "reponse": 1,
+            "explication": "Don't have to = absence d'obligation. Mustn't = interdiction."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quel mot le -ed se prononce-t-il /t/ ?",
+            "choix": [
+              "funded",
+              "approved",
+              "passed"
+            ],
+            "reponse": 2,
+            "explication": "« Pass » finit par un son sourd (s) → /t/. Funded = /ɪd/ (après d), approved = /d/ (après un son sonore)."
+          },
+          {
+            "type": "trou",
+            "phrase": "Our supplier sent us a ___ (devis) for 500 units.",
+            "reponse": [
+              "quote",
+              "quotation"
+            ],
+            "explication": "A quote (ou a quotation) = un devis. Attention : « a devis » n'existe pas en anglais."
+          },
+          {
+            "type": "ordre",
+            "fr": "Pouvez-vous nous donner un ordre de grandeur pour l'envoi",
+            "mots": [
+              "figure",
+              "us",
+              "the",
+              "Can",
+              "give",
+              "ballpark",
+              "for",
+              "you",
+              "a",
+              "shipment"
+            ],
+            "reponse": "Can you give us a ballpark figure for the shipment"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso ligero : contar la actualidad con por/para, cuando + subjonctif et les tildes",
+        "mots": [
+          {
+            "mot": "el proveedor",
+            "trad": "le fournisseur",
+            "exemple": "Buscamos un nuevo proveedor de envases en Portugal."
+          },
+          {
+            "mot": "el envío",
+            "trad": "l'envoi, l'expédition",
+            "exemple": "El envío salió del puerto de Valencia el lunes."
+          },
+          {
+            "mot": "el presupuesto",
+            "trad": "le devis ; le budget",
+            "exemple": "¿Nos puede mandar un presupuesto para 300 unidades?"
+          },
+          {
+            "mot": "los gastos generales",
+            "trad": "les frais généraux",
+            "exemple": "La subida de la luz ha disparado los gastos generales."
+          },
+          {
+            "mot": "el préstamo",
+            "trad": "le prêt",
+            "exemple": "El banco nos concedió un préstamo para comprar maquinaria."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Puigdemont est rentré pour défendre l'indépendance. »",
+            "choix": [
+              "Puigdemont volvió por defender la independencia.",
+              "Puigdemont volvió para defender la independencia.",
+              "Puigdemont volvió a defender por la independencia."
+            ],
+            "reponse": 1,
+            "explication": "But → para + infinitif."
+          },
+          {
+            "type": "trou",
+            "phrase": "El Gobierno belga cayó ___ (à cause d') un desacuerdo sobre el presupuesto.",
+            "reponse": [
+              "por"
+            ],
+            "explication": "Cause → por."
+          },
+          {
+            "type": "trou",
+            "phrase": "Le enviaré el presupuesto en cuanto ___ (tener) los precios del proveedor.",
+            "reponse": [
+              "tenga"
+            ],
+            "explication": "En cuanto + action future → subjonctif présent : tenga."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correctement accentuée ?",
+            "choix": [
+              "Él dijo que si, que volvería.",
+              "Él dijo que sí, que volvería.",
+              "El dijo que sí, que volvería."
+            ],
+            "reponse": 1,
+            "explication": "Él (pronom « lui ») et sí (« oui ») portent un accent ; el (article) et si (condition) n'en ont pas."
+          },
+          {
+            "type": "qcm",
+            "question": "« Les frais généraux ont augmenté. »",
+            "choix": [
+              "Los gastos generales han aumentado.",
+              "Los gastos generales han aumentados.",
+              "Las gastas generales han aumentado."
+            ],
+            "reponse": 0,
+            "explication": "Los gastos generales = les frais généraux. Avec haber, le participe reste invariable : han aumentado."
+          },
+          {
+            "type": "ordre",
+            "fr": "Il faut aller droit au but avec le fournisseur",
+            "mots": [
+              "grano",
+              "con",
+              "Hay",
+              "al",
+              "proveedor",
+              "que",
+              "el",
+              "ir"
+            ],
+            "reponse": "Hay que ir al grano con el proveedor"
           }
         ]
       }

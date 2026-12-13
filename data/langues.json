@@ -1,284 +1,288 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "en": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Révision : present perfect ou prétérit, must/have to, le -ed et les expressions de réunion",
+      "type": "Révision légère",
+      "titre": "Révision légère : raconter l'actu de la semaine avec le prétérit, le present perfect et must/have to",
       "explication": [
-        "Samedi, on fait le point sur la semaine. Pas de nouvelle règle : on remet ensemble les **outils vus depuis lundi** pour qu'ils deviennent automatiques à l'oral comme à l'écrit.",
-        "**Present perfect ou prétérit** : si tu donnes un moment précis et terminé (*yesterday, last week, in 2025*), c'est le **prétérit** : *We shipped the order yesterday.* Si le moment n'est pas précisé et que le résultat compte maintenant (*already, yet, just, ever*), c'est le **present perfect** : *I have already sent the invoice.*",
-        "**Obligation** : **must** / **have to** = il faut ; **don't have to** = pas obligé ; **mustn't** = interdit. Et la **prononciation du -ed** : /t/ après un son sourd (*shipped, worked*), /d/ après un son sonore (*ordered, signed*), /ɪd/ seulement après t ou d (*exported, needed*).",
-        "**Vocabulaire et expressions** : sur un salon, on tient **a booth**, on rencontre des **exhibitors** et on récolte des **leads** ; en réunion, on **gets the ball rolling**, on demande **a ballpark figure** et on promet de **keep someone in the loop**. Le bon réflexe : réutiliser ces mots dans tes propres phrases sur ton stage ou ton activité de barber."
+        "Dimanche, on révise **sans pression**. L'idée : réutiliser les outils de la semaine pour **raconter une actualité**, comme tu le ferais à l'oral en cours ou en entretien de stage. Ensuite, fais l'évaluation de la semaine dans l'appli.",
+        "Pour raconter un fait daté (*on Thursday, last week*), utilise le **prétérit** : *The Senate passed the bill on Thursday.* Pour faire le bilan sans date précise (*already, yet, just*), utilise le **present perfect** : *The US has avoided a shutdown, at least for now.*",
+        "Pour expliquer une règle : **must / have to** = obligation, **don't have to** = pas obligé, **mustn't** = interdit. Et n'oublie pas le **-ed** : *passed* /t/, *approved* /d/, *funded* /ɪd/.",
+        "Aujourd'hui, 5 mots nouveaux autour des **achats et des fournisseurs** (*a supplier, a quote, a shipment…*), très utiles pour un stage en commerce international."
       ],
       "exemples": [
         {
-          "vo": "We met three potential buyers at the trade fair last week.",
-          "fr": "Nous avons rencontré trois acheteurs potentiels au salon la semaine dernière."
+          "vo": "The Senate passed the funding bill on Thursday.",
+          "fr": "Le Sénat a voté la loi de financement jeudi."
         },
         {
-          "vo": "I have already followed up with every lead.",
-          "fr": "J'ai déjà relancé chaque contact."
+          "vo": "The government has just resigned in Belgium.",
+          "fr": "Le gouvernement vient de démissionner en Belgique."
         },
         {
-          "vo": "You don't have to pay now, but you mustn't miss the deadline.",
-          "fr": "Vous n'êtes pas obligé de payer maintenant, mais vous ne devez pas rater la date limite."
+          "vo": "Our supplier hasn't sent the quote yet.",
+          "fr": "Notre fournisseur n'a pas encore envoyé le devis."
         },
         {
-          "vo": "Could you give me a ballpark figure? I'll keep you in the loop.",
-          "fr": "Pourriez-vous me donner un ordre de grandeur ? Je vous tiendrai informé."
+          "vo": "You don't have to pay the shipment in advance.",
+          "fr": "Vous n'êtes pas obligé de payer l'envoi à l'avance."
         }
       ],
       "exercices": [
         {
           "type": "trou",
-          "phrase": "We ___ (sign) the contract last Monday.",
+          "phrase": "The Senate ___ (pass) the funding bill on Thursday.",
           "reponse": [
-            "signed"
+            "passed"
           ],
-          "explication": "« Last Monday » = moment précis et terminé → prétérit."
+          "explication": "« On Thursday » = moment précis et terminé → prétérit. Le -ed se prononce /t/ après le son « s »."
         },
         {
           "type": "qcm",
-          "question": "« Je n'ai pas encore reçu le paiement. »",
+          "question": "« Le Congrès n'a pas encore voté le budget. »",
           "choix": [
-            "I didn't receive the payment yet.",
-            "I haven't received the payment yet.",
-            "I don't have received the payment yet."
-          ],
-          "reponse": 1,
-          "explication": "« Yet » + résultat qui compte maintenant → present perfect à la forme négative : haven't + participe passé."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle phrase veut dire « Il est interdit de fumer dans l'entrepôt » ?",
-          "choix": [
-            "You don't have to smoke in the warehouse.",
-            "You mustn't smoke in the warehouse.",
-            "You haven't to smoke in the warehouse."
+            "Congress didn't vote on the budget yet.",
+            "Congress hasn't voted on the budget yet.",
+            "Congress doesn't have voted on the budget yet."
           ],
           "reponse": 1,
-          "explication": "Mustn't = interdiction. Don't have to = absence d'obligation."
+          "explication": "« Yet » + résultat qui compte maintenant → present perfect négatif : hasn't + participe passé."
         },
         {
           "type": "qcm",
-          "question": "Dans quel mot le -ed se prononce-t-il /ɪd/ (syllabe en plus) ?",
+          "question": "« Vous n'êtes pas obligé de signer aujourd'hui. »",
           "choix": [
-            "shipped",
-            "ordered",
-            "needed"
+            "You mustn't sign today.",
+            "You don't have to sign today.",
+            "You haven't to sign today."
+          ],
+          "reponse": 1,
+          "explication": "Don't have to = absence d'obligation. Mustn't = interdiction."
+        },
+        {
+          "type": "qcm",
+          "question": "Dans quel mot le -ed se prononce-t-il /t/ ?",
+          "choix": [
+            "funded",
+            "approved",
+            "passed"
           ],
           "reponse": 2,
-          "explication": "« Need » finit par un d : après t ou d, -ed se prononce /ɪd/ (NEE-did)."
+          "explication": "« Pass » finit par un son sourd (s) → /t/. Funded = /ɪd/ (après d), approved = /d/ (après un son sonore)."
         },
         {
           "type": "trou",
-          "phrase": "We collected more than fifty ___ (contacts commerciaux) at our booth.",
+          "phrase": "Our supplier sent us a ___ (devis) for 500 units.",
           "reponse": [
-            "leads"
+            "quote",
+            "quotation"
           ],
-          "explication": "A lead = un contact commercial, un prospect."
+          "explication": "A quote (ou a quotation) = un devis. Attention : « a devis » n'existe pas en anglais."
         },
         {
           "type": "ordre",
-          "fr": "Je vous tiendrai informé de la livraison",
+          "fr": "Pouvez-vous nous donner un ordre de grandeur pour l'envoi",
           "mots": [
-            "loop",
-            "I'll",
+            "figure",
+            "us",
             "the",
-            "keep",
-            "in",
-            "delivery",
+            "Can",
+            "give",
+            "ballpark",
+            "for",
             "you",
-            "about",
-            "the"
+            "a",
+            "shipment"
           ],
-          "reponse": "I'll keep you in the loop about the delivery"
+          "reponse": "Can you give us a ballpark figure for the shipment"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a follow-up",
-        "trad": "une relance, un suivi",
-        "exemple": "I sent a follow-up email two days after the trade fair."
+        "mot": "a supplier",
+        "trad": "un fournisseur",
+        "exemple": "We are looking for a new supplier in Portugal."
       },
       {
-        "mot": "a deadline",
-        "trad": "une date limite, une échéance",
-        "exemple": "The deadline for the bid is next Friday."
+        "mot": "a shipment",
+        "trad": "un envoi, une expédition (de marchandises)",
+        "exemple": "The shipment left Le Havre on Monday."
       },
       {
-        "mot": "a sample",
-        "trad": "un échantillon",
-        "exemple": "Could you send us a free sample before we place an order?"
+        "mot": "a quote",
+        "trad": "un devis",
+        "exemple": "Could you send me a quote for 300 units?"
       },
       {
-        "mot": "to outsource",
-        "trad": "sous-traiter, externaliser",
-        "exemple": "Many companies outsource their logistics to specialists."
+        "mot": "overheads",
+        "trad": "les frais généraux",
+        "exemple": "Rising energy prices have pushed up our overheads."
       },
       {
-        "mot": "a market share",
-        "trad": "une part de marché",
-        "exemple": "Our market share in Ireland grew by two points this year."
+        "mot": "a loan",
+        "trad": "un prêt",
+        "exemple": "The bank agreed to give the company a loan to buy new machines."
       }
     ],
     "oral": {
       "repeter": [
-        "We met three buyers at the trade fair.",
-        "I have already sent the samples.",
-        "You don't have to decide today."
+        "The Senate passed the bill on Thursday.",
+        "We haven't received the shipment yet.",
+        "Could you send me a quote by Friday?"
       ],
-      "question": "What have you done this week to move forward with your internship search? Tell me what you did on specific days, and what you have already achieved.",
-      "aide": "Mélange les deux temps de la semaine : prétérit pour les jours précis (« On Tuesday, I sent… »), present perfect pour le bilan (« I have already contacted… »). Fais attention au -ed : « contacted » (/ɪd/), « worked » (/t/), « applied » (/d/). Parle 45 secondes sans t'arrêter, même avec des erreurs."
+      "question": "What news story caught your attention this week? Tell me what happened, when it happened, and why it matters.",
+      "aide": "Commence par le fait daté au prétérit (« On Saturday, the Belgian government resigned… »), puis donne ton avis avec le present perfect (« It has shown that… »). Prononce bien les -ed. Parle 45 secondes sans t'arrêter, même avec des erreurs : c'est l'entraînement qui compte."
     },
     "ecrit": {
-      "sujet": "Tu as tenu le stand de ton entreprise (cosmétiques bretons) sur un salon à Londres la semaine dernière. Écris un e-mail de relance de 80 à 100 mots à une acheteuse rencontrée sur place, Ms Patel : rappelle votre rencontre, dis ce que tu as déjà fait (envoi d'échantillons), donne une date limite pour une offre spéciale et propose un appel.",
+      "sujet": "Tu travailles pour une PME bretonne qui importe des emballages. Écris un e-mail de 80 à 100 mots à votre fournisseur anglais, Mr Hughes : demande un devis pour 300 cartons, signale poliment que le dernier envoi est arrivé en retard et demande une date de livraison précise.",
       "mots_imposes": [
-        "follow-up",
-        "sample",
-        "deadline"
+        "a quote",
+        "a shipment",
+        "haven't … yet"
       ],
-      "conseils": "Commence par « Dear Ms Patel, » puis « It was a pleasure meeting you at our booth last week. » (prétérit). Pour ce qui est fait : « I have already sent… » (present perfect). Pour l'offre : « Please note that you don't have to commit now, but the offer ends on… ». Termine par « Kind regards, »."
+      "conseils": "Commence par « Dear Mr Hughes, » et termine par « Kind regards, ». Prétérit pour le retard (« The last shipment arrived late »), present perfect pour la situation actuelle (« We haven't received the invoice yet »). Reste poli : « Could you… ? », « We would appreciate… »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Repaso : por/para, cuando + subjonctif, tildes diacríticas y expresiones de la oficina",
+      "type": "Révision légère",
+      "titre": "Repaso ligero : contar la actualidad con por/para, cuando + subjonctif et les tildes",
       "explication": [
-        "Samedi, on révise. Tu es à l'aise en espagnol : l'objectif est d'**éliminer les dernières erreurs typiques des francophones**, celles qui se voient dans un e-mail ou un entretien de stage.",
-        "**Por ou para** : **para** = but, destination, destinataire, échéance (*Es para el cliente*, *para el lunes*). **Por** = cause, moyen, échange, durée approximative, « par » (*Gracias por su pedido*, *por correo*, *por 500 euros*).",
-        "**Cuando, en cuanto, antes de que + subjonctif** pour parler du futur : *Cuando **llegue** la mercancía, te aviso* (jamais *cuando llegará*). *Antes de que* est **toujours** suivi du subjonctif. Et les **tildes diacríticas** changent le sens : **él** (il) / **el** (le), **sí** (oui) / **si** (si), **más** (plus) / **mas** (mais), **por qué** (pourquoi) / **porque** (parce que).",
-        "**Expressions de la semaine** : sur une **feria comercial**, on tient **el stand** et on cherche à **captar clientes** ; au bureau, on va **al grano**, on **se pone las pilas**, la direction **da luz verde** et on **mantiene al tanto** ses collègues. Réutilise-les dans tes phrases pour qu'elles deviennent naturelles."
+        "Dimanche, **révision légère** : on reprend les points de la semaine en les appliquant à l'actualité espagnole (le retour de Puigdemont, la crise belge). Ensuite, fais l'évaluation de la semaine dans l'appli.",
+        "**Por ou para** : **para** = but, destination, échéance (*volvió para defender la independencia*) ; **por** = cause, moyen, échange (*el Gobierno cayó por el presupuesto*).",
+        "**Cuando, en cuanto, antes de que** + action future → **subjonctif** : *En cuanto tenga el presupuesto, se lo envío.* Et les **tildes diacríticas** changent le sens : *sí* (oui) / *si* (si), *él* (lui) / *el* (le), *por qué* (question) / *porque* (réponse).",
+        "5 mots nouveaux autour des **achats et des fournisseurs** : *el proveedor, el envío, el presupuesto…*"
       ],
       "exemples": [
         {
-          "vo": "Gracias por su visita a nuestro stand; le enviaré el catálogo para el lunes.",
-          "fr": "Merci pour votre visite sur notre stand ; je vous enverrai le catalogue pour lundi."
+          "vo": "Puigdemont volvió a Cataluña para quedarse.",
+          "fr": "Puigdemont est rentré en Catalogne pour y rester."
         },
         {
-          "vo": "En cuanto la dirección dé luz verde, firmaremos el contrato.",
-          "fr": "Dès que la direction donnera son feu vert, nous signerons le contrat."
+          "vo": "El Gobierno belga cayó por el desacuerdo sobre el presupuesto.",
+          "fr": "Le gouvernement belge est tombé à cause du désaccord sur le budget."
         },
         {
-          "vo": "¿Por qué no ha llegado el pedido? Porque el transportista está en huelga.",
-          "fr": "Pourquoi la commande n'est-elle pas arrivée ? Parce que le transporteur est en grève."
+          "vo": "En cuanto llegue el envío, le aviso.",
+          "fr": "Dès que l'envoi arrive, je vous préviens."
         },
         {
-          "vo": "Él dice que sí, pero el cliente quiere más tiempo.",
-          "fr": "Il dit oui, mais le client veut plus de temps."
+          "vo": "Él dijo que sí, pero el proveedor no ha contestado.",
+          "fr": "Il a dit oui, mais le fournisseur n'a pas répondu."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Merci pour votre commande. »",
+          "question": "« Puigdemont est rentré pour défendre l'indépendance. »",
           "choix": [
-            "Gracias para su pedido.",
-            "Gracias por su pedido.",
-            "Gracias de su pedido."
+            "Puigdemont volvió por defender la independencia.",
+            "Puigdemont volvió para defender la independencia.",
+            "Puigdemont volvió a defender por la independencia."
           ],
           "reponse": 1,
-          "explication": "On remercie POR quelque chose (cause) : gracias por."
+          "explication": "But → para + infinitif."
         },
         {
           "type": "trou",
-          "phrase": "Necesito el presupuesto ___ (pour) el viernes.",
+          "phrase": "El Gobierno belga cayó ___ (à cause d') un desacuerdo sobre el presupuesto.",
           "reponse": [
-            "para"
+            "por"
           ],
-          "explication": "Échéance, date limite → para."
+          "explication": "Cause → por."
         },
         {
           "type": "trou",
-          "phrase": "Te llamaré cuando ___ (llegar) los documentos.",
+          "phrase": "Le enviaré el presupuesto en cuanto ___ (tener) los precios del proveedor.",
           "reponse": [
-            "lleguen"
+            "tenga"
           ],
-          "explication": "Cuando + action future → subjonctif présent : lleguen."
+          "explication": "En cuanto + action future → subjonctif présent : tenga."
         },
         {
           "type": "qcm",
           "question": "Quelle phrase est correctement accentuée ?",
           "choix": [
-            "¿Porque no vienes? Por qué estoy cansado.",
-            "¿Por qué no vienes? Porque estoy cansado.",
-            "¿Porqué no vienes? Por que estoy cansado."
+            "Él dijo que si, que volvería.",
+            "Él dijo que sí, que volvería.",
+            "El dijo que sí, que volvería."
           ],
           "reponse": 1,
-          "explication": "Question = por qué (deux mots, accent) ; réponse = porque (un mot, sans accent)."
+          "explication": "Él (pronom « lui ») et sí (« oui ») portent un accent ; el (article) et si (condition) n'en ont pas."
         },
         {
           "type": "qcm",
-          "question": "« Il faut qu'on se bouge avant que le client annule. »",
+          "question": "« Les frais généraux ont augmenté. »",
           "choix": [
-            "Tenemos que ponernos las pilas antes de que el cliente cancele.",
-            "Tenemos que ponernos las pilas antes de que el cliente cancela.",
-            "Tenemos que ponernos las pilas antes que el cliente cancelará."
+            "Los gastos generales han aumentado.",
+            "Los gastos generales han aumentados.",
+            "Las gastas generales han aumentado."
           ],
           "reponse": 0,
-          "explication": "Antes de que est toujours suivi du subjonctif : cancele."
+          "explication": "Los gastos generales = les frais généraux. Avec haber, le participe reste invariable : han aumentado."
         },
         {
           "type": "ordre",
-          "fr": "Nous voulons attirer des clients au salon",
+          "fr": "Il faut aller droit au but avec le fournisseur",
           "mots": [
-            "la",
-            "clientes",
-            "Queremos",
-            "en",
-            "captar",
-            "feria"
+            "grano",
+            "con",
+            "Hay",
+            "al",
+            "proveedor",
+            "que",
+            "el",
+            "ir"
           ],
-          "reponse": "Queremos captar clientes en la feria"
+          "reponse": "Hay que ir al grano con el proveedor"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el seguimiento",
-        "trad": "le suivi, la relance",
-        "exemple": "Haré el seguimiento de los contactos de la feria la semana que viene."
+        "mot": "el proveedor",
+        "trad": "le fournisseur",
+        "exemple": "Buscamos un nuevo proveedor de envases en Portugal."
       },
       {
-        "mot": "la muestra",
-        "trad": "l'échantillon",
-        "exemple": "Le enviamos una muestra gratuita de nuestros productos."
+        "mot": "el envío",
+        "trad": "l'envoi, l'expédition",
+        "exemple": "El envío salió del puerto de Valencia el lunes."
       },
       {
-        "mot": "el plazo",
-        "trad": "le délai, l'échéance",
-        "exemple": "El plazo para presentar la oferta termina el viernes."
+        "mot": "el presupuesto",
+        "trad": "le devis ; le budget",
+        "exemple": "¿Nos puede mandar un presupuesto para 300 unidades?"
       },
       {
-        "mot": "subcontratar",
-        "trad": "sous-traiter",
-        "exemple": "La empresa decidió subcontratar el transporte internacional."
+        "mot": "los gastos generales",
+        "trad": "les frais généraux",
+        "exemple": "La subida de la luz ha disparado los gastos generales."
       },
       {
-        "mot": "la cuota de mercado",
-        "trad": "la part de marché",
-        "exemple": "Nuestra cuota de mercado en México ha crecido un dos por ciento."
+        "mot": "el préstamo",
+        "trad": "le prêt",
+        "exemple": "El banco nos concedió un préstamo para comprar maquinaria."
       }
     ],
     "oral": {
       "repeter": [
-        "Gracias por su visita a nuestro stand.",
-        "Cuando llegue el pedido, le aviso.",
+        "Puigdemont volvió a Cataluña para quedarse.",
+        "En cuanto tenga el presupuesto, se lo envío.",
         "¿Por qué no vamos al grano?"
       ],
-      "question": "Imagina que estás en una feria comercial en Madrid. Un posible cliente se acerca a tu stand: preséntale tu empresa y explícale qué harás cuando vuelvas a Francia.",
-      "aide": "Utilise por et para correctement (« gracias por venir », « tenemos un producto para usted ») et au moins deux phrases au futur avec cuando + subjonctif (« Cuando vuelva a Francia, le enviaré… »). Vise une minute avec le vouvoiement (usted)."
+      "question": "¿Qué noticia de esta semana te ha llamado más la atención? Cuéntame qué pasó y por qué te parece importante.",
+      "aide": "Raconte au passé simple (« El sábado, Puigdemont volvió… »), puis donne ton avis (« Me parece importante porque… »). Place au moins un por, un para et une phrase avec cuando ou en cuanto + subjonctif. Vise une minute."
     },
     "ecrit": {
-      "sujet": "Tu as rencontré un distributeur mexicain, el Sr. Ruiz, sur un salon à Madrid. Écris-lui un e-mail de suivi de 80 à 100 mots : remercie-le de sa visite, annonce l'envoi d'échantillons, précise le délai de l'offre et explique ce que tu feras dès que tu auras sa réponse.",
+      "sujet": "Tu travailles pour une PME bretonne qui importe des emballages. Écris un e-mail de 80 à 100 mots à votre fournisseuse espagnole, la Sra. Ortega : demande un presupuesto pour 300 cartons, signale poliment que le dernier envoi est arrivé en retard et explique ce que tu feras dès que tu recevras son offre.",
       "mots_imposes": [
-        "muestra",
-        "plazo",
+        "el presupuesto",
+        "el envío",
         "en cuanto"
       ],
-      "conseils": "Commence par « Estimado Sr. Ruiz: ». « Gracias por su visita » (por = cause), « le envío las muestras para que pueda… » (para que + subjonctif), « en cuanto reciba su respuesta, … » (subjonctif). Termine par « Un cordial saludo, ». Vérifie tes tildes (más, sí, él)."
+      "conseils": "Commence par « Estimada Sra. Ortega: » et termine par « Un cordial saludo, ». Vouvoie avec usted. En cuanto + subjonctif (« En cuanto reciba su oferta, la presentaré a mi jefe »). Vérifie por/para et les accents."
     }
   }
 }
