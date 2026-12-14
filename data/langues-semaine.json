@@ -1,201 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-07",
-      "en": {
-        "titre": "Present perfect ou prétérit : « We have shipped » ou « We shipped » ?",
-        "mots": [
-          {
-            "mot": "an invoice",
-            "trad": "une facture",
-            "exemple": "We have sent the invoice to your accounts department."
-          },
-          {
-            "mot": "lead time",
-            "trad": "le délai (de livraison, de fabrication)",
-            "exemple": "The lead time for this product is three weeks."
-          },
-          {
-            "mot": "a down payment",
-            "trad": "un acompte",
-            "exemple": "The customer paid a 30% down payment when he signed the order."
-          },
-          {
-            "mot": "a forecast",
-            "trad": "une prévision",
-            "exemple": "Our sales forecast for next year looks very positive."
-          },
-          {
-            "mot": "to negotiate",
-            "trad": "négocier",
-            "exemple": "We have negotiated a better price with our supplier."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "We ___ (send) you the invoice yesterday.",
-            "reponse": [
-              "sent"
-            ],
-            "explication": "« Yesterday » = moment précis et terminé → prétérit (send → sent)."
-          },
-          {
-            "type": "trou",
-            "phrase": "I ___ (already / attach) the price list to this email.",
-            "reponse": [
-              "have already attached",
-              "'ve already attached"
-            ],
-            "explication": "« Already » + résultat visible maintenant → present perfect : have + already + participe passé."
-          },
-          {
-            "type": "qcm",
-            "question": "Choisis la bonne phrase :",
-            "choix": [
-              "I have met the sales manager last week.",
-              "I met the sales manager last week.",
-              "I have meet the sales manager last week."
-            ],
-            "reponse": 1,
-            "explication": "« Last week » est un moment terminé : on ne peut pas utiliser le present perfect avec, donc prétérit."
-          },
-          {
-            "type": "qcm",
-            "question": "« Je travaille dans cette entreprise depuis 2024 » (et j'y suis encore) se dit…",
-            "choix": [
-              "I work for this company since 2024.",
-              "I worked for this company since 2024.",
-              "I have worked for this company since 2024."
-            ],
-            "reponse": 2,
-            "explication": "Action commencée dans le passé et qui dure encore + since → present perfect. Jamais de présent simple avec since en anglais."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le fournisseur n'a pas encore confirmé la date de livraison",
-            "mots": [
-              "confirmed",
-              "The",
-              "supplier",
-              "delivery",
-              "yet",
-              "date",
-              "hasn't",
-              "the"
-            ],
-            "reponse": "The supplier hasn't confirmed the delivery date yet"
-          },
-          {
-            "type": "qcm",
-            "question": "« When ___ the contract? » (Quand avez-vous signé le contrat ?)",
-            "choix": [
-              "have you signed",
-              "did you sign",
-              "you signed"
-            ],
-            "reponse": 1,
-            "explication": "Une question avec « When » porte sur un moment précis → prétérit : did you sign."
-          }
-        ]
-      },
-      "es": {
-        "titre": "Por ou para : la paire qui trahit les francophones",
-        "mots": [
-          {
-            "mot": "la factura",
-            "trad": "la facture",
-            "exemple": "Le adjunto la factura correspondiente al pedido de noviembre."
-          },
-          {
-            "mot": "el plazo de entrega",
-            "trad": "le délai de livraison",
-            "exemple": "El plazo de entrega es de quince días laborables."
-          },
-          {
-            "mot": "la previsión de ventas",
-            "trad": "la prévision des ventes",
-            "exemple": "La previsión de ventas para 2027 es muy optimista."
-          },
-          {
-            "mot": "el descuento por volumen",
-            "trad": "la remise sur quantité",
-            "exemple": "Ofrecemos un descuento por volumen a partir de mil unidades."
-          },
-          {
-            "mot": "el beneficio",
-            "trad": "le bénéfice",
-            "exemple": "La empresa duplicó su beneficio el año pasado."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "Gracias ___ su respuesta tan rápida.",
-            "reponse": [
-              "por"
-            ],
-            "explication": "Gracias por = remercier en échange de quelque chose → por."
-          },
-          {
-            "type": "trou",
-            "phrase": "El informe tiene que estar listo ___ el viernes.",
-            "reponse": [
-              "para"
-            ],
-            "explication": "Date limite → para."
-          },
-          {
-            "type": "qcm",
-            "question": "« Je pars pour Barcelone demain. »",
-            "choix": [
-              "Salgo por Barcelona mañana.",
-              "Salgo para Barcelona mañana.",
-              "Salgo a por Barcelona mañana."
-            ],
-            "reponse": 1,
-            "explication": "Destination → para. « Salgo por Barcelona » voudrait dire « je passe par Barcelone »."
-          },
-          {
-            "type": "qcm",
-            "question": "« Le contrat a été signé par les deux parties. »",
-            "choix": [
-              "El contrato fue firmado para las dos partes.",
-              "El contrato fue firmado por las dos partes.",
-              "El contrato fue firmado de las dos partes."
-            ],
-            "reponse": 1,
-            "explication": "L'agent du passif (par qui ?) se construit avec por."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous avons acheté le stock pour dix mille euros",
-            "mots": [
-              "diez",
-              "Compramos",
-              "el",
-              "euros",
-              "stock",
-              "mil",
-              "por"
-            ],
-            "reponse": "Compramos el stock por diez mil euros"
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase exprime le BUT ?",
-            "choix": [
-              "Lo hago por mi familia.",
-              "Trabajo para ahorrar dinero.",
-              "Pasé por tu oficina."
-            ],
-            "reponse": 1,
-            "explication": "Para + infinitif = but (afin d'économiser). « Por mi familia » = à cause de / pour le bien de ma famille (motivation), « pasé por » = lieu de passage."
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-08",
       "en": {
         "titre": "Prospecter sur un salon professionnel : trade fair, booth, lead…",
@@ -1369,6 +1174,200 @@
               "ir"
             ],
             "reponse": "Hay que ir al grano con el proveedor"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "en": {
+        "titre": "Négocier avec « if » : first conditional ou second conditional ?",
+        "mots": [
+          {
+            "mot": "a discount",
+            "trad": "une remise, une réduction",
+            "exemple": "We can offer a 5% discount on orders over 1,000 euros."
+          },
+          {
+            "mot": "payment terms",
+            "trad": "les conditions de paiement",
+            "exemple": "Our payment terms are 30 days from the invoice date."
+          },
+          {
+            "mot": "a distributor",
+            "trad": "un distributeur",
+            "exemple": "We are looking for a distributor in Latin America."
+          },
+          {
+            "mot": "turnover",
+            "trad": "le chiffre d'affaires (UK)",
+            "exemple": "The company's turnover rose by 12% last year."
+          },
+          {
+            "mot": "a purchase order",
+            "trad": "un bon de commande",
+            "exemple": "Please send us a purchase order before we ship the goods."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "If you sign today, we ___ (deliver) next week.",
+            "reponse": [
+              "will deliver",
+              "'ll deliver"
+            ],
+            "explication": "Proposition réaliste → first conditional : if + présent, will + verbe."
+          },
+          {
+            "type": "qcm",
+            "question": "« Si vous commandez avant vendredi, la livraison sera gratuite. »",
+            "choix": [
+              "If you will order before Friday, delivery is free.",
+              "If you order before Friday, delivery will be free.",
+              "If you ordered before Friday, delivery will be free."
+            ],
+            "reponse": 1,
+            "explication": "Jamais de « will » après « if ». If + présent, puis will dans l'autre partie."
+          },
+          {
+            "type": "trou",
+            "phrase": "If we ___ (have) more money, we would open an office in Madrid.",
+            "reponse": [
+              "had"
+            ],
+            "explication": "Situation imaginaire (on n'a pas l'argent) → second conditional : if + prétérit (had), would + verbe."
+          },
+          {
+            "type": "qcm",
+            "question": "« À ta place, je demanderais une remise. »",
+            "choix": [
+              "If I was you, I will ask for a discount.",
+              "If I am you, I would ask for a discount.",
+              "If I were you, I would ask for a discount."
+            ],
+            "reponse": 2,
+            "explication": "Expression figée du conseil : If I were you, I would… (were, même avec I)."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est la plus prudente et polie en négociation ?",
+            "choix": [
+              "Will you accept 60 days if we order more?",
+              "Would you accept 60 days if we ordered more?",
+              "You accept 60 days if we order more?"
+            ],
+            "reponse": 1,
+            "explication": "Le second conditional (would + prétérit) présente l'offre comme une hypothèse : c'est plus diplomatique."
+          },
+          {
+            "type": "ordre",
+            "fr": "Si le prix baisse nous augmenterons notre commande",
+            "mots": [
+              "our",
+              "price",
+              "If",
+              "will",
+              "we",
+              "drops",
+              "the",
+              "increase",
+              "order"
+            ],
+            "reponse": "If the price drops we will increase our order"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Si + imperfecto de subjuntivo : « Si bajaran el precio, compraríamos más »",
+        "mots": [
+          {
+            "mot": "el distribuidor",
+            "trad": "le distributeur",
+            "exemple": "Buscamos un distribuidor exclusivo para el mercado chileno."
+          },
+          {
+            "mot": "la facturación",
+            "trad": "le chiffre d'affaires",
+            "exemple": "La facturación de la empresa creció un 8 % en 2026."
+          },
+          {
+            "mot": "las condiciones de pago",
+            "trad": "les conditions de paiement",
+            "exemple": "Nuestras condiciones de pago son a 60 días fecha factura."
+          },
+          {
+            "mot": "el socio comercial",
+            "trad": "le partenaire commercial",
+            "exemple": "Francia es el primer socio comercial de España."
+          },
+          {
+            "mot": "rebajar",
+            "trad": "baisser, réduire (un prix)",
+            "exemple": "Si rebajaran el precio, haríamos un pedido mayor."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "Si ___ (tener, nosotros) más presupuesto, abriríamos una oficina en Lima.",
+            "reponse": [
+              "tuviéramos",
+              "tuviésemos"
+            ],
+            "explication": "Hypothèse → si + imperfecto de subjuntivo. Tuvieron → tuvie- → tuviéramos (accent sur la 1re pers. du pluriel)."
+          },
+          {
+            "type": "qcm",
+            "question": "« S'ils nous faisaient une remise, nous signerions. »",
+            "choix": [
+              "Si nos hacían un descuento, firmaríamos.",
+              "Si nos hicieran un descuento, firmaríamos.",
+              "Si nos harían un descuento, firmaríamos."
+            ],
+            "reponse": 1,
+            "explication": "Après « si » hypothétique : imperfecto de subjuntivo (hicieran), jamais l'indicatif imparfait ni le conditionnel."
+          },
+          {
+            "type": "qcm",
+            "question": "« Si vous commandez avant vendredi, la livraison est gratuite. »",
+            "choix": [
+              "Si pedís antes del viernes, el envío es gratuito.",
+              "Si pidáis antes del viernes, el envío es gratuito.",
+              "Si pediréis antes del viernes, el envío es gratuito."
+            ],
+            "reponse": 0,
+            "explication": "Condition réelle → si + présent de l'indicatif. Ni subjonctif présent ni futur après « si »."
+          },
+          {
+            "type": "trou",
+            "phrase": "Si el cliente ___ (pagar) por adelantado, le haríamos un 5 % de descuento.",
+            "reponse": [
+              "pagara",
+              "pagase"
+            ],
+            "explication": "Hypothèse + condicional (haríamos) → pagaron → pagara / pagase."
+          },
+          {
+            "type": "trou",
+            "phrase": "Si fueras más flexible con los plazos, ___ (cerrar, nosotros) el trato hoy.",
+            "reponse": [
+              "cerraríamos"
+            ],
+            "explication": "Après la condition au subjonctif imparfait, la conséquence est au conditionnel : cerraríamos."
+          },
+          {
+            "type": "ordre",
+            "fr": "Si nous avions un distributeur nous vendrions plus",
+            "mots": [
+              "más",
+              "venderíamos",
+              "Si",
+              "distribuidor",
+              "tuviéramos",
+              "un"
+            ],
+            "reponse": "Si tuviéramos un distribuidor venderíamos más"
           }
         ]
       }

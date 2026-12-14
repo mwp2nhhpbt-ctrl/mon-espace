@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-13",
-  "synthese": "L'Europe vit un week-end de crises politiques : en Belgique, le gouvernement de Bart De Wever est tombé faute d'accord sur 10 milliards d'euros d'économies, et la France reste en pleine bataille budgétaire. En Espagne, Carles Puigdemont est rentré en Catalogne après neuf ans d'exil grâce à la loi d'amnistie, un retour très symbolique mais dans une Catalogne qui parle désormais plus de logement que d'indépendance. Aux États-Unis, le Sénat a évité de justesse la paralysie de l'État jusqu'en mars, tout en protégeant les crédits pour les navires de guerre et l'IA militaire. Côté défense, l'Europe continue de muscler sa production : usine d'explosifs en Estonie, nouveaux lance-missiles en Allemagne. En sport, Martin Bakole a mis Deontay Wilder KO en marge du choc Joshua-Fury.",
+  "date": "2026-12-14",
+  "synthese": "En Espagne, la mort de Pasqual Maragall, l'ancien maire qui a transformé Barcelone pour les JO de 1992, réunit toute la classe politique, tandis que des archives de Mitterrand relancent l'affaire des GAL contre Felipe González. En France, le gouvernement Lecornu enchaîne les 49.3 pour faire passer le budget 2027, avec un objectif de déficit à 5 % du PIB. En Europe, le réarmement continue : l'Allemagne commande environ 400 missiles Patriot pour remplacer ceux donnés à l'Ukraine, et le Grand Continent recense dix actions d'ingérence attribuées à la Russie en une semaine. Côté sport, Beau Greaves entre dans l'histoire des fléchettes et Diego Lopes assomme Charles Oliveira en 58 secondes. En rap, Doechii est attaquée en justice par Gotye pour un sample à 10 millions de dollars.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,121 +27,127 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Belgique : le gouvernement De Wever tombe sur le budget",
-      "resume": "Le roi Philippe a accepté samedi la démission du Premier ministre Bart De Wever, dont la coalition de cinq partis n'arrive pas à s'entendre sur 10 milliards d'euros d'économies. Avec un déficit de plus de 5 % du PIB, la Belgique doit choisir entre un nouveau gouvernement et des élections anticipées.",
+      "titre": "Budget 2027 : le gouvernement Lecornu dégaine un nouveau 49.3",
+      "resume": "Après le rejet de deux motions de censure de la gauche, le Premier ministre engage la responsabilité du gouvernement sur la partie recettes du budget. L'enjeu : faire adopter un texte sans majorité à l'Assemblée et ramener le déficit à 5 % du PIB en 2027.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/belgique-le-roi-accepte-la-demission-du-premier-ministre-bart-de-wever-sur-fond-de-crise-budgetaire/",
-      "bord": "centre"
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/"
     },
     {
       "rubrique": "politique",
-      "titre": "Plus d'un Français sur cinq a du mal à joindre les deux bouts",
-      "resume": "Selon Eurostat, la pauvreté ressentie recule en Europe, mais elle progresse en France : près de trois fois plus de personnes concernées qu'en Allemagne. Un foyer sur trois qui aurait droit au RSA ne le demande pas, un sujet que l'UE veut traiter en 2027.",
+      "titre": "Taxe carbone aux frontières de l'UE : comment ça marche",
+      "resume": "Depuis janvier 2026, les importateurs de produits comme l'acier, le ciment ou l'engrais doivent payer le CO2 émis à l'étranger, et les certificats seront vendus à partir de février 2027. C'est un outil clé du commerce international européen : il protège l'industrie de l'UE contre la concurrence de pays qui polluent sans payer.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/economie-et-social/pauvrete-les-francais-ont-plus-de-mal-a-joindre-les-deux-bouts-que-leurs-voisins-europeens/",
-      "bord": "centre"
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/environnement/climat-comment-fonctionne-la-taxe-carbone-aux-frontieres-de-l-union-europeenne/"
     },
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : Édouard Philippe détaille sa vision de la fonction",
-      "resume": "Dans un long entretien, l'ancien Premier ministre explique comment il exercerait la présidence et quel rôle il donnerait à la Constitution. C'est un des candidats les plus attendus à droite et au centre pour 2027.",
+      "titre": "L'IA inquiète bien plus les électeurs de gauche que ceux de droite",
+      "resume": "Un sondage Cluster17 montre en Europe un net clivage politique face à l'intelligence artificielle, avec des écarts selon les pays. L'IA devient un sujet de campagne, notamment pour l'emploi et la régulation.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
-      "bord": "centre"
+      "bord": "centre",
+      "url": "https://legrandcontinent.eu/fr/2026/12/11/lia-inquiete-bien-plus-la-gauche-que-la-droite-europeenne/"
     },
     {
       "rubrique": "geo",
-      "titre": "Espagne : Puigdemont rentre en Catalogne après neuf ans d'exil",
-      "resume": "Grâce à la loi d'amnistie, l'ancien président catalan, en fuite depuis le référendum illégal de 2017, est revenu samedi et a été accueilli par des milliers de partisans. Son retour relance le débat sur l'indépendance, alors que son parti Junts recule dans les sondages.",
+      "titre": "Espagne : mort de Pasqual Maragall, l'homme des JO de Barcelone",
+      "resume": "L'ancien maire de Barcelone (1982-1997) et président de la Catalogne (2003-2006) est mort à 85 ans, après 19 ans de maladie d'Alzheimer. Il a ouvert la ville sur la mer grâce aux JO de 1992 et voulu une relation plus fédérale entre la Catalogne et l'Espagne.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+      "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Liban : les manifestations du Hezbollah mettent l'État à l'épreuve",
-      "resume": "Des partisans du Hezbollah sont descendus dans la rue après le renvoi en justice d'une affaire de trafic d'explosifs. L'IRIS estime que ces tensions menacent la paix civile dans un pays encore fragile.",
+      "titre": "GAL : les archives de Mitterrand accusent Felipe González",
+      "resume": "Des notes de l'Élysée, révélées par Mediapart et elDiario.es, suggèrent que l'ancien chef du gouvernement espagnol savait que des groupes para-policiers tuaient des militants d'ETA en France dans les années 1980. González a toujours nié et n'a pas répondu.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/archivos-mitterrand-revelan-felipe-gonzalez-conocia-acciones-gal_1_13727345.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "La Russie multiplie les ingérences contre les démocraties européennes",
+      "resume": "Douze actions hostiles visant l'Europe ont été recensées en une semaine, dont dix attribuées à la Russie, notamment de la désinformation autour des élections en France et en Allemagne. Cela montre que la guerre hybride ne se limite pas à l'Ukraine.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Haïti : ce que cherche Bukele avec son intervention militaire",
+      "resume": "Le président du Salvador a envoyé des troupes en Haïti après la disparition de quatre aviateurs près de Port-au-Prince. L'IRIS y voit aussi une ambition de s'imposer comme puissance sécuritaire régionale.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/les-manifestations-du-hezbollah-mettent-a-lepreuve-letat-libanais/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Abascal (Vox) se pose en « sauveur de l'Occident » à Rome",
-      "resume": "Invité par le parti de Giorgia Meloni, le chef de l'extrême droite espagnole a dénoncé ses « ennemis intérieurs ». Cela montre le rapprochement des droites nationalistes européennes.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/abascal-erige-roma-salvador-civilizacion-occidental-frente-fuera-enemigos-internos_1_13732486.html",
-      "vo": "es"
+      "url": "https://www.iris-france.org/haiti-que-cherche-m-bukele-le-president-du-salvador/"
     },
     {
       "rubrique": "defense",
-      "titre": "États-Unis : le Sénat évite le shutdown et finance l'IA et les sous-marins",
-      "resume": "Le Sénat a voté (82 voix contre 14) une loi de financement provisoire jusqu'au 19 mars 2027. Elle ajoute environ 22 milliards de dollars pour la construction navale et 2 milliards pour l'IA militaire, alors que Trump menaçait de retirer des troupes d'Europe en cas de blocage.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "L'Estonie confie au tchèque CSG sa future usine d'explosifs",
-      "resume": "CSG prendra 49 % de l'entreprise publique Hexest pour construire la première usine d'explosifs RDX des pays baltes, prévue pour 2028. Face à la Russie, l'Europe cherche à produire elle-même ses munitions.",
+      "titre": "L'Allemagne commande environ 400 missiles Patriot",
+      "resume": "La commission budgétaire du Bundestag a validé environ 3 milliards d'euros d'achats militaires, dont 2,4 milliards pour des intercepteurs Patriot destinés à reconstituer les stocks envoyés à l'Ukraine. Berlin s'équipe aussi en bombes pour ses futurs F-35.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Rheinmetall présente un lance-missiles pour la défense aérienne allemande",
-      "resume": "Le véhicule, basé sur le blindé Boxer, porte quatre missiles IRIS-T pour l'armée de terre allemande, qui recrée une branche de défense sol-air. Un prototype est attendu en 2029.",
+      "titre": "États-Unis : abandonner les cuirassés « Trump » économiserait 66 milliards",
+      "resume": "Le bureau budgétaire du Congrès estime que remplacer les cuirassés prévus par des destroyers coûterait 66 milliards de dollars de moins d'ici 2036. Un argument de poids dans le débat sur le coût de la flotte américaine.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
+      "url": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
       "vo": "en"
     },
     {
+      "rubrique": "defense",
+      "titre": "Défense du territoire : la Gendarmerie manque de moyens",
+      "resume": "FOB estime qu'il faudrait plusieurs centaines de millions d'euros d'ici 2030 pour équiper la seule Gendarmerie dans sa mission de défense du territoire. Un rappel que le réarmement ne concerne pas que les armées.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/"
+    },
+    {
       "rubrique": "sport",
-      "titre": "Boxe : Bakole met Wilder KO en trois rounds",
-      "resume": "En première partie de Joshua-Fury à Cardiff, le Congolais Martin Bakole a battu l'ancien champion du monde américain Deontay Wilder. Une victoire qui le place parmi les prétendants au titre des poids lourds.",
+      "titre": "Fléchettes : Beau Greaves entre dans l'histoire face à James Wade",
+      "resume": "Beau Greaves a battu l'expérimenté James Wade sans perdre un set au Championnat du monde. Elle devient seulement la deuxième femme à gagner un match dans ce tournoi mixte.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/boxing/news/12040/13622811/fury-vs-joshua-undercard-martin-bakole-dismantles-former-champion-deontay-wilder-inside-three-rounds-in-cardiff",
+      "url": "https://www.skysports.com/darts/news/12040/13623164/world-darts-championship-beau-greaves-dominates-james-wade-to-become-second-woman-ever-to-reach-second-round-at-alexandra-palace-sta",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Arsenal : Saka de retour à l'entraînement avant Noël",
-      "resume": "Blessé à la cuisse, l'ailier anglais devrait reprendre l'entraînement collectif d'ici deux semaines, selon Mikel Arteta. Un retour important pour Arsenal dans la course au titre.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50751886/bukayo-saka-arsenal-full-training-2-weeks-mikel-arteta",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Fléchettes : Luke Littler change de matériel pour retrouver sa forme",
-      "resume": "Le jeune champion anglais a changé de fléchettes pour sortir d'une mauvaise passe et s'est qualifié pour le 2e tour du championnat du monde. Les fléchettes sont un sport très suivi au Royaume-Uni pendant les fêtes.",
+      "titre": "UFC 335 : Diego Lopes met Oliveira KO en 58 secondes",
+      "resume": "Diego Lopes a remporté la ceinture « BMF » d'un uppercut du gauche dès le premier round. Une victoire éclair contre une légende de la catégorie.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/darts/news/12040/13622870/luke-littler-explains-darts-change-to-gen1s-at-world-championship-to-reverse-recent-slump-in-form",
+      "url": "https://www.skysports.com/mma/news/12040/13623254/ufc-335-diego-lopes-knocks-out-charles-oliveira-in-58-seconds-to-win-the-bmf-title",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Boxe : après sa défaite contre Joshua, Fury poussé vers la retraite",
+      "resume": "Le boxeur Filip Hrgovic conseille à Tyson Fury d'arrêter pour de bon après sa prestation décevante face à Anthony Joshua. Le duel britannique tant attendu laisse Fury en difficulté.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/boxing/news/12040/13622934/filip-hrgovic-urges-tyson-fury-to-retire-for-real-after-underwhelming-performance-against-anthony-joshua",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "J. Cole réédite « 4 Your Eyez Only » pour ses 10 ans",
-      "resume": "L'édition anniversaire ajoute des morceaux inédits, et d'autres pourraient suivre. Un des albums les plus personnels du rappeur de Caroline du Nord.",
+      "titre": "Doechii attaquée par Gotye pour 10 millions de dollars",
+      "resume": "Le chanteur Gotye poursuit Doechii pour le sample utilisé dans son titre « Anxiety ». L'affaire rappelle l'enjeu financier des droits d'auteur dans le rap.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/j-cole-4-your-eyez-only-10th-anniversary-edition-new-songs/",
+      "url": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "« Rapper's Delight » va être envoyé dans l'espace",
-      "resume": "Le premier grand tube du rap (Sugarhill Gang, 1979) fera partie du « Hip-Hop Deep Space Monument ». Un symbole pour un genre devenu la musique la plus écoutée au monde.",
+      "titre": "Travis Scott décroche sa première nomination aux Golden Globes",
+      "resume": "Son morceau qui accompagne le générique de fin du film « The Odyssey » est nommé. Une reconnaissance hors du rap pour l'artiste de Houston.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/sugarhill-gang-rappers-delight-going-to-space/",
+      "url": "https://www.xxlmag.com/travis-scott-first-golden-globe-nomination-the-odyssey/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Espagne : Eladio Carrión en tête d'affiche du Morriña Festival",
-      "resume": "Le rappeur portoricain partagera l'affiche avec Barry B et Melendi pour l'édition 2027 du festival galicien. Le rap et le reggaeton latinos dominent de plus en plus les festivals espagnols.",
+      "titre": "Espagne : les 12 finalistes du Premio Ruido du meilleur album",
+      "resume": "Le prix de la critique musicale espagnole dévoile ses douze albums nationaux en lice pour 2026. Une bonne liste pour découvrir la scène espagnole du moment.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/morrina-festival-2027-nombres/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/premio-ruido-finalistas/",
       "vo": "es"
     }
   ],
@@ -149,48 +155,47 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Breaking Defense",
-      "titre": "US Senate averts a shutdown, with extra money for warships and military AI",
-      "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+      "source": "Rédigé d'après Defense News",
+      "titre": "Germany orders hundreds of Patriot missiles to refill its stockpiles",
+      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
       "texte": [
-        "The United States has avoided a government shutdown, at least for now. On Thursday, just hours before federal funding was due to run out, the Senate passed a stopgap spending bill by 82 votes to 14. The measure, already approved by the House of Representatives, now heads to President Donald Trump's desk and keeps the government funded until 19 March 2027.",
-        "Until the last minute, a shutdown looked almost inevitable. Senate leaders had hoped to attach their own version of the bill to the annual defence policy law, but a procedural vote on that larger package failed on Wednesday evening. With the clock ticking, Majority Leader John Thune decided to take up the House bill instead.",
-        "A stopgap, known in Washington as a continuing resolution, normally freezes spending at the previous year's level. This one, however, includes several exceptions for the Pentagon. Around $22 billion will keep Navy shipbuilding on schedule, including new submarines and aircraft carriers. Another $2 billion goes to artificial intelligence and cybersecurity, and more than $2 billion to long-range missiles. Two of the president's flagship projects, a new class of battleships and the Golden Dome missile shield, were left out.",
-        "The vote was not free of tension. Democrats wanted to limit funding for offensive operations against Iran, but Republican leaders refused to hold a vote on the amendment. Earlier in the week, the president had also threatened to pull US troops out of Europe and cut support for Ukraine if the government shut down, a warning that was criticised by both parties.",
-        "For European allies, the message is mixed: Washington is still investing heavily in its armed forces, but budget battles in Congress are becoming a regular source of uncertainty."
+        "Germany is spending heavily to rebuild its air defences. Last week, the budget committee of the Bundestag, the German parliament, approved a package of military purchases worth around 3 billion euros, according to the German defence publication Hartpunkt. The Defence Ministry announced the decisions on 10 December but did not disclose the total cost.",
+        "The largest item by far is a new order of Patriot interceptors. About 2.4 billion euros will go towards GEM-T missiles, which Germany plans to buy through NATO's procurement agency. Der Spiegel reported that the deal covers roughly 400 missiles, although the ministry has not confirmed that figure. Officials say the aim is to replenish German stocks after Berlin sent a significant number of its own missiles to Ukraine.",
+        "Lawmakers also signed off on precision-guided bombs for the F-35A fighter jets that Germany is due to receive, as well as a framework contract that allows the armed forces to book freight trains and track capacity at short notice. The goal is to move troops quickly across Europe if NATO needs them. In addition, test flights of the Heron TP drone were extended until 2028.",
+        "These decisions show how much the war in Ukraine has changed German defence policy. For decades, Berlin kept military spending low. Today, it is one of Europe's biggest buyers of weapons. The challenge now is less about money than about production: manufacturers are struggling to deliver missiles as fast as governments want them, and European alternatives to the American Patriot are not yet ready."
       ],
       "vocab": [
         {
-          "mot": "to avert",
-          "trad": "éviter, empêcher"
+          "mot": "air defences",
+          "trad": "la défense aérienne"
         },
         {
-          "mot": "a shutdown",
-          "trad": "une paralysie de l'administration (faute de budget)"
+          "mot": "to disclose",
+          "trad": "révéler, divulguer"
         },
         {
-          "mot": "a stopgap bill",
-          "trad": "une loi provisoire, un texte bouche-trou"
+          "mot": "an interceptor",
+          "trad": "un missile intercepteur"
         },
         {
-          "mot": "to run out",
-          "trad": "s'épuiser, arriver à échéance"
+          "mot": "procurement",
+          "trad": "les achats publics, l'approvisionnement"
         },
         {
-          "mot": "with the clock ticking",
-          "trad": "alors que le temps presse"
+          "mot": "to replenish stocks",
+          "trad": "reconstituer les stocks"
         },
         {
-          "mot": "flagship",
-          "trad": "phare, emblématique"
+          "mot": "to sign off on",
+          "trad": "approuver, donner son feu vert à"
         },
         {
-          "mot": "an amendment",
-          "trad": "un amendement"
+          "mot": "at short notice",
+          "trad": "dans un court délai, au pied levé"
         },
         {
-          "mot": "to pull out",
-          "trad": "retirer"
+          "mot": "to struggle to",
+          "trad": "avoir du mal à"
         }
       ]
     },
@@ -198,91 +203,46 @@
       "langue": "es",
       "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Puigdemont vuelve a Cataluña después de nueve años en Bélgica",
-      "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+      "titre": "Muere Pasqual Maragall, el alcalde que abrió Barcelona al mar",
+      "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
       "texte": [
-        "Carles Puigdemont ha vuelto a Cataluña. El expresidente de la Generalitat aterrizó el sábado por la mañana en el aeropuerto de El Prat, procedente de Bruselas, después de más de nueve años fuera de España. En el avión le acompañaban familiares, dirigentes de Junts y periodistas, y algunos pasajeros cantaron Els Segadors, el himno catalán.",
-        "Puigdemont se marchó en 2017, tras el referéndum de independencia declarado ilegal por la justicia española, para evitar ser detenido. Durante estos años, Bélgica, Alemania e Italia rechazaron entregarlo a España. Su regreso ha sido posible gracias a la ley de amnistía: el Tribunal Constitucional corrigió al Supremo, que se negaba a aplicarla, y en octubre el juez Pablo Llarena retiró la orden de detención.",
-        "Durante el vuelo, el líder de Junts aseguró que vuelve con sus convicciones intactas y que seguirá defendiendo la independencia. También dijo que espera no tener que volver nunca más al exilio y presentó su regreso como el final de un «ciclo de represión». Por la tarde, cientos de vecinos lo recibieron con un baño de masas en Amer, su pueblo natal.",
-        "Sin embargo, la Cataluña que encuentra ya no es la de 2017. Las encuestas prevén un retroceso de Junts frente a Aliança Catalana, y el debate político se centra ahora en la vivienda, el coste de la vida, la seguridad y la inmigración más que en un nuevo referéndum. El presidente Salvador Illa y su Gobierno no asistieron al acto organizado en el Parlament.",
-        "Las reacciones fueron muy distintas: algunos partidos hablaron de una vuelta a la normalidad política; otros criticaron con dureza la amnistía."
+        "Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat de Cataluña, falleció el domingo 13 de diciembre a los 85 años. Había hecho pública su enfermedad de alzhéimer en 2007 y convivió con ella durante casi dos décadas. Su muerte ha provocado una oleada de homenajes desde todo el arco político, del presidente del Gobierno, Pedro Sánchez, al expresident Carles Puigdemont.",
+        "Nieto del poeta Joan Maragall, estudió Derecho y Económicas y se formó en París y Nueva York. Llegó a la alcaldía en 1982, con solo 41 años, y la ocupó hasta 1997. Su gran apuesta fueron los Juegos Olímpicos de 1992: Maragall aprovechó el evento para transformar la ciudad, abrirla al mar, construir las rondas y renovar barrios enteros como el Poblenou. Aquel modelo urbano convirtió a Barcelona en una referencia internacional y en un imán para el turismo y la inversión.",
+        "En 2003 puso fin a 23 años de gobiernos de Jordi Pujol al frente de un tripartito formado por el PSC, ERC e Iniciativa. Su proyecto estrella fue la reforma del Estatut, con la idea de una relación más federal entre Cataluña y España. Sin embargo, el texto final quedó lejos de su ambición inicial y fue recortado por el Tribunal Constitucional en 2010, un episodio que alimentó después el auge del independentismo.",
+        "Tras retirarse, Maragall convirtió su enfermedad en una causa pública: la fundación que lleva su nombre se dedica hoy a la investigación del alzhéimer. Para muchos, fue «un político que no parecía un político»."
       ],
       "vocab": [
         {
-          "mot": "aterrizar",
-          "trad": "atterrir"
+          "mot": "fallecer",
+          "trad": "décéder"
         },
         {
-          "mot": "procedente de",
-          "trad": "en provenance de"
+          "mot": "una oleada de homenajes",
+          "trad": "une vague d'hommages"
         },
         {
-          "mot": "la orden de detención",
-          "trad": "le mandat d'arrêt"
+          "mot": "el arco político",
+          "trad": "l'éventail politique"
         },
         {
-          "mot": "entregar (a alguien)",
-          "trad": "extrader, livrer (quelqu'un)"
+          "mot": "la apuesta",
+          "trad": "le pari, le grand projet"
         },
         {
-          "mot": "un baño de masas",
-          "trad": "un bain de foule"
+          "mot": "un imán",
+          "trad": "un aimant (ici : un pôle d'attraction)"
         },
         {
-          "mot": "el retroceso",
-          "trad": "le recul"
+          "mot": "recortar",
+          "trad": "réduire, raboter"
         },
         {
-          "mot": "la vivienda",
-          "trad": "le logement"
-        }
-      ]
-    },
-    {
-      "langue": "es",
-      "rubrique": "politique",
-      "source": "Rédigé d'après elDiario.es",
-      "titre": "Cae el Gobierno belga por el desacuerdo sobre el presupuesto",
-      "url": "https://www.eldiario.es/internacional/gobierno-belgica-cae-dimision-primer-ministro-bart-wever_1_13732282.html",
-      "texte": [
-        "Bélgica vuelve a quedarse sin Gobierno. El sábado, el rey Felipe aceptó la dimisión del primer ministro, el nacionalista flamenco Bart De Wever, después del fracaso de las negociaciones sobre el presupuesto de 2027. Hasta nuevo aviso, el Ejecutivo se limitará a gestionar los asuntos corrientes.",
-        "La coalición, conocida como «Arizona» porque los colores de sus partidos coinciden con los de la bandera de ese estado estadounidense, reunía a cinco formaciones: la N-VA de De Wever, los liberales francófonos del MR, los centristas de Les Engagés, los democristianos flamencos del CD&V y los socialistas flamencos de Vooruit. Había nacido en 2025, tras siete meses de negociaciones.",
-        "El choque giraba en torno a un plan de recortes de 10.000 millones de euros que afectaba a la sanidad y a las prestaciones sociales. Vooruit se negaba a apoyarlo sin subir los impuestos a las rentas más altas, algo que el MR rechazaba de plano. Las conversaciones estaban bloqueadas desde mediados de noviembre y los recortes ya habían provocado huelgas y manifestaciones. Era la segunda vez que De Wever presentaba su dimisión: el rey había rechazado la primera a principios de noviembre.",
-        "Las consecuencias económicas preocupan. Según la patronal UCM, casi tres de cada cuatro empresas de Valonia y Bruselas dicen que la crisis ya les perjudica. Además, el déficit belga alcanzó el 5,2 % del PIB en 2025, muy por encima del límite europeo del 3 %.",
-        "El Parlamento se reunirá el martes. Tendrá que elegir entre intentar relanzar un Gobierno o disolver las cámaras y convocar elecciones anticipadas."
-      ],
-      "vocab": [
-        {
-          "mot": "la dimisión",
-          "trad": "la démission"
+          "mot": "el auge",
+          "trad": "l'essor, la montée"
         },
         {
-          "mot": "gestionar los asuntos corrientes",
-          "trad": "expédier les affaires courantes"
-        },
-        {
-          "mot": "los recortes",
-          "trad": "les coupes budgétaires"
-        },
-        {
-          "mot": "las prestaciones sociales",
-          "trad": "les prestations sociales"
-        },
-        {
-          "mot": "rechazar de plano",
-          "trad": "rejeter catégoriquement"
-        },
-        {
-          "mot": "la patronal",
-          "trad": "le patronat"
-        },
-        {
-          "mot": "perjudicar",
-          "trad": "nuire à, pénaliser"
-        },
-        {
-          "mot": "convocar elecciones anticipadas",
-          "trad": "convoquer des élections anticipées"
+          "mot": "el independentismo",
+          "trad": "le mouvement indépendantiste"
         }
       ]
     }
