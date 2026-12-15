@@ -1,284 +1,287 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Négocier avec « if » : first conditional ou second conditional ?",
+      "type": "Vocabulaire thématique",
+      "titre": "Payer et se faire payer à l'international : invoice, wire transfer, letter of credit…",
       "explication": [
-        "En négociation, on passe son temps à faire des propositions sous condition : « Si vous commandez 500 pièces, on vous fait une remise. » En anglais, il y a **deux structures** principales, et le choix dépend de ce que tu crois **probable**.",
-        "**First conditional** (situation réaliste, probable) : **If + présent, will + verbe**. *If you order 500 units, we will give you a 5% discount.* Attention : **jamais de « will » après « if »** ! On ne dit pas *If you will order…*",
-        "**Second conditional** (situation hypothétique, peu probable ou imaginaire) : **If + prétérit, would + verbe**. *If we lowered our price, we would lose money.* Avec le verbe *be*, on dit souvent **If I were** (même avec I/he/she) : *If I were you, I would accept the offer.*",
-        "Astuce de négociateur : le second conditional est **plus poli et moins engageant**. *Would you accept 30 days if we paid in advance?* sonne plus prudent que *Will you accept…?* Côté vocabulaire, 5 mots nouveaux sur les **conditions commerciales** (*a discount, payment terms, a distributor…*)."
+        "En commerce international, une vente n'est réussie que lorsque l'argent est **encaissé**. Aujourd'hui, le vocabulaire du **paiement** : la facture, le virement, l'acompte, le retard de paiement. C'est exactement ce que tu manipuleras en stage dans un service export (et c'est lié à l'actu : la cyberattaque contre Redsys en Espagne).",
+        "Les bases : **an invoice** (une facture) que l'on **issues** ou **sends** (émet), **a wire transfer / a bank transfer** (un virement), **a down payment** (un acompte, souvent 30 % à la commande). Attention au faux ami : **a facture** n'existe pas, et **to charge** veut dire *facturer/débiter*, pas *charger* un camion (*to load*).",
+        "Pour sécuriser une vente à l'export, on utilise souvent **a letter of credit** (une lettre de crédit, ou crédit documentaire) : la banque de l'acheteur garantit le paiement si le vendeur présente les bons documents d'expédition. Quand le client ne paie pas à temps, la facture est **overdue** (en retard, impayée) et on envoie **a reminder** (une relance).",
+        "Expressions utiles : **payment is due on…** (le paiement est exigible le…), **to settle an invoice** (régler une facture), **within 30 days** (sous 30 jours). Prononciation : *invoice* se dit **IN-voïce**, accent sur la première syllabe."
       ],
       "exemples": [
         {
-          "vo": "If you order 500 units, we will give you a discount.",
-          "fr": "Si vous commandez 500 unités, nous vous ferons une remise."
+          "vo": "Please find attached our invoice for the last shipment.",
+          "fr": "Veuillez trouver ci-joint notre facture pour le dernier envoi."
         },
         {
-          "vo": "If the shipment arrives late, we will cancel the order.",
-          "fr": "Si l'envoi arrive en retard, nous annulerons la commande."
+          "vo": "We require a 30% down payment when you place the order.",
+          "fr": "Nous demandons un acompte de 30 % lors de la commande."
         },
         {
-          "vo": "If we had a distributor in Spain, we would sell much more.",
-          "fr": "Si nous avions un distributeur en Espagne, nous vendrions beaucoup plus."
+          "vo": "The payment will be made by wire transfer within 30 days.",
+          "fr": "Le paiement sera effectué par virement sous 30 jours."
         },
         {
-          "vo": "If I were you, I would accept their payment terms.",
-          "fr": "À ta place, j'accepterais leurs conditions de paiement."
+          "vo": "This invoice is now two weeks overdue.",
+          "fr": "Cette facture a maintenant deux semaines de retard."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "If you sign today, we ___ (deliver) next week.",
-          "reponse": [
-            "will deliver",
-            "'ll deliver"
-          ],
-          "explication": "Proposition réaliste → first conditional : if + présent, will + verbe."
-        },
-        {
           "type": "qcm",
-          "question": "« Si vous commandez avant vendredi, la livraison sera gratuite. »",
+          "question": "Comment dit-on « une facture » en anglais ?",
           "choix": [
-            "If you will order before Friday, delivery is free.",
-            "If you order before Friday, delivery will be free.",
-            "If you ordered before Friday, delivery will be free."
+            "a bill of lading",
+            "an invoice",
+            "a receipt"
           ],
           "reponse": 1,
-          "explication": "Jamais de « will » après « if ». If + présent, puis will dans l'autre partie."
+          "explication": "An invoice = une facture. A receipt = un reçu (déjà vu), a bill of lading = un connaissement (document de transport maritime)."
         },
         {
           "type": "trou",
-          "phrase": "If we ___ (have) more money, we would open an office in Madrid.",
+          "phrase": "We require a 30% ___ (acompte) before production starts.",
           "reponse": [
-            "had"
+            "down payment",
+            "deposit"
           ],
-          "explication": "Situation imaginaire (on n'a pas l'argent) → second conditional : if + prétérit (had), would + verbe."
+          "explication": "A down payment (ou a deposit) = un acompte versé avant la livraison."
         },
         {
           "type": "qcm",
-          "question": "« À ta place, je demanderais une remise. »",
+          "question": "« Cette facture est impayée depuis un mois. »",
           "choix": [
-            "If I was you, I will ask for a discount.",
-            "If I am you, I would ask for a discount.",
-            "If I were you, I would ask for a discount."
+            "This invoice is one month overdue.",
+            "This invoice is one month overpaid.",
+            "This invoice is one month overtime."
           ],
-          "reponse": 2,
-          "explication": "Expression figée du conseil : If I were you, I would… (were, même avec I)."
+          "reponse": 0,
+          "explication": "Overdue = en retard (de paiement). Overpaid = trop payé, overtime = heures sup."
+        },
+        {
+          "type": "trou",
+          "phrase": "Could you please ___ (régler) the invoice by Friday?",
+          "reponse": [
+            "settle",
+            "pay"
+          ],
+          "explication": "To settle an invoice = régler une facture (plus professionnel que « to pay »)."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase est la plus prudente et polie en négociation ?",
+          "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
           "choix": [
-            "Will you accept 60 days if we order more?",
-            "Would you accept 60 days if we ordered more?",
-            "You accept 60 days if we order more?"
+            "a wire transfer",
+            "a letter of credit",
+            "a purchase order"
           ],
           "reponse": 1,
-          "explication": "Le second conditional (would + prétérit) présente l'offre comme une hypothèse : c'est plus diplomatique."
+          "explication": "A letter of credit (crédit documentaire) sécurise le paiement. A purchase order = un bon de commande."
         },
         {
           "type": "ordre",
-          "fr": "Si le prix baisse nous augmenterons notre commande",
+          "fr": "Le paiement sera effectué par virement",
           "mots": [
-            "our",
-            "price",
-            "If",
+            "transfer",
             "will",
-            "we",
-            "drops",
-            "the",
-            "increase",
-            "order"
+            "The",
+            "made",
+            "payment",
+            "by",
+            "be",
+            "wire"
           ],
-          "reponse": "If the price drops we will increase our order"
+          "reponse": "The payment will be made by wire transfer"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a discount",
-        "trad": "une remise, une réduction",
-        "exemple": "We can offer a 5% discount on orders over 1,000 euros."
+        "mot": "an invoice",
+        "trad": "une facture",
+        "exemple": "We will send you the invoice as soon as the goods are shipped."
       },
       {
-        "mot": "payment terms",
-        "trad": "les conditions de paiement",
-        "exemple": "Our payment terms are 30 days from the invoice date."
+        "mot": "a wire transfer",
+        "trad": "un virement bancaire",
+        "exemple": "The customer paid by wire transfer this morning."
       },
       {
-        "mot": "a distributor",
-        "trad": "un distributeur",
-        "exemple": "We are looking for a distributor in Latin America."
+        "mot": "a down payment",
+        "trad": "un acompte",
+        "exemple": "A 30% down payment is required with every order."
       },
       {
-        "mot": "turnover",
-        "trad": "le chiffre d'affaires (UK)",
-        "exemple": "The company's turnover rose by 12% last year."
+        "mot": "a letter of credit",
+        "trad": "une lettre de crédit, un crédit documentaire",
+        "exemple": "For new clients abroad, we only accept payment by letter of credit."
       },
       {
-        "mot": "a purchase order",
-        "trad": "un bon de commande",
-        "exemple": "Please send us a purchase order before we ship the goods."
+        "mot": "overdue",
+        "trad": "en retard (de paiement), impayé",
+        "exemple": "Three invoices are overdue, so we must send a reminder."
       }
     ],
     "oral": {
       "repeter": [
-        "If you order 500 units, we will give you a discount.",
-        "If I were you, I would accept the offer.",
-        "Would you accept 30 days if we paid in advance?"
+        "Please find attached our invoice.",
+        "We require a thirty percent down payment.",
+        "This invoice is two weeks overdue."
       ],
-      "question": "Imagine you are selling French products to a British buyer. What would you offer them if they ordered a large quantity?",
-      "aide": "Utilise les deux structures : une offre réaliste (« If you order 1,000 bottles, we will… ») puis une hypothèse (« If you signed a two-year contract, we would… »). Ne dis jamais « if you will ». Parle 45 secondes, même avec des hésitations."
+      "question": "You work in the export department of a French company. A client in Canada has not paid an invoice. How would you explain the situation to your manager, and what would you do?",
+      "aide": "Utilise au moins trois mots du jour : invoice, overdue, wire transfer, down payment… Structure simple : le problème (« The client hasn't paid… »), depuis quand (« It's two weeks overdue »), ta solution (« I will send a reminder and… »). Parle 45 secondes et prononce bien IN-voïce."
     },
     "ecrit": {
-      "sujet": "Tu fais un stage dans une cidrerie bretonne qui exporte au Royaume-Uni. Un distributeur anglais, Ms Carter, hésite à passer commande. Écris-lui un e-mail de 80 à 100 mots : propose une remise si elle commande avant la fin du mois, précise vos conditions de paiement et ajoute une offre plus ambitieuse sous forme d'hypothèse (contrat d'un an).",
+      "sujet": "Tu es stagiaire au service export d'une biscuiterie bretonne. Un client irlandais, Mr O'Brien, n'a pas réglé la facture n° 2026-118, qui a trois semaines de retard. Écris-lui un e-mail de relance poli de 80 à 100 mots : rappelle le montant et la date d'échéance, propose de payer par virement et demande-lui de confirmer la date de paiement.",
       "mots_imposes": [
-        "a discount",
-        "payment terms",
-        "a distributor"
+        "an invoice",
+        "overdue",
+        "a wire transfer"
       ],
-      "conseils": "Commence par « Dear Ms Carter, » et termine par « Kind regards, ». Offre réaliste : If + présent, will (« If you order before 31 December, we will… »). Hypothèse : If + prétérit, would (« If you signed a one-year contract, we would… »)."
+      "conseils": "Reste poli et factuel : « We would like to remind you that… », « According to our records, invoice no. 2026-118 is now three weeks overdue ». Termine par une demande claire : « Could you please confirm the payment date? » puis « Kind regards, »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Si + imperfecto de subjuntivo : « Si bajaran el precio, compraríamos más »",
+      "type": "Vocabulaire thématique",
+      "titre": "Cobrar y pagar en el comercio exterior : la factura, la transferencia, el anticipo…",
       "explication": [
-        "Tu maîtrises déjà bien l'espagnol, donc on s'attaque à une structure qui distingue un niveau **C1** : la phrase hypothétique. Comme en français, il y a deux cas : la condition **réelle** et la condition **hypothétique**.",
-        "**Condition réelle / probable** : **Si + presente de indicativo, futuro (ou présent, ou impératif)**. *Si pedís 500 unidades, os hacemos un descuento.* Attention : **jamais de futur ni de subjonctif présent après « si »** (*si pedirás* ou *si pidáis* sont faux).",
-        "**Condition hypothétique** : **Si + imperfecto de subjuntivo, condicional**. *Si bajaran el precio, compraríamos más.* Le piège du francophone : en français on dit « si + imparfait », donc on est tenté d'écrire *si bajaban*… mais en espagnol, il faut le **subjonctif imparfait** (*bajaran* ou *bajasen*). Et **jamais de conditionnel après « si »** (*si bajarían* est faux).",
-        "Formation : on part de la 3e personne du pluriel du passé simple (*tuvieron, pudieron, fueron*), on enlève **-ron** et on ajoute **-ra, -ras, -ra, -ramos, -rais, -ran** : *tuviera, pudiéramos, fueran*. Côté vocabulaire, 5 mots nouveaux sur les **relations commerciales** (*el distribuidor, la facturación…*)."
+        "Même thème qu'en anglais, version espagnole : **cobrar** (encaisser, se faire payer) et **pagar** (payer). Attention, c'est la paire la plus importante du jour : *cobrar una factura* = encaisser une facture, *pagar una factura* = la régler. Et à la caisse, *¿me cobra?* veut dire « je peux payer ? ».",
+        "Les bases : **la factura** (la facture), que l'on **emite** (émet), **la transferencia bancaria** (le virement), **el anticipo** (l'acompte), **la fecha de vencimiento** (la date d'échéance). Quand un client ne paie pas, on parle d'**impago** (impayé) et le client est **moroso** (mauvais payeur).",
+        "À l'export, pour se protéger, on utilise **la carta de crédito** (ou *crédito documentario*) : la banque garantit le paiement contre les documents d'expédition. On envoie aussi **un recordatorio de pago** (une relance) quand la facture est **vencida** (échue).",
+        "Expressions utiles : **a 30 días** (à 30 jours), **abonar** (verser, régler : *abonaremos el importe*), **el importe** (le montant). Avec ton niveau, vise la précision : dis *el importe de la factura* plutôt que *el precio de la factura*."
       ],
       "exemples": [
         {
-          "vo": "Si firmáis hoy, os enviamos la mercancía el lunes.",
-          "fr": "Si vous signez aujourd'hui, nous vous envoyons la marchandise lundi."
+          "vo": "Le adjuntamos la factura correspondiente al último envío.",
+          "fr": "Nous vous joignons la facture correspondant au dernier envoi."
         },
         {
-          "vo": "Si bajaran el precio un 10 %, compraríamos el doble.",
-          "fr": "S'ils baissaient le prix de 10 %, nous achèterions le double."
+          "vo": "Pedimos un anticipo del 30 % al hacer el pedido.",
+          "fr": "Nous demandons un acompte de 30 % à la commande."
         },
         {
-          "vo": "Si tuviéramos un distribuidor en México, la facturación crecería.",
-          "fr": "Si nous avions un distributeur au Mexique, le chiffre d'affaires augmenterait."
+          "vo": "El pago se realizará por transferencia bancaria a 30 días.",
+          "fr": "Le paiement sera effectué par virement à 30 jours."
         },
         {
-          "vo": "Yo, en tu lugar, aceptaría sus condiciones de pago.",
-          "fr": "Moi, à ta place, j'accepterais leurs conditions de paiement."
+          "vo": "La factura venció hace dos semanas y todavía no la hemos cobrado.",
+          "fr": "La facture est échue depuis deux semaines et nous ne l'avons toujours pas encaissée."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "Si ___ (tener, nosotros) más presupuesto, abriríamos una oficina en Lima.",
-          "reponse": [
-            "tuviéramos",
-            "tuviésemos"
-          ],
-          "explication": "Hypothèse → si + imperfecto de subjuntivo. Tuvieron → tuvie- → tuviéramos (accent sur la 1re pers. du pluriel)."
-        },
-        {
           "type": "qcm",
-          "question": "« S'ils nous faisaient une remise, nous signerions. »",
+          "question": "« Nous n'avons pas encore encaissé la facture. »",
           "choix": [
-            "Si nos hacían un descuento, firmaríamos.",
-            "Si nos hicieran un descuento, firmaríamos.",
-            "Si nos harían un descuento, firmaríamos."
+            "Todavía no hemos pagado la factura.",
+            "Todavía no hemos cobrado la factura.",
+            "Todavía no hemos cargado la factura."
           ],
           "reponse": 1,
-          "explication": "Après « si » hypothétique : imperfecto de subjuntivo (hicieran), jamais l'indicatif imparfait ni le conditionnel."
+          "explication": "Cobrar = encaisser (côté vendeur). Pagar = payer (côté acheteur)."
+        },
+        {
+          "type": "trou",
+          "phrase": "Pedimos un ___ (acompte) del 30 % antes de empezar la producción.",
+          "reponse": [
+            "anticipo",
+            "adelanto"
+          ],
+          "explication": "El anticipo (ou el adelanto) = l'acompte."
         },
         {
           "type": "qcm",
-          "question": "« Si vous commandez avant vendredi, la livraison est gratuite. »",
+          "question": "Un client qui paie systématiquement en retard est…",
           "choix": [
-            "Si pedís antes del viernes, el envío es gratuito.",
-            "Si pidáis antes del viernes, el envío es gratuito.",
-            "Si pediréis antes del viernes, el envío es gratuito."
+            "un cliente moroso",
+            "un cliente vencido",
+            "un cliente caducado"
           ],
           "reponse": 0,
-          "explication": "Condition réelle → si + présent de l'indicatif. Ni subjonctif présent ni futur après « si »."
+          "explication": "Moroso = mauvais payeur. Vencido s'emploie pour la facture (échue), pas pour la personne."
         },
         {
           "type": "trou",
-          "phrase": "Si el cliente ___ (pagar) por adelantado, le haríamos un 5 % de descuento.",
+          "phrase": "El ___ (montant) total de la factura es de 4.500 euros.",
           "reponse": [
-            "pagara",
-            "pagase"
+            "importe"
           ],
-          "explication": "Hypothèse + condicional (haríamos) → pagaron → pagara / pagase."
+          "explication": "El importe = le montant (d'une facture, d'un paiement)."
         },
         {
-          "type": "trou",
-          "phrase": "Si fueras más flexible con los plazos, ___ (cerrar, nosotros) el trato hoy.",
-          "reponse": [
-            "cerraríamos"
+          "type": "qcm",
+          "question": "Comment dit-on « la date d'échéance » ?",
+          "choix": [
+            "la fecha de caducidad",
+            "la fecha de vencimiento",
+            "la fecha de entrega"
           ],
-          "explication": "Après la condition au subjonctif imparfait, la conséquence est au conditionnel : cerraríamos."
+          "reponse": 1,
+          "explication": "La fecha de vencimiento = date d'échéance d'un paiement. Caducidad = date d'expiration (carte, produit), entrega = livraison."
         },
         {
           "type": "ordre",
-          "fr": "Si nous avions un distributeur nous vendrions plus",
+          "fr": "Le paiement se fera par virement bancaire",
           "mots": [
-            "más",
-            "venderíamos",
-            "Si",
-            "distribuidor",
-            "tuviéramos",
-            "un"
+            "bancaria",
+            "El",
+            "por",
+            "se",
+            "transferencia",
+            "pago",
+            "hará"
           ],
-          "reponse": "Si tuviéramos un distribuidor venderíamos más"
+          "reponse": "El pago se hará por transferencia bancaria"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el distribuidor",
-        "trad": "le distributeur",
-        "exemple": "Buscamos un distribuidor exclusivo para el mercado chileno."
+        "mot": "la factura",
+        "trad": "la facture",
+        "exemple": "Le enviaremos la factura en cuanto salga la mercancía."
       },
       {
-        "mot": "la facturación",
-        "trad": "le chiffre d'affaires",
-        "exemple": "La facturación de la empresa creció un 8 % en 2026."
+        "mot": "la transferencia bancaria",
+        "trad": "le virement bancaire",
+        "exemple": "El cliente ha pagado por transferencia bancaria esta mañana."
       },
       {
-        "mot": "las condiciones de pago",
-        "trad": "les conditions de paiement",
-        "exemple": "Nuestras condiciones de pago son a 60 días fecha factura."
+        "mot": "el anticipo",
+        "trad": "l'acompte",
+        "exemple": "Exigimos un anticipo del 30 % en todos los pedidos."
       },
       {
-        "mot": "el socio comercial",
-        "trad": "le partenaire commercial",
-        "exemple": "Francia es el primer socio comercial de España."
+        "mot": "la carta de crédito",
+        "trad": "la lettre de crédit, le crédit documentaire",
+        "exemple": "Con los clientes nuevos solo aceptamos el pago mediante carta de crédito."
       },
       {
-        "mot": "rebajar",
-        "trad": "baisser, réduire (un prix)",
-        "exemple": "Si rebajaran el precio, haríamos un pedido mayor."
+        "mot": "el impago",
+        "trad": "l'impayé, le défaut de paiement",
+        "exemple": "Los impagos ponen en peligro la tesorería de muchas pymes."
       }
     ],
     "oral": {
       "repeter": [
-        "Si bajaran el precio, compraríamos más.",
-        "Si tuviéramos un distribuidor en México, venderíamos el doble.",
-        "Si pedís antes del viernes, el envío es gratuito."
+        "Le adjuntamos la factura del último envío.",
+        "Pedimos un anticipo del treinta por ciento.",
+        "Todavía no hemos cobrado la factura."
       ],
-      "question": "Si pudieras crear tu propia empresa de exportación, ¿qué productos venderías y a qué país?",
-      "aide": "Réponds avec des hypothèses : « Si pudiera, crearía… », « Si tuviera dinero, vendería… ». Vérifie que tu ne dis jamais « si podría ». Vise 1 minute, en enchaînant 3 ou 4 idées."
+      "question": "Imagina que trabajas en una empresa exportadora y un cliente de México no ha pagado una factura. ¿Cómo se lo explicarías a tu jefe y qué propondrías?",
+      "aide": "Utilise cobrar/pagar sans les confondre, plus au moins deux mots du jour (factura, anticipo, transferencia, impago). Tu es à l'aise en espagnol : vise des connecteurs plus riches (« por lo tanto », « en cambio », « de ahí que »). Parle 1 minute."
     },
     "ecrit": {
-      "sujet": "Tu fais un stage chez un fabricant breton de galettes qui veut entrer sur le marché espagnol. Écris un e-mail de 80 à 100 mots à un distributeur madrilène, el señor Ruiz : présente l'entreprise en une phrase, propose une offre ferme (si + présent) et une offre hypothétique plus ambitieuse (si + subjonctif imparfait), puis propose un appel.",
+      "sujet": "Tu fais ton stage dans une entreprise de Rennes qui exporte du matériel agricole vers l'Espagne. Un distributeur de Valladolid, la señora Ruiz, demande des conditions de paiement pour une première grosse commande. Écris-lui un e-mail de 80 à 100 mots : propose un acompte à la commande, le solde par virement à 30 jours, et explique pourquoi vous demandez une lettre de crédit pour un premier contrat.",
       "mots_imposes": [
-        "el distribuidor",
-        "las condiciones de pago",
-        "rebajar"
+        "el anticipo",
+        "la transferencia bancaria",
+        "la carta de crédito"
       ],
-      "conseils": "Commence par « Estimado señor Ruiz: » et termine par « Un cordial saludo, ». Offre ferme : « Si hacen un pedido antes del 31 de diciembre, les ofrecemos… ». Hypothèse : « Si firmáramos un contrato de un año, podríamos rebajar… »."
+      "conseils": "Commence par « Estimada señora Ruiz: » (avec deux-points) et termine par « Atentamente, » ou « Un cordial saludo, ». Pour justifier : « Al tratarse de un primer pedido, … ». Évite de traduire « solde » par « saldo » seul : dis « el importe restante »."
     }
   }
 }

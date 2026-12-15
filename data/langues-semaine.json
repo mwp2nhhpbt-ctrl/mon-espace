@@ -1,209 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-08",
-      "en": {
-        "titre": "Prospecter sur un salon professionnel : trade fair, booth, lead…",
-        "mots": [
-          {
-            "mot": "a trade fair",
-            "trad": "un salon professionnel",
-            "exemple": "The biggest food trade fair in Europe takes place in Cologne."
-          },
-          {
-            "mot": "a booth",
-            "trad": "un stand (de salon)",
-            "exemple": "Our booth was busy all day long."
-          },
-          {
-            "mot": "an exhibitor",
-            "trad": "un exposant",
-            "exemple": "Exhibitors must set up their stands the day before the opening."
-          },
-          {
-            "mot": "a lead",
-            "trad": "un contact commercial, un prospect",
-            "exemple": "We collected forty new leads on the first day."
-          },
-          {
-            "mot": "to pitch",
-            "trad": "présenter (un produit, une idée) pour convaincre",
-            "exemple": "You have thirty seconds to pitch your product to the buyer."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment dit-on « un salon professionnel » en anglais ?",
-            "choix": [
-              "a professional salon",
-              "a trade fair",
-              "a business room"
-            ],
-            "reponse": 1,
-            "explication": "« A trade fair » ou « a trade show ». « A salon » désigne un salon de coiffure ou de beauté : c'est un faux ami."
-          },
-          {
-            "type": "trou",
-            "phrase": "Our company will have a ___ (stand, US English) at the Paris show.",
-            "reponse": [
-              "booth"
-            ],
-            "explication": "En anglais américain, un stand de salon se dit « a booth » (en anglais britannique, on dit aussi « a stand »)."
-          },
-          {
-            "type": "qcm",
-            "question": "Un « hot lead », c'est…",
-            "choix": [
-              "un produit qui se vend très bien",
-              "un prospect très intéressé, prêt à acheter",
-              "un concurrent dangereux"
-            ],
-            "reponse": 1,
-            "explication": "« A lead » = un contact commercial qui pourrait devenir client. « Hot » = très chaud, très intéressé."
-          },
-          {
-            "type": "trou",
-            "phrase": "More than 2,000 ___ (exposants) attended the fair this year.",
-            "reponse": [
-              "exhibitors"
-            ],
-            "explication": "« An exhibitor » = une entreprise qui expose. Au pluriel : exhibitors. (Le visiteur, lui, c'est « a visitor » ou « an attendee ».)"
-          },
-          {
-            "type": "ordre",
-            "fr": "Qu'est-ce qui vous amène au salon ?",
-            "mots": [
-              "What",
-              "brings",
-              "you",
-              "to",
-              "the",
-              "show"
-            ],
-            "reponse": "What brings you to the show"
-          },
-          {
-            "type": "ordre",
-            "fr": "Je vous enverrai notre liste de prix après le salon",
-            "mots": [
-              "I'll",
-              "send",
-              "you",
-              "our",
-              "price",
-              "list",
-              "after",
-              "the",
-              "show"
-            ],
-            "reponse": "I'll send you our price list after the show"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Prospectar en una feria comercial : el stand, el expositor, captar clientes…",
-        "mots": [
-          {
-            "mot": "la feria comercial",
-            "trad": "le salon professionnel",
-            "exemple": "La feria comercial de Valencia reúne a empresas de todo el Mediterráneo."
-          },
-          {
-            "mot": "el expositor",
-            "trad": "l'exposant (ou le présentoir)",
-            "exemple": "Los expositores deben montar su stand el día anterior."
-          },
-          {
-            "mot": "la tarjeta de visita",
-            "trad": "la carte de visite",
-            "exemple": "¿Me da su tarjeta de visita? Le escribiré la semana que viene."
-          },
-          {
-            "mot": "el folleto",
-            "trad": "la brochure, le dépliant",
-            "exemple": "Hemos impreso quinientos folletos en español para la feria."
-          },
-          {
-            "mot": "captar clientes",
-            "trad": "attirer, gagner des clients",
-            "exemple": "Nuestra prioridad este año es captar clientes en Chile y Perú."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment dit-on « le parc des expositions » ?",
-            "choix": [
-              "el parque de exposición",
-              "el recinto ferial",
-              "la sala de muestras"
-            ],
-            "reponse": 1,
-            "explication": "« El recinto ferial » = le lieu où se tiennent les ferias (IFEMA à Madrid, Fira de Barcelona…)."
-          },
-          {
-            "type": "trou",
-            "phrase": "Más de 500 ___ (exposants) presentan sus productos en la feria.",
-            "reponse": [
-              "expositores"
-            ],
-            "explication": "« El expositor » = l'exposant. Pluriel : los expositores. (Ce n'est pas « l'exposé », qui se dit la presentación.)"
-          },
-          {
-            "type": "qcm",
-            "question": "Au Mexique, ta « carte de visite » s'appelle souvent…",
-            "choix": [
-              "la tarjeta de presentación",
-              "la carta de visita",
-              "el billete de negocios"
-            ],
-            "reponse": 0,
-            "explication": "En Espagne : la tarjeta de visita. En Amérique latine (Mexique, Colombie…) : la tarjeta de presentación. « Carta » = lettre, à éviter ici."
-          },
-          {
-            "type": "trou",
-            "phrase": "El objetivo de la feria es ___ (attirer) nuevos clientes en Latinoamérica.",
-            "reponse": [
-              "captar",
-              "atraer"
-            ],
-            "explication": "« Captar clientes » est l'expression la plus courante en commerce. « Atraer » est aussi correct."
-          },
-          {
-            "type": "ordre",
-            "fr": "Notre stand se trouve dans le hall 8",
-            "mots": [
-              "Nuestro",
-              "stand",
-              "está",
-              "en",
-              "el",
-              "pabellón",
-              "8"
-            ],
-            "reponse": "Nuestro stand está en el pabellón 8"
-          },
-          {
-            "type": "ordre",
-            "fr": "Je vous laisse notre brochure et ma carte de visite",
-            "mots": [
-              "Le",
-              "dejo",
-              "nuestro",
-              "folleto",
-              "y",
-              "mi",
-              "tarjeta",
-              "de",
-              "visita"
-            ],
-            "reponse": "Le dejo nuestro folleto y mi tarjeta de visita"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-09",
       "en": {
         "titre": "Le -ed du passé : /t/, /d/ ou /ɪd/ ? « shipped », « ordered », « exported »",
@@ -1368,6 +1165,203 @@
               "un"
             ],
             "reponse": "Si tuviéramos un distribuidor venderíamos más"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "en": {
+        "titre": "Payer et se faire payer à l'international : invoice, wire transfer, letter of credit…",
+        "mots": [
+          {
+            "mot": "an invoice",
+            "trad": "une facture",
+            "exemple": "We will send you the invoice as soon as the goods are shipped."
+          },
+          {
+            "mot": "a wire transfer",
+            "trad": "un virement bancaire",
+            "exemple": "The customer paid by wire transfer this morning."
+          },
+          {
+            "mot": "a down payment",
+            "trad": "un acompte",
+            "exemple": "A 30% down payment is required with every order."
+          },
+          {
+            "mot": "a letter of credit",
+            "trad": "une lettre de crédit, un crédit documentaire",
+            "exemple": "For new clients abroad, we only accept payment by letter of credit."
+          },
+          {
+            "mot": "overdue",
+            "trad": "en retard (de paiement), impayé",
+            "exemple": "Three invoices are overdue, so we must send a reminder."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Comment dit-on « une facture » en anglais ?",
+            "choix": [
+              "a bill of lading",
+              "an invoice",
+              "a receipt"
+            ],
+            "reponse": 1,
+            "explication": "An invoice = une facture. A receipt = un reçu (déjà vu), a bill of lading = un connaissement (document de transport maritime)."
+          },
+          {
+            "type": "trou",
+            "phrase": "We require a 30% ___ (acompte) before production starts.",
+            "reponse": [
+              "down payment",
+              "deposit"
+            ],
+            "explication": "A down payment (ou a deposit) = un acompte versé avant la livraison."
+          },
+          {
+            "type": "qcm",
+            "question": "« Cette facture est impayée depuis un mois. »",
+            "choix": [
+              "This invoice is one month overdue.",
+              "This invoice is one month overpaid.",
+              "This invoice is one month overtime."
+            ],
+            "reponse": 0,
+            "explication": "Overdue = en retard (de paiement). Overpaid = trop payé, overtime = heures sup."
+          },
+          {
+            "type": "trou",
+            "phrase": "Could you please ___ (régler) the invoice by Friday?",
+            "reponse": [
+              "settle",
+              "pay"
+            ],
+            "explication": "To settle an invoice = régler une facture (plus professionnel que « to pay »)."
+          },
+          {
+            "type": "qcm",
+            "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
+            "choix": [
+              "a wire transfer",
+              "a letter of credit",
+              "a purchase order"
+            ],
+            "reponse": 1,
+            "explication": "A letter of credit (crédit documentaire) sécurise le paiement. A purchase order = un bon de commande."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le paiement sera effectué par virement",
+            "mots": [
+              "transfer",
+              "will",
+              "The",
+              "made",
+              "payment",
+              "by",
+              "be",
+              "wire"
+            ],
+            "reponse": "The payment will be made by wire transfer"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Cobrar y pagar en el comercio exterior : la factura, la transferencia, el anticipo…",
+        "mots": [
+          {
+            "mot": "la factura",
+            "trad": "la facture",
+            "exemple": "Le enviaremos la factura en cuanto salga la mercancía."
+          },
+          {
+            "mot": "la transferencia bancaria",
+            "trad": "le virement bancaire",
+            "exemple": "El cliente ha pagado por transferencia bancaria esta mañana."
+          },
+          {
+            "mot": "el anticipo",
+            "trad": "l'acompte",
+            "exemple": "Exigimos un anticipo del 30 % en todos los pedidos."
+          },
+          {
+            "mot": "la carta de crédito",
+            "trad": "la lettre de crédit, le crédit documentaire",
+            "exemple": "Con los clientes nuevos solo aceptamos el pago mediante carta de crédito."
+          },
+          {
+            "mot": "el impago",
+            "trad": "l'impayé, le défaut de paiement",
+            "exemple": "Los impagos ponen en peligro la tesorería de muchas pymes."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Nous n'avons pas encore encaissé la facture. »",
+            "choix": [
+              "Todavía no hemos pagado la factura.",
+              "Todavía no hemos cobrado la factura.",
+              "Todavía no hemos cargado la factura."
+            ],
+            "reponse": 1,
+            "explication": "Cobrar = encaisser (côté vendeur). Pagar = payer (côté acheteur)."
+          },
+          {
+            "type": "trou",
+            "phrase": "Pedimos un ___ (acompte) del 30 % antes de empezar la producción.",
+            "reponse": [
+              "anticipo",
+              "adelanto"
+            ],
+            "explication": "El anticipo (ou el adelanto) = l'acompte."
+          },
+          {
+            "type": "qcm",
+            "question": "Un client qui paie systématiquement en retard est…",
+            "choix": [
+              "un cliente moroso",
+              "un cliente vencido",
+              "un cliente caducado"
+            ],
+            "reponse": 0,
+            "explication": "Moroso = mauvais payeur. Vencido s'emploie pour la facture (échue), pas pour la personne."
+          },
+          {
+            "type": "trou",
+            "phrase": "El ___ (montant) total de la factura es de 4.500 euros.",
+            "reponse": [
+              "importe"
+            ],
+            "explication": "El importe = le montant (d'une facture, d'un paiement)."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment dit-on « la date d'échéance » ?",
+            "choix": [
+              "la fecha de caducidad",
+              "la fecha de vencimiento",
+              "la fecha de entrega"
+            ],
+            "reponse": 1,
+            "explication": "La fecha de vencimiento = date d'échéance d'un paiement. Caducidad = date d'expiration (carte, produit), entrega = livraison."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le paiement se fera par virement bancaire",
+            "mots": [
+              "bancaria",
+              "El",
+              "por",
+              "se",
+              "transferencia",
+              "pago",
+              "hará"
+            ],
+            "reponse": "El pago se hará por transferencia bancaria"
           }
         ]
       }

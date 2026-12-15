@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-14",
-  "synthese": "En Espagne, la mort de Pasqual Maragall, l'ancien maire qui a transformé Barcelone pour les JO de 1992, réunit toute la classe politique, tandis que des archives de Mitterrand relancent l'affaire des GAL contre Felipe González. En France, le gouvernement Lecornu enchaîne les 49.3 pour faire passer le budget 2027, avec un objectif de déficit à 5 % du PIB. En Europe, le réarmement continue : l'Allemagne commande environ 400 missiles Patriot pour remplacer ceux donnés à l'Ukraine, et le Grand Continent recense dix actions d'ingérence attribuées à la Russie en une semaine. Côté sport, Beau Greaves entre dans l'histoire des fléchettes et Diego Lopes assomme Charles Oliveira en 58 secondes. En rap, Doechii est attaquée en justice par Gotye pour un sample à 10 millions de dollars.",
+  "date": "2026-12-15",
+  "synthese": "En France, le gouvernement Lecornu a survécu à quatre nouvelles motions de censure et a de nouveau utilisé le 49.3 : le budget 2027 pourrait être définitivement adopté vendredi 18 décembre. En Espagne, une cyberattaque contre Redsys, la plateforme qui traite les paiements par carte, aurait exposé les données de centaines de milliers de cartes utilisées pendant le Black Friday, ce qui relance le débat sur la dépendance européenne en matière de paiements. Aux États-Unis, les démocrates confirment leur large victoire aux élections de mi-mandat, et le Congrès accorde 27 milliards de dollars supplémentaires au Pentagone, surtout pour les sous-marins. L'UE veut interdire de visa les étrangers ayant combattu pour la Russie en Ukraine. En sport, le président du Barça révèle avoir refusé 250 millions d'euros du PSG pour Lamine Yamal.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,128 +27,120 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Budget 2027 : le gouvernement Lecornu dégaine un nouveau 49.3",
-      "resume": "Après le rejet de deux motions de censure de la gauche, le Premier ministre engage la responsabilité du gouvernement sur la partie recettes du budget. L'enjeu : faire adopter un texte sans majorité à l'Assemblée et ramener le déficit à 5 % du PIB en 2027.",
+      "titre": "Budget 2027 : Lecornu résiste à quatre motions de censure et dégaine deux nouveaux 49.3",
+      "resume": "L'Assemblée nationale a rejeté quatre motions de censure, et le gouvernement a de nouveau engagé sa responsabilité sur le budget de l'État et celui de la Sécurité sociale. Sans majorité, c'est le seul moyen de faire passer les textes : l'adoption définitive pourrait avoir lieu vendredi 18 décembre.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
     },
     {
       "rubrique": "politique",
-      "titre": "Taxe carbone aux frontières de l'UE : comment ça marche",
-      "resume": "Depuis janvier 2026, les importateurs de produits comme l'acier, le ciment ou l'engrais doivent payer le CO2 émis à l'étranger, et les certificats seront vendus à partir de février 2027. C'est un outil clé du commerce international européen : il protège l'industrie de l'UE contre la concurrence de pays qui polluent sans payer.",
+      "titre": "Visa, Mastercard, Amex : l'Europe dépend des États-Unis pour payer par carte",
+      "resume": "Une grande partie des paiements par carte en zone euro passe par des réseaux américains. L'article présente les alternatives (la carte CB en France, le système européen Wero, le futur euro numérique) : un enjeu de souveraineté économique très concret.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/environnement/climat-comment-fonctionne-la-taxe-carbone-aux-frontieres-de-l-union-europeenne/"
+      "url": "https://www.touteleurope.eu/economie-et-social/mastercard-visa-american-express-comment-les-europeens-dependent-des-etats-unis-pour-leurs-paiements-par-carte/"
     },
     {
       "rubrique": "politique",
-      "titre": "L'IA inquiète bien plus les électeurs de gauche que ceux de droite",
-      "resume": "Un sondage Cluster17 montre en Europe un net clivage politique face à l'intelligence artificielle, avec des écarts selon les pays. L'IA devient un sujet de campagne, notamment pour l'emploi et la régulation.",
-      "source": "Le Grand Continent",
-      "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/11/lia-inquiete-bien-plus-la-gauche-que-la-droite-europeenne/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Espagne : mort de Pasqual Maragall, l'homme des JO de Barcelone",
-      "resume": "L'ancien maire de Barcelone (1982-1997) et président de la Catalogne (2003-2006) est mort à 85 ans, après 19 ans de maladie d'Alzheimer. Il a ouvert la ville sur la mer grâce aux JO de 1992 et voulu une relation plus fédérale entre la Catalogne et l'Espagne.",
+      "titre": "Espagne : une cyberattaque contre Redsys expose des données de cartes bancaires",
+      "resume": "Des pirates auraient volé les données (nom, date d'expiration, code CVV) de cartes utilisées pour des achats en ligne entre le Black Friday et le Cyber Monday. Les chiffres varient d'un demi-million à trois millions de cartes ; Redsys affirme qu'aucune fraude n'est constatée pour l'instant.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "GAL : les archives de Mitterrand accusent Felipe González",
-      "resume": "Des notes de l'Élysée, révélées par Mediapart et elDiario.es, suggèrent que l'ancien chef du gouvernement espagnol savait que des groupes para-policiers tuaient des militants d'ETA en France dans les années 1980. González a toujours nié et n'a pas répondu.",
+      "titre": "Mi-mandat américaines : les démocrates signent leur meilleur score depuis 1974",
+      "resume": "Avec 260 sièges à la Chambre et 56 au Sénat, les démocrates contrôlent désormais le Congrès. Pour Donald Trump, cela signifie deux dernières années de mandat beaucoup plus difficiles, et le début de la course pour 2028.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/13/resultats-definitifs-des-elections-de-mi-mandat-les-democrates-obtiennent-leur-meilleur-score-depuis-1974/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Venezuela : l'UE prête à lever les sanctions contre Delcy Rodríguez, le PP espagnol s'y oppose",
+      "resume": "La cheffe de la diplomatie européenne, Kaja Kallas, veut lever ces sanctions pour faciliter la libération de prisonniers politiques. La décision, qui demande l'unanimité, est repoussée jusqu'au changement de gouvernement en Espagne, où le PP de Feijóo s'apprête à prendre le pouvoir.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/archivos-mitterrand-revelan-felipe-gonzalez-conocia-acciones-gal_1_13727345.html",
+      "url": "https://www.eldiario.es/internacional/ue-afea-feijoo-postura-sanciones-delcy-rodriguez-defiende-levantarlas-facilitar-liberacion-presos_1_13735727.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "La Russie multiplie les ingérences contre les démocraties européennes",
-      "resume": "Douze actions hostiles visant l'Europe ont été recensées en une semaine, dont dix attribuées à la Russie, notamment de la désinformation autour des élections en France et en Allemagne. Cela montre que la guerre hybride ne se limite pas à l'Ukraine.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Haïti : ce que cherche Bukele avec son intervention militaire",
-      "resume": "Le président du Salvador a envoyé des troupes en Haïti après la disparition de quatre aviateurs près de Port-au-Prince. L'IRIS y voit aussi une ambition de s'imposer comme puissance sécuritaire régionale.",
+      "titre": "« Le multilatéralisme est en état de mort cérébrale »",
+      "resume": "Pour l'IRIS, les guerres se multiplient pendant que l'ONU s'affaiblit et que la légitimité de la Cour pénale internationale est contestée. Autrement dit, les règles communes qui encadraient les relations entre États reculent.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/haiti-que-cherche-m-bukele-le-president-du-salvador/"
+      "url": "https://www.iris-france.org/le-multilateralisme-est-en-etat-de-mort-cerebrale/"
     },
     {
       "rubrique": "defense",
-      "titre": "L'Allemagne commande environ 400 missiles Patriot",
-      "resume": "La commission budgétaire du Bundestag a validé environ 3 milliards d'euros d'achats militaires, dont 2,4 milliards pour des intercepteurs Patriot destinés à reconstituer les stocks envoyés à l'Ukraine. Berlin s'équipe aussi en bombes pour ses futurs F-35.",
+      "titre": "États-Unis : 27 milliards de dollars de plus pour le Pentagone, surtout pour les sous-marins",
+      "resume": "La loi de financement provisoire signée par Trump garde l'État fédéral ouvert jusqu'au 19 mars et ajoute 27 milliards pour la défense, dont plus de 22 milliards pour les sous-marins. Le Congrès a en revanche refusé l'argent demandé pour le système de santé militaire.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+      "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "États-Unis : abandonner les cuirassés « Trump » économiserait 66 milliards",
-      "resume": "Le bureau budgétaire du Congrès estime que remplacer les cuirassés prévus par des destroyers coûterait 66 milliards de dollars de moins d'ici 2036. Un argument de poids dans le débat sur le coût de la flotte américaine.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
+      "titre": "L'UE veut refuser les visas aux étrangers qui ont combattu pour la Russie",
+      "resume": "Les pays de l'UE devraient refuser les visas Schengen courts aux Russes et aux autres étrangers ayant servi avec l'armée russe en Ukraine depuis 2022. L'objectif : éviter que d'anciens combattants entrent en Europe pour des actions de sabotage ou d'espionnage.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Défense du territoire : la Gendarmerie manque de moyens",
-      "resume": "FOB estime qu'il faudrait plusieurs centaines de millions d'euros d'ici 2030 pour équiper la seule Gendarmerie dans sa mission de défense du territoire. Un rappel que le réarmement ne concerne pas que les armées.",
+      "titre": "Premier vol pour le Tigre modernisé",
+      "resume": "Le premier prototype de l'hélicoptère de combat Tigre rénové a volé depuis le site d'Airbus Helicopters à Marignane. Cette modernisation doit prolonger la vie de l'appareil, utilisé par la France et l'Espagne.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/"
+      "url": "https://forcesoperations.com/le-tigre-fait-peau-neuve/"
     },
     {
       "rubrique": "sport",
-      "titre": "Fléchettes : Beau Greaves entre dans l'histoire face à James Wade",
-      "resume": "Beau Greaves a battu l'expérimenté James Wade sans perdre un set au Championnat du monde. Elle devient seulement la deuxième femme à gagner un match dans ce tournoi mixte.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/darts/news/12040/13623164/world-darts-championship-beau-greaves-dominates-james-wade-to-become-second-woman-ever-to-reach-second-round-at-alexandra-palace-sta",
+      "titre": "Laporta : le Barça a refusé 250 millions d'euros du PSG pour Lamine Yamal",
+      "resume": "Le président du FC Barcelone juge son joueur « sans prix » et raconte aussi comment le club a raté Erling Haaland en 2022, faute d'argent. Une interview qui montre à quel point les finances du Barça pèsent sur ses choix.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50778783/joan-laporta-lamine-yamal-erling-haaland-barcelona",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "UFC 335 : Diego Lopes met Oliveira KO en 58 secondes",
-      "resume": "Diego Lopes a remporté la ceinture « BMF » d'un uppercut du gauche dès le premier round. Une victoire éclair contre une légende de la catégorie.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/mma/news/12040/13623254/ufc-335-diego-lopes-knocks-out-charles-oliveira-in-58-seconds-to-win-the-bmf-title",
+      "titre": "Manchester City fait appel de sa condamnation pour fraude financière",
+      "resume": "Le procès en appel s'est ouvert à Londres : City avait été reconnu coupable de graves manquements aux règles financières de la Premier League. L'enjeu est énorme, car des sanctions sportives sont possibles.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Boxe : après sa défaite contre Joshua, Fury poussé vers la retraite",
-      "resume": "Le boxeur Filip Hrgovic conseille à Tyson Fury d'arrêter pour de bon après sa prestation décevante face à Anthony Joshua. Le duel britannique tant attendu laisse Fury en difficulté.",
+      "titre": "Formule 1 : Fred Vasseur quitte Ferrari",
+      "resume": "Le Français démissionne de son poste de directeur de l'écurie avec effet immédiat, pour raisons personnelles. Ferrari doit trouver un nouveau patron à quelques mois de la saison 2027.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/boxing/news/12040/13622934/filip-hrgovic-urges-tyson-fury-to-retire-for-real-after-underwhelming-performance-against-anthony-joshua",
+      "url": "https://www.skysports.com/f1/news/12040/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Doechii attaquée par Gotye pour 10 millions de dollars",
-      "resume": "Le chanteur Gotye poursuit Doechii pour le sample utilisé dans son titre « Anxiety ». L'affaire rappelle l'enjeu financier des droits d'auteur dans le rap.",
+      "titre": "Vevo, la plateforme des clips, va fermer après 17 ans",
+      "resume": "Créée en 2009 par Universal et Sony, Vevo arrête son activité commerciale. Les clips resteront visibles sur les chaînes YouTube officielles des artistes : la fin d'une époque pour le clip musical.",
+      "source": "Mondo Sonoro",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/vevo-cierra/",
+      "vo": "es"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Gotye attaque Doechii en justice pour 10 millions de dollars",
+      "resume": "L'auteur de « Somebody That I Used to Know » reproche à la rappeuse l'utilisation d'un sample dans son tube « Anxiety ». Une affaire qui rappelle que les droits sur les samples sont un enjeu financier majeur dans le rap.",
       "source": "XXL",
       "url": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Travis Scott décroche sa première nomination aux Golden Globes",
-      "resume": "Son morceau qui accompagne le générique de fin du film « The Odyssey » est nommé. Une reconnaissance hors du rap pour l'artiste de Houston.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/travis-scott-first-golden-globe-nomination-the-odyssey/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Espagne : les 12 finalistes du Premio Ruido du meilleur album",
-      "resume": "Le prix de la critique musicale espagnole dévoile ses douze albums nationaux en lice pour 2026. Une bonne liste pour découvrir la scène espagnole du moment.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/premio-ruido-finalistas/",
-      "vo": "es"
+      "titre": "Supreme Magnetic 3 : le retour d'Errol Holden",
+      "resume": "L'Abcdr du Son chronique le nouveau disque de ce protégé de Roc Marciano, aux productions très cinématographiques. Un hommage au Harlem d'autrefois pour les amateurs de rap new-yorkais.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/chroniques/supreme-magnetic-3/"
     }
   ],
   "lecture": [
@@ -156,93 +148,171 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Germany orders hundreds of Patriot missiles to refill its stockpiles",
-      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+      "titre": "Stopgap bill gives the Pentagon an extra $27 billion, mostly for submarines",
+      "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
       "texte": [
-        "Germany is spending heavily to rebuild its air defences. Last week, the budget committee of the Bundestag, the German parliament, approved a package of military purchases worth around 3 billion euros, according to the German defence publication Hartpunkt. The Defence Ministry announced the decisions on 10 December but did not disclose the total cost.",
-        "The largest item by far is a new order of Patriot interceptors. About 2.4 billion euros will go towards GEM-T missiles, which Germany plans to buy through NATO's procurement agency. Der Spiegel reported that the deal covers roughly 400 missiles, although the ministry has not confirmed that figure. Officials say the aim is to replenish German stocks after Berlin sent a significant number of its own missiles to Ukraine.",
-        "Lawmakers also signed off on precision-guided bombs for the F-35A fighter jets that Germany is due to receive, as well as a framework contract that allows the armed forces to book freight trains and track capacity at short notice. The goal is to move troops quickly across Europe if NATO needs them. In addition, test flights of the Heron TP drone were extended until 2028.",
-        "These decisions show how much the war in Ukraine has changed German defence policy. For decades, Berlin kept military spending low. Today, it is one of Europe's biggest buyers of weapons. The challenge now is less about money than about production: manufacturers are struggling to deliver missiles as fast as governments want them, and European alternatives to the American Patriot are not yet ready."
+        "The US government will stay open until 19 March. On Friday, President Donald Trump signed a continuing resolution, a temporary funding law that Congress passes when it fails to agree on a full budget before the fiscal year starts on 1 October. Normally, such a law simply keeps spending at current levels. This one, however, includes an extra $27 billion for the Department of Defense.",
+        "The White House had asked lawmakers for more than $30.8 billion to keep 22 weapons programmes on schedule, arguing that delays would make them more expensive. Congress approved most of the money, but for fewer programmes. By far the biggest winner is the Navy's shipbuilding budget: more than $22 billion will go to submarines, including $8.1 billion for the new Columbia-class ballistic missile submarine and $13.2 billion for two additional Virginia-class attack submarines.",
+        "The bill also funds long-range missiles, a fifth Ford-class aircraft carrier and $2 billion for cybersecurity and artificial intelligence. On the other hand, lawmakers refused the $3.45 billion requested for the military health system, which covers soldiers and their families. The White House warns of a $2.7 billion shortfall next year if the gap is not filled.",
+        "The real battle is still ahead. The House of Representatives is working on a defence spending bill worth about $1.07 trillion, while the Senate has proposed $1.1 trillion. Both chambers must now agree on a final text before the March deadline, or pass yet another stopgap measure. For defence companies, this uncertainty makes long-term planning difficult."
       ],
       "vocab": [
         {
-          "mot": "air defences",
-          "trad": "la défense aérienne"
+          "mot": "a stopgap bill / a continuing resolution",
+          "trad": "une loi de financement provisoire"
         },
         {
-          "mot": "to disclose",
-          "trad": "révéler, divulguer"
+          "mot": "lawmakers",
+          "trad": "les législateurs, les parlementaires"
         },
         {
-          "mot": "an interceptor",
-          "trad": "un missile intercepteur"
+          "mot": "to keep on schedule",
+          "trad": "tenir le calendrier prévu"
         },
         {
-          "mot": "procurement",
-          "trad": "les achats publics, l'approvisionnement"
+          "mot": "shipbuilding",
+          "trad": "la construction navale"
         },
         {
-          "mot": "to replenish stocks",
-          "trad": "reconstituer les stocks"
+          "mot": "a shortfall",
+          "trad": "un manque, un déficit de financement"
         },
         {
-          "mot": "to sign off on",
-          "trad": "approuver, donner son feu vert à"
+          "mot": "the fiscal year",
+          "trad": "l'exercice budgétaire"
         },
         {
-          "mot": "at short notice",
-          "trad": "dans un court délai, au pied levé"
+          "mot": "a deadline",
+          "trad": "une date limite, une échéance"
+        }
+      ]
+    },
+    {
+      "langue": "en",
+      "rubrique": "sport",
+      "source": "Rédigé d'après ESPN",
+      "titre": "Barcelona turned down €250 million for Lamine Yamal, says Laporta",
+      "url": "https://www.espn.com/soccer/story/_/id/50778783/joan-laporta-lamine-yamal-erling-haaland-barcelona",
+      "texte": [
+        "Barcelona president Joan Laporta has revealed that the club rejected a staggering €250 million offer from Paris Saint-Germain for Lamine Yamal three or four years ago. Speaking to the Italian newspaper Tuttosport, Laporta described the 19-year-old winger as \"priceless\" and explained that selling him would have forced Barça to find a replacement of the same level, which is almost impossible.",
+        "The figures explain why. Since making his debut at just 15 in 2023, Yamal has scored 64 goals and provided 60 assists in 170 games. He won the European Championship in 2024 and the World Cup in 2026, and he recently overtook Kylian Mbappé as the top-scoring teenager in Champions League history. A product of La Masia, the club's famous academy, he now wears Lionel Messi's number 10 shirt. Laporta, however, refused to call him \"the new Messi\", insisting that Messi remains the greatest of all time.",
+        "The president also looked back on a deal that got away. In the summer of 2022, Barcelona wanted to sign Erling Haaland, then at Borussia Dortmund, and the player's agent was in favour of the move. But the club's finances were \"extremely delicate\" at the time, and Manchester City's financial muscle made the difference.",
+        "These comments show the balancing act Barcelona faces: the club is still recovering from heavy debts, yet it wants to keep its best young players and compete with richer rivals. Turning down a record offer was a sporting decision, but also a bet on Yamal's future value."
+      ],
+      "vocab": [
+        {
+          "mot": "to turn down",
+          "trad": "refuser, décliner"
         },
         {
-          "mot": "to struggle to",
-          "trad": "avoir du mal à"
+          "mot": "staggering",
+          "trad": "colossal, stupéfiant"
+        },
+        {
+          "mot": "priceless",
+          "trad": "inestimable, qui n'a pas de prix"
+        },
+        {
+          "mot": "to overtake",
+          "trad": "dépasser"
+        },
+        {
+          "mot": "a deal that got away",
+          "trad": "une affaire qui a échappé (au club)"
+        },
+        {
+          "mot": "financial muscle",
+          "trad": "la puissance financière"
+        },
+        {
+          "mot": "a balancing act",
+          "trad": "un exercice d'équilibriste"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "geo",
+      "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Muere Pasqual Maragall, el alcalde que abrió Barcelona al mar",
-      "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+      "titre": "Un ciberataque contra Redsys pone en riesgo los datos de miles de tarjetas",
+      "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
       "texte": [
-        "Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat de Cataluña, falleció el domingo 13 de diciembre a los 85 años. Había hecho pública su enfermedad de alzhéimer en 2007 y convivió con ella durante casi dos décadas. Su muerte ha provocado una oleada de homenajes desde todo el arco político, del presidente del Gobierno, Pedro Sánchez, al expresident Carles Puigdemont.",
-        "Nieto del poeta Joan Maragall, estudió Derecho y Económicas y se formó en París y Nueva York. Llegó a la alcaldía en 1982, con solo 41 años, y la ocupó hasta 1997. Su gran apuesta fueron los Juegos Olímpicos de 1992: Maragall aprovechó el evento para transformar la ciudad, abrirla al mar, construir las rondas y renovar barrios enteros como el Poblenou. Aquel modelo urbano convirtió a Barcelona en una referencia internacional y en un imán para el turismo y la inversión.",
-        "En 2003 puso fin a 23 años de gobiernos de Jordi Pujol al frente de un tripartito formado por el PSC, ERC e Iniciativa. Su proyecto estrella fue la reforma del Estatut, con la idea de una relación más federal entre Cataluña y España. Sin embargo, el texto final quedó lejos de su ambición inicial y fue recortado por el Tribunal Constitucional en 2010, un episodio que alimentó después el auge del independentismo.",
-        "Tras retirarse, Maragall convirtió su enfermedad en una causa pública: la fundación que lleva su nombre se dedica hoy a la investigación del alzhéimer. Para muchos, fue «un político que no parecía un político»."
+        "Redsys, la empresa que gestiona buena parte de los pagos con tarjeta en España, ha sufrido un ciberataque que habría permitido a unos delincuentes hacerse con los datos de cientos de miles de tarjetas de crédito. Según la información publicada por El Confidencial y recogida por elDiario.es, los datos llevan en manos de los ciberdelincuentes desde finales de noviembre.",
+        "Las tarjetas afectadas son las que se utilizaron para compras por internet entre el 27 y el 30 de noviembre, es decir, entre el Black Friday y el Cyber Monday, el periodo de mayor actividad del comercio electrónico de todo el año. Los atacantes habrían obtenido el nombre completo de los titulares, la fecha de caducidad de las tarjetas y el código de seguridad CVV, suficientes para realizar compras fraudulentas en algunas tiendas en línea.",
+        "La magnitud del robo todavía no está clara: las cifras oscilan entre al menos medio millón y hasta tres millones de tarjetas, según las fuentes consultadas. Por su parte, Redsys sostiene que, por ahora, no consta ningún fraude asociado y que ha notificado el incidente a los organismos competentes.",
+        "El caso llega en un momento delicado. En Europa se debate cada vez más sobre la seguridad y la soberanía de los sistemas de pago, muy dependientes de redes estadounidenses como Visa y Mastercard. Para los consumidores, la recomendación habitual en estos casos es vigilar los movimientos de la cuenta y avisar al banco ante cualquier cargo sospechoso."
       ],
       "vocab": [
         {
-          "mot": "fallecer",
-          "trad": "décéder"
+          "mot": "la pasarela de pago",
+          "trad": "la plateforme de paiement"
         },
         {
-          "mot": "una oleada de homenajes",
-          "trad": "une vague d'hommages"
+          "mot": "hacerse con",
+          "trad": "s'emparer de, obtenir"
         },
         {
-          "mot": "el arco político",
-          "trad": "l'éventail politique"
+          "mot": "el titular (de una tarjeta)",
+          "trad": "le titulaire (d'une carte)"
         },
         {
-          "mot": "la apuesta",
-          "trad": "le pari, le grand projet"
+          "mot": "la fecha de caducidad",
+          "trad": "la date d'expiration"
         },
         {
-          "mot": "un imán",
-          "trad": "un aimant (ici : un pôle d'attraction)"
+          "mot": "oscilar entre",
+          "trad": "varier entre, osciller entre"
         },
         {
-          "mot": "recortar",
-          "trad": "réduire, raboter"
+          "mot": "no consta",
+          "trad": "il n'y a pas trace de, rien n'indique"
+        },
+        {
+          "mot": "un cargo sospechoso",
+          "trad": "un débit suspect"
+        }
+      ]
+    },
+    {
+      "langue": "es",
+      "rubrique": "rap",
+      "source": "Rédigé d'après Mondo Sonoro",
+      "titre": "Vevo cierra tras diecisiete años: el fin de una era del videoclip",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/vevo-cierra/",
+      "texte": [
+        "Vevo, la plataforma de videoclips creada por las grandes discográficas, dejará de operar comercialmente. Su consejo de administración ha anunciado el cierre definitivo de sus actividades comerciales y de gestión de vídeos, lo que pone fin a una trayectoria de diecisiete años en la industria musical.",
+        "La empresa nació en 2009 de la mano de Universal Music Group y Sony Music, con un objetivo claro: difundir los videoclips de los grandes sellos y artistas internacionales y, sobre todo, rentabilizarlos gracias a la publicidad. Durante los primeros años del streaming, el logotipo de Vevo se convirtió en un sello de calidad y contribuyó a profesionalizar el videoclip, que volvió a ser una herramienta clave de promoción.",
+        "Sin embargo, el modelo fue perdiendo fuerza. Desde 2018, Vevo funcionaba con una estructura reducida: cerró su página web y su aplicación móvil y concentró toda su distribución en YouTube. El comunicado no detalla los motivos del cierre, aunque el auge de las redes sociales y de los formatos cortos ha cambiado por completo la forma de consumir música en vídeo.",
+        "Su director ejecutivo, Alan Price, destacó el papel de la empresa como espacio de referencia para los vídeos musicales y aseguró que acompañará a empleados y socios durante la transición. Para el público, el cambio será casi invisible: todo el catálogo seguirá disponible en los canales oficiales de los artistas en YouTube."
+      ],
+      "vocab": [
+        {
+          "mot": "la discográfica / el sello",
+          "trad": "la maison de disques / le label"
+        },
+        {
+          "mot": "el consejo de administración",
+          "trad": "le conseil d'administration"
+        },
+        {
+          "mot": "rentabilizar",
+          "trad": "rentabiliser"
+        },
+        {
+          "mot": "perder fuerza",
+          "trad": "s'essouffler, perdre de l'élan"
         },
         {
           "mot": "el auge",
-          "trad": "l'essor, la montée"
+          "trad": "l'essor, la montée en puissance"
         },
         {
-          "mot": "el independentismo",
-          "trad": "le mouvement indépendantiste"
+          "mot": "el comunicado",
+          "trad": "le communiqué"
+        },
+        {
+          "mot": "los socios",
+          "trad": "les partenaires (commerciaux)"
         }
       ]
     }
