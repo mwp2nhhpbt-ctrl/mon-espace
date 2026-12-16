@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-15",
-  "synthese": "En France, le gouvernement Lecornu a survécu à quatre nouvelles motions de censure et a de nouveau utilisé le 49.3 : le budget 2027 pourrait être définitivement adopté vendredi 18 décembre. En Espagne, une cyberattaque contre Redsys, la plateforme qui traite les paiements par carte, aurait exposé les données de centaines de milliers de cartes utilisées pendant le Black Friday, ce qui relance le débat sur la dépendance européenne en matière de paiements. Aux États-Unis, les démocrates confirment leur large victoire aux élections de mi-mandat, et le Congrès accorde 27 milliards de dollars supplémentaires au Pentagone, surtout pour les sous-marins. L'UE veut interdire de visa les étrangers ayant combattu pour la Russie en Ukraine. En sport, le président du Barça révèle avoir refusé 250 millions d'euros du PSG pour Lamine Yamal.",
+  "date": "2026-12-16",
+  "synthese": "En France, le modèle électoral du Grand Continent voit Marine Le Pen toujours favorite pour 2027, mais en net recul (65 %), au profit de David Lisnard. En Espagne, la justice a condamné à plus de 12 ans de prison un ancien ministre de l'Intérieur du PP pour l'affaire « Kitchen », un espionnage policier destiné à protéger le parti, tandis que le projet de « remigration » exigé par Vox fait réagir jusqu'au patronat. Au G20 de Miami, Donald Trump affirme que la Turquie va abandonner ses missiles russes S-400 pour pouvoir acheter des F-35. En Europe, quatre pays commandent pour 2,4 milliards d'euros de missiles Patriot fabriqués en Allemagne, signe d'une défense aérienne qui se relocalise mais reste dépendante des États-Unis. En sport, Manchester United s'enfonce dans la lutte pour le maintien, et côté musique Rosalía annonce un film-concert pour Noël.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,120 +27,122 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Budget 2027 : Lecornu résiste à quatre motions de censure et dégaine deux nouveaux 49.3",
-      "resume": "L'Assemblée nationale a rejeté quatre motions de censure, et le gouvernement a de nouveau engagé sa responsabilité sur le budget de l'État et celui de la Sécurité sociale. Sans majorité, c'est le seul moyen de faire passer les textes : l'adoption définitive pourrait avoir lieu vendredi 18 décembre.",
-      "source": "Toute l'Europe",
+      "titre": "Présidentielle 2027 : Marine Le Pen reste favorite, mais David Lisnard grimpe",
+      "resume": "Selon le modèle électoral du Grand Continent, les chances de victoire de Marine Le Pen sont passées de 73 % à 65 % en une semaine, et celles de David Lisnard de 17 % à 23 %. Le modèle repose sur 20 000 simulations qui tiennent compte des erreurs passées des sondages : la course devient moins jouée d'avance à seize mois du scrutin.",
+      "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/en-une-semaine-les-chances-de-victoire-de-marine-le-pen-ont-chute-de-plus-dun-point-par-jour/"
     },
     {
       "rubrique": "politique",
-      "titre": "Visa, Mastercard, Amex : l'Europe dépend des États-Unis pour payer par carte",
-      "resume": "Une grande partie des paiements par carte en zone euro passe par des réseaux américains. L'article présente les alternatives (la carte CB en France, le système européen Wero, le futur euro numérique) : un enjeu de souveraineté économique très concret.",
-      "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/economie-et-social/mastercard-visa-american-express-comment-les-europeens-dependent-des-etats-unis-pour-leurs-paiements-par-carte/"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Espagne : une cyberattaque contre Redsys expose des données de cartes bancaires",
-      "resume": "Des pirates auraient volé les données (nom, date d'expiration, code CVV) de cartes utilisées pour des achats en ligne entre le Black Friday et le Cyber Monday. Les chiffres varient d'un demi-million à trois millions de cartes ; Redsys affirme qu'aucune fraude n'est constatée pour l'instant.",
+      "titre": "Espagne : un ex-ministre du PP condamné à 12 ans de prison dans l'affaire « Kitchen »",
+      "resume": "La justice espagnole a condamné l'ancien ministre de l'Intérieur Jorge Fernández Díaz et son numéro deux pour avoir espionné l'ex-trésorier du PP afin de récupérer des preuves de la caisse noire du parti. C'est l'un des plus gros scandales politiques espagnols : des policiers et des fonds publics secrets ont été utilisés pour protéger un parti.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
+      "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
       "vo": "es"
     },
     {
-      "rubrique": "geo",
-      "titre": "Mi-mandat américaines : les démocrates signent leur meilleur score depuis 1974",
-      "resume": "Avec 260 sièges à la Chambre et 56 au Sénat, les démocrates contrôlent désormais le Congrès. Pour Donald Trump, cela signifie deux dernières années de mandat beaucoup plus difficiles, et le début de la course pour 2028.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/13/resultats-definitifs-des-elections-de-mi-mandat-les-democrates-obtiennent-leur-meilleur-score-depuis-1974/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Venezuela : l'UE prête à lever les sanctions contre Delcy Rodríguez, le PP espagnol s'y oppose",
-      "resume": "La cheffe de la diplomatie européenne, Kaja Kallas, veut lever ces sanctions pour faciliter la libération de prisonniers politiques. La décision, qui demande l'unanimité, est repoussée jusqu'au changement de gouvernement en Espagne, où le PP de Feijóo s'apprête à prendre le pouvoir.",
+      "rubrique": "politique",
+      "titre": "Espagne : le patronat se moque du projet de « remigration » de Vox",
+      "resume": "Vox exige un plan d'expulsions massives d'étrangers en échange de son soutien au futur gouvernement de Feijóo (PP), que le gouvernement sortant qualifie d'« abominable ». Même le chef du patronat, Antonio Garamendi, ironise en demandant si Vox veut aussi expulser les footballeurs étrangers : les entreprises ont besoin de la main-d'œuvre immigrée.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/ue-afea-feijoo-postura-sanciones-delcy-rodriguez-defiende-levantarlas-facilitar-liberacion-presos_1_13735727.html",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/economia/garamendi-pregunta-si-vox-echar-futbolistas-extranjeros_1_13736948.html",
       "vo": "es"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Budget européen : ce que la France paie et ce qu'elle reçoit",
+      "resume": "Les États membres négocient le budget de l'UE pour 2028-2034. La France est contributrice nette : elle verse plus qu'elle ne reçoit, mais touche beaucoup via la politique agricole commune, ce qui explique pourquoi ce dossier est si sensible à Paris.",
+      "source": "Toute l'Europe",
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/budget-europeen-que-paie-la-france-et-que-recoit-elle-en-retour/"
     },
     {
       "rubrique": "geo",
-      "titre": "« Le multilatéralisme est en état de mort cérébrale »",
-      "resume": "Pour l'IRIS, les guerres se multiplient pendant que l'ONU s'affaiblit et que la légitimité de la Cour pénale internationale est contestée. Autrement dit, les règles communes qui encadraient les relations entre États reculent.",
-      "source": "IRIS",
-      "url": "https://www.iris-france.org/le-multilateralisme-est-en-etat-de-mort-cerebrale/"
+      "titre": "Le G20 s'ouvre à Miami, dans le golf de Trump",
+      "resume": "Le sommet du G20 se tient dans le complexe de Donald Trump à Doral, sans l'Afrique du Sud (non invitée) ni le Premier ministre espagnol, et avec Poutine en visio. Xi Jinping y retrouve Trump pour la quatrième fois de l'année : les deux puissances se parlent plus que jamais, même si aucune grande annonce n'est attendue.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/"
     },
     {
-      "rubrique": "defense",
-      "titre": "États-Unis : 27 milliards de dollars de plus pour le Pentagone, surtout pour les sous-marins",
-      "resume": "La loi de financement provisoire signée par Trump garde l'État fédéral ouvert jusqu'au 19 mars et ajoute 27 milliards pour la défense, dont plus de 22 milliards pour les sous-marins. Le Congrès a en revanche refusé l'argent demandé pour le système de santé militaire.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
-      "vo": "en"
+      "rubrique": "geo",
+      "titre": "Poutine prépare la Russie à vingt-cinq ans de guerre",
+      "resume": "Le parti de Poutine, Russie unie, a publié un « manifeste pour le XXIe siècle » plein de promesses, mais qui ne parle jamais de la fin de la guerre en Ukraine. Pour le Grand Continent, c'est le signe que le Kremlin installe le pays dans un conflit long.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/poutine-prepare-la-russie-a-vingt-cinq-ans-de-guerre/"
     },
     {
-      "rubrique": "defense",
-      "titre": "L'UE veut refuser les visas aux étrangers qui ont combattu pour la Russie",
-      "resume": "Les pays de l'UE devraient refuser les visas Schengen courts aux Russes et aux autres étrangers ayant servi avec l'armée russe en Ukraine depuis 2022. L'objectif : éviter que d'anciens combattants entrent en Europe pour des actions de sabotage ou d'espionnage.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Premier vol pour le Tigre modernisé",
-      "resume": "Le premier prototype de l'hélicoptère de combat Tigre rénové a volé depuis le site d'Airbus Helicopters à Marignane. Cette modernisation doit prolonger la vie de l'appareil, utilisé par la France et l'Espagne.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/le-tigre-fait-peau-neuve/"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Laporta : le Barça a refusé 250 millions d'euros du PSG pour Lamine Yamal",
-      "resume": "Le président du FC Barcelone juge son joueur « sans prix » et raconte aussi comment le club a raté Erling Haaland en 2022, faute d'argent. Une interview qui montre à quel point les finances du Barça pèsent sur ses choix.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50778783/joan-laporta-lamine-yamal-erling-haaland-barcelona",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Manchester City fait appel de sa condamnation pour fraude financière",
-      "resume": "Le procès en appel s'est ouvert à Londres : City avait été reconnu coupable de graves manquements aux règles financières de la Premier League. L'enjeu est énorme, car des sanctions sportives sont possibles.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Formule 1 : Fred Vasseur quitte Ferrari",
-      "resume": "Le Français démissionne de son poste de directeur de l'écurie avec effet immédiat, pour raisons personnelles. Ferrari doit trouver un nouveau patron à quelques mois de la saison 2027.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/12040/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Vevo, la plateforme des clips, va fermer après 17 ans",
-      "resume": "Créée en 2009 par Universal et Sony, Vevo arrête son activité commerciale. Les clips resteront visibles sur les chaînes YouTube officielles des artistes : la fin d'une époque pour le clip musical.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/vevo-cierra/",
+      "rubrique": "geo",
+      "titre": "Venezuela : Delcy Rodríguez menace les entreprises espagnoles",
+      "resume": "La présidente par intérim du Venezuela prévient Feijóo de ne pas « mettre en danger » les investissements des entreprises espagnoles s'il s'oppose à la levée des sanctions européennes contre elle. Un exemple de la façon dont diplomatie et intérêts économiques sont liés.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela_1_13739271.html",
       "vo": "es"
     },
     {
-      "rubrique": "rap",
-      "titre": "Gotye attaque Doechii en justice pour 10 millions de dollars",
-      "resume": "L'auteur de « Somebody That I Used to Know » reproche à la rappeuse l'utilisation d'un sample dans son tube « Anxiety ». Une affaire qui rappelle que les droits sur les samples sont un enjeu financier majeur dans le rap.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/",
+      "rubrique": "defense",
+      "titre": "Quatre pays européens commandent des missiles Patriot fabriqués en Bavière",
+      "resume": "L'agence d'achat de l'OTAN a signé un contrat de 2,42 milliards d'euros pour des intercepteurs Patriot destinés à l'Allemagne, aux Pays-Bas, à l'Espagne et à la Suède, produits dans une nouvelle usine allemande. La production se relocalise en Europe, mais la défense aérienne européenne dépend toujours d'un système américain.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Trump : la Turquie va se débarrasser de ses S-400 russes pour obtenir des F-35",
+      "resume": "Au G20, Donald Trump affirme qu'Ankara a accepté de céder ses systèmes antiaériens russes, ce qui ouvrirait la voie à la vente d'avions F-35. La Turquie, exclue du programme depuis 2019, n'a pas confirmé, et l'Indonésie dément être l'acheteuse.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "L'armée de Terre reçoit déjà ses premiers drones AR3 EVO",
+      "resume": "Tout juste commandés, les drones tactiques AR3 EVO sont déjà livrés pour former les premiers équipages. L'armée française accélère sur les drones, devenus indispensables depuis la guerre en Ukraine.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/larmee-de-terre-deja-a-pied-doeuvre-sur-le-drone-ar3-evo/"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Manchester United lutte contre la relégation, Pochettino envisage deux entraînements par jour",
+      "resume": "Après la défaite contre Crystal Palace, United est englué en bas de tableau de Premier League et son entraîneur pense doubler les séances. En parallèle, les supporters réclament de « remettre à plat » le projet de nouveau stade, faute de confiance dans les dirigeants.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Italie : Adriano Galliani élu président de la fédération à 82 ans",
+      "resume": "L'ancien dirigeant de l'AC Milan sous Berlusconi prend la tête du football italien. Un choix de l'expérience pour diriger un football italien en quête de renouveau.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50781146/ex-milan-ceo-galliani-president-italian-federation-82",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "F1 : Ferrari doit consulter Hamilton pour remplacer Vasseur",
+      "resume": "Après le départ de Fred Vasseur, l'ex-pilote Karun Chandhok estime que Ferrari doit associer Lewis Hamilton au choix du prochain directeur d'équipe. Le septuple champion du monde, arrivé à Maranello en 2025, pèse lourd dans l'équipe.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/12040/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Supreme Magnetic 3 : le retour d'Errol Holden",
-      "resume": "L'Abcdr du Son chronique le nouveau disque de ce protégé de Roc Marciano, aux productions très cinématographiques. Un hommage au Harlem d'autrefois pour les amateurs de rap new-yorkais.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/chroniques/supreme-magnetic-3/"
+      "titre": "J. Cole termine sa tournée devant 75 000 personnes à Johannesburg",
+      "resume": "La dernière date du « The Fall-Off Tour » a réuni environ 75 000 fans en Afrique du Sud, un record pour le rappeur. Le signe que le rap américain remplit désormais des stades sur tous les continents.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/j-cole-the-fall-off-tour-finale-johannesburg/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Rosalía sort un film-concert de sa tournée « Lux » le 24 décembre",
+      "resume": "Tourné à Miami en septembre et produit par Amazon Music, le film sera diffusé gratuitement sur Twitch le 25 décembre au matin, puis sur Prime Video. La chanteuse espagnole, cinq fois récompensée aux Latin Grammys, continue de faire vivre son album par tous les canaux.",
+      "source": "Mondo Sonoro",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/rosalia-pelicula-concierto-lux/",
+      "vo": "es"
     }
   ],
   "lecture": [
@@ -148,85 +150,85 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Stopgap bill gives the Pentagon an extra $27 billion, mostly for submarines",
-      "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+      "titre": "Europe orders $2.6 billion of Patriot missiles – made in Germany",
+      "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
       "texte": [
-        "The US government will stay open until 19 March. On Friday, President Donald Trump signed a continuing resolution, a temporary funding law that Congress passes when it fails to agree on a full budget before the fiscal year starts on 1 October. Normally, such a law simply keeps spending at current levels. This one, however, includes an extra $27 billion for the Department of Defense.",
-        "The White House had asked lawmakers for more than $30.8 billion to keep 22 weapons programmes on schedule, arguing that delays would make them more expensive. Congress approved most of the money, but for fewer programmes. By far the biggest winner is the Navy's shipbuilding budget: more than $22 billion will go to submarines, including $8.1 billion for the new Columbia-class ballistic missile submarine and $13.2 billion for two additional Virginia-class attack submarines.",
-        "The bill also funds long-range missiles, a fifth Ford-class aircraft carrier and $2 billion for cybersecurity and artificial intelligence. On the other hand, lawmakers refused the $3.45 billion requested for the military health system, which covers soldiers and their families. The White House warns of a $2.7 billion shortfall next year if the gap is not filled.",
-        "The real battle is still ahead. The House of Representatives is working on a defence spending bill worth about $1.07 trillion, while the Senate has proposed $1.1 trillion. Both chambers must now agree on a final text before the March deadline, or pass yet another stopgap measure. For defence companies, this uncertainty makes long-term planning difficult."
+        "NATO's procurement agency has awarded a €2.42 billion ($2.6 billion) contract for Patriot GEM-T interceptor missiles on behalf of four European countries: Germany, the Netherlands, Spain and Sweden. The deal, announced on 15 December, is the first order placed under a new five-year framework agreement that allows allies to buy the missiles on standardised terms.",
+        "The contract went to COMLOG, a German joint venture owned in equal parts by the American defence giant Raytheon and MBDA Deutschland. For decades, the company mainly handled maintenance and logistics for Patriot missiles. Now it is moving into manufacturing: the interceptors will be built at a new plant in Schrobenhausen, in Bavaria. Neither the number of missiles nor the delivery schedule has been disclosed.",
+        "The head of the NATO agency said the award showed the alliance's commitment to strengthening the industrial base of its European members. Since Russia's full-scale invasion of Ukraine, demand for air-defence missiles has soared, and stockpiles across Europe have been drained by deliveries to Kyiv. In 2024, the same consortium had already won a deal worth up to $5.6 billion for as many as 1,000 missiles.",
+        "Yet the order also highlights a strategic dilemma. Even if production is relocated to German soil, Europe's air defence still relies heavily on a single system designed in the United States. The partners have not said what share of each missile will actually be made in Europe. For governments that talk about 'strategic autonomy', buying American technology built locally is a compromise: faster than developing a new system, but it leaves Washington with considerable leverage."
       ],
       "vocab": [
         {
-          "mot": "a stopgap bill / a continuing resolution",
-          "trad": "une loi de financement provisoire"
+          "mot": "to award a contract",
+          "trad": "attribuer un contrat"
         },
         {
-          "mot": "lawmakers",
-          "trad": "les législateurs, les parlementaires"
+          "mot": "procurement agency",
+          "trad": "agence d'achats (d'armement)"
         },
         {
-          "mot": "to keep on schedule",
-          "trad": "tenir le calendrier prévu"
+          "mot": "framework agreement",
+          "trad": "accord-cadre"
         },
         {
-          "mot": "shipbuilding",
-          "trad": "la construction navale"
+          "mot": "joint venture",
+          "trad": "coentreprise"
         },
         {
-          "mot": "a shortfall",
-          "trad": "un manque, un déficit de financement"
+          "mot": "to disclose",
+          "trad": "révéler, rendre public"
         },
         {
-          "mot": "the fiscal year",
-          "trad": "l'exercice budgétaire"
+          "mot": "stockpiles",
+          "trad": "stocks, réserves"
         },
         {
-          "mot": "a deadline",
-          "trad": "une date limite, une échéance"
+          "mot": "leverage",
+          "trad": "moyen de pression"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après ESPN",
-      "titre": "Barcelona turned down €250 million for Lamine Yamal, says Laporta",
-      "url": "https://www.espn.com/soccer/story/_/id/50778783/joan-laporta-lamine-yamal-erling-haaland-barcelona",
+      "rubrique": "defense",
+      "source": "Rédigé d'après Defense News (Reuters)",
+      "titre": "Trump says Turkey will give up its Russian S-400s to get F-35 jets",
+      "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
       "texte": [
-        "Barcelona president Joan Laporta has revealed that the club rejected a staggering €250 million offer from Paris Saint-Germain for Lamine Yamal three or four years ago. Speaking to the Italian newspaper Tuttosport, Laporta described the 19-year-old winger as \"priceless\" and explained that selling him would have forced Barça to find a replacement of the same level, which is almost impossible.",
-        "The figures explain why. Since making his debut at just 15 in 2023, Yamal has scored 64 goals and provided 60 assists in 170 games. He won the European Championship in 2024 and the World Cup in 2026, and he recently overtook Kylian Mbappé as the top-scoring teenager in Champions League history. A product of La Masia, the club's famous academy, he now wears Lionel Messi's number 10 shirt. Laporta, however, refused to call him \"the new Messi\", insisting that Messi remains the greatest of all time.",
-        "The president also looked back on a deal that got away. In the summer of 2022, Barcelona wanted to sign Erling Haaland, then at Borussia Dortmund, and the player's agent was in favour of the move. But the club's finances were \"extremely delicate\" at the time, and Manchester City's financial muscle made the difference.",
-        "These comments show the balancing act Barcelona faces: the club is still recovering from heavy debts, yet it wants to keep its best young players and compete with richer rivals. Turning down a record offer was a sporting decision, but also a bet on Yamal's future value."
+        "Speaking to reporters at the G20 summit at his Doral resort near Miami, President Donald Trump said on Monday that Turkey had agreed to a deal to get rid of its Russian-made S-400 air-defence systems. According to Trump, this would pave the way for a long-awaited sale of American F-35 stealth fighters to Ankara. He said Turkey wanted 'a lot' of the jets and that negotiations were under way, but he refused to say which country would receive the Russian systems.",
+        "Turkey bought the S-400s from Moscow in 2019, a decision that caused a deep crisis inside NATO. Washington argued that operating a Russian system alongside the F-35 could expose the aircraft's secrets. It imposed sanctions on its ally and expelled Turkey from the F-35 programme, in which Turkish companies were manufacturing parts. Two US laws still block any sale as long as Turkey possesses the missiles.",
+        "Ankara has not confirmed the deal. The Turkish Foreign Ministry did not comment, although President Erdogan's office said he was pleased with the progress towards Turkey's return to the F-35 programme. Relations between the two largest armies in NATO have warmed recently, largely thanks to the personal rapport between Trump and Erdogan.",
+        "The question of where the S-400s would go remains open. A Bloomberg report claimed they were being transferred to Indonesia, but Jakarta's defence ministry quickly denied it, saying it had no plan to buy the system. For Turkey, the stakes are high: rejoining the F-35 programme would modernise its air force and could restore lucrative industrial contracts."
       ],
       "vocab": [
         {
-          "mot": "to turn down",
-          "trad": "refuser, décliner"
+          "mot": "to get rid of",
+          "trad": "se débarrasser de"
         },
         {
-          "mot": "staggering",
-          "trad": "colossal, stupéfiant"
+          "mot": "to pave the way for",
+          "trad": "ouvrir la voie à"
         },
         {
-          "mot": "priceless",
-          "trad": "inestimable, qui n'a pas de prix"
+          "mot": "long-awaited",
+          "trad": "très attendu"
         },
         {
-          "mot": "to overtake",
-          "trad": "dépasser"
+          "mot": "under way",
+          "trad": "en cours"
         },
         {
-          "mot": "a deal that got away",
-          "trad": "une affaire qui a échappé (au club)"
+          "mot": "to expel",
+          "trad": "exclure, expulser"
         },
         {
-          "mot": "financial muscle",
-          "trad": "la puissance financière"
+          "mot": "rapport",
+          "trad": "bonne entente, relation"
         },
         {
-          "mot": "a balancing act",
-          "trad": "un exercice d'équilibriste"
+          "mot": "lucrative",
+          "trad": "rentable, lucratif"
         }
       ]
     },
@@ -234,42 +236,42 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Un ciberataque contra Redsys pone en riesgo los datos de miles de tarjetas",
-      "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
+      "titre": "Condenado a doce años el exministro del Interior del PP por la operación Kitchen",
+      "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
       "texte": [
-        "Redsys, la empresa que gestiona buena parte de los pagos con tarjeta en España, ha sufrido un ciberataque que habría permitido a unos delincuentes hacerse con los datos de cientos de miles de tarjetas de crédito. Según la información publicada por El Confidencial y recogida por elDiario.es, los datos llevan en manos de los ciberdelincuentes desde finales de noviembre.",
-        "Las tarjetas afectadas son las que se utilizaron para compras por internet entre el 27 y el 30 de noviembre, es decir, entre el Black Friday y el Cyber Monday, el periodo de mayor actividad del comercio electrónico de todo el año. Los atacantes habrían obtenido el nombre completo de los titulares, la fecha de caducidad de las tarjetas y el código de seguridad CVV, suficientes para realizar compras fraudulentas en algunas tiendas en línea.",
-        "La magnitud del robo todavía no está clara: las cifras oscilan entre al menos medio millón y hasta tres millones de tarjetas, según las fuentes consultadas. Por su parte, Redsys sostiene que, por ahora, no consta ningún fraude asociado y que ha notificado el incidente a los organismos competentes.",
-        "El caso llega en un momento delicado. En Europa se debate cada vez más sobre la seguridad y la soberanía de los sistemas de pago, muy dependientes de redes estadounidenses como Visa y Mastercard. Para los consumidores, la recomendación habitual en estos casos es vigilar los movimientos de la cuenta y avisar al banco ante cualquier cargo sospechoso."
+        "La Audiencia Nacional ha condenado este martes a 12 años y tres meses de cárcel al exministro del Interior Jorge Fernández Díaz y a su antiguo secretario de Estado de Seguridad, Francisco Martínez, por la llamada operación Kitchen. Los jueces les consideran responsables de delitos de revelación de secretos, encubrimiento y malversación de fondos públicos.",
+        "Según la sentencia, la cúpula policial del Ministerio del Interior, durante el Gobierno de Mariano Rajoy, puso en marcha en 2013 una operación para arrebatar a Luis Bárcenas, extesorero del PP, las pruebas que podían incriminar al partido en el caso Gürtel. Todo empezó cuando se publicaron los 'papeles de Bárcenas', una contabilidad paralela de donativos en efectivo.",
+        "Para conseguirlo, la policía captó como confidente al chófer de Bárcenas, Sergio Ríos, que cobró 2.000 euros al mes de los fondos reservados del ministerio durante dos años. En octubre de 2013, el chófer y un comisario copiaron el contenido de dos teléfonos y una tableta del extesorero. El tribunal subraya además que el investigador que dirigía las pesquisas sobre la caja B del PP fue apartado de su trabajo.",
+        "El excomisario José Manuel Villarejo y otros dos mandos policiales han sido condenados a casi 12 años, mientras que cuatro agentes han quedado absueltos. Los jueces, sin embargo, descartaron la existencia de una organización criminal. La Fiscalía pedía 15 años, pero las penas se han reducido por dilaciones indebidas. La sentencia todavía puede recurrirse. El mismo día, el líder del PP, Alberto Núñez Feijóo, recordó que las decisiones judiciales se respetan y pueden recurrirse."
       ],
       "vocab": [
         {
-          "mot": "la pasarela de pago",
-          "trad": "la plateforme de paiement"
+          "mot": "la malversación de fondos públicos",
+          "trad": "le détournement de fonds publics"
         },
         {
-          "mot": "hacerse con",
-          "trad": "s'emparer de, obtenir"
+          "mot": "la cúpula",
+          "trad": "la direction, les hauts responsables"
         },
         {
-          "mot": "el titular (de una tarjeta)",
-          "trad": "le titulaire (d'une carte)"
+          "mot": "arrebatar",
+          "trad": "arracher, s'emparer de"
         },
         {
-          "mot": "la fecha de caducidad",
-          "trad": "la date d'expiration"
+          "mot": "los fondos reservados",
+          "trad": "les fonds secrets"
         },
         {
-          "mot": "oscilar entre",
-          "trad": "varier entre, osciller entre"
+          "mot": "las pesquisas",
+          "trad": "l'enquête, les investigations"
         },
         {
-          "mot": "no consta",
-          "trad": "il n'y a pas trace de, rien n'indique"
+          "mot": "absuelto",
+          "trad": "acquitté"
         },
         {
-          "mot": "un cargo sospechoso",
-          "trad": "un débit suspect"
+          "mot": "recurrir una sentencia",
+          "trad": "faire appel d'un jugement"
         }
       ]
     },
@@ -277,42 +279,42 @@
       "langue": "es",
       "rubrique": "rap",
       "source": "Rédigé d'après Mondo Sonoro",
-      "titre": "Vevo cierra tras diecisiete años: el fin de una era del videoclip",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/vevo-cierra/",
+      "titre": "Rosalía estrenará en Nochebuena la película-concierto de su gira «Lux»",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/rosalia-pelicula-concierto-lux/",
       "texte": [
-        "Vevo, la plataforma de videoclips creada por las grandes discográficas, dejará de operar comercialmente. Su consejo de administración ha anunciado el cierre definitivo de sus actividades comerciales y de gestión de vídeos, lo que pone fin a una trayectoria de diecisiete años en la industria musical.",
-        "La empresa nació en 2009 de la mano de Universal Music Group y Sony Music, con un objetivo claro: difundir los videoclips de los grandes sellos y artistas internacionales y, sobre todo, rentabilizarlos gracias a la publicidad. Durante los primeros años del streaming, el logotipo de Vevo se convirtió en un sello de calidad y contribuyó a profesionalizar el videoclip, que volvió a ser una herramienta clave de promoción.",
-        "Sin embargo, el modelo fue perdiendo fuerza. Desde 2018, Vevo funcionaba con una estructura reducida: cerró su página web y su aplicación móvil y concentró toda su distribución en YouTube. El comunicado no detalla los motivos del cierre, aunque el auge de las redes sociales y de los formatos cortos ha cambiado por completo la forma de consumir música en vídeo.",
-        "Su director ejecutivo, Alan Price, destacó el papel de la empresa como espacio de referencia para los vídeos musicales y aseguró que acompañará a empleados y socios durante la transición. Para el público, el cambio será casi invisible: todo el catálogo seguirá disponible en los canales oficiales de los artistas en YouTube."
+        "Rosalía cierra el año con un regalo para sus seguidores: el 24 de diciembre estrenará una película-concierto que documenta la gira de «Lux», el disco que publicó en 2025. El proyecto está producido por Amazon Music y ya se puede ver un tráiler en las redes.",
+        "La película se rodó en septiembre de 2026 en el Kaseya Center de Miami, una de las grandes salas que la artista catalana llenó durante su gira mundial. Habrá dos maneras de verla. La primera, gratuita: una retransmisión en directo en Twitch a partir de las seis de la mañana del 25 de diciembre, hora peninsular, sin necesidad de tener una cuenta de Amazon. La segunda, bajo demanda en Prime Video.",
+        "La estrategia confirma una tendencia de la industria musical: las plataformas de streaming ya no solo venden canciones, sino experiencias completas. Grabar un concierto, convertirlo en película y distribuirlo a escala mundial permite seguir rentabilizando un álbum mucho después de su lanzamiento.",
+        "Rosalía domina esta lógica. Desde que terminó la gira, ha mantenido vivo «Lux» con una lista de reproducción de mil canciones en Spotify, un texto publicado en Substack y una actuación en la redacción de The New York Times para su pódcast. Además, triunfó en los Latin Grammy, donde se llevó cinco premios. Para una artista que mezcla flamenco, pop y música electrónica, el formato audiovisual es también una forma de mostrar todo el trabajo escénico que hay detrás de cada concierto: coreografías, vestuario e iluminación. A sus seguidores, en España y en América Latina, solo les queda esperar a Nochebuena."
       ],
       "vocab": [
         {
-          "mot": "la discográfica / el sello",
-          "trad": "la maison de disques / le label"
+          "mot": "estrenar",
+          "trad": "sortir, présenter en avant-première"
         },
         {
-          "mot": "el consejo de administración",
-          "trad": "le conseil d'administration"
+          "mot": "Nochebuena",
+          "trad": "le réveillon de Noël (24 décembre)"
+        },
+        {
+          "mot": "rodar (se rodó)",
+          "trad": "tourner (un film)"
+        },
+        {
+          "mot": "la retransmisión en directo",
+          "trad": "la diffusion en direct"
+        },
+        {
+          "mot": "bajo demanda",
+          "trad": "à la demande"
         },
         {
           "mot": "rentabilizar",
           "trad": "rentabiliser"
         },
         {
-          "mot": "perder fuerza",
-          "trad": "s'essouffler, perdre de l'élan"
-        },
-        {
-          "mot": "el auge",
-          "trad": "l'essor, la montée en puissance"
-        },
-        {
-          "mot": "el comunicado",
-          "trad": "le communiqué"
-        },
-        {
-          "mot": "los socios",
-          "trad": "les partenaires (commerciaux)"
+          "mot": "llevarse un premio",
+          "trad": "remporter un prix"
         }
       ]
     }

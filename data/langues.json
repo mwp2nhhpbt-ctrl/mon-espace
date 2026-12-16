@@ -1,287 +1,289 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "en": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Payer et se faire payer à l'international : invoice, wire transfer, letter of credit…",
+      "type": "Orthographe et prononciation",
+      "titre": "Un mot, deux accents : an EXport / to exPORT, an INcrease / to inCREASE",
       "explication": [
-        "En commerce international, une vente n'est réussie que lorsque l'argent est **encaissé**. Aujourd'hui, le vocabulaire du **paiement** : la facture, le virement, l'acompte, le retard de paiement. C'est exactement ce que tu manipuleras en stage dans un service export (et c'est lié à l'actu : la cyberattaque contre Redsys en Espagne).",
-        "Les bases : **an invoice** (une facture) que l'on **issues** ou **sends** (émet), **a wire transfer / a bank transfer** (un virement), **a down payment** (un acompte, souvent 30 % à la commande). Attention au faux ami : **a facture** n'existe pas, et **to charge** veut dire *facturer/débiter*, pas *charger* un camion (*to load*).",
-        "Pour sécuriser une vente à l'export, on utilise souvent **a letter of credit** (une lettre de crédit, ou crédit documentaire) : la banque de l'acheteur garantit le paiement si le vendeur présente les bons documents d'expédition. Quand le client ne paie pas à temps, la facture est **overdue** (en retard, impayée) et on envoie **a reminder** (une relance).",
-        "Expressions utiles : **payment is due on…** (le paiement est exigible le…), **to settle an invoice** (régler une facture), **within 30 days** (sous 30 jours). Prononciation : *invoice* se dit **IN-voïce**, accent sur la première syllabe."
+        "En anglais, beaucoup de mots de deux syllabes s'écrivent pareil mais **changent d'accent tonique** selon qu'ils sont **nom** ou **verbe**. C'est exactement le vocabulaire du commerce : *export, import, increase, decrease, record, produce, contract, permit…* Si tu mets l'accent au mauvais endroit, ton interlocuteur comprend, mais ton anglais sonne « français ».",
+        "La règle : **nom = accent sur la 1re syllabe**, **verbe = accent sur la 2e**. *Our main **EX**port is cheese* (nom) ↔ *We ex**PORT** cheese to Canada* (verbe). *There was an **IN**crease in sales* ↔ *Sales in**CREASE** every year*. Même chose avec **RE**cord / re**CORD**, **PRO**duce (les produits frais) / pro**DUCE** (produire), **CON**tract / con**TRACT**.",
+        "Astuce de prononciation : la syllabe **non accentuée** se réduit souvent en un petit son neutre « eu » (le *schwa*). *To record* se dit à peu près « ri-**KORD** », alors que *a record* se dit « **RÈ**-keurd ». C'est ce contraste fort/faible qui donne le rythme de l'anglais.",
+        "Pour l'oral (ta difficulté), entraîne-toi en **exagérant** l'accent au début, puis lisse. Et quand tu doutes : demande-toi si le mot est précédé de *a / the / our* (nom → 1re syllabe) ou de *to / we / they* (verbe → 2e syllabe)."
       ],
       "exemples": [
         {
-          "vo": "Please find attached our invoice for the last shipment.",
-          "fr": "Veuillez trouver ci-joint notre facture pour le dernier envoi."
+          "vo": "Wine is our biggest export, and we export it to twelve countries.",
+          "fr": "Le vin est notre principale exportation, et nous l'exportons vers douze pays."
         },
         {
-          "vo": "We require a 30% down payment when you place the order.",
-          "fr": "Nous demandons un acompte de 30 % lors de la commande."
+          "vo": "Prices will increase in January, after a small increase last year.",
+          "fr": "Les prix vont augmenter en janvier, après une légère hausse l'an dernier."
         },
         {
-          "vo": "The payment will be made by wire transfer within 30 days.",
-          "fr": "Le paiement sera effectué par virement sous 30 jours."
+          "vo": "Could you record the meeting? We need a record of the decisions.",
+          "fr": "Peux-tu enregistrer la réunion ? Nous avons besoin d'une trace des décisions."
         },
         {
-          "vo": "This invoice is now two weeks overdue.",
-          "fr": "Cette facture a maintenant deux semaines de retard."
+          "vo": "This region produces excellent fresh produce.",
+          "fr": "Cette région produit d'excellents produits frais."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment dit-on « une facture » en anglais ?",
+          "question": "« We export cheese to Canada. » Où est l'accent sur export ?",
           "choix": [
-            "a bill of lading",
-            "an invoice",
-            "a receipt"
+            "EX-port",
+            "ex-PORT",
+            "Sur les deux syllabes"
           ],
           "reponse": 1,
-          "explication": "An invoice = une facture. A receipt = un reçu (déjà vu), a bill of lading = un connaissement (document de transport maritime)."
-        },
-        {
-          "type": "trou",
-          "phrase": "We require a 30% ___ (acompte) before production starts.",
-          "reponse": [
-            "down payment",
-            "deposit"
-          ],
-          "explication": "A down payment (ou a deposit) = un acompte versé avant la livraison."
+          "explication": "Ici, export est un verbe (we export) : accent sur la 2e syllabe, ex-PORT."
         },
         {
           "type": "qcm",
-          "question": "« Cette facture est impayée depuis un mois. »",
+          "question": "« There was a sharp increase in sales. » Comment prononcer increase ?",
           "choix": [
-            "This invoice is one month overdue.",
-            "This invoice is one month overpaid.",
-            "This invoice is one month overtime."
+            "IN-crease",
+            "in-CREASE",
+            "in-crea-SE"
           ],
           "reponse": 0,
-          "explication": "Overdue = en retard (de paiement). Overpaid = trop payé, overtime = heures sup."
+          "explication": "Après « a sharp », increase est un nom : accent sur la 1re syllabe, IN-crease."
         },
         {
           "type": "trou",
-          "phrase": "Could you please ___ (régler) the invoice by Friday?",
+          "phrase": "Please don't forget to ___ (enregistrer) the video call with the client.",
           "reponse": [
-            "settle",
-            "pay"
+            "record"
           ],
-          "explication": "To settle an invoice = régler une facture (plus professionnel que « to pay »)."
+          "explication": "To record (verbe) = enregistrer, prononcé re-CORD. A record (nom) = un enregistrement, un record, prononcé RE-cord."
         },
         {
           "type": "qcm",
-          "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
+          "question": "« The factory will produce 500 units a day. » Comment dit-on produce ?",
           "choix": [
-            "a wire transfer",
-            "a letter of credit",
-            "a purchase order"
+            "PRO-duce",
+            "pro-DUCE",
+            "PRO-duct"
           ],
           "reponse": 1,
-          "explication": "A letter of credit (crédit documentaire) sécurise le paiement. A purchase order = un bon de commande."
+          "explication": "Will produce = verbe, donc pro-DUCE. Le nom PRO-duce désigne les produits frais (fruits et légumes)."
         },
         {
           "type": "ordre",
-          "fr": "Le paiement sera effectué par virement",
+          "fr": "Nous importons du café et nous exportons du vin",
           "mots": [
-            "transfer",
-            "will",
-            "The",
-            "made",
-            "payment",
-            "by",
-            "be",
-            "wire"
+            "export",
+            "coffee",
+            "We",
+            "wine",
+            "and",
+            "import"
           ],
-          "reponse": "The payment will be made by wire transfer"
+          "reponse": "We import coffee and export wine"
+        },
+        {
+          "type": "ordre",
+          "fr": "Il y a eu une hausse des ventes ce mois-ci",
+          "mots": [
+            "sales",
+            "an",
+            "this",
+            "There",
+            "in",
+            "increase",
+            "month",
+            "was"
+          ],
+          "reponse": "There was an increase in sales this month"
         }
       ]
     },
     "mots": [
       {
-        "mot": "an invoice",
-        "trad": "une facture",
-        "exemple": "We will send you the invoice as soon as the goods are shipped."
+        "mot": "a trade fair",
+        "trad": "un salon professionnel",
+        "exemple": "We met three new distributors at the trade fair in Cologne."
       },
       {
-        "mot": "a wire transfer",
-        "trad": "un virement bancaire",
-        "exemple": "The customer paid by wire transfer this morning."
+        "mot": "a tariff",
+        "trad": "un droit de douane",
+        "exemple": "The new tariff on steel will make our products more expensive in the US."
       },
       {
-        "mot": "a down payment",
-        "trad": "un acompte",
-        "exemple": "A 30% down payment is required with every order."
+        "mot": "lead time",
+        "trad": "le délai de livraison / de production",
+        "exemple": "Our lead time is usually four weeks after the order."
       },
       {
-        "mot": "a letter of credit",
-        "trad": "une lettre de crédit, un crédit documentaire",
-        "exemple": "For new clients abroad, we only accept payment by letter of credit."
+        "mot": "a stakeholder",
+        "trad": "une partie prenante",
+        "exemple": "All the stakeholders must approve the project before January."
       },
       {
-        "mot": "overdue",
-        "trad": "en retard (de paiement), impayé",
-        "exemple": "Three invoices are overdue, so we must send a reminder."
+        "mot": "a backlog",
+        "trad": "un retard accumulé, des commandes en attente",
+        "exemple": "We have a backlog of orders because of the strike."
       }
     ],
     "oral": {
       "repeter": [
-        "Please find attached our invoice.",
-        "We require a thirty percent down payment.",
-        "This invoice is two weeks overdue."
+        "Our main EXport is wine, and we exPORT it to Asia.",
+        "There was an INcrease in sales, and prices will inCREASE.",
+        "Could you reCORD the meeting? We need a REcord."
       ],
-      "question": "You work in the export department of a French company. A client in Canada has not paid an invoice. How would you explain the situation to your manager, and what would you do?",
-      "aide": "Utilise au moins trois mots du jour : invoice, overdue, wire transfer, down payment… Structure simple : le problème (« The client hasn't paid… »), depuis quand (« It's two weeks overdue »), ta solution (« I will send a reminder and… »). Parle 45 secondes et prononce bien IN-voïce."
+      "question": "Imagine you present your company at a trade fair. What do you export, to which countries, and how have your sales changed this year?",
+      "aide": "Utilise au moins trois paires de la leçon (export/to export, increase/to increase…) en exagérant l'accent : nom = 1re syllabe, verbe = 2e. Ajoute un mot du jour (trade fair, lead time, tariff). Parle 45 secondes, lentement, et enregistre-toi pour vérifier les accents."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire au service export d'une biscuiterie bretonne. Un client irlandais, Mr O'Brien, n'a pas réglé la facture n° 2026-118, qui a trois semaines de retard. Écris-lui un e-mail de relance poli de 80 à 100 mots : rappelle le montant et la date d'échéance, propose de payer par virement et demande-lui de confirmer la date de paiement.",
+      "sujet": "Tu es stagiaire dans une entreprise bretonne de produits de la mer. Après un salon professionnel à Londres, écris un court e-mail (80 à 100 mots) à un acheteur britannique rencontré sur le stand : remercie-le, présente ce que l'entreprise exporte, indique le délai de livraison et propose un appel la semaine prochaine.",
       "mots_imposes": [
-        "an invoice",
-        "overdue",
-        "a wire transfer"
+        "trade fair",
+        "lead time",
+        "export"
       ],
-      "conseils": "Reste poli et factuel : « We would like to remind you that… », « According to our records, invoice no. 2026-118 is now three weeks overdue ». Termine par une demande claire : « Could you please confirm the payment date? » puis « Kind regards, »."
+      "conseils": "Commence par « Dear Mr/Ms… » et « It was a pleasure to meet you at… ». Utilise export une fois comme nom (our exports) et une fois comme verbe (we export). Termine par « I look forward to hearing from you. » Relis-toi en prononçant à voix haute les mots de la leçon."
     }
   },
   "es": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Cobrar y pagar en el comercio exterior : la factura, la transferencia, el anticipo…",
+      "type": "Orthographe et prononciation",
+      "titre": "¿Lleva tilde? Agudas, llanas y esdrújulas : factura, almacén, económico",
       "explication": [
-        "Même thème qu'en anglais, version espagnole : **cobrar** (encaisser, se faire payer) et **pagar** (payer). Attention, c'est la paire la plus importante du jour : *cobrar una factura* = encaisser une facture, *pagar una factura* = la régler. Et à la caisse, *¿me cobra?* veut dire « je peux payer ? ».",
-        "Les bases : **la factura** (la facture), que l'on **emite** (émet), **la transferencia bancaria** (le virement), **el anticipo** (l'acompte), **la fecha de vencimiento** (la date d'échéance). Quand un client ne paie pas, on parle d'**impago** (impayé) et le client est **moroso** (mauvais payeur).",
-        "À l'export, pour se protéger, on utilise **la carta de crédito** (ou *crédito documentario*) : la banque garantit le paiement contre les documents d'expédition. On envoie aussi **un recordatorio de pago** (une relance) quand la facture est **vencida** (échue).",
-        "Expressions utiles : **a 30 días** (à 30 jours), **abonar** (verser, régler : *abonaremos el importe*), **el importe** (le montant). Avec ton niveau, vise la précision : dis *el importe de la factura* plutôt que *el precio de la factura*."
+        "Mercredi dernier, tu as vu la **tilde diacrítica** (él/el, sí/si). Aujourd'hui, la règle générale, celle qui explique pourquoi on écrit *almacén* mais *almacenes*, *dólar* mais *factura*. Tout dépend de **la syllabe accentuée** (la *sílaba tónica*) et de **la dernière lettre** du mot.",
+        "**Agudas** (accent sur la dernière syllabe) : tilde seulement si le mot finit par **voyelle, n ou s**. *Almacén, también, exportación, café* ; mais *papel, ciudad, comercial* sans tilde. **Llanas** (avant-dernière syllabe, les plus fréquentes) : c'est l'inverse, tilde seulement si le mot **ne finit pas** par voyelle, n ou s. *Dólar, fácil, difícil, césped* ; mais *factura, mercado, precio, pedidos* sans tilde.",
+        "**Esdrújulas** (accent sur l'avant-avant-dernière syllabe) : **toujours une tilde**. *Económico, número, teléfono, logística, cláusula, crédito*. C'est la règle la plus simple, et la plus utile dans le vocabulaire économique.",
+        "Le piège des pluriels : la syllabe accentuée ne bouge pas, mais le mot change de catégorie. *Almacén* (aguda en -n, tilde) → *almacenes* (llana en -s, pas de tilde). *Examen* (llana en -n, pas de tilde) → *exámenes* (esdrújula, tilde). *Exportación* → *exportaciones*."
       ],
       "exemples": [
         {
-          "vo": "Le adjuntamos la factura correspondiente al último envío.",
-          "fr": "Nous vous joignons la facture correspondant au dernier envoi."
+          "vo": "El almacén de Valencia está lleno; necesitamos dos almacenes más.",
+          "fr": "L'entrepôt de Valence est plein ; nous avons besoin de deux entrepôts de plus."
         },
         {
-          "vo": "Pedimos un anticipo del 30 % al hacer el pedido.",
-          "fr": "Nous demandons un acompte de 30 % à la commande."
+          "vo": "Envíame el número de pedido y la factura, por favor.",
+          "fr": "Envoie-moi le numéro de commande et la facture, s'il te plaît."
         },
         {
-          "vo": "El pago se realizará por transferencia bancaria a 30 días.",
-          "fr": "Le paiement sera effectué par virement à 30 jours."
+          "vo": "La situación económica no es fácil para los exportadores.",
+          "fr": "La situation économique n'est pas facile pour les exportateurs."
         },
         {
-          "vo": "La factura venció hace dos semanas y todavía no la hemos cobrado.",
-          "fr": "La facture est échue depuis deux semaines et nous ne l'avons toujours pas encaissée."
+          "vo": "El precio está en dólares y la cláusula de pago es muy clara.",
+          "fr": "Le prix est en dollars et la clause de paiement est très claire."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Nous n'avons pas encore encaissé la facture. »",
+          "question": "Quel mot est mal orthographié ?",
           "choix": [
-            "Todavía no hemos pagado la factura.",
-            "Todavía no hemos cobrado la factura.",
-            "Todavía no hemos cargado la factura."
+            "almacén",
+            "factúra",
+            "económico"
           ],
           "reponse": 1,
-          "explication": "Cobrar = encaisser (côté vendeur). Pagar = payer (côté acheteur)."
-        },
-        {
-          "type": "trou",
-          "phrase": "Pedimos un ___ (acompte) del 30 % antes de empezar la producción.",
-          "reponse": [
-            "anticipo",
-            "adelanto"
-          ],
-          "explication": "El anticipo (ou el adelanto) = l'acompte."
+          "explication": "Factura est une llana qui finit par une voyelle : pas de tilde. Almacén (aguda en -n) et económico (esdrújula) en portent une."
         },
         {
           "type": "qcm",
-          "question": "Un client qui paie systématiquement en retard est…",
+          "question": "Pourquoi « dólar » porte-t-il une tilde ?",
           "choix": [
-            "un cliente moroso",
-            "un cliente vencido",
-            "un cliente caducado"
+            "C'est une aguda qui finit par -r",
+            "C'est une llana qui ne finit ni par voyelle, ni par n, ni par s",
+            "C'est une esdrújula"
           ],
-          "reponse": 0,
-          "explication": "Moroso = mauvais payeur. Vencido s'emploie pour la facture (échue), pas pour la personne."
+          "reponse": 1,
+          "explication": "DÓ-lar : accent sur l'avant-dernière syllabe (llana) et fin en -r, donc tilde obligatoire."
         },
         {
           "type": "trou",
-          "phrase": "El ___ (montant) total de la factura es de 4.500 euros.",
+          "phrase": "La empresa ha alquilado dos ___ (almacén, au pluriel) cerca del puerto.",
           "reponse": [
-            "importe"
+            "almacenes"
           ],
-          "explication": "El importe = le montant (d'une facture, d'un paiement)."
+          "explication": "Almacenes devient une llana terminée par -s : la tilde disparaît."
+        },
+        {
+          "type": "trou",
+          "phrase": "¿Me puedes dar el ___ (numéro) de teléfono del proveedor?",
+          "reponse": [
+            "número"
+          ],
+          "explication": "NÚ-me-ro est une esdrújula : elle porte toujours une tilde."
         },
         {
           "type": "qcm",
-          "question": "Comment dit-on « la date d'échéance » ?",
+          "question": "Quel est le bon pluriel de « exportación » ?",
           "choix": [
-            "la fecha de caducidad",
-            "la fecha de vencimiento",
-            "la fecha de entrega"
+            "exportaciónes",
+            "exportaciones",
+            "exportacíones"
           ],
           "reponse": 1,
-          "explication": "La fecha de vencimiento = date d'échéance d'un paiement. Caducidad = date d'expiration (carte, produit), entrega = livraison."
+          "explication": "Ex-por-ta-CIO-nes est une llana en -s : pas de tilde."
         },
         {
           "type": "ordre",
-          "fr": "Le paiement se fera par virement bancaire",
+          "fr": "La logistique est un secteur très rentable",
           "mots": [
-            "bancaria",
-            "El",
-            "por",
-            "se",
-            "transferencia",
-            "pago",
-            "hará"
+            "sector",
+            "La",
+            "rentable",
+            "es",
+            "muy",
+            "logística",
+            "un"
           ],
-          "reponse": "El pago se hará por transferencia bancaria"
+          "reponse": "La logística es un sector muy rentable"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la factura",
-        "trad": "la facture",
-        "exemple": "Le enviaremos la factura en cuanto salga la mercancía."
+        "mot": "la feria comercial",
+        "trad": "le salon professionnel",
+        "exemple": "Conocimos a tres distribuidores en la feria comercial de Madrid."
       },
       {
-        "mot": "la transferencia bancaria",
-        "trad": "le virement bancaire",
-        "exemple": "El cliente ha pagado por transferencia bancaria esta mañana."
+        "mot": "el embalaje",
+        "trad": "l'emballage",
+        "exemple": "El embalaje debe proteger la mercancía durante el transporte."
       },
       {
-        "mot": "el anticipo",
-        "trad": "l'acompte",
-        "exemple": "Exigimos un anticipo del 30 % en todos los pedidos."
+        "mot": "la sucursal",
+        "trad": "la succursale, la filiale (agence)",
+        "exemple": "La empresa abrirá una sucursal en Ciudad de México."
       },
       {
-        "mot": "la carta de crédito",
-        "trad": "la lettre de crédit, le crédit documentaire",
-        "exemple": "Con los clientes nuevos solo aceptamos el pago mediante carta de crédito."
+        "mot": "el inventario",
+        "trad": "l'inventaire, les stocks",
+        "exemple": "Hacemos el inventario del almacén cada fin de mes."
       },
       {
-        "mot": "el impago",
-        "trad": "l'impayé, le défaut de paiement",
-        "exemple": "Los impagos ponen en peligro la tesorería de muchas pymes."
+        "mot": "el beneficio",
+        "trad": "le bénéfice",
+        "exemple": "El beneficio neto ha subido un 8 % este año."
       }
     ],
     "oral": {
       "repeter": [
-        "Le adjuntamos la factura del último envío.",
-        "Pedimos un anticipo del treinta por ciento.",
-        "Todavía no hemos cobrado la factura."
+        "El almacén está lleno; necesitamos más almacenes.",
+        "La situación económica no es fácil.",
+        "Envíame el número de pedido y la factura."
       ],
-      "question": "Imagina que trabajas en una empresa exportadora y un cliente de México no ha pagado una factura. ¿Cómo se lo explicarías a tu jefe y qué propondrías?",
-      "aide": "Utilise cobrar/pagar sans les confondre, plus au moins deux mots du jour (factura, anticipo, transferencia, impago). Tu es à l'aise en espagnol : vise des connecteurs plus riches (« por lo tanto », « en cambio », « de ahí que »). Parle 1 minute."
+      "question": "¿Qué productos franceses crees que tendrían éxito en una feria comercial en España o en América Latina, y por qué?",
+      "aide": "Appuie bien sur la syllabe accentuée : alma-CÉN, eco-NÓ-mico, NÚ-mero. Utilise deux mots du jour (feria comercial, embalaje, sucursal…). Donne au moins deux arguments (precio, calidad, imagen de Francia) et parle une minute."
     },
     "ecrit": {
-      "sujet": "Tu fais ton stage dans une entreprise de Rennes qui exporte du matériel agricole vers l'Espagne. Un distributeur de Valladolid, la señora Ruiz, demande des conditions de paiement pour une première grosse commande. Écris-lui un e-mail de 80 à 100 mots : propose un acompte à la commande, le solde par virement à 30 jours, et explique pourquoi vous demandez une lettre de crédit pour un premier contrat.",
+      "sujet": "Tu fais ton stage dans une PME française qui vend des biscuits. Écris un e-mail (80 à 100 mots) à un distributeur mexicain rencontré dans un salon professionnel : remercie-le, propose d'envoyer des échantillons, précise que l'emballage est adapté à l'export et demande un rendez-vous en visio.",
       "mots_imposes": [
-        "el anticipo",
-        "la transferencia bancaria",
-        "la carta de crédito"
+        "feria comercial",
+        "embalaje",
+        "económico"
       ],
-      "conseils": "Commence par « Estimada señora Ruiz: » (avec deux-points) et termine par « Atentamente, » ou « Un cordial saludo, ». Pour justifier : « Al tratarse de un primer pedido, … ». Évite de traduire « solde » par « saldo » seul : dis « el importe restante »."
+      "conseils": "Commence par « Estimado señor… » et termine par « Quedo a la espera de su respuesta. Un cordial saludo ». Avant d'envoyer, vérifie chaque tilde avec la règle du jour : aguda, llana ou esdrújula ?"
     }
   }
 }

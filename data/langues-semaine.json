@@ -1,200 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-09",
-      "en": {
-        "titre": "Le -ed du passé : /t/, /d/ ou /ɪd/ ? « shipped », « ordered », « exported »",
-        "mots": [
-          {
-            "mot": "a warehouse",
-            "trad": "un entrepôt",
-            "exemple": "The goods are stored in a warehouse near the port."
-          },
-          {
-            "mot": "a receipt",
-            "trad": "un reçu, un justificatif (le p est muet)",
-            "exemple": "Please keep the receipt for your expense report."
-          },
-          {
-            "mot": "a debt",
-            "trad": "une dette (le b est muet)",
-            "exemple": "The company paid off its debt in three years."
-          },
-          {
-            "mot": "a schedule",
-            "trad": "un planning, un calendrier",
-            "exemple": "The delivery schedule has changed because of the strike."
-          },
-          {
-            "mot": "a business",
-            "trad": "une entreprise, une activité (2 syllabes : BIZ-ness)",
-            "exemple": "I run a small barber business on the side."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment se prononce le -ed de « shipped » ?",
-            "choix": [
-              "/t/ (« shipt »)",
-              "/d/ (« shipd »)",
-              "/ɪd/ (« ship-id »)"
-            ],
-            "reponse": 0,
-            "explication": "« Ship » finit par le son sourd p, donc -ed se prononce /t/, sans syllabe en plus."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans quel mot le -ed ajoute-t-il une syllabe ?",
-            "choix": [
-              "worked",
-              "exported",
-              "signed"
-            ],
-            "reponse": 1,
-            "explication": "« Export » finit par un t : après t ou d, -ed se prononce /ɪd/ (ex-POR-tid). « Worked » = /t/, « signed » = /d/."
-          },
-          {
-            "type": "trou",
-            "phrase": "Yesterday we ___ (order) 500 units from our supplier.",
-            "reponse": [
-              "ordered"
-            ],
-            "explication": "Prétérit régulier : order → ordered. Après le son r, le -ed se prononce /d/ : « orderd », en deux syllabes seulement."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment se prononce le -ed de « needed » ?",
-            "choix": [
-              "/t/",
-              "/d/",
-              "/ɪd/"
-            ],
-            "reponse": 2,
-            "explication": "« Need » finit par un d : on ajoute une syllabe, « nee-did »."
-          },
-          {
-            "type": "trou",
-            "phrase": "She ___ (discuss) the price with the buyer this morning.",
-            "reponse": [
-              "discussed"
-            ],
-            "explication": "Discuss → discussed. Après le son s, le -ed se prononce /t/ : « discust »."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous avons livré la commande hier",
-            "mots": [
-              "yesterday",
-              "the",
-              "delivered",
-              "We",
-              "order"
-            ],
-            "reponse": "We delivered the order yesterday"
-          }
-        ]
-      },
-      "es": {
-        "titre": "La tilde diacrítica : él/el, sí/si, más/mas, aún/aun, por qué/porque",
-        "mots": [
-          {
-            "mot": "el almacén",
-            "trad": "l'entrepôt",
-            "exemple": "La mercancía está en el almacén del puerto de Valencia."
-          },
-          {
-            "mot": "el recibo",
-            "trad": "le reçu",
-            "exemple": "Guarda el recibo para la nota de gastos."
-          },
-          {
-            "mot": "la deuda",
-            "trad": "la dette",
-            "exemple": "La empresa ha reducido su deuda a la mitad."
-          },
-          {
-            "mot": "el pedido",
-            "trad": "la commande",
-            "exemple": "Aún no hemos recibido el pedido de la semana pasada."
-          },
-          {
-            "mot": "la cotización",
-            "trad": "la cotation (en Bourse) ; les cotisations sociales",
-            "exemple": "La cotización de la empresa subió un 3 % tras el anuncio."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "No sé ___ el envío llega tarde.",
-            "choix": [
-              "porque",
-              "por qué",
-              "porqué"
-            ],
-            "reponse": 1,
-            "explication": "C'est une question indirecte (« je ne sais pas pourquoi ») : on écrit « por qué », en deux mots avec accent."
-          },
-          {
-            "type": "trou",
-            "phrase": "Le pregunté si estaba de acuerdo y me dijo que ___ (oui).",
-            "reponse": [
-              "sí"
-            ],
-            "explication": "« Sí » (oui) prend un accent, contrairement à « si » (conjonction : si, au cas où)."
-          },
-          {
-            "type": "qcm",
-            "question": "Este pedido es para ___ (toi).",
-            "choix": [
-              "tí",
-              "ti",
-              "tu"
-            ],
-            "reponse": 1,
-            "explication": "« Ti » ne prend jamais d'accent : il n'existe pas d'autre mot « ti » à distinguer. « Tu » = ton, ta."
-          },
-          {
-            "type": "trou",
-            "phrase": "___ (lui) es el responsable de exportación.",
-            "reponse": [
-              "Él",
-              "él"
-            ],
-            "explication": "Pronom personnel « él » (il, lui) avec accent, à distinguer de l'article « el »."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment écrire « Le camion n'est toujours pas arrivé » ?",
-            "choix": [
-              "Aun no ha llegado el camión.",
-              "Aún no ha llegado el camión.",
-              "Aún no a llegado el camión."
-            ],
-            "reponse": 1,
-            "explication": "« Aún » = todavía (toujours, encore) → accent. Et « ha llegado » s'écrit avec h (verbe haber)."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je ne sais pas pourquoi le client n'a pas payé",
-            "mots": [
-              "cliente",
-              "sé",
-              "pagado",
-              "No",
-              "qué",
-              "ha",
-              "el",
-              "no",
-              "por"
-            ],
-            "reponse": "No sé por qué el cliente no ha pagado"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-10",
       "en": {
         "titre": "Must, have to, don't have to, mustn't : obligation ou interdiction ?",
@@ -1362,6 +1168,205 @@
               "hará"
             ],
             "reponse": "El pago se hará por transferencia bancaria"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "en": {
+        "titre": "Un mot, deux accents : an EXport / to exPORT, an INcrease / to inCREASE",
+        "mots": [
+          {
+            "mot": "a trade fair",
+            "trad": "un salon professionnel",
+            "exemple": "We met three new distributors at the trade fair in Cologne."
+          },
+          {
+            "mot": "a tariff",
+            "trad": "un droit de douane",
+            "exemple": "The new tariff on steel will make our products more expensive in the US."
+          },
+          {
+            "mot": "lead time",
+            "trad": "le délai de livraison / de production",
+            "exemple": "Our lead time is usually four weeks after the order."
+          },
+          {
+            "mot": "a stakeholder",
+            "trad": "une partie prenante",
+            "exemple": "All the stakeholders must approve the project before January."
+          },
+          {
+            "mot": "a backlog",
+            "trad": "un retard accumulé, des commandes en attente",
+            "exemple": "We have a backlog of orders because of the strike."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« We export cheese to Canada. » Où est l'accent sur export ?",
+            "choix": [
+              "EX-port",
+              "ex-PORT",
+              "Sur les deux syllabes"
+            ],
+            "reponse": 1,
+            "explication": "Ici, export est un verbe (we export) : accent sur la 2e syllabe, ex-PORT."
+          },
+          {
+            "type": "qcm",
+            "question": "« There was a sharp increase in sales. » Comment prononcer increase ?",
+            "choix": [
+              "IN-crease",
+              "in-CREASE",
+              "in-crea-SE"
+            ],
+            "reponse": 0,
+            "explication": "Après « a sharp », increase est un nom : accent sur la 1re syllabe, IN-crease."
+          },
+          {
+            "type": "trou",
+            "phrase": "Please don't forget to ___ (enregistrer) the video call with the client.",
+            "reponse": [
+              "record"
+            ],
+            "explication": "To record (verbe) = enregistrer, prononcé re-CORD. A record (nom) = un enregistrement, un record, prononcé RE-cord."
+          },
+          {
+            "type": "qcm",
+            "question": "« The factory will produce 500 units a day. » Comment dit-on produce ?",
+            "choix": [
+              "PRO-duce",
+              "pro-DUCE",
+              "PRO-duct"
+            ],
+            "reponse": 1,
+            "explication": "Will produce = verbe, donc pro-DUCE. Le nom PRO-duce désigne les produits frais (fruits et légumes)."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous importons du café et nous exportons du vin",
+            "mots": [
+              "export",
+              "coffee",
+              "We",
+              "wine",
+              "and",
+              "import"
+            ],
+            "reponse": "We import coffee and export wine"
+          },
+          {
+            "type": "ordre",
+            "fr": "Il y a eu une hausse des ventes ce mois-ci",
+            "mots": [
+              "sales",
+              "an",
+              "this",
+              "There",
+              "in",
+              "increase",
+              "month",
+              "was"
+            ],
+            "reponse": "There was an increase in sales this month"
+          }
+        ]
+      },
+      "es": {
+        "titre": "¿Lleva tilde? Agudas, llanas y esdrújulas : factura, almacén, económico",
+        "mots": [
+          {
+            "mot": "la feria comercial",
+            "trad": "le salon professionnel",
+            "exemple": "Conocimos a tres distribuidores en la feria comercial de Madrid."
+          },
+          {
+            "mot": "el embalaje",
+            "trad": "l'emballage",
+            "exemple": "El embalaje debe proteger la mercancía durante el transporte."
+          },
+          {
+            "mot": "la sucursal",
+            "trad": "la succursale, la filiale (agence)",
+            "exemple": "La empresa abrirá una sucursal en Ciudad de México."
+          },
+          {
+            "mot": "el inventario",
+            "trad": "l'inventaire, les stocks",
+            "exemple": "Hacemos el inventario del almacén cada fin de mes."
+          },
+          {
+            "mot": "el beneficio",
+            "trad": "le bénéfice",
+            "exemple": "El beneficio neto ha subido un 8 % este año."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quel mot est mal orthographié ?",
+            "choix": [
+              "almacén",
+              "factúra",
+              "económico"
+            ],
+            "reponse": 1,
+            "explication": "Factura est une llana qui finit par une voyelle : pas de tilde. Almacén (aguda en -n) et económico (esdrújula) en portent une."
+          },
+          {
+            "type": "qcm",
+            "question": "Pourquoi « dólar » porte-t-il une tilde ?",
+            "choix": [
+              "C'est une aguda qui finit par -r",
+              "C'est une llana qui ne finit ni par voyelle, ni par n, ni par s",
+              "C'est une esdrújula"
+            ],
+            "reponse": 1,
+            "explication": "DÓ-lar : accent sur l'avant-dernière syllabe (llana) et fin en -r, donc tilde obligatoire."
+          },
+          {
+            "type": "trou",
+            "phrase": "La empresa ha alquilado dos ___ (almacén, au pluriel) cerca del puerto.",
+            "reponse": [
+              "almacenes"
+            ],
+            "explication": "Almacenes devient une llana terminée par -s : la tilde disparaît."
+          },
+          {
+            "type": "trou",
+            "phrase": "¿Me puedes dar el ___ (numéro) de teléfono del proveedor?",
+            "reponse": [
+              "número"
+            ],
+            "explication": "NÚ-me-ro est une esdrújula : elle porte toujours une tilde."
+          },
+          {
+            "type": "qcm",
+            "question": "Quel est le bon pluriel de « exportación » ?",
+            "choix": [
+              "exportaciónes",
+              "exportaciones",
+              "exportacíones"
+            ],
+            "reponse": 1,
+            "explication": "Ex-por-ta-CIO-nes est une llana en -s : pas de tilde."
+          },
+          {
+            "type": "ordre",
+            "fr": "La logistique est un secteur très rentable",
+            "mots": [
+              "sector",
+              "La",
+              "rentable",
+              "es",
+              "muy",
+              "logística",
+              "un"
+            ],
+            "reponse": "La logística es un sector muy rentable"
           }
         ]
       }
