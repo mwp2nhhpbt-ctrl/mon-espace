@@ -1,289 +1,288 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "en": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Un mot, deux accents : an EXport / to exPORT, an INcrease / to inCREASE",
+      "type": "Grammaire",
+      "titre": "La voix passive : « The goods were shipped », « The order is being processed »",
       "explication": [
-        "En anglais, beaucoup de mots de deux syllabes s'écrivent pareil mais **changent d'accent tonique** selon qu'ils sont **nom** ou **verbe**. C'est exactement le vocabulaire du commerce : *export, import, increase, decrease, record, produce, contract, permit…* Si tu mets l'accent au mauvais endroit, ton interlocuteur comprend, mais ton anglais sonne « français ».",
-        "La règle : **nom = accent sur la 1re syllabe**, **verbe = accent sur la 2e**. *Our main **EX**port is cheese* (nom) ↔ *We ex**PORT** cheese to Canada* (verbe). *There was an **IN**crease in sales* ↔ *Sales in**CREASE** every year*. Même chose avec **RE**cord / re**CORD**, **PRO**duce (les produits frais) / pro**DUCE** (produire), **CON**tract / con**TRACT**.",
-        "Astuce de prononciation : la syllabe **non accentuée** se réduit souvent en un petit son neutre « eu » (le *schwa*). *To record* se dit à peu près « ri-**KORD** », alors que *a record* se dit « **RÈ**-keurd ». C'est ce contraste fort/faible qui donne le rythme de l'anglais.",
-        "Pour l'oral (ta difficulté), entraîne-toi en **exagérant** l'accent au début, puis lisse. Et quand tu doutes : demande-toi si le mot est précédé de *a / the / our* (nom → 1re syllabe) ou de *to / we / they* (verbe → 2e syllabe)."
+        "En anglais pro, on utilise beaucoup la **voix passive** quand l'action compte plus que la personne qui la fait : *The goods **were shipped** yesterday* (les marchandises ont été expédiées). On ne sait pas qui, et ce n'est pas important. C'est partout dans les e-mails clients, les rapports et la presse éco (tu l'as vu ce matin : *new silos **will have to be dug***).",
+        "Construction : **be** conjugué au bon temps + **participe passé**. Présent : *Orders **are processed** in 24 hours.* Prétérit : *The contract **was signed** on Monday.* Present perfect : *Your payment **has been received**.* Futur / modal : *The invoice **will be sent** / **must be paid** by Friday.*",
+        "Le piège : la forme progressive **being**. *Your order **is being processed*** = ta commande est en cours de traitement (maintenant). Ne confonds pas avec *is processed* (habitude). Pour dire qui fait l'action, ajoute **by** : *The report was written **by** our sales team*, mais seulement si c'est utile.",
+        "Astuce de Français : on dit souvent « on » en français. *On m'a dit que…* devient **I was told that…**, *On nous a proposé une remise* devient **We were offered a discount**. C'est très naturel en anglais et ça sonne tout de suite plus pro."
       ],
       "exemples": [
         {
-          "vo": "Wine is our biggest export, and we export it to twelve countries.",
-          "fr": "Le vin est notre principale exportation, et nous l'exportons vers douze pays."
+          "vo": "The goods were shipped from Le Havre on Monday.",
+          "fr": "Les marchandises ont été expédiées du Havre lundi."
         },
         {
-          "vo": "Prices will increase in January, after a small increase last year.",
-          "fr": "Les prix vont augmenter en janvier, après une légère hausse l'an dernier."
+          "vo": "Your order is being processed and will be delivered next week.",
+          "fr": "Votre commande est en cours de traitement et sera livrée la semaine prochaine."
         },
         {
-          "vo": "Could you record the meeting? We need a record of the decisions.",
-          "fr": "Peux-tu enregistrer la réunion ? Nous avons besoin d'une trace des décisions."
+          "vo": "I was told that the price had been changed.",
+          "fr": "On m'a dit que le prix avait été modifié."
         },
         {
-          "vo": "This region produces excellent fresh produce.",
-          "fr": "Cette région produit d'excellents produits frais."
+          "vo": "All invoices must be paid within 30 days.",
+          "fr": "Toutes les factures doivent être payées sous 30 jours."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« We export cheese to Canada. » Où est l'accent sur export ?",
+          "question": "« Le contrat a été signé hier. » Quelle phrase est correcte ?",
           "choix": [
-            "EX-port",
-            "ex-PORT",
-            "Sur les deux syllabes"
-          ],
-          "reponse": 1,
-          "explication": "Ici, export est un verbe (we export) : accent sur la 2e syllabe, ex-PORT."
-        },
-        {
-          "type": "qcm",
-          "question": "« There was a sharp increase in sales. » Comment prononcer increase ?",
-          "choix": [
-            "IN-crease",
-            "in-CREASE",
-            "in-crea-SE"
+            "The contract was signed yesterday.",
+            "The contract has signed yesterday.",
+            "The contract was sign yesterday."
           ],
           "reponse": 0,
-          "explication": "Après « a sharp », increase est un nom : accent sur la 1re syllabe, IN-crease."
+          "explication": "Avec « yesterday » (moment précis passé) : prétérit passif was + participe passé signed."
         },
         {
           "type": "trou",
-          "phrase": "Please don't forget to ___ (enregistrer) the video call with the client.",
+          "phrase": "Your payment has ___ (recevoir) and your order is on its way.",
           "reponse": [
-            "record"
+            "been received"
           ],
-          "explication": "To record (verbe) = enregistrer, prononcé re-CORD. A record (nom) = un enregistrement, un record, prononcé RE-cord."
+          "explication": "Present perfect passif : has been + participe passé (received)."
         },
         {
           "type": "qcm",
-          "question": "« The factory will produce 500 units a day. » Comment dit-on produce ?",
+          "question": "« Votre commande est en cours de traitement. »",
           "choix": [
-            "PRO-duce",
-            "pro-DUCE",
-            "PRO-duct"
+            "Your order is processing by us.",
+            "Your order is being processed.",
+            "Your order is processed now."
           ],
           "reponse": 1,
-          "explication": "Will produce = verbe, donc pro-DUCE. Le nom PRO-duce désigne les produits frais (fruits et légumes)."
+          "explication": "Action en cours au moment où l'on parle : is being + participe passé."
+        },
+        {
+          "type": "trou",
+          "phrase": "The samples will ___ (envoyer) to the client tomorrow.",
+          "reponse": [
+            "be sent"
+          ],
+          "explication": "Futur passif : will be + participe passé. Send → sent (irrégulier)."
         },
         {
           "type": "ordre",
-          "fr": "Nous importons du café et nous exportons du vin",
+          "fr": "On nous a proposé une remise de dix pour cent",
           "mots": [
-            "export",
-            "coffee",
+            "offered",
             "We",
-            "wine",
-            "and",
-            "import"
+            "discount",
+            "a",
+            "were",
+            "ten",
+            "percent"
           ],
-          "reponse": "We import coffee and export wine"
+          "reponse": "We were offered a ten percent discount"
         },
         {
           "type": "ordre",
-          "fr": "Il y a eu une hausse des ventes ce mois-ci",
+          "fr": "Les marchandises sont stockées dans notre entrepôt",
           "mots": [
-            "sales",
-            "an",
-            "this",
-            "There",
             "in",
-            "increase",
-            "month",
-            "was"
+            "goods",
+            "stored",
+            "our",
+            "The",
+            "are",
+            "warehouse"
           ],
-          "reponse": "There was an increase in sales this month"
+          "reponse": "The goods are stored in our warehouse"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a trade fair",
-        "trad": "un salon professionnel",
-        "exemple": "We met three new distributors at the trade fair in Cologne."
+        "mot": "a warehouse",
+        "trad": "un entrepôt",
+        "exemple": "The goods are stored in a warehouse near the port."
       },
       {
-        "mot": "a tariff",
-        "trad": "un droit de douane",
-        "exemple": "The new tariff on steel will make our products more expensive in the US."
+        "mot": "a bill of lading",
+        "trad": "un connaissement (document de transport maritime)",
+        "exemple": "The bill of lading was issued when the container was loaded."
       },
       {
-        "mot": "lead time",
-        "trad": "le délai de livraison / de production",
-        "exemple": "Our lead time is usually four weeks after the order."
+        "mot": "a batch",
+        "trad": "un lot (de production)",
+        "exemple": "This batch was produced in October and checked twice."
       },
       {
-        "mot": "a stakeholder",
-        "trad": "une partie prenante",
-        "exemple": "All the stakeholders must approve the project before January."
+        "mot": "a product recall",
+        "trad": "un rappel de produit",
+        "exemple": "A product recall was announced after a safety problem was found."
       },
       {
-        "mot": "a backlog",
-        "trad": "un retard accumulé, des commandes en attente",
-        "exemple": "We have a backlog of orders because of the strike."
+        "mot": "a supply chain",
+        "trad": "une chaîne d'approvisionnement",
+        "exemple": "Our supply chain was disrupted by the strike at the port."
       }
     ],
     "oral": {
       "repeter": [
-        "Our main EXport is wine, and we exPORT it to Asia.",
-        "There was an INcrease in sales, and prices will inCREASE.",
-        "Could you reCORD the meeting? We need a REcord."
+        "The goods were shipped on Monday.",
+        "Your order is being processed.",
+        "I was told that the price had been changed."
       ],
-      "question": "Imagine you present your company at a trade fair. What do you export, to which countries, and how have your sales changed this year?",
-      "aide": "Utilise au moins trois paires de la leçon (export/to export, increase/to increase…) en exagérant l'accent : nom = 1re syllabe, verbe = 2e. Ajoute un mot du jour (trade fair, lead time, tariff). Parle 45 secondes, lentement, et enregistre-toi pour vérifier les accents."
+      "question": "A client calls because his order is late. Explain what has been done, what is being done now, and when the goods will be delivered.",
+      "aide": "Utilise au moins trois temps du passif : has been + participe (ce qui est fait), is being + participe (en cours), will be + participe (la suite). Ajoute warehouse ou batch. Parle 45 secondes, calmement, comme au téléphone : commence par « I'm sorry for the delay. »"
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire dans une entreprise bretonne de produits de la mer. Après un salon professionnel à Londres, écris un court e-mail (80 à 100 mots) à un acheteur britannique rencontré sur le stand : remercie-le, présente ce que l'entreprise exporte, indique le délai de livraison et propose un appel la semaine prochaine.",
+      "sujet": "Tu es stagiaire au service export d'une entreprise de cidre breton. Un client irlandais se plaint de ne pas avoir reçu sa commande. Écris-lui un e-mail (80 à 100 mots) : excuse-toi, explique ce qui s'est passé (le lot a été retardé à l'entrepôt), ce qui est fait maintenant et quand la marchandise sera livrée.",
       "mots_imposes": [
-        "trade fair",
-        "lead time",
-        "export"
+        "warehouse",
+        "batch",
+        "bill of lading"
       ],
-      "conseils": "Commence par « Dear Mr/Ms… » et « It was a pleasure to meet you at… ». Utilise export une fois comme nom (our exports) et une fois comme verbe (we export). Termine par « I look forward to hearing from you. » Relis-toi en prononçant à voix haute les mots de la leçon."
+      "conseils": "Utilise au moins quatre phrases au passif, à des temps différents (was delayed, has been loaded, is being checked, will be delivered). Commence par « Dear Mr/Ms… » et « Thank you for your message ». Termine par « Please accept our apologies for any inconvenience. »"
     }
   },
   "es": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "¿Lleva tilde? Agudas, llanas y esdrújulas : factura, almacén, económico",
+      "type": "Grammaire",
+      "titre": "La pasiva refleja : « Se venden pisos », « Se firmó el contrato »",
       "explication": [
-        "Mercredi dernier, tu as vu la **tilde diacrítica** (él/el, sí/si). Aujourd'hui, la règle générale, celle qui explique pourquoi on écrit *almacén* mais *almacenes*, *dólar* mais *factura*. Tout dépend de **la syllabe accentuée** (la *sílaba tónica*) et de **la dernière lettre** du mot.",
-        "**Agudas** (accent sur la dernière syllabe) : tilde seulement si le mot finit par **voyelle, n ou s**. *Almacén, también, exportación, café* ; mais *papel, ciudad, comercial* sans tilde. **Llanas** (avant-dernière syllabe, les plus fréquentes) : c'est l'inverse, tilde seulement si le mot **ne finit pas** par voyelle, n ou s. *Dólar, fácil, difícil, césped* ; mais *factura, mercado, precio, pedidos* sans tilde.",
-        "**Esdrújulas** (accent sur l'avant-avant-dernière syllabe) : **toujours une tilde**. *Económico, número, teléfono, logística, cláusula, crédito*. C'est la règle la plus simple, et la plus utile dans le vocabulaire économique.",
-        "Le piège des pluriels : la syllabe accentuée ne bouge pas, mais le mot change de catégorie. *Almacén* (aguda en -n, tilde) → *almacenes* (llana en -s, pas de tilde). *Examen* (llana en -n, pas de tilde) → *exámenes* (esdrújula, tilde). *Exportación* → *exportaciones*."
+        "En espagnol, la voix passive avec **ser** (*El contrato fue firmado*) existe, mais elle est surtout écrite et un peu lourde. À l'oral comme dans la presse et les affaires, on préfère la **pasiva refleja** : **se + verbe à la 3e personne**. *Se firmó el contrato* = le contrat a été signé / on a signé le contrat.",
+        "La règle d'or : le verbe **s'accorde avec le sujet** (la chose). *Se **vende** piso* mais *Se **venden** pisos*. *Se **exportó** un contenedor* mais *Se **exportaron** diez contenedores*. C'est l'erreur classique, même à niveau avancé : on écrit à tort *se vende pisos*.",
+        "Attention à la différence avec le **se impersonnel** : quand le complément est une **personne précédée de a**, le verbe reste au singulier : *Se contrató **a** dos becarios* (on a embauché deux stagiaires). Avec des choses, accord au pluriel : *Se contrataron dos servicios*.",
+        "Pour un registre formel (rapport, presse, jugement), la passive avec **ser + participe accordé** reste utile : *Los acusados **fueron condenados** por la Audiencia Nacional* (lu ce matin dans l'actu). Le participe s'accorde en genre et en nombre, et l'agent est introduit par **por**."
       ],
       "exemples": [
         {
-          "vo": "El almacén de Valencia está lleno; necesitamos dos almacenes más.",
-          "fr": "L'entrepôt de Valence est plein ; nous avons besoin de deux entrepôts de plus."
+          "vo": "Se exportaron más de dos mil cajas de vino a México.",
+          "fr": "Plus de deux mille caisses de vin ont été exportées au Mexique."
         },
         {
-          "vo": "Envíame el número de pedido y la factura, por favor.",
-          "fr": "Envoie-moi le numéro de commande et la facture, s'il te plaît."
+          "vo": "En esta empresa se habla inglés y español.",
+          "fr": "Dans cette entreprise, on parle anglais et espagnol."
         },
         {
-          "vo": "La situación económica no es fácil para los exportadores.",
-          "fr": "La situation économique n'est pas facile pour les exportateurs."
+          "vo": "Se contrató a tres comerciales para la nueva sucursal.",
+          "fr": "On a embauché trois commerciaux pour la nouvelle agence."
         },
         {
-          "vo": "El precio está en dólares y la cláusula de pago es muy clara.",
-          "fr": "Le prix est en dollars et la clause de paiement est très claire."
+          "vo": "Los pedidos fueron enviados por el transportista el lunes.",
+          "fr": "Les commandes ont été expédiées par le transporteur lundi."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Quel mot est mal orthographié ?",
+          "question": "Quelle phrase est correcte ?",
           "choix": [
-            "almacén",
-            "factúra",
-            "económico"
+            "Se vende coches de segunda mano.",
+            "Se venden coches de segunda mano.",
+            "Se vendemos coches de segunda mano."
           ],
           "reponse": 1,
-          "explication": "Factura est une llana qui finit par une voyelle : pas de tilde. Almacén (aguda en -n) et económico (esdrújula) en portent une."
-        },
-        {
-          "type": "qcm",
-          "question": "Pourquoi « dólar » porte-t-il une tilde ?",
-          "choix": [
-            "C'est une aguda qui finit par -r",
-            "C'est une llana qui ne finit ni par voyelle, ni par n, ni par s",
-            "C'est une esdrújula"
-          ],
-          "reponse": 1,
-          "explication": "DÓ-lar : accent sur l'avant-dernière syllabe (llana) et fin en -r, donc tilde obligatoire."
+          "explication": "Pasiva refleja : le verbe s'accorde avec « coches » (pluriel) → se venden."
         },
         {
           "type": "trou",
-          "phrase": "La empresa ha alquilado dos ___ (almacén, au pluriel) cerca del puerto.",
+          "phrase": "El año pasado se ___ (firmar, prétérit) cuatro acuerdos con Chile.",
           "reponse": [
-            "almacenes"
+            "firmaron"
           ],
-          "explication": "Almacenes devient une llana terminée par -s : la tilde disparaît."
-        },
-        {
-          "type": "trou",
-          "phrase": "¿Me puedes dar el ___ (numéro) de teléfono del proveedor?",
-          "reponse": [
-            "número"
-          ],
-          "explication": "NÚ-me-ro est une esdrújula : elle porte toujours une tilde."
+          "explication": "Sujet pluriel (cuatro acuerdos) → se firmaron."
         },
         {
           "type": "qcm",
-          "question": "Quel est le bon pluriel de « exportación » ?",
+          "question": "« On a embauché deux stagiaires. »",
           "choix": [
-            "exportaciónes",
-            "exportaciones",
-            "exportacíones"
+            "Se contrataron a dos becarios.",
+            "Se contrató a dos becarios.",
+            "Se contrató dos becarios a."
           ],
           "reponse": 1,
-          "explication": "Ex-por-ta-CIO-nes est une llana en -s : pas de tilde."
+          "explication": "Avec une personne introduite par « a », c'est le se impersonnel : verbe au singulier, se contrató a dos becarios."
+        },
+        {
+          "type": "trou",
+          "phrase": "Las facturas fueron ___ (pagar, participe) por el cliente en enero.",
+          "reponse": [
+            "pagadas"
+          ],
+          "explication": "Passive avec ser : le participe s'accorde avec « las facturas » (féminin pluriel) → pagadas."
         },
         {
           "type": "ordre",
-          "fr": "La logistique est un secteur très rentable",
+          "fr": "Les produits sont fabriqués en Espagne",
           "mots": [
-            "sector",
-            "La",
-            "rentable",
-            "es",
-            "muy",
-            "logística",
-            "un"
+            "en",
+            "fabrican",
+            "Los",
+            "productos",
+            "se",
+            "España"
           ],
-          "reponse": "La logística es un sector muy rentable"
+          "reponse": "Los productos se fabrican en España"
+        },
+        {
+          "type": "ordre",
+          "fr": "On a envoyé les échantillons la semaine dernière",
+          "mots": [
+            "semana",
+            "Se",
+            "las",
+            "muestras",
+            "enviaron",
+            "pasada",
+            "la"
+          ],
+          "reponse": "Se enviaron las muestras la semana pasada"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la feria comercial",
-        "trad": "le salon professionnel",
-        "exemple": "Conocimos a tres distribuidores en la feria comercial de Madrid."
+        "mot": "el albarán",
+        "trad": "le bon de livraison",
+        "exemple": "Se firmó el albarán cuando llegó la mercancía."
       },
       {
-        "mot": "el embalaje",
-        "trad": "l'emballage",
-        "exemple": "El embalaje debe proteger la mercancía durante el transporte."
+        "mot": "el lote",
+        "trad": "le lot",
+        "exemple": "Este lote se fabricó en octubre y se revisó dos veces."
       },
       {
-        "mot": "la sucursal",
-        "trad": "la succursale, la filiale (agence)",
-        "exemple": "La empresa abrirá una sucursal en Ciudad de México."
+        "mot": "la retirada del mercado",
+        "trad": "le rappel / retrait du marché",
+        "exemple": "Se anunció la retirada del mercado de varios lotes defectuosos."
       },
       {
-        "mot": "el inventario",
-        "trad": "l'inventaire, les stocks",
-        "exemple": "Hacemos el inventario del almacén cada fin de mes."
+        "mot": "despachar",
+        "trad": "expédier, traiter (une commande)",
+        "exemple": "Los pedidos se despachan en menos de 24 horas."
       },
       {
-        "mot": "el beneficio",
-        "trad": "le bénéfice",
-        "exemple": "El beneficio neto ha subido un 8 % este año."
+        "mot": "la cadena de suministro",
+        "trad": "la chaîne d'approvisionnement",
+        "exemple": "La huelga del puerto afectó a toda la cadena de suministro."
       }
     ],
     "oral": {
       "repeter": [
-        "El almacén está lleno; necesitamos más almacenes.",
-        "La situación económica no es fácil.",
-        "Envíame el número de pedido y la factura."
+        "Se venden productos bretones en toda España.",
+        "Se despacharon los pedidos el lunes.",
+        "Se contrató a dos becarios para el verano."
       ],
-      "question": "¿Qué productos franceses crees que tendrían éxito en una feria comercial en España o en América Latina, y por qué?",
-      "aide": "Appuie bien sur la syllabe accentuée : alma-CÉN, eco-NÓ-mico, NÚ-mero. Utilise deux mots du jour (feria comercial, embalaje, sucursal…). Donne au moins deux arguments (precio, calidad, imagen de Francia) et parle une minute."
+      "question": "Describe el funcionamiento de una empresa que conoces: ¿qué se produce, dónde se vende y cómo se envían los productos?",
+      "aide": "Utilise au moins quatre verbes à la pasiva refleja (se produce / se producen, se vende / se venden, se envían…) en vérifiant l'accord à chaque fois. Ajoute lote ou cadena de suministro. Parle une minute : l'espagnol est ton point fort, vise la précision plutôt que la vitesse."
     },
     "ecrit": {
-      "sujet": "Tu fais ton stage dans une PME française qui vend des biscuits. Écris un e-mail (80 à 100 mots) à un distributeur mexicain rencontré dans un salon professionnel : remercie-le, propose d'envoyer des échantillons, précise que l'emballage est adapté à l'export et demande un rendez-vous en visio.",
+      "sujet": "Tu fais un stage dans une coopérative bretonne qui exporte des galettes vers l'Espagne. Un distributeur de Valence te demande des nouvelles d'une commande. Écris-lui un e-mail (80 à 100 mots) : explique ce qui a été fait (production, contrôle, expédition) et quand la marchandise arrivera.",
       "mots_imposes": [
-        "feria comercial",
-        "embalaje",
-        "económico"
+        "el albarán",
+        "el lote",
+        "despachar"
       ],
-      "conseils": "Commence par « Estimado señor… » et termine par « Quedo a la espera de su respuesta. Un cordial saludo ». Avant d'envoyer, vérifie chaque tilde avec la règle du jour : aguda, llana ou esdrújula ?"
+      "conseils": "Utilise au moins quatre tournures passives (se fabricó el lote, se despacharon los pedidos, el albarán fue firmado…) et vérifie l'accord sujet-verbe. Commence par « Estimado/a… » et termine par « Quedamos a su disposición para cualquier consulta. »"
     }
   }
 }

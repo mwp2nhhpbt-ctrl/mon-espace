@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-16",
-  "synthese": "En France, le modèle électoral du Grand Continent voit Marine Le Pen toujours favorite pour 2027, mais en net recul (65 %), au profit de David Lisnard. En Espagne, la justice a condamné à plus de 12 ans de prison un ancien ministre de l'Intérieur du PP pour l'affaire « Kitchen », un espionnage policier destiné à protéger le parti, tandis que le projet de « remigration » exigé par Vox fait réagir jusqu'au patronat. Au G20 de Miami, Donald Trump affirme que la Turquie va abandonner ses missiles russes S-400 pour pouvoir acheter des F-35. En Europe, quatre pays commandent pour 2,4 milliards d'euros de missiles Patriot fabriqués en Allemagne, signe d'une défense aérienne qui se relocalise mais reste dépendante des États-Unis. En sport, Manchester United s'enfonce dans la lutte pour le maintien, et côté musique Rosalía annonce un film-concert pour Noël.",
+  "date": "2026-12-17",
+  "synthese": "L'argent des Européens finance de plus en plus l'intelligence artificielle américaine : Google, Amazon et Meta empruntent massivement en euros, et la BCE s'inquiète que l'Europe prenne le risque sans profiter de la croissance. Aux États-Unis, la Maison-Blanche pourrait tenter une opération pour faire tomber le régime cubain avant l'arrivée d'un Congrès démocrate en janvier. En Espagne, l'affaire « Kitchen » rebondit : les socialistes veulent faire poursuivre l'ex-Premier ministre Rajoy, et le parquet européen vise le chef de Vox à Bruxelles. Côté défense, le futur missile nucléaire américain voit son coût grimper à 185 milliards de dollars, tandis qu'en Ukraine les drones guidés par IA causent désormais l'essentiel des pertes russes. En foot, Manchester United lutte pour son maintien et sa vente par les Glazer redevient probable.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,121 +27,121 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : Marine Le Pen reste favorite, mais David Lisnard grimpe",
-      "resume": "Selon le modèle électoral du Grand Continent, les chances de victoire de Marine Le Pen sont passées de 73 % à 65 % en une semaine, et celles de David Lisnard de 17 % à 23 %. Le modèle repose sur 20 000 simulations qui tiennent compte des erreurs passées des sondages : la course devient moins jouée d'avance à seize mois du scrutin.",
+      "titre": "L'épargne des Européens finance de plus en plus l'IA américaine",
+      "resume": "Google, Amazon et Meta empruntent de plus en plus en euros : environ 60 milliards de dollars levés en 2026, quatre fois plus qu'en 2025, achetés surtout par les fonds de pension et les assureurs européens. Christine Lagarde compare la situation aux chemins de fer américains du XIXe siècle : l'Europe prend le risque, mais la croissance et les infrastructures restent aux États-Unis.",
       "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/14/en-une-semaine-les-chances-de-victoire-de-marine-le-pen-ont-chute-de-plus-dun-point-par-jour/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/15/lepargne-des-europeens-finance-de-plus-en-plus-lia-americaine/"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : un ex-ministre du PP condamné à 12 ans de prison dans l'affaire « Kitchen »",
-      "resume": "La justice espagnole a condamné l'ancien ministre de l'Intérieur Jorge Fernández Díaz et son numéro deux pour avoir espionné l'ex-trésorier du PP afin de récupérer des preuves de la caisse noire du parti. C'est l'un des plus gros scandales politiques espagnols : des policiers et des fonds publics secrets ont été utilisés pour protéger un parti.",
+      "titre": "Espagne : le PSOE veut faire poursuivre Rajoy et Cospedal",
+      "resume": "Au lendemain de la condamnation de l'ex-ministre Fernández Díaz dans l'affaire « Kitchen », le parti socialiste étudie une demande de mise en cause de l'ancien Premier ministre Mariano Rajoy et de l'ex-numéro deux du PP. Il s'appuie sur un rapport de police et des enregistrements où Cospedal dit avoir été informée par « le président » ; Rajoy n'a jamais été poursuivi et affirme qu'il ne savait rien.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
+      "url": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le patronat se moque du projet de « remigration » de Vox",
-      "resume": "Vox exige un plan d'expulsions massives d'étrangers en échange de son soutien au futur gouvernement de Feijóo (PP), que le gouvernement sortant qualifie d'« abominable ». Même le chef du patronat, Antonio Garamendi, ironise en demandant si Vox veut aussi expulser les footballeurs étrangers : les entreprises ont besoin de la main-d'œuvre immigrée.",
+      "titre": "Le parquet européen veut enquêter sur Jorge Buxadé, chef de Vox à Bruxelles",
+      "resume": "Le parquet européen demande au Parlement européen de lever l'immunité de l'eurodéputé d'extrême droite, soupçonné d'irrégularités dans des marchés publics et de détournement de fonds. Un coup dur pour Vox, qui négocie au même moment des accords avec le PP.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/economia/garamendi-pregunta-si-vox-echar-futbolistas-extranjeros_1_13736948.html",
+      "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
       "vo": "es"
     },
     {
-      "rubrique": "politique",
-      "titre": "Budget européen : ce que la France paie et ce qu'elle reçoit",
-      "resume": "Les États membres négocient le budget de l'UE pour 2028-2034. La France est contributrice nette : elle verse plus qu'elle ne reçoit, mais touche beaucoup via la politique agricole commune, ce qui explique pourquoi ce dossier est si sensible à Paris.",
-      "source": "Toute l'Europe",
+      "rubrique": "geo",
+      "titre": "Trump prépare-t-il une opération militaire à Cuba avant janvier ?",
+      "resume": "Selon The Atlantic et le New York Times, la Maison-Blanche pourrait autoriser une opération pour faire tomber le régime cubain avant l'arrivée, le 3 janvier, d'un Congrès à majorité démocrate qui pourrait limiter l'usage de la force. Trump dit ne « pas encore » y penser, mais la pression sur La Havane n'a jamais été aussi forte depuis la capture de Maduro au Venezuela.",
+      "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/budget-europeen-que-paie-la-france-et-que-recoit-elle-en-retour/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
     },
     {
       "rubrique": "geo",
-      "titre": "Le G20 s'ouvre à Miami, dans le golf de Trump",
-      "resume": "Le sommet du G20 se tient dans le complexe de Donald Trump à Doral, sans l'Afrique du Sud (non invitée) ni le Premier ministre espagnol, et avec Poutine en visio. Xi Jinping y retrouve Trump pour la quatrième fois de l'année : les deux puissances se parlent plus que jamais, même si aucune grande annonce n'est attendue.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Poutine prépare la Russie à vingt-cinq ans de guerre",
-      "resume": "Le parti de Poutine, Russie unie, a publié un « manifeste pour le XXIe siècle » plein de promesses, mais qui ne parle jamais de la fin de la guerre en Ukraine. Pour le Grand Continent, c'est le signe que le Kremlin installe le pays dans un conflit long.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/14/poutine-prepare-la-russie-a-vingt-cinq-ans-de-guerre/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Venezuela : Delcy Rodríguez menace les entreprises espagnoles",
-      "resume": "La présidente par intérim du Venezuela prévient Feijóo de ne pas « mettre en danger » les investissements des entreprises espagnoles s'il s'oppose à la levée des sanctions européennes contre elle. Un exemple de la façon dont diplomatie et intérêts économiques sont liés.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/delcy-rodriguez-advierte-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela_1_13739271.html",
-      "vo": "es"
+      "titre": "Israël : un nouveau gouvernement, mais pas forcément la paix",
+      "resume": "Le nouveau Premier ministre Gadi Eisenkot a remplacé Netanyahou et son ministre des Affaires étrangères, Yaïr Lapid, promet de renouer avec l'Espagne et l'Irlande. Pour l'IRIS, ce changement de ton ne change pas le fond : la position du gouvernement sur un État palestinien reste fermée et sa coalition est fragile.",
+      "source": "IRIS",
+      "bord": "centre",
+      "url": "https://www.iris-france.org/israel-le-nouveau-premier-ministre-nest-pas-un-homme-de-paix/"
     },
     {
       "rubrique": "defense",
-      "titre": "Quatre pays européens commandent des missiles Patriot fabriqués en Bavière",
-      "resume": "L'agence d'achat de l'OTAN a signé un contrat de 2,42 milliards d'euros pour des intercepteurs Patriot destinés à l'Allemagne, aux Pays-Bas, à l'Espagne et à la Suède, produits dans une nouvelle usine allemande. La production se relocalise en Europe, mais la défense aérienne européenne dépend toujours d'un système américain.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+      "titre": "Le futur missile nucléaire américain coûtera jusqu'à 185 milliards de dollars",
+      "resume": "Le programme Sentinel, qui doit remplacer les 400 missiles intercontinentaux Minuteman III, voit encore son coût exploser : il fallait creuser de nouveaux silos et poser des milliers de kilomètres de câbles. L'US Air Force vise malgré tout 155 milliards et une mise en service au début ou au milieu des années 2030.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Trump : la Turquie va se débarrasser de ses S-400 russes pour obtenir des F-35",
-      "resume": "Au G20, Donald Trump affirme qu'Ankara a accepté de céder ses systèmes antiaériens russes, ce qui ouvrirait la voie à la vente d'avions F-35. La Turquie, exclue du programme depuis 2019, n'a pas confirmé, et l'Indonésie dément être l'acheteuse.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "titre": "Les avions militaires américains sont de moins en moins disponibles",
+      "resume": "Un rapport de la Cour des comptes américaine (GAO) montre que le taux de disponibilité des avions baisse depuis dix ans, surtout dans l'US Air Force. En cause : des problèmes de maintenance et de pièces détachées, un vrai sujet quand on compte sur ces appareils pour dissuader la Chine ou la Russie.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "L'armée de Terre reçoit déjà ses premiers drones AR3 EVO",
-      "resume": "Tout juste commandés, les drones tactiques AR3 EVO sont déjà livrés pour former les premiers équipages. L'armée française accélère sur les drones, devenus indispensables depuis la guerre en Ukraine.",
+      "titre": "Successeur du char Leclerc : des députés poussent pour un char neuf à 10 milliards",
+      "resume": "Un rapport parlementaire propose de lancer tout de suite un nouveau char lourd plutôt qu'une solution intermédiaire. Ce serait un gros investissement d'ici 2045, alors que l'industriel Arquus défend de son côté un char plus compact et plus « souverain ».",
       "source": "FOB",
-      "url": "https://forcesoperations.com/larmee-de-terre-deja-a-pied-doeuvre-sur-le-drone-ar3-evo/"
+      "url": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Ukraine : 9 pertes russes sur 10 causées par des drones guidés par IA",
+      "resume": "Selon un commandant allié, les drones assistés par intelligence artificielle sont désormais responsables d'environ 90 % des pertes russes sur le front. La guerre en Ukraine sert de laboratoire : toutes les armées européennes revoient leurs priorités vers les drones et la lutte anti-drones.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/16/sur-le-front-ukrainien-9-pertes-russes-sur-10-sont-causees-par-des-drones-assistes-par-lia/"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester United lutte contre la relégation, Pochettino envisage deux entraînements par jour",
-      "resume": "Après la défaite contre Crystal Palace, United est englué en bas de tableau de Premier League et son entraîneur pense doubler les séances. En parallèle, les supporters réclament de « remettre à plat » le projet de nouveau stade, faute de confiance dans les dirigeants.",
+      "titre": "Manchester United : les Glazer vont-ils vendre le club ?",
+      "resume": "Avec la relégation qui menace, la question de la vente revient : avant le 20 février 2027, les Glazer devraient racheter les parts de Jim Ratcliffe à 33 dollars l'action, bien au-dessus du cours actuel. Une vente complète paraît donc plus probable après cette date, peut-être l'été prochain, à condition que le club reste en Premier League.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
+      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Italie : Adriano Galliani élu président de la fédération à 82 ans",
-      "resume": "L'ancien dirigeant de l'AC Milan sous Berlusconi prend la tête du football italien. Un choix de l'expérience pour diriger un football italien en quête de renouveau.",
+      "titre": "Messi élu meilleur joueur de MLS pour la troisième année de suite",
+      "resume": "Lionel Messi devient le premier joueur à remporter trois fois d'affilée le titre de MVP du championnat nord-américain. À 39 ans, il reste la vitrine d'une ligue qui veut profiter de l'élan de la Coupe du monde 2026.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50781146/ex-milan-ceo-galliani-president-italian-federation-82",
+      "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "F1 : Ferrari doit consulter Hamilton pour remplacer Vasseur",
-      "resume": "Après le départ de Fred Vasseur, l'ex-pilote Karun Chandhok estime que Ferrari doit associer Lewis Hamilton au choix du prochain directeur d'équipe. Le septuple champion du monde, arrivé à Maranello en 2025, pèse lourd dans l'équipe.",
+      "titre": "Arsenal prolonge Jurrien Timber jusqu'en 2031",
+      "resume": "Le défenseur néerlandais s'engage pour cinq ans de plus avec le leader de la Premier League. Il assure que l'équipe n'est « pas encore à son meilleur niveau », un message clair aux concurrents dans la course au titre.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/12040/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
+      "url": "https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "J. Cole termine sa tournée devant 75 000 personnes à Johannesburg",
-      "resume": "La dernière date du « The Fall-Off Tour » a réuni environ 75 000 fans en Afrique du Sud, un record pour le rappeur. Le signe que le rap américain remplit désormais des stades sur tous les continents.",
+      "titre": "YNW Melly n'encourt plus la peine de mort avant son nouveau procès",
+      "resume": "Le parquet de Floride a renoncé à requérir la peine capitale contre le rappeur, rejugé pour un double meurtre. Il risque toujours la prison à vie s'il est reconnu coupable.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/j-cole-the-fall-off-tour-finale-johannesburg/",
+      "url": "https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Rosalía sort un film-concert de sa tournée « Lux » le 24 décembre",
-      "resume": "Tourné à Miami en septembre et produit par Amazon Music, le film sera diffusé gratuitement sur Twitch le 25 décembre au matin, puis sur Prime Video. La chanteuse espagnole, cinq fois récompensée aux Latin Grammys, continue de faire vivre son album par tous les canaux.",
+      "titre": "2016, l'année où la trap a pris le pouvoir dans le rap français",
+      "resume": "L'Abcdr du Son revient sur une année charnière, quand la trap est devenue le son dominant du rap français, et sélectionne 16 projets marquants. Utile pour comprendre d'où vient le rap qui domine aujourd'hui les classements.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/articles/2016-trap-francaise/"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Festival PortAmérica : Milo J et Carolina Durante pour les 15 ans",
+      "resume": "Le festival galicien ajoute l'Argentin Milo J, star du rap latino, et le groupe pop-rock Carolina Durante à l'affiche de sa quinzième édition. Les festivals espagnols misent de plus en plus sur le mélange rap et indé pour attirer un public jeune.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/rosalia-pelicula-concierto-lux/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/portamerica-nuevas-xv-aniversario/",
       "vo": "es"
     }
   ],
@@ -149,86 +149,94 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "Europe orders $2.6 billion of Patriot missiles – made in Germany",
-      "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+      "source": "Rédigé d'après Breaking Defense",
+      "titre": "America's new nuclear missile: a $185 billion bill",
+      "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
       "texte": [
-        "NATO's procurement agency has awarded a €2.42 billion ($2.6 billion) contract for Patriot GEM-T interceptor missiles on behalf of four European countries: Germany, the Netherlands, Spain and Sweden. The deal, announced on 15 December, is the first order placed under a new five-year framework agreement that allows allies to buy the missiles on standardised terms.",
-        "The contract went to COMLOG, a German joint venture owned in equal parts by the American defence giant Raytheon and MBDA Deutschland. For decades, the company mainly handled maintenance and logistics for Patriot missiles. Now it is moving into manufacturing: the interceptors will be built at a new plant in Schrobenhausen, in Bavaria. Neither the number of missiles nor the delivery schedule has been disclosed.",
-        "The head of the NATO agency said the award showed the alliance's commitment to strengthening the industrial base of its European members. Since Russia's full-scale invasion of Ukraine, demand for air-defence missiles has soared, and stockpiles across Europe have been drained by deliveries to Kyiv. In 2024, the same consortium had already won a deal worth up to $5.6 billion for as many as 1,000 missiles.",
-        "Yet the order also highlights a strategic dilemma. Even if production is relocated to German soil, Europe's air defence still relies heavily on a single system designed in the United States. The partners have not said what share of each missile will actually be made in Europe. For governments that talk about 'strategic autonomy', buying American technology built locally is a compromise: faster than developing a new system, but it leaves Washington with considerable leverage."
+        "The Pentagon has once again raised the price tag of Sentinel, the intercontinental ballistic missile that is supposed to replace America's ageing Minuteman III fleet. According to a new review published this week, the programme could now cost up to $185 billion, well above the $141 billion figure that officials had treated as a ceiling since 2024.",
+        "The main reason is not the missile itself but the ground infrastructure. In 2025, engineers concluded that the old Minuteman silos could not be reused as planned, so new silos will have to be dug. Thousands of miles of cabling and modernised launch facilities are also needed. Gen. Dale White, who oversees the programme, admitted the estimate was \"not where we want to be\", but said he had high confidence in the new figures, which come from one of the largest cost studies in the Pentagon's history.",
+        "Officials are now planning around $185 billion while aiming to bring the bill down to $155 billion, for example by delivering software faster and making construction more efficient. The Army Corps of Engineers will take over much of the building work. The first flight test is expected in summer 2027, and the missile should enter service in the early to mid-2030s. Until then, the Minuteman III will stay on alert.",
+        "Air Force Secretary Troy Meink called the range a \"pretty big number\" but promised there would be no new cost breach. For critics in Congress, however, Sentinel has become a symbol of a wider problem: major defence programmes that keep slipping and growing more expensive, at a time when budgets are under pressure."
       ],
       "vocab": [
         {
-          "mot": "to award a contract",
-          "trad": "attribuer un contrat"
+          "mot": "price tag",
+          "trad": "le coût, le prix affiché"
         },
         {
-          "mot": "procurement agency",
-          "trad": "agence d'achats (d'armement)"
+          "mot": "ageing",
+          "trad": "vieillissant"
         },
         {
-          "mot": "framework agreement",
-          "trad": "accord-cadre"
+          "mot": "a ceiling",
+          "trad": "un plafond"
         },
         {
-          "mot": "joint venture",
-          "trad": "coentreprise"
+          "mot": "to be dug",
+          "trad": "être creusé"
         },
         {
-          "mot": "to disclose",
-          "trad": "révéler, rendre public"
+          "mot": "to oversee",
+          "trad": "superviser"
         },
         {
-          "mot": "stockpiles",
-          "trad": "stocks, réserves"
+          "mot": "to bring the bill down",
+          "trad": "réduire la facture"
         },
         {
-          "mot": "leverage",
-          "trad": "moyen de pression"
+          "mot": "to enter service",
+          "trad": "entrer en service"
+        },
+        {
+          "mot": "a cost breach",
+          "trad": "un dépassement de budget"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "defense",
-      "source": "Rédigé d'après Defense News (Reuters)",
-      "titre": "Trump says Turkey will give up its Russian S-400s to get F-35 jets",
-      "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "rubrique": "sport",
+      "source": "Rédigé d'après ESPN",
+      "titre": "Will the Glazers finally sell Manchester United?",
+      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
       "texte": [
-        "Speaking to reporters at the G20 summit at his Doral resort near Miami, President Donald Trump said on Monday that Turkey had agreed to a deal to get rid of its Russian-made S-400 air-defence systems. According to Trump, this would pave the way for a long-awaited sale of American F-35 stealth fighters to Ankara. He said Turkey wanted 'a lot' of the jets and that negotiations were under way, but he refused to say which country would receive the Russian systems.",
-        "Turkey bought the S-400s from Moscow in 2019, a decision that caused a deep crisis inside NATO. Washington argued that operating a Russian system alongside the F-35 could expose the aircraft's secrets. It imposed sanctions on its ally and expelled Turkey from the F-35 programme, in which Turkish companies were manufacturing parts. Two US laws still block any sale as long as Turkey possesses the missiles.",
-        "Ankara has not confirmed the deal. The Turkish Foreign Ministry did not comment, although President Erdogan's office said he was pleased with the progress towards Turkey's return to the F-35 programme. Relations between the two largest armies in NATO have warmed recently, largely thanks to the personal rapport between Trump and Erdogan.",
-        "The question of where the S-400s would go remains open. A Bloomberg report claimed they were being transferred to Indonesia, but Jakarta's defence ministry quickly denied it, saying it had no plan to buy the system. For Turkey, the stakes are high: rejoining the F-35 programme would modernise its air force and could restore lucrative industrial contracts."
+        "Manchester United are fighting relegation from the Premier League, and the crisis on the pitch has revived an old question off it: will the Glazer family finally sell the club they bought in 2005? Many fans have never forgiven the American owners for loading United with debt to finance their takeover, and the club still owes more than £1 billion.",
+        "The answer may depend on a date: 20 February 2027. When Sir Jim Ratcliffe's company INEOS bought a 28.8% minority stake in 2024, the deal included a so-called drag-along clause. If the Glazers agree a full sale before that date, Ratcliffe is entitled to $33 a share. The stock currently trades at around $23, so selling early would cost the family hundreds of millions of pounds. After 20 February, however, they could sell the whole club at market value and force Ratcliffe to follow.",
+        "Sources say a full sale is now more likely than at any time since 2005, although a deal is unlikely before the summer. The club is valued at about £6 billion, and a complete takeover could exceed $10 billion, one of the biggest transactions in sports history. American private equity firms are interested, while reports of a Saudi bid are viewed with scepticism.",
+        "Everything, though, depends on results. Relegation would cost United around £150 million in prize money alone and push down the club's value, so the owners would probably wait rather than sell cheaply. That is why new manager Mauricio Pochettino's January transfer window could matter as much to the bankers as to the supporters."
       ],
       "vocab": [
         {
-          "mot": "to get rid of",
-          "trad": "se débarrasser de"
+          "mot": "to fight relegation",
+          "trad": "lutter pour le maintien"
         },
         {
-          "mot": "to pave the way for",
-          "trad": "ouvrir la voie à"
+          "mot": "a takeover",
+          "trad": "un rachat"
         },
         {
-          "mot": "long-awaited",
-          "trad": "très attendu"
+          "mot": "a minority stake",
+          "trad": "une participation minoritaire"
         },
         {
-          "mot": "under way",
-          "trad": "en cours"
+          "mot": "to be entitled to",
+          "trad": "avoir droit à"
         },
         {
-          "mot": "to expel",
-          "trad": "exclure, expulser"
+          "mot": "at market value",
+          "trad": "à la valeur du marché"
         },
         {
-          "mot": "rapport",
-          "trad": "bonne entente, relation"
+          "mot": "private equity firms",
+          "trad": "les fonds d'investissement"
         },
         {
-          "mot": "lucrative",
-          "trad": "rentable, lucratif"
+          "mot": "prize money",
+          "trad": "les primes, les gains"
+        },
+        {
+          "mot": "to sell cheaply",
+          "trad": "brader"
         }
       ]
     },
@@ -236,85 +244,46 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Condenado a doce años el exministro del Interior del PP por la operación Kitchen",
-      "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
+      "titre": "Tras la sentencia Kitchen, el PSOE apunta a Rajoy y Cospedal",
+      "url": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
       "texte": [
-        "La Audiencia Nacional ha condenado este martes a 12 años y tres meses de cárcel al exministro del Interior Jorge Fernández Díaz y a su antiguo secretario de Estado de Seguridad, Francisco Martínez, por la llamada operación Kitchen. Los jueces les consideran responsables de delitos de revelación de secretos, encubrimiento y malversación de fondos públicos.",
-        "Según la sentencia, la cúpula policial del Ministerio del Interior, durante el Gobierno de Mariano Rajoy, puso en marcha en 2013 una operación para arrebatar a Luis Bárcenas, extesorero del PP, las pruebas que podían incriminar al partido en el caso Gürtel. Todo empezó cuando se publicaron los 'papeles de Bárcenas', una contabilidad paralela de donativos en efectivo.",
-        "Para conseguirlo, la policía captó como confidente al chófer de Bárcenas, Sergio Ríos, que cobró 2.000 euros al mes de los fondos reservados del ministerio durante dos años. En octubre de 2013, el chófer y un comisario copiaron el contenido de dos teléfonos y una tableta del extesorero. El tribunal subraya además que el investigador que dirigía las pesquisas sobre la caja B del PP fue apartado de su trabajo.",
-        "El excomisario José Manuel Villarejo y otros dos mandos policiales han sido condenados a casi 12 años, mientras que cuatro agentes han quedado absueltos. Los jueces, sin embargo, descartaron la existencia de una organización criminal. La Fiscalía pedía 15 años, pero las penas se han reducido por dilaciones indebidas. La sentencia todavía puede recurrirse. El mismo día, el líder del PP, Alberto Núñez Feijóo, recordó que las decisiones judiciales se respetan y pueden recurrirse."
+        "La sentencia del caso Kitchen, que condenó esta semana al exministro del Interior Jorge Fernández Díaz a doce años de prisión, no ha cerrado el debate. El PSOE, que ejerce como acusación popular en otra pieza del caso Villarejo, la número 34, estudia pedir al juez Antonio Piña la imputación del expresidente Mariano Rajoy y de la ex secretaria general del PP María Dolores de Cospedal.",
+        "Según confirmó la dirigente socialista Rebeca Torró, los servicios jurídicos del partido preparan un escrito basado en un atestado de Asuntos Internos de la Policía fechado en septiembre. El documento recoge transcripciones de grabaciones del comisario José Manuel Villarejo en las que Cospedal habla del robo de documentos a la familia del extesorero Luis Bárcenas y afirma que se lo contó «el presidente». El atestado menciona además los pagos de la llamada caja B del partido a ambos dirigentes, unos apuntes que Cospedal considera falsos.",
+        "Rajoy, que declaró como testigo en el juicio, ha asegurado que «respeta» la sentencia «le parezca bien o mal» y sostiene que nunca supo nada de la operación. El PP insiste en que, tras diez años de instrucción, ningún tribunal lo ha señalado. Conviene recordar que el atestado no hace valoraciones jurídicas ni pide su imputación.",
+        "Mientras tanto, los condenados han anunciado que recurrirán ante la Sala de Apelaciones de la Audiencia Nacional y, si es necesario, ante el Tribunal Supremo. Hasta que la sentencia sea firme, Fernández Díaz no entrará en prisión. El caso, que mezcla espionaje policial, fondos reservados y financiación ilegal, seguirá marcando la vida política española durante meses."
       ],
       "vocab": [
         {
-          "mot": "la malversación de fondos públicos",
-          "trad": "le détournement de fonds publics"
+          "mot": "la acusación popular",
+          "trad": "partie civile (au nom de l'intérêt général)"
         },
         {
-          "mot": "la cúpula",
-          "trad": "la direction, les hauts responsables"
+          "mot": "la imputación",
+          "trad": "la mise en examen"
         },
         {
-          "mot": "arrebatar",
-          "trad": "arracher, s'emparer de"
+          "mot": "el atestado",
+          "trad": "le procès-verbal, le rapport de police"
         },
         {
-          "mot": "los fondos reservados",
-          "trad": "les fonds secrets"
+          "mot": "el extesorero",
+          "trad": "l'ancien trésorier"
         },
         {
-          "mot": "las pesquisas",
-          "trad": "l'enquête, les investigations"
+          "mot": "la caja B",
+          "trad": "la caisse noire"
         },
         {
-          "mot": "absuelto",
-          "trad": "acquitté"
+          "mot": "la instrucción",
+          "trad": "l'instruction (judiciaire)"
         },
         {
-          "mot": "recurrir una sentencia",
-          "trad": "faire appel d'un jugement"
-        }
-      ]
-    },
-    {
-      "langue": "es",
-      "rubrique": "rap",
-      "source": "Rédigé d'après Mondo Sonoro",
-      "titre": "Rosalía estrenará en Nochebuena la película-concierto de su gira «Lux»",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/rosalia-pelicula-concierto-lux/",
-      "texte": [
-        "Rosalía cierra el año con un regalo para sus seguidores: el 24 de diciembre estrenará una película-concierto que documenta la gira de «Lux», el disco que publicó en 2025. El proyecto está producido por Amazon Music y ya se puede ver un tráiler en las redes.",
-        "La película se rodó en septiembre de 2026 en el Kaseya Center de Miami, una de las grandes salas que la artista catalana llenó durante su gira mundial. Habrá dos maneras de verla. La primera, gratuita: una retransmisión en directo en Twitch a partir de las seis de la mañana del 25 de diciembre, hora peninsular, sin necesidad de tener una cuenta de Amazon. La segunda, bajo demanda en Prime Video.",
-        "La estrategia confirma una tendencia de la industria musical: las plataformas de streaming ya no solo venden canciones, sino experiencias completas. Grabar un concierto, convertirlo en película y distribuirlo a escala mundial permite seguir rentabilizando un álbum mucho después de su lanzamiento.",
-        "Rosalía domina esta lógica. Desde que terminó la gira, ha mantenido vivo «Lux» con una lista de reproducción de mil canciones en Spotify, un texto publicado en Substack y una actuación en la redacción de The New York Times para su pódcast. Además, triunfó en los Latin Grammy, donde se llevó cinco premios. Para una artista que mezcla flamenco, pop y música electrónica, el formato audiovisual es también una forma de mostrar todo el trabajo escénico que hay detrás de cada concierto: coreografías, vestuario e iluminación. A sus seguidores, en España y en América Latina, solo les queda esperar a Nochebuena."
-      ],
-      "vocab": [
-        {
-          "mot": "estrenar",
-          "trad": "sortir, présenter en avant-première"
+          "mot": "recurrir",
+          "trad": "faire appel"
         },
         {
-          "mot": "Nochebuena",
-          "trad": "le réveillon de Noël (24 décembre)"
-        },
-        {
-          "mot": "rodar (se rodó)",
-          "trad": "tourner (un film)"
-        },
-        {
-          "mot": "la retransmisión en directo",
-          "trad": "la diffusion en direct"
-        },
-        {
-          "mot": "bajo demanda",
-          "trad": "à la demande"
-        },
-        {
-          "mot": "rentabilizar",
-          "trad": "rentabiliser"
-        },
-        {
-          "mot": "llevarse un premio",
-          "trad": "remporter un prix"
+          "mot": "firme",
+          "trad": "définitif (jugement)"
         }
       ]
     }

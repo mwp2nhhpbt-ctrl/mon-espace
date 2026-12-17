@@ -1,199 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-10",
-      "en": {
-        "titre": "Must, have to, don't have to, mustn't : obligation ou interdiction ?",
-        "mots": [
-          {
-            "mot": "a requirement",
-            "trad": "une exigence, une condition requise",
-            "exemple": "Fluent Spanish is a requirement for this internship."
-          },
-          {
-            "mot": "compliance",
-            "trad": "la conformité (aux règles)",
-            "exemple": "The compliance team checks every new contract."
-          },
-          {
-            "mot": "a customs declaration",
-            "trad": "une déclaration en douane",
-            "exemple": "You have to fill in a customs declaration for goods leaving the EU."
-          },
-          {
-            "mot": "a penalty",
-            "trad": "une pénalité, une sanction financière",
-            "exemple": "The contract includes a penalty for late delivery."
-          },
-          {
-            "mot": "a warranty",
-            "trad": "une garantie (sur un produit)",
-            "exemple": "The machine comes with a two-year warranty."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Vous n'êtes pas obligé de venir à la réunion. »",
-            "choix": [
-              "You mustn't come to the meeting.",
-              "You don't have to come to the meeting.",
-              "You haven't to come to the meeting."
-            ],
-            "reponse": 1,
-            "explication": "Absence d'obligation = don't have to. « Mustn't » serait une interdiction, et « haven't to » n'existe pas."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase exprime une INTERDICTION ?",
-            "choix": [
-              "Visitors mustn't take photos in the factory.",
-              "Visitors don't have to take photos in the factory.",
-              "Visitors should take photos in the factory."
-            ],
-            "reponse": 0,
-            "explication": "Mustn't = il est interdit de. Don't have to = ce n'est pas obligatoire."
-          },
-          {
-            "type": "trou",
-            "phrase": "Last year, the company ___ (devoir) pay a penalty for late delivery.",
-            "reponse": [
-              "had to"
-            ],
-            "explication": "Must n'a pas de passé : on utilise had to."
-          },
-          {
-            "type": "qcm",
-            "question": "Choisis la forme correcte : « She ___ renew her visa before March. »",
-            "choix": [
-              "have to",
-              "has to",
-              "musts"
-            ],
-            "reponse": 1,
-            "explication": "À la 3e personne du singulier, have devient has. Must, lui, ne prend jamais de -s."
-          },
-          {
-            "type": "trou",
-            "phrase": "From next year, exporters ___ (devront) comply with the new rules.",
-            "reponse": [
-              "will have to"
-            ],
-            "explication": "Pour le futur, must devient will have to."
-          },
-          {
-            "type": "ordre",
-            "fr": "Tu devrais vérifier la garantie avant de signer",
-            "mots": [
-              "check",
-              "signing",
-              "You",
-              "the",
-              "before",
-              "should",
-              "warranty"
-            ],
-            "reponse": "You should check the warranty before signing"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Cuando, en cuanto, antes de que + subjonctif : parler du futur",
-        "mots": [
-          {
-            "mot": "la aduana",
-            "trad": "la douane",
-            "exemple": "La mercancía está bloqueada en la aduana de Algeciras."
-          },
-          {
-            "mot": "el requisito",
-            "trad": "l'exigence, la condition requise",
-            "exemple": "Hablar inglés es un requisito para el puesto."
-          },
-          {
-            "mot": "la garantía",
-            "trad": "la garantie",
-            "exemple": "El producto tiene una garantía de dos años."
-          },
-          {
-            "mot": "el transportista",
-            "trad": "le transporteur",
-            "exemple": "El transportista confirmará la fecha de recogida mañana."
-          },
-          {
-            "mot": "la mercancía",
-            "trad": "la marchandise",
-            "exemple": "Revisamos la mercancía en cuanto llega al almacén."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Quand j'aurai mon diplôme, je chercherai un emploi à l'étranger. »",
-            "choix": [
-              "Cuando tendré mi título, buscaré trabajo en el extranjero.",
-              "Cuando tenga mi título, buscaré trabajo en el extranjero.",
-              "Cuando tengo mi título, buscaré trabajo en el extranjero."
-            ],
-            "reponse": 1,
-            "explication": "Action future après cuando → subjonctif présent (tenga), jamais le futur."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase décrit une HABITUDE ?",
-            "choix": [
-              "Cuando llega un pedido, lo revisamos.",
-              "Cuando llegue un pedido, lo revisaremos.",
-              "Cuando llegara un pedido, lo revisaríamos."
-            ],
-            "reponse": 0,
-            "explication": "Pour une habitude (à chaque fois que), on garde l'indicatif présent : llega."
-          },
-          {
-            "type": "trou",
-            "phrase": "En cuanto ___ (recibir, nosotros) el pago, enviaremos la factura.",
-            "reponse": [
-              "recibamos"
-            ],
-            "explication": "En cuanto + action future → subjonctif présent : recibamos."
-          },
-          {
-            "type": "trou",
-            "phrase": "No podemos cargar el camión hasta que el transportista ___ (llegar).",
-            "reponse": [
-              "llegue"
-            ],
-            "explication": "Hasta que + action pas encore réalisée → subjonctif : llegue."
-          },
-          {
-            "type": "qcm",
-            "question": "Complète : « Llámame antes de que el director ___ la reunión. »",
-            "choix": [
-              "empieza",
-              "empezará",
-              "empiece"
-            ],
-            "reponse": 2,
-            "explication": "Antes de que est toujours suivi du subjonctif : empiece."
-          },
-          {
-            "type": "ordre",
-            "fr": "Quand la marchandise arrivera nous vérifierons la garantie",
-            "mots": [
-              "la",
-              "revisaremos",
-              "llegue",
-              "garantía",
-              "Cuando",
-              "mercancía",
-              "la"
-            ],
-            "reponse": "Cuando llegue la mercancía revisaremos la garantía"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-11",
       "en": {
         "titre": "Parler comme en réunion : touch base, ballpark figure, get the ball rolling…",
@@ -1367,6 +1174,204 @@
               "un"
             ],
             "reponse": "La logística es un sector muy rentable"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "en": {
+        "titre": "La voix passive : « The goods were shipped », « The order is being processed »",
+        "mots": [
+          {
+            "mot": "a warehouse",
+            "trad": "un entrepôt",
+            "exemple": "The goods are stored in a warehouse near the port."
+          },
+          {
+            "mot": "a bill of lading",
+            "trad": "un connaissement (document de transport maritime)",
+            "exemple": "The bill of lading was issued when the container was loaded."
+          },
+          {
+            "mot": "a batch",
+            "trad": "un lot (de production)",
+            "exemple": "This batch was produced in October and checked twice."
+          },
+          {
+            "mot": "a product recall",
+            "trad": "un rappel de produit",
+            "exemple": "A product recall was announced after a safety problem was found."
+          },
+          {
+            "mot": "a supply chain",
+            "trad": "une chaîne d'approvisionnement",
+            "exemple": "Our supply chain was disrupted by the strike at the port."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Le contrat a été signé hier. » Quelle phrase est correcte ?",
+            "choix": [
+              "The contract was signed yesterday.",
+              "The contract has signed yesterday.",
+              "The contract was sign yesterday."
+            ],
+            "reponse": 0,
+            "explication": "Avec « yesterday » (moment précis passé) : prétérit passif was + participe passé signed."
+          },
+          {
+            "type": "trou",
+            "phrase": "Your payment has ___ (recevoir) and your order is on its way.",
+            "reponse": [
+              "been received"
+            ],
+            "explication": "Present perfect passif : has been + participe passé (received)."
+          },
+          {
+            "type": "qcm",
+            "question": "« Votre commande est en cours de traitement. »",
+            "choix": [
+              "Your order is processing by us.",
+              "Your order is being processed.",
+              "Your order is processed now."
+            ],
+            "reponse": 1,
+            "explication": "Action en cours au moment où l'on parle : is being + participe passé."
+          },
+          {
+            "type": "trou",
+            "phrase": "The samples will ___ (envoyer) to the client tomorrow.",
+            "reponse": [
+              "be sent"
+            ],
+            "explication": "Futur passif : will be + participe passé. Send → sent (irrégulier)."
+          },
+          {
+            "type": "ordre",
+            "fr": "On nous a proposé une remise de dix pour cent",
+            "mots": [
+              "offered",
+              "We",
+              "discount",
+              "a",
+              "were",
+              "ten",
+              "percent"
+            ],
+            "reponse": "We were offered a ten percent discount"
+          },
+          {
+            "type": "ordre",
+            "fr": "Les marchandises sont stockées dans notre entrepôt",
+            "mots": [
+              "in",
+              "goods",
+              "stored",
+              "our",
+              "The",
+              "are",
+              "warehouse"
+            ],
+            "reponse": "The goods are stored in our warehouse"
+          }
+        ]
+      },
+      "es": {
+        "titre": "La pasiva refleja : « Se venden pisos », « Se firmó el contrato »",
+        "mots": [
+          {
+            "mot": "el albarán",
+            "trad": "le bon de livraison",
+            "exemple": "Se firmó el albarán cuando llegó la mercancía."
+          },
+          {
+            "mot": "el lote",
+            "trad": "le lot",
+            "exemple": "Este lote se fabricó en octubre y se revisó dos veces."
+          },
+          {
+            "mot": "la retirada del mercado",
+            "trad": "le rappel / retrait du marché",
+            "exemple": "Se anunció la retirada del mercado de varios lotes defectuosos."
+          },
+          {
+            "mot": "despachar",
+            "trad": "expédier, traiter (une commande)",
+            "exemple": "Los pedidos se despachan en menos de 24 horas."
+          },
+          {
+            "mot": "la cadena de suministro",
+            "trad": "la chaîne d'approvisionnement",
+            "exemple": "La huelga del puerto afectó a toda la cadena de suministro."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correcte ?",
+            "choix": [
+              "Se vende coches de segunda mano.",
+              "Se venden coches de segunda mano.",
+              "Se vendemos coches de segunda mano."
+            ],
+            "reponse": 1,
+            "explication": "Pasiva refleja : le verbe s'accorde avec « coches » (pluriel) → se venden."
+          },
+          {
+            "type": "trou",
+            "phrase": "El año pasado se ___ (firmar, prétérit) cuatro acuerdos con Chile.",
+            "reponse": [
+              "firmaron"
+            ],
+            "explication": "Sujet pluriel (cuatro acuerdos) → se firmaron."
+          },
+          {
+            "type": "qcm",
+            "question": "« On a embauché deux stagiaires. »",
+            "choix": [
+              "Se contrataron a dos becarios.",
+              "Se contrató a dos becarios.",
+              "Se contrató dos becarios a."
+            ],
+            "reponse": 1,
+            "explication": "Avec une personne introduite par « a », c'est le se impersonnel : verbe au singulier, se contrató a dos becarios."
+          },
+          {
+            "type": "trou",
+            "phrase": "Las facturas fueron ___ (pagar, participe) por el cliente en enero.",
+            "reponse": [
+              "pagadas"
+            ],
+            "explication": "Passive avec ser : le participe s'accorde avec « las facturas » (féminin pluriel) → pagadas."
+          },
+          {
+            "type": "ordre",
+            "fr": "Les produits sont fabriqués en Espagne",
+            "mots": [
+              "en",
+              "fabrican",
+              "Los",
+              "productos",
+              "se",
+              "España"
+            ],
+            "reponse": "Los productos se fabrican en España"
+          },
+          {
+            "type": "ordre",
+            "fr": "On a envoyé les échantillons la semaine dernière",
+            "mots": [
+              "semana",
+              "Se",
+              "las",
+              "muestras",
+              "enviaron",
+              "pasada",
+              "la"
+            ],
+            "reponse": "Se enviaron las muestras la semana pasada"
           }
         ]
       }
