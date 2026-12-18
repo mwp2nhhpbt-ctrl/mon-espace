@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-17",
-  "synthese": "L'argent des Européens finance de plus en plus l'intelligence artificielle américaine : Google, Amazon et Meta empruntent massivement en euros, et la BCE s'inquiète que l'Europe prenne le risque sans profiter de la croissance. Aux États-Unis, la Maison-Blanche pourrait tenter une opération pour faire tomber le régime cubain avant l'arrivée d'un Congrès démocrate en janvier. En Espagne, l'affaire « Kitchen » rebondit : les socialistes veulent faire poursuivre l'ex-Premier ministre Rajoy, et le parquet européen vise le chef de Vox à Bruxelles. Côté défense, le futur missile nucléaire américain voit son coût grimper à 185 milliards de dollars, tandis qu'en Ukraine les drones guidés par IA causent désormais l'essentiel des pertes russes. En foot, Manchester United lutte pour son maintien et sa vente par les Glazer redevient probable.",
+  "date": "2026-12-18",
+  "synthese": "L'Union européenne et l'Inde ont signé à Bruxelles le plus grand accord de libre-échange du monde : la plupart des droits de douane vont tomber, par exemple de 110 % à 10 % sur les voitures européennes, mais il doit encore être ratifié. En Espagne, Vox réclame l'expulsion de « millions de personnes » en échange de son soutien à Alberto Núñez Feijóo (PP), alors que les deux partis négocient l'investiture. Aux États-Unis, la Chambre des représentants a rejeté le budget de défense de 1 150 milliards de dollars, une première qui menace une loi votée chaque année depuis 1961. En Europe du Nord, la marine russe escorte désormais sa « flotte fantôme » de pétroliers en mer Baltique, ce qui fait monter la tension avec l'OTAN. Côté sport, la finale de la MLS se joue ce vendredi soir entre New England et Vancouver.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,121 +27,127 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "L'épargne des Européens finance de plus en plus l'IA américaine",
-      "resume": "Google, Amazon et Meta empruntent de plus en plus en euros : environ 60 milliards de dollars levés en 2026, quatre fois plus qu'en 2025, achetés surtout par les fonds de pension et les assureurs européens. Christine Lagarde compare la situation aux chemins de fer américains du XIXe siècle : l'Europe prend le risque, mais la croissance et les infrastructures restent aux États-Unis.",
-      "source": "Le Grand Continent",
+      "titre": "L'UE et l'Inde signent le plus grand accord de libre-échange au monde",
+      "resume": "Signé le 16 décembre lors de la visite de Narendra Modi à Bruxelles, l'accord supprime les droits de douane sur 93 % des exportations européennes vers l'Inde (voitures de 110 % à 10 %, vins de 150 % à 20-30 %). C'est important pour l'export européen, qui pourrait doubler, mais le Parlement européen doit encore le ratifier et le bœuf, le sucre ou le riz restent protégés.",
+      "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/15/lepargne-des-europeens-finance-de-plus-en-plus-lia-americaine/"
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/l-ue-et-l-inde-signent-un-accord-commercial-creant-la-plus-grande-zone-de-libre-echange-au-monde/"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le PSOE veut faire poursuivre Rajoy et Cospedal",
-      "resume": "Au lendemain de la condamnation de l'ex-ministre Fernández Díaz dans l'affaire « Kitchen », le parti socialiste étudie une demande de mise en cause de l'ancien Premier ministre Mariano Rajoy et de l'ex-numéro deux du PP. Il s'appuie sur un rapport de police et des enregistrements où Cospedal dit avoir été informée par « le président » ; Rajoy n'a jamais été poursuivi et affirme qu'il ne savait rien.",
+      "titre": "Espagne : Vox exige des expulsions massives pour soutenir Feijóo",
+      "resume": "La députée Vox Rocío de Meer parle désormais de 10,43 millions de personnes à « renvoyer », soit environ 20 % de la population, comme condition à l'investiture du chef du PP. Ce chiffre flou montre jusqu'où l'extrême droite peut peser sur le futur gouvernement de droite en Espagne.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
+      "url": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Le parquet européen veut enquêter sur Jorge Buxadé, chef de Vox à Bruxelles",
-      "resume": "Le parquet européen demande au Parlement européen de lever l'immunité de l'eurodéputé d'extrême droite, soupçonné d'irrégularités dans des marchés publics et de détournement de fonds. Un coup dur pour Vox, qui négocie au même moment des accords avec le PP.",
-      "source": "elDiario.es",
-      "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Trump prépare-t-il une opération militaire à Cuba avant janvier ?",
-      "resume": "Selon The Atlantic et le New York Times, la Maison-Blanche pourrait autoriser une opération pour faire tomber le régime cubain avant l'arrivée, le 3 janvier, d'un Congrès à majorité démocrate qui pourrait limiter l'usage de la force. Trump dit ne « pas encore » y penser, mais la pression sur La Havane n'a jamais été aussi forte depuis la capture de Maduro au Venezuela.",
-      "source": "Le Grand Continent",
+      "titre": "Présidentielle 2027 : Gabriel Attal mise sur une « Europe souveraine »",
+      "resume": "Le candidat propose de protéger le marché européen face à la Chine, de renforcer l'industrie et évoque même des « États-Unis d'Europe ». L'Europe devient un vrai sujet de clivage dans la campagne présidentielle.",
+      "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/15/trump-va-t-il-lancer-une-operation-a-cuba-dici-la-fin-de-lannee/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ?",
+      "resume": "Le gouvernement veut que sa loi s'applique au 1er avril 2027, avec une dérogation possible à 13-14 ans si les parents sont d'accord. La France veut aller vite, alors que l'UE réfléchit à une règle commune.",
+      "source": "Toute l'Europe",
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/societe/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-francais-souhaite-que-son-projet-de-loi-s-applique-des-le-1er-avril-2027/"
     },
     {
       "rubrique": "geo",
-      "titre": "Israël : un nouveau gouvernement, mais pas forcément la paix",
-      "resume": "Le nouveau Premier ministre Gadi Eisenkot a remplacé Netanyahou et son ministre des Affaires étrangères, Yaïr Lapid, promet de renouer avec l'Espagne et l'Irlande. Pour l'IRIS, ce changement de ton ne change pas le fond : la position du gouvernement sur un État palestinien reste fermée et sa coalition est fragile.",
+      "titre": "Mer Baltique : la marine russe escorte sa « flotte fantôme »",
+      "resume": "Des navires de guerre russes accompagnent désormais les vieux pétroliers qui contournent les sanctions sur le pétrole russe. Pour l'Estonie, le risque d'incident avec les pays de l'OTAN augmente fortement.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/17/en-escortant-sa-flotte-fantome-la-russie-fait-monter-la-tension-en-mer-baltique/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "IA : les modèles chinois ne sont plus moins chers",
+      "resume": "Les modèles d'intelligence artificielle chinois ont perdu leur avantage sur les prix et sur les performances face aux américains. Le secteur pourrait se concentrer autour de quelques grands acteurs, surtout aux États-Unis.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/16/les-modeles-dia-chinois-perdent-leur-avantage-sur-les-prix/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Antilles françaises : la cocaïne fait exploser la violence",
+      "resume": "La Martinique, la Guadeloupe et Saint-Martin sont devenues des points de passage de la cocaïne vers l'Europe. Résultat : plus de violence et de corruption sur des territoires français.",
       "source": "IRIS",
-      "bord": "centre",
-      "url": "https://www.iris-france.org/israel-le-nouveau-premier-ministre-nest-pas-un-homme-de-paix/"
+      "url": "https://www.iris-france.org/les-antilles-francaises-dans-la-tourmente-des-trafics-de-cocaine/"
     },
     {
       "rubrique": "defense",
-      "titre": "Le futur missile nucléaire américain coûtera jusqu'à 185 milliards de dollars",
-      "resume": "Le programme Sentinel, qui doit remplacer les 400 missiles intercontinentaux Minuteman III, voit encore son coût exploser : il fallait creuser de nouveaux silos et poser des milliers de kilomètres de câbles. L'US Air Force vise malgré tout 155 milliards et une mise en service au début ou au milieu des années 2030.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
+      "titre": "États-Unis : la Chambre rejette le budget de défense, une première",
+      "resume": "Le texte de 1 150 milliards de dollars a été rejeté par 216 voix contre 205 : les démocrates refusent de financer la guerre contre l'Iran, et quelques républicains trouvent la dépense trop lourde. Si rien n'est voté, les hausses de solde des soldats et les nouveaux projets seront retardés.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Les avions militaires américains sont de moins en moins disponibles",
-      "resume": "Un rapport de la Cour des comptes américaine (GAO) montre que le taux de disponibilité des avions baisse depuis dix ans, surtout dans l'US Air Force. En cause : des problèmes de maintenance et de pièces détachées, un vrai sujet quand on compte sur ces appareils pour dissuader la Chine ou la Russie.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+      "titre": "Canon électrique, lasers, essaims de drones : l'UE finance l'armement de demain",
+      "resume": "Le Fonds européen de la défense prévoit 1 milliard d'euros en 2027 pour des projets communs, dont 24 millions pour un canon électromagnétique (railgun) et 40 millions pour un laser de forte puissance. MBDA décroche aussi 100 millions pour un intercepteur hypersonique européen.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Successeur du char Leclerc : des députés poussent pour un char neuf à 10 milliards",
-      "resume": "Un rapport parlementaire propose de lancer tout de suite un nouveau char lourd plutôt qu'une solution intermédiaire. Ce serait un gros investissement d'ici 2045, alors que l'industriel Arquus défend de son côté un char plus compact et plus « souverain ».",
+      "titre": "L'armée de Terre veut des quads et des buggys",
+      "resume": "Un marché est lancé pour équiper l'armée de Terre de véhicules tout-terrain légers, dont certains à chenilles. Ces engins rapides servent à déplacer des petites équipes et du matériel sur des terrains difficiles.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Ukraine : 9 pertes russes sur 10 causées par des drones guidés par IA",
-      "resume": "Selon un commandant allié, les drones assistés par intelligence artificielle sont désormais responsables d'environ 90 % des pertes russes sur le front. La guerre en Ukraine sert de laboratoire : toutes les armées européennes revoient leurs priorités vers les drones et la lutte anti-drones.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/16/sur-le-front-ukrainien-9-pertes-russes-sur-10-sont-causees-par-des-drones-assistes-par-lia/"
+      "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester United : les Glazer vont-ils vendre le club ?",
-      "resume": "Avec la relégation qui menace, la question de la vente revient : avant le 20 février 2027, les Glazer devraient racheter les parts de Jim Ratcliffe à 33 dollars l'action, bien au-dessus du cours actuel. Une vente complète paraît donc plus probable après cette date, peut-être l'été prochain, à condition que le club reste en Premier League.",
+      "titre": "Finale de la MLS ce soir : New England contre Vancouver",
+      "resume": "Le gardien Matt Turner, écarté de la sélection américaine pendant le Mondial, veut prendre sa revanche face aux Whitecaps de Thomas Müller. C'est le dernier grand match du football américain de l'année.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
+      "url": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Messi élu meilleur joueur de MLS pour la troisième année de suite",
-      "resume": "Lionel Messi devient le premier joueur à remporter trois fois d'affilée le titre de MVP du championnat nord-américain. À 39 ans, il reste la vitrine d'une ligue qui veut profiter de l'élan de la Coupe du monde 2026.",
+      "titre": "Naples éliminé de la Coupe d'Italie, McTominay exclu après une bagarre",
+      "resume": "La Fiorentina a sorti Naples aux tirs au but, et l'Écossais Scott McTominay a pris un carton rouge dans une échauffourée à la fin du match. Un coup dur pour le champion d'Italie.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
+      "url": "https://www.espn.com/soccer/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Arsenal prolonge Jurrien Timber jusqu'en 2031",
-      "resume": "Le défenseur néerlandais s'engage pour cinq ans de plus avec le leader de la Premier League. Il assure que l'équipe n'est « pas encore à son meilleur niveau », un message clair aux concurrents dans la course au titre.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+      "titre": "La Belgique envisage de saisir la justice dans l'affaire Balogun",
+      "resume": "La fédération belge demande des comptes à la FIFA, qui a allégé la suspension de l'attaquant américain Folarin Balogun. L'affaire pose la question de l'égalité des règles entre sélections.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "YNW Melly n'encourt plus la peine de mort avant son nouveau procès",
-      "resume": "Le parquet de Floride a renoncé à requérir la peine capitale contre le rappeur, rejugé pour un double meurtre. Il risque toujours la prison à vie s'il est reconnu coupable.",
+      "titre": "Floyd Mayweather attaque 50 Cent en justice",
+      "resume": "Le boxeur poursuit le rappeur pour avoir publié un de ses documents fiscaux. Les deux anciens amis sont en guerre ouverte depuis des années sur les réseaux sociaux.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/ynw-melly-death-penalty-dropped-double-murder-retrial/",
+      "url": "https://www.xxlmag.com/floyd-mayweather-sues-50-cent-irs-document-passport/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "2016, l'année où la trap a pris le pouvoir dans le rap français",
-      "resume": "L'Abcdr du Son revient sur une année charnière, quand la trap est devenue le son dominant du rap français, et sélectionne 16 projets marquants. Utile pour comprendre d'où vient le rap qui domine aujourd'hui les classements.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/articles/2016-trap-francaise/"
+      "titre": "Eminem atteint 400 millions de ventes certifiées et prépare un album",
+      "resume": "Eminem franchit la barre des 400 millions d'unités certifiées aux États-Unis, et son entourage confirme qu'il est en studio. 50 Cent promet un album « fou ».",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/eminem-riaa-400-million-certified-units-recovery-album-diamond/",
+      "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Festival PortAmérica : Milo J et Carolina Durante pour les 15 ans",
-      "resume": "Le festival galicien ajoute l'Argentin Milo J, star du rap latino, et le groupe pop-rock Carolina Durante à l'affiche de sa quinzième édition. Les festivals espagnols misent de plus en plus sur le mélange rap et indé pour attirer un public jeune.",
+      "titre": "Estrella Morente et Deacon Blue en tête d'affiche d'Intermodal 2027",
+      "resume": "La chanteuse de flamenco et le groupe écossais seront les têtes d'affiche du festival de La Corogne. Un mélange de styles typique des festivals espagnols.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/portamerica-nuevas-xv-aniversario/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/estrella-morente-deacon-intermodal/",
       "vo": "es"
     }
   ],
@@ -149,94 +155,90 @@
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Breaking Defense",
-      "titre": "America's new nuclear missile: a $185 billion bill",
-      "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
+      "source": "Rédigé d'après Defense News",
+      "titre": "House rejects $1.15 trillion defense bill in historic vote",
+      "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
       "texte": [
-        "The Pentagon has once again raised the price tag of Sentinel, the intercontinental ballistic missile that is supposed to replace America's ageing Minuteman III fleet. According to a new review published this week, the programme could now cost up to $185 billion, well above the $141 billion figure that officials had treated as a ceiling since 2024.",
-        "The main reason is not the missile itself but the ground infrastructure. In 2025, engineers concluded that the old Minuteman silos could not be reused as planned, so new silos will have to be dug. Thousands of miles of cabling and modernised launch facilities are also needed. Gen. Dale White, who oversees the programme, admitted the estimate was \"not where we want to be\", but said he had high confidence in the new figures, which come from one of the largest cost studies in the Pentagon's history.",
-        "Officials are now planning around $185 billion while aiming to bring the bill down to $155 billion, for example by delivering software faster and making construction more efficient. The Army Corps of Engineers will take over much of the building work. The first flight test is expected in summer 2027, and the missile should enter service in the early to mid-2030s. Until then, the Minuteman III will stay on alert.",
-        "Air Force Secretary Troy Meink called the range a \"pretty big number\" but promised there would be no new cost breach. For critics in Congress, however, Sentinel has become a symbol of a wider problem: major defence programmes that keep slipping and growing more expensive, at a time when budgets are under pressure."
+        "For more than six decades, the National Defense Authorization Act has been one of the few pieces of legislation that Washington could always agree on. That streak is now in jeopardy. On Wednesday, the House of Representatives voted down the $1.15 trillion bill by 216 votes to 205, raising the prospect that Congress could fail to pass it for the first time since 1961.",
+        "The defeat exposed divisions on both sides of the aisle. Most Democrats refused to back the bill because of extra spending linked to the war with Iran, which President Trump launched alongside Israel in February without congressional authorization. Only four Democrats voted in favor. Meanwhile, a small group of fiscally conservative Republicans opposed higher military spending at a time of record budget deficits. With a slim 218-213 majority, Speaker Mike Johnson could not afford many defections.",
+        "It is worth noting that the NDAA authorizes Pentagon programs but does not actually fund them; the money comes from a separate spending bill. A failure would therefore not shut down the military. However, it would delay pay raises for troops, new construction projects and a long list of policy changes.",
+        "The Senate may still vote on its own version in the coming days, but its leaders see no bipartisan compromise on limiting the Iran war. Another option is to wait until January, when Democrats will hold larger majorities after the midterm elections. Some lawmakers now support a 'skinny' bill limited to essential measures. For Defense Secretary Pete Hegseth, who has lobbied hard for a major spending increase, the setback is a clear political blow."
       ],
       "vocab": [
         {
-          "mot": "price tag",
-          "trad": "le coût, le prix affiché"
+          "mot": "to vote down",
+          "trad": "rejeter (par un vote)"
         },
         {
-          "mot": "ageing",
-          "trad": "vieillissant"
+          "mot": "a streak",
+          "trad": "une série (ininterrompue)"
         },
         {
-          "mot": "a ceiling",
-          "trad": "un plafond"
+          "mot": "in jeopardy",
+          "trad": "menacé, en péril"
         },
         {
-          "mot": "to be dug",
-          "trad": "être creusé"
+          "mot": "on both sides of the aisle",
+          "trad": "dans les deux camps (démocrates et républicains)"
         },
         {
-          "mot": "to oversee",
-          "trad": "superviser"
+          "mot": "a budget deficit",
+          "trad": "un déficit budgétaire"
         },
         {
-          "mot": "to bring the bill down",
-          "trad": "réduire la facture"
+          "mot": "a defection",
+          "trad": "une défection, un vote contre son camp"
         },
         {
-          "mot": "to enter service",
-          "trad": "entrer en service"
+          "mot": "to lobby hard for",
+          "trad": "faire pression pour obtenir"
         },
         {
-          "mot": "a cost breach",
-          "trad": "un dépassement de budget"
+          "mot": "a setback",
+          "trad": "un revers"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après ESPN",
-      "titre": "Will the Glazers finally sell Manchester United?",
-      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
+      "rubrique": "defense",
+      "source": "Rédigé d'après Defense News",
+      "titre": "EU defence fund bets on railguns, lasers and drone swarms",
+      "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
       "texte": [
-        "Manchester United are fighting relegation from the Premier League, and the crisis on the pitch has revived an old question off it: will the Glazer family finally sell the club they bought in 2005? Many fans have never forgiven the American owners for loading United with debt to finance their takeover, and the club still owes more than £1 billion.",
-        "The answer may depend on a date: 20 February 2027. When Sir Jim Ratcliffe's company INEOS bought a 28.8% minority stake in 2024, the deal included a so-called drag-along clause. If the Glazers agree a full sale before that date, Ratcliffe is entitled to $33 a share. The stock currently trades at around $23, so selling early would cost the family hundreds of millions of pounds. After 20 February, however, they could sell the whole club at market value and force Ratcliffe to follow.",
-        "Sources say a full sale is now more likely than at any time since 2005, although a deal is unlikely before the summer. The club is valued at about £6 billion, and a complete takeover could exceed $10 billion, one of the biggest transactions in sports history. American private equity firms are interested, while reports of a Saudi bid are viewed with scepticism.",
-        "Everything, though, depends on results. Relegation would cost United around £150 million in prize money alone and push down the club's value, so the owners would probably wait rather than sell cheaply. That is why new manager Mauricio Pochettino's January transfer window could matter as much to the bankers as to the supporters."
+        "The European Union is stepping up its investment in the weapons of tomorrow. Under its 2027 work program, the European Defence Fund (EDF) plans to spend around €1 billion on joint research and development, with roughly €300 million going to research and €723 million to development projects.",
+        "The shopping list reads like science fiction. The fund will set aside €24 million for a full-scale electromagnetic railgun demonstrator and €40 million for a high-power laser of more than 100 kilowatts. A further €21 million will go to testing swarms of drones, while €45 million will finance networked sensors able to track hypersonic missiles. Naval surveillance, long-range drone munitions and the rapid launch of small satellites are also on the list, along with a new short-range air-to-air missile.",
+        "In a separate announcement, the missile maker MBDA said its Hydis consortium had been selected for €100 million to keep working on a sovereign European hypersonic interceptor, beating a rival bid led by Spanish and German companies. MBDA hopes to fly a demonstrator by 2030.",
+        "Created in 2021, the EDF has already funded 288 projects worth about €5 billion. Yet critics point out that it has not delivered a single operational weapon system so far, even if some projects have reached the prototype stage. To widen participation, Brussels has doubled to 10% the funding bonus for projects that include small and medium-sized enterprises. The message is clear: Europe wants to depend less on American technology, but turning research money into real military capabilities will take time."
       ],
       "vocab": [
         {
-          "mot": "to fight relegation",
-          "trad": "lutter pour le maintien"
+          "mot": "to step up",
+          "trad": "intensifier, augmenter"
         },
         {
-          "mot": "a takeover",
-          "trad": "un rachat"
+          "mot": "a work program",
+          "trad": "un programme de travail"
         },
         {
-          "mot": "a minority stake",
-          "trad": "une participation minoritaire"
+          "mot": "to set aside",
+          "trad": "réserver, mettre de côté (une somme)"
         },
         {
-          "mot": "to be entitled to",
-          "trad": "avoir droit à"
+          "mot": "a bid",
+          "trad": "une offre, une candidature (appel d'offres)"
         },
         {
-          "mot": "at market value",
-          "trad": "à la valeur du marché"
+          "mot": "sovereign",
+          "trad": "souverain, indépendant"
         },
         {
-          "mot": "private equity firms",
-          "trad": "les fonds d'investissement"
+          "mot": "so far",
+          "trad": "jusqu'à présent"
         },
         {
-          "mot": "prize money",
-          "trad": "les primes, les gains"
-        },
-        {
-          "mot": "to sell cheaply",
-          "trad": "brader"
+          "mot": "SMEs (small and medium-sized enterprises)",
+          "trad": "les PME"
         }
       ]
     },
@@ -244,46 +246,46 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Tras la sentencia Kitchen, el PSOE apunta a Rajoy y Cospedal",
-      "url": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
+      "titre": "Vox pone la 'remigración' sobre la mesa de la negociación con el PP",
+      "url": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
       "texte": [
-        "La sentencia del caso Kitchen, que condenó esta semana al exministro del Interior Jorge Fernández Díaz a doce años de prisión, no ha cerrado el debate. El PSOE, que ejerce como acusación popular en otra pieza del caso Villarejo, la número 34, estudia pedir al juez Antonio Piña la imputación del expresidente Mariano Rajoy y de la ex secretaria general del PP María Dolores de Cospedal.",
-        "Según confirmó la dirigente socialista Rebeca Torró, los servicios jurídicos del partido preparan un escrito basado en un atestado de Asuntos Internos de la Policía fechado en septiembre. El documento recoge transcripciones de grabaciones del comisario José Manuel Villarejo en las que Cospedal habla del robo de documentos a la familia del extesorero Luis Bárcenas y afirma que se lo contó «el presidente». El atestado menciona además los pagos de la llamada caja B del partido a ambos dirigentes, unos apuntes que Cospedal considera falsos.",
-        "Rajoy, que declaró como testigo en el juicio, ha asegurado que «respeta» la sentencia «le parezca bien o mal» y sostiene que nunca supo nada de la operación. El PP insiste en que, tras diez años de instrucción, ningún tribunal lo ha señalado. Conviene recordar que el atestado no hace valoraciones jurídicas ni pide su imputación.",
-        "Mientras tanto, los condenados han anunciado que recurrirán ante la Sala de Apelaciones de la Audiencia Nacional y, si es necesario, ante el Tribunal Supremo. Hasta que la sentencia sea firme, Fernández Díaz no entrará en prisión. El caso, que mezcla espionaje policial, fondos reservados y financiación ilegal, seguirá marcando la vida política española durante meses."
+        "En plena negociación para la investidura de Alberto Núñez Feijóo, Vox ha vuelto a subir el tono. La diputada Rocío de Meer defendió este jueves en Antena 3 la necesidad de «iniciar actuaciones» para que millones de personas regresen a sus países de origen, una propuesta que el partido de Santiago Abascal presenta como condición para apoyar al líder del PP.",
+        "La cifra que manejó De Meer es llamativa: 10,43 millones de personas, es decir, alrededor del 20 % de la población española. En julio de 2025 la misma diputada había hablado de unos ocho millones, incluida la segunda generación. Ahora reconoce que no sabe con exactitud cuántas personas habría que expulsar, porque, según ella, faltan datos. Su lista de perfiles es muy amplia: quienes entran de forma irregular, quienes viven del delito, quienes «imponen sus costumbres» o quienes dependen de ayudas públicas.",
+        "Para justificar su postura, la dirigente compara la España actual con la de los años noventa, cuando los inmigrantes representaban en torno al 2 % de la población, frente a más del 20 % hoy. Sin embargo, la propuesta sigue siendo imprecisa y plantea serias dudas jurídicas, ya que afectaría a personas con residencia legal e incluso con nacionalidad española.",
+        "El concepto de «remigración», nacido en círculos de extrema derecha en Alemania y Austria, ha pasado en pocos años de los márgenes al centro del debate político. Para el PP, el dilema es evidente: necesita los votos de Vox para gobernar, pero aceptar estas exigencias podría alejarle de los votantes moderados y de sus socios europeos."
       ],
       "vocab": [
         {
-          "mot": "la acusación popular",
-          "trad": "partie civile (au nom de l'intérêt général)"
+          "mot": "en plena negociación",
+          "trad": "en pleine négociation"
         },
         {
-          "mot": "la imputación",
-          "trad": "la mise en examen"
+          "mot": "subir el tono",
+          "trad": "hausser le ton"
         },
         {
-          "mot": "el atestado",
-          "trad": "le procès-verbal, le rapport de police"
+          "mot": "la investidura",
+          "trad": "le vote d'investiture (du chef du gouvernement)"
         },
         {
-          "mot": "el extesorero",
-          "trad": "l'ancien trésorier"
+          "mot": "llamativo",
+          "trad": "frappant, voyant"
         },
         {
-          "mot": "la caja B",
-          "trad": "la caisse noire"
+          "mot": "manejar una cifra",
+          "trad": "avancer un chiffre"
         },
         {
-          "mot": "la instrucción",
-          "trad": "l'instruction (judiciaire)"
+          "mot": "las ayudas públicas",
+          "trad": "les aides publiques"
         },
         {
-          "mot": "recurrir",
-          "trad": "faire appel"
+          "mot": "plantear dudas",
+          "trad": "soulever des doutes"
         },
         {
-          "mot": "firme",
-          "trad": "définitif (jugement)"
+          "mot": "alejar de",
+          "trad": "éloigner de"
         }
       ]
     }

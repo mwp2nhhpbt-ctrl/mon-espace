@@ -1,202 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-11",
-      "en": {
-        "titre": "Parler comme en réunion : touch base, ballpark figure, get the ball rolling…",
-        "mots": [
-          {
-            "mot": "a shortlist",
-            "trad": "une liste restreinte (de candidats, de fournisseurs)",
-            "exemple": "Your application is on our shortlist for the internship."
-          },
-          {
-            "mot": "a bid",
-            "trad": "une offre (dans un appel d'offres), une enchère",
-            "exemple": "Three companies submitted a bid for the contract."
-          },
-          {
-            "mot": "a margin",
-            "trad": "une marge (bénéficiaire)",
-            "exemple": "Our margin on this product is only 12 percent."
-          },
-          {
-            "mot": "a refund",
-            "trad": "un remboursement",
-            "exemple": "The customer asked for a refund because the goods were damaged."
-          },
-          {
-            "mot": "a commission",
-            "trad": "une commission (sur une vente)",
-            "exemple": "Our sales agent earns a 5 percent commission on every order."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Le client écrit : « Could you give me a ballpark figure? » Que veut-il ?",
-            "choix": [
-              "Un prix exact et définitif",
-              "Un ordre de grandeur approximatif",
-              "Le prix d'une place au stade"
-            ],
-            "reponse": 1,
-            "explication": "A ballpark figure = un chiffre approximatif, une estimation (le « ballpark » est le terrain de baseball : on est « dans la zone »)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle expression veut dire « bâcler, rogner sur la qualité » ?",
-            "choix": [
-              "to cut corners",
-              "to go the extra mile",
-              "to touch base"
-            ],
-            "reponse": 0,
-            "explication": "To cut corners est négatif. To go the extra mile, c'est l'inverse : en faire plus que prévu."
-          },
-          {
-            "type": "trou",
-            "phrase": "Please keep me in the ___ (boucle) about the negotiations.",
-            "reponse": [
-              "loop"
-            ],
-            "explication": "To keep someone in the loop = tenir quelqu'un informé."
-          },
-          {
-            "type": "trou",
-            "phrase": "Let's ___ (lancer) the ball rolling with a short presentation.",
-            "reponse": [
-              "get",
-              "set"
-            ],
-            "explication": "To get (ou set) the ball rolling = lancer, démarrer quelque chose."
-          },
-          {
-            "type": "ordre",
-            "fr": "Faisons un point lundi prochain",
-            "mots": [
-              "base",
-              "Let's",
-              "next",
-              "touch",
-              "Monday"
-            ],
-            "reponse": "Let's touch base next Monday"
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous sommes sur la même longueur d'onde",
-            "mots": [
-              "page",
-              "We",
-              "the",
-              "are",
-              "same",
-              "on"
-            ],
-            "reponse": "We are on the same page"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Expresiones para la oficina : ir al grano, ponerse las pilas, dar luz verde…",
-        "mots": [
-          {
-            "mot": "el arancel",
-            "trad": "le droit de douane",
-            "exemple": "El acuerdo con el Mercosur reduce los aranceles sobre el vino europeo."
-          },
-          {
-            "mot": "la licitación",
-            "trad": "l'appel d'offres",
-            "exemple": "La empresa se presentó a una licitación pública en Chile."
-          },
-          {
-            "mot": "el reembolso",
-            "trad": "le remboursement",
-            "exemple": "El cliente pidió el reembolso porque la mercancía llegó dañada."
-          },
-          {
-            "mot": "la comisión",
-            "trad": "la commission (sur une vente)",
-            "exemple": "El agente comercial cobra una comisión del cinco por ciento."
-          },
-          {
-            "mot": "el margen",
-            "trad": "la marge (bénéficiaire)",
-            "exemple": "Con estos costes, nuestro margen es demasiado bajo."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Il faut qu'on se bouge pour finir le devis. »",
-            "choix": [
-              "Tenemos que ponernos las pilas para terminar el presupuesto.",
-              "Tenemos que movernos las pilas para terminar el presupuesto.",
-              "Tenemos que ponernos las baterías para terminar el presupuesto."
-            ],
-            "reponse": 0,
-            "explication": "L'expression figée est ponerse las pilas (« mettre ses piles »)."
-          },
-          {
-            "type": "qcm",
-            "question": "« Je me suis rendu compte de l'erreur. »",
-            "choix": [
-              "Realicé el error.",
-              "Me di cuenta del error.",
-              "Me realicé del error."
-            ],
-            "reponse": 1,
-            "explication": "Réaliser (comprendre) = darse cuenta de. Realizar = effectuer, réaliser un projet."
-          },
-          {
-            "type": "trou",
-            "phrase": "Vamos a ___ (aller) al grano: ¿cuál es su precio final?",
-            "reponse": [
-              "ir"
-            ],
-            "explication": "Ir al grano = aller droit au but."
-          },
-          {
-            "type": "trou",
-            "phrase": "La dirección ha dado luz ___ (vert) al proyecto de exportación.",
-            "reponse": [
-              "verde"
-            ],
-            "explication": "Dar luz verde = donner le feu vert."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je te donne un coup de main avec la commande",
-            "mots": [
-              "mano",
-              "Te",
-              "con",
-              "echo",
-              "el",
-              "una",
-              "pedido"
-            ],
-            "reponse": "Te echo una mano con el pedido"
-          },
-          {
-            "type": "ordre",
-            "fr": "Tiens-moi au courant des négociations",
-            "mots": [
-              "las",
-              "Mantenme",
-              "negociaciones",
-              "al",
-              "de",
-              "tanto"
-            ],
-            "reponse": "Mantenme al tanto de las negociaciones"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-12",
       "en": {
         "titre": "Révision : present perfect ou prétérit, must/have to, le -ed et les expressions de réunion",
@@ -1372,6 +1176,205 @@
               "la"
             ],
             "reponse": "Se enviaron las muestras la semana pasada"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "en": {
+        "titre": "Négocier comme un pro : meet halfway, a win-win, the bottom line, a deal-breaker…",
+        "mots": [
+          {
+            "mot": "a free trade agreement",
+            "trad": "un accord de libre-échange",
+            "exemple": "The EU and India have signed a free trade agreement."
+          },
+          {
+            "mot": "duty-free",
+            "trad": "exempté de droits de douane",
+            "exemple": "Most European machinery will enter India duty-free."
+          },
+          {
+            "mot": "a quota",
+            "trad": "un quota, un contingent",
+            "exemple": "Car imports are limited by an annual quota of 250,000 vehicles."
+          },
+          {
+            "mot": "leverage",
+            "trad": "un levier, un moyen de pression",
+            "exemple": "A big order gives us more leverage in the negotiation."
+          },
+          {
+            "mot": "to ratify",
+            "trad": "ratifier",
+            "exemple": "The European Parliament still has to ratify the deal."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Que signifie « to meet someone halfway » ?",
+            "choix": [
+              "Rencontrer quelqu'un à mi-chemin d'un voyage",
+              "Faire un compromis, chacun fait un effort",
+              "Arriver en retard à une réunion"
+            ],
+            "reponse": 1,
+            "explication": "Au sens figuré, on fait chacun la moitié du chemin : on trouve un compromis."
+          },
+          {
+            "type": "trou",
+            "phrase": "The ___ ___ is that we cannot go below 12 euros per unit. (l'essentiel)",
+            "reponse": [
+              "bottom line"
+            ],
+            "explication": "« The bottom line » = l'essentiel, le point non négociable."
+          },
+          {
+            "type": "qcm",
+            "question": "Ton client dit : « The price is fine, but the delivery time is a deal-breaker. » Que veut-il dire ?",
+            "choix": [
+              "Le délai de livraison est parfait",
+              "Le délai de livraison peut faire échouer l'accord",
+              "Il veut casser le contrat tout de suite"
+            ],
+            "reponse": 1,
+            "explication": "A deal-breaker = un point bloquant qui peut faire capoter l'accord."
+          },
+          {
+            "type": "trou",
+            "phrase": "Before we sign, let's make sure we're on the same ___. (longueur d'onde)",
+            "reponse": [
+              "page"
+            ],
+            "explication": "« To be on the same page » = être d'accord sur les bases."
+          },
+          {
+            "type": "qcm",
+            "question": "« They cut corners on packaging » veut dire :",
+            "choix": [
+              "Ils ont bâclé l'emballage pour économiser",
+              "Ils ont découpé les coins des cartons",
+              "Ils ont amélioré l'emballage"
+            ],
+            "reponse": 0,
+            "explication": "To cut corners = rogner sur la qualité, bâcler."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous sommes prêts à faire un compromis sur le prix",
+            "mots": [
+              "meet",
+              "We",
+              "halfway",
+              "ready",
+              "you",
+              "are",
+              "to",
+              "on",
+              "price",
+              "the"
+            ],
+            "reponse": "We are ready to meet you halfway on the price"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Negociar en español : cerrar un trato, el tira y afloja, poner las cartas sobre la mesa…",
+        "mots": [
+          {
+            "mot": "el tratado de libre comercio",
+            "trad": "l'accord de libre-échange",
+            "exemple": "La UE y la India firmaron un tratado de libre comercio en Bruselas."
+          },
+          {
+            "mot": "el cupo",
+            "trad": "le quota, le contingent",
+            "exemple": "Las importaciones de coches tendrán un cupo anual."
+          },
+          {
+            "mot": "ratificar",
+            "trad": "ratifier",
+            "exemple": "El Parlamento Europeo todavía tiene que ratificar el acuerdo."
+          },
+          {
+            "mot": "la contraoferta",
+            "trad": "la contre-proposition",
+            "exemple": "El cliente rechazó el precio y nos hizo una contraoferta."
+          },
+          {
+            "mot": "la ventaja competitiva",
+            "trad": "l'avantage concurrentiel",
+            "exemple": "La calidad del producto es nuestra principal ventaja competitiva."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Que veut dire « regatear » ?",
+            "choix": [
+              "Regarder attentivement",
+              "Marchander",
+              "Regretter une décision"
+            ],
+            "reponse": 1,
+            "explication": "Regatear = marchander, discuter le prix. Faux ami avec « regarder » (mirar)."
+          },
+          {
+            "type": "trou",
+            "phrase": "Después de dos horas de reunión, por fin ___ el trato. (cerrar, passé simple, nosotros)",
+            "reponse": [
+              "cerramos"
+            ],
+            "explication": "Cerrar au pretérito indefinido, 1re personne du pluriel : cerramos."
+          },
+          {
+            "type": "qcm",
+            "question": "« Poner las cartas sobre la mesa » signifie :",
+            "choix": [
+              "Jouer aux cartes après la réunion",
+              "Jouer cartes sur table, être transparent",
+              "Signer le contrat"
+            ],
+            "reponse": 1,
+            "explication": "Comme en français : dire clairement sa position."
+          },
+          {
+            "type": "trou",
+            "phrase": "Con este acuerdo, las dos empresas salen ___. (gagnantes)",
+            "reponse": [
+              "ganando"
+            ],
+            "explication": "Salir ganando = sortir gagnant ; salir + gérondif."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est la plus polie pour proposer de partager les frais ?",
+            "choix": [
+              "Vamos a medias con el transporte.",
+              "¿Podríamos ir a medias con el transporte?",
+              "Tienes que ir a medias con el transporte."
+            ],
+            "reponse": 1,
+            "explication": "Le conditionnel (podríamos) adoucit la proposition, c'est le registre pro."
+          },
+          {
+            "type": "ordre",
+            "fr": "Après des semaines de bras de fer ils sont parvenus à un accord",
+            "mots": [
+              "semanas",
+              "a",
+              "de",
+              "llegaron",
+              "afloja",
+              "Tras",
+              "tira",
+              "un",
+              "y",
+              "acuerdo"
+            ],
+            "reponse": "Tras semanas de tira y afloja llegaron a un acuerdo"
           }
         ]
       }
