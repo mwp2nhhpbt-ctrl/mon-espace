@@ -1,289 +1,285 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "en": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Négocier comme un pro : meet halfway, a win-win, the bottom line, a deal-breaker…",
+      "type": "Révision des points de la semaine",
+      "titre": "Révision : conditionnels, voix passive, accent tonique et expressions de négociation",
       "explication": [
-        "En négociation, les anglophones utilisent beaucoup d'**expressions imagées**. Les connaître t'évite de perdre le fil en réunion, et en placer une ou deux te rend tout de suite plus crédible. Ce matin, l'UE et l'Inde ont signé un énorme accord commercial : derrière, il y a eu des années de *give and take* !",
-        "**To meet (someone) halfway** = faire la moitié du chemin, trouver un compromis : *If you order 500 units, we can meet you halfway on the price.* **A win-win (deal/situation)** = un accord gagnant-gagnant. **To be on the same page** = être sur la même longueur d'onde, d'accord sur les bases.",
-        "**The bottom line** = l'essentiel, le point final (à l'origine : la dernière ligne du bilan, le résultat). *The bottom line is that we can't go below 12 euros.* **A deal-breaker** = un point bloquant, qui fait échouer l'accord. **To drive a hard bargain** = être dur en affaires.",
-        "Piège : **to cut corners** ne veut pas dire « couper les coins » mais **bâcler, rogner sur la qualité** pour gagner du temps ou de l'argent. Et **to call it a day** = s'arrêter là pour aujourd'hui. Astuce : à l'oral, introduis-les avec *Let's…* ou *I think…* : *Let's meet halfway*, *I think we're on the same page.*"
+        "Samedi = révision ! Cette semaine, tu as vu cinq points. On les reprend en une seule situation : **tu négocies un contrat d'export**. Relis bien chaque règle, puis fais les 6 exercices : ils mélangent tout, comme dans un vrai échange professionnel.",
+        "**Les conditionnels (lundi).** Offre réaliste : **if + présent, will** → *If you pay by wire transfer, we will ship tomorrow.* Hypothèse moins probable : **if + prétérit, would** → *If they lowered the price, we would order more.* Jamais de *would* juste après *if* !",
+        "**La voix passive (jeudi)** : **be conjugué + participe passé**, quand l'action compte plus que celui qui la fait : *The goods were shipped on Monday. The order is being processed.* **Le vocabulaire du paiement (mardi)** : *an invoice* (une facture), *a down payment* (un acompte), *overdue* (en retard de paiement).",
+        "**L'accent tonique (mercredi)** : nom = accent sur la 1re syllabe (**an EX**port, **an IN**crease), verbe = sur la 2e (to ex**PORT**, to in**CREASE**). **Les expressions (vendredi)** : *to meet halfway* (faire un compromis), *the bottom line* (l'essentiel), *a deal-breaker* (un point bloquant), *a win-win deal*."
       ],
       "exemples": [
         {
-          "vo": "If you can pay within 30 days, we're ready to meet you halfway on the price.",
-          "fr": "Si vous pouvez payer sous 30 jours, nous sommes prêts à faire un pas vers vous sur le prix."
+          "vo": "If you increase your order, we will meet you halfway on the price.",
+          "fr": "Si vous augmentez votre commande, nous ferons un pas vers vous sur le prix."
         },
         {
-          "vo": "The bottom line is that we need the goods before March.",
-          "fr": "L'essentiel, c'est que nous avons besoin des marchandises avant mars."
+          "vo": "If the invoice were overdue, we would charge a late fee.",
+          "fr": "Si la facture était en retard, nous facturerions des pénalités."
         },
         {
-          "vo": "For our client, a delivery delay would be a deal-breaker.",
-          "fr": "Pour notre client, un retard de livraison serait rédhibitoire."
+          "vo": "The down payment was received yesterday and the goods are being packed.",
+          "fr": "L'acompte a été reçu hier et les marchandises sont en cours d'emballage."
         },
         {
-          "vo": "She drives a hard bargain, but the deal is a win-win.",
-          "fr": "Elle est dure en affaires, mais l'accord est gagnant-gagnant."
+          "vo": "Our EXports are growing, so we plan to exPORT to India next year.",
+          "fr": "Nos exportations augmentent, donc nous prévoyons d'exporter en Inde l'an prochain."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Que signifie « to meet someone halfway » ?",
+          "question": "If they ___ the price, we would order 1,000 units.",
           "choix": [
-            "Rencontrer quelqu'un à mi-chemin d'un voyage",
-            "Faire un compromis, chacun fait un effort",
-            "Arriver en retard à une réunion"
+            "lower",
+            "lowered",
+            "will lower"
           ],
           "reponse": 1,
-          "explication": "Au sens figuré, on fait chacun la moitié du chemin : on trouve un compromis."
+          "explication": "Second conditional (hypothèse) : if + prétérit (lowered), puis would dans l'autre partie."
         },
         {
           "type": "trou",
-          "phrase": "The ___ ___ is that we cannot go below 12 euros per unit. (l'essentiel)",
+          "phrase": "The goods ___ (ship) from Le Havre last Monday.",
           "reponse": [
-            "bottom line"
+            "were shipped"
           ],
-          "explication": "« The bottom line » = l'essentiel, le point non négociable."
+          "explication": "Voix passive au prétérit : were + participe passé (shipped), car « goods » est pluriel."
         },
         {
           "type": "qcm",
-          "question": "Ton client dit : « The price is fine, but the delivery time is a deal-breaker. » Que veut-il dire ?",
+          "question": "Dans « Our exports to India are growing », où tombe l'accent de « exports » ?",
           "choix": [
-            "Le délai de livraison est parfait",
-            "Le délai de livraison peut faire échouer l'accord",
-            "Il veut casser le contrat tout de suite"
-          ],
-          "reponse": 1,
-          "explication": "A deal-breaker = un point bloquant qui peut faire capoter l'accord."
-        },
-        {
-          "type": "trou",
-          "phrase": "Before we sign, let's make sure we're on the same ___. (longueur d'onde)",
-          "reponse": [
-            "page"
-          ],
-          "explication": "« To be on the same page » = être d'accord sur les bases."
-        },
-        {
-          "type": "qcm",
-          "question": "« They cut corners on packaging » veut dire :",
-          "choix": [
-            "Ils ont bâclé l'emballage pour économiser",
-            "Ils ont découpé les coins des cartons",
-            "Ils ont amélioré l'emballage"
+            "EX-ports, sur la 1re syllabe",
+            "ex-PORTS, sur la 2e syllabe",
+            "Les deux syllabes sont accentuées pareil"
           ],
           "reponse": 0,
-          "explication": "To cut corners = rogner sur la qualité, bâcler."
+          "explication": "« Exports » est un nom ici : l'accent va sur la 1re syllabe. Le verbe « to export » se dit ex-PORT."
+        },
+        {
+          "type": "qcm",
+          "question": "Une facture qui n'a pas été payée à la date prévue est…",
+          "choix": [
+            "overdue",
+            "overhead",
+            "outsourced"
+          ],
+          "reponse": 0,
+          "explication": "Overdue = en retard (de paiement). Overheads = frais généraux, to outsource = sous-traiter."
         },
         {
           "type": "ordre",
-          "fr": "Nous sommes prêts à faire un compromis sur le prix",
+          "fr": "Nous pouvons faire un pas vers vous sur le prix",
           "mots": [
-            "meet",
-            "We",
             "halfway",
-            "ready",
+            "We",
+            "the",
             "you",
-            "are",
-            "to",
             "on",
+            "can",
             "price",
-            "the"
+            "meet"
           ],
-          "reponse": "We are ready to meet you halfway on the price"
+          "reponse": "We can meet you halfway on the price"
+        },
+        {
+          "type": "trou",
+          "phrase": "If you ___ (pay) by wire transfer, we will ship the order tomorrow.",
+          "reponse": [
+            "pay"
+          ],
+          "explication": "First conditional (offre réelle) : if + présent simple (pay), puis will. Pas de « will » après if !"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a free trade agreement",
-        "trad": "un accord de libre-échange",
-        "exemple": "The EU and India have signed a free trade agreement."
+        "mot": "a tender",
+        "trad": "un appel d'offres",
+        "exemple": "Our company is going to respond to a public tender in Denmark."
       },
       {
-        "mot": "duty-free",
-        "trad": "exempté de droits de douane",
-        "exemple": "Most European machinery will enter India duty-free."
+        "mot": "a subcontractor",
+        "trad": "un sous-traitant",
+        "exemple": "General Motors will act as a subcontractor for Raytheon."
       },
       {
-        "mot": "a quota",
-        "trad": "un quota, un contingent",
-        "exemple": "Car imports are limited by an annual quota of 250,000 vehicles."
+        "mot": "a shortfall",
+        "trad": "un manque, un déficit",
+        "exemple": "We have a shortfall of 200 units, so the delivery will be late."
       },
       {
-        "mot": "leverage",
-        "trad": "un levier, un moyen de pression",
-        "exemple": "A big order gives us more leverage in the negotiation."
+        "mot": "to scale up",
+        "trad": "augmenter (la production), passer à l'échelle",
+        "exemple": "The factory needs to scale up production to meet demand."
       },
       {
-        "mot": "to ratify",
-        "trad": "ratifier",
-        "exemple": "The European Parliament still has to ratify the deal."
+        "mot": "a forecast",
+        "trad": "une prévision",
+        "exemple": "Our sales forecast for 2027 is very optimistic."
       }
     ],
     "oral": {
       "repeter": [
-        "Let's meet halfway on the price.",
-        "The bottom line is that we need the goods before March.",
-        "For us, a late delivery would be a deal-breaker."
+        "If you pay by wire transfer, we will ship tomorrow.",
+        "The down payment was received yesterday.",
+        "We can meet you halfway, but late delivery is a deal-breaker."
       ],
-      "question": "You are negotiating with an Indian importer who wants a 15% discount. What do you answer? Explain your bottom line and suggest a compromise.",
-      "aide": "Commence par « I understand your point, but… ». Utilise au moins trois expressions de la leçon (meet halfway, bottom line, win-win, deal-breaker) et un mot du jour (leverage, quota, duty-free). Parle 45 secondes, lentement, en articulant bien « halfway » (le l ne se prononce pas : « hâf-wei »)."
+      "question": "A German customer wants to order 1,000 units but asks for a 10% discount and delivery in two weeks. Explain what you can offer and what is a deal-breaker for you.",
+      "aide": "Utilise un first conditional (If you…, we will…), une phrase à la voix passive (The order will be shipped…) et une expression de vendredi (meet halfway, bottom line, deal-breaker). Fais attention à l'accent : un INcrease (nom) mais to inCREASE (verbe). Parle 45 secondes."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire au service export d'une biscuiterie bretonne. Un distributeur indien veut une remise de 15 % maintenant que l'accord UE-Inde supprime les droits de douane. Écris-lui un e-mail (80 à 100 mots) : remercie-le, explique ce qui est possible et ce qui ne l'est pas, et propose un compromis.",
+      "sujet": "Tu es stagiaire dans une PME bretonne de cidre. Un client allemand n'a pas payé sa facture de novembre, mais il veut passer une nouvelle commande. Écris-lui un e-mail (80 à 100 mots) : rappelle poliment la facture en retard, propose une solution et explique à quelle condition la nouvelle commande sera expédiée.",
       "mots_imposes": [
-        "meet halfway",
-        "bottom line",
-        "duty-free"
+        "overdue",
+        "down payment",
+        "meet halfway"
       ],
-      "conseils": "Structure : remerciement (Thank you for your proposal), ta position (The bottom line is…), ton compromis (We could meet you halfway: 7% if…), conclusion (I'm sure we can reach a win-win deal). Reste poli et positif, et termine par « Best regards »."
+      "conseils": "Structure : formule d'ouverture (I hope you are well), rappel de la facture (Our invoice no. … is now overdue), condition au first conditional (If you settle the invoice by Friday, we will…), une phrase passive (Your order will be shipped as soon as…), conclusion positive (I'm sure we can find a win-win solution). Termine par « Best regards »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Negociar en español : cerrar un trato, el tira y afloja, poner las cartas sobre la mesa…",
+      "type": "Révision des points de la semaine",
+      "titre": "Repaso : si + imperfecto de subjuntivo, pasiva refleja, tildes y expresiones para negociar",
       "explication": [
-        "En espagnol aussi, la négociation regorge d'**expressions imagées**. Tu les entendras dans la presse éco (ce matin, l'accord UE-Inde) comme en réunion avec un client espagnol ou latino-américain. Ton niveau est déjà bon : ces expressions sont ce qui te fera sonner **natif**.",
-        "**Cerrar un trato** = conclure un marché. **El tira y afloja** = le bras de fer, les concessions mutuelles (littéralement « tirer et relâcher ») : *Tras semanas de tira y afloja, cerraron el trato.* **Llegar a un acuerdo** = parvenir à un accord.",
-        "**Poner las cartas sobre la mesa** = jouer cartes sur table, être transparent. **Salir ganando** = y gagner, sortir gagnant : *Con este acuerdo, ambas partes salen ganando.* **Ir a medias** = partager à moitié (les frais, le risque) : *Podemos ir a medias con el transporte.*",
-        "Piège : **regatear** = marchander (pas « regarder » !). Et **no dar el brazo a torcer** = ne pas céder, ne pas plier. Astuce : en espagnol pro, on adoucit avec le conditionnel : *¿Podríamos ir a medias?* plutôt que *Vamos a medias.*"
+        "Samedi = révision ! On reprend les cinq points de la semaine dans une même situation : **tu négocies avec un fournisseur espagnol**. Relis chaque règle, puis fais les 6 exercices qui mélangent tout.",
+        "**Si + imparfait du subjonctif (lundi).** Pour une hypothèse : **si + imperfecto de subjuntivo, conditionnel** → *Si bajaran el precio, compraríamos más.* Comme en français, jamais de conditionnel après *si* ! Les formes : *tuviera, pudiera, hiciera, fuera, pagaran*…",
+        "**La pasiva refleja (jeudi)** : **se + verbe à la 3e personne**, qui s'accorde avec la chose : *Se vende piso / Se venden pisos*, *Se firmó el contrato*. **Le vocabulaire du paiement (mardi)** : *la factura*, *el anticipo* (l'acompte), *la transferencia bancaria*, *el impago* (le défaut de paiement).",
+        "**Les accents (mercredi)** : les **agudas** (accent sur la dernière syllabe) prennent une tilde si elles finissent par voyelle, **n** ou **s** (*almacén*, *además*) ; les **llanas** si elles NE finissent PAS par voyelle, n ou s (*fácil*, *difícil*) ; les **esdrújulas** toujours (*económico*, *márgenes*). **Les expressions (vendredi)** : *cerrar un trato*, *el tira y afloja* (le bras de fer), *poner las cartas sobre la mesa*."
       ],
       "exemples": [
         {
-          "vo": "Tras meses de tira y afloja, la UE y la India cerraron el trato.",
-          "fr": "Après des mois de bras de fer, l'UE et l'Inde ont conclu l'accord."
+          "vo": "Si nos hicieran un descuento del 10 %, cerraríamos el trato hoy mismo.",
+          "fr": "Si vous nous faisiez une remise de 10 %, nous conclurions l'affaire aujourd'hui même."
         },
         {
-          "vo": "Pongamos las cartas sobre la mesa: no podemos bajar del 5 %.",
-          "fr": "Jouons cartes sur table : nous ne pouvons pas descendre sous 5 %."
+          "vo": "Se recibió el anticipo y ya se están preparando los pedidos.",
+          "fr": "L'acompte a été reçu et les commandes sont déjà en préparation."
         },
         {
-          "vo": "Si vamos a medias con el transporte, los dos salimos ganando.",
-          "fr": "Si nous partageons les frais de transport, nous y gagnons tous les deux."
+          "vo": "El almacén envía la factura electrónica por correo.",
+          "fr": "L'entrepôt envoie la facture électronique par e-mail."
         },
         {
-          "vo": "El cliente no dio su brazo a torcer con el plazo de entrega.",
-          "fr": "Le client n'a pas cédé sur le délai de livraison."
+          "vo": "Después de mucho tira y afloja, pusimos las cartas sobre la mesa.",
+          "fr": "Après un long bras de fer, nous avons joué cartes sur table."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Que veut dire « regatear » ?",
+          "question": "Si ___ más tiempo, visitaríamos la feria de Madrid.",
           "choix": [
-            "Regarder attentivement",
-            "Marchander",
-            "Regretter une décision"
+            "tenemos",
+            "tuviéramos",
+            "tendríamos"
           ],
           "reponse": 1,
-          "explication": "Regatear = marchander, discuter le prix. Faux ami avec « regarder » (mirar)."
+          "explication": "Hypothèse : si + imperfecto de subjuntivo (tuviéramos), puis conditionnel (visitaríamos). Jamais de conditionnel après si."
         },
         {
           "type": "trou",
-          "phrase": "Después de dos horas de reunión, por fin ___ el trato. (cerrar, passé simple, nosotros)",
+          "phrase": "En esta tienda ___ (vender) productos bretones.",
           "reponse": [
-            "cerramos"
+            "se venden"
           ],
-          "explication": "Cerrar au pretérito indefinido, 1re personne du pluriel : cerramos."
+          "explication": "Pasiva refleja : se + verbe accordé avec « productos » (pluriel) → se venden."
         },
         {
           "type": "qcm",
-          "question": "« Poner las cartas sobre la mesa » signifie :",
+          "question": "Quelle orthographe est correcte ?",
           "choix": [
-            "Jouer aux cartes après la réunion",
-            "Jouer cartes sur table, être transparent",
-            "Signer le contrat"
+            "almacen",
+            "almacén",
+            "álmacen"
           ],
           "reponse": 1,
-          "explication": "Comme en français : dire clairement sa position."
-        },
-        {
-          "type": "trou",
-          "phrase": "Con este acuerdo, las dos empresas salen ___. (gagnantes)",
-          "reponse": [
-            "ganando"
-          ],
-          "explication": "Salir ganando = sortir gagnant ; salir + gérondif."
+          "explication": "Almacén est aguda (accent sur la dernière syllabe) et finit par -n : elle prend une tilde."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase est la plus polie pour proposer de partager les frais ?",
+          "question": "« El anticipo » signifie :",
           "choix": [
-            "Vamos a medias con el transporte.",
-            "¿Podríamos ir a medias con el transporte?",
-            "Tienes que ir a medias con el transporte."
+            "l'acompte",
+            "l'anticipation",
+            "le retard"
           ],
-          "reponse": 1,
-          "explication": "Le conditionnel (podríamos) adoucit la proposition, c'est le registre pro."
+          "reponse": 0,
+          "explication": "El anticipo = l'acompte, la somme payée d'avance. Le retard de paiement = el impago / el retraso en el pago."
         },
         {
           "type": "ordre",
-          "fr": "Après des semaines de bras de fer ils sont parvenus à un accord",
+          "fr": "Il faut jouer cartes sur table",
           "mots": [
-            "semanas",
-            "a",
-            "de",
-            "llegaron",
-            "afloja",
-            "Tras",
-            "tira",
-            "un",
-            "y",
-            "acuerdo"
+            "mesa",
+            "Hay",
+            "las",
+            "sobre",
+            "poner",
+            "cartas",
+            "que",
+            "la"
           ],
-          "reponse": "Tras semanas de tira y afloja llegaron a un acuerdo"
+          "reponse": "Hay que poner las cartas sobre la mesa"
+        },
+        {
+          "type": "trou",
+          "phrase": "Ayer ___ (firmar) el contrato con el distribuidor. (pasiva refleja, pretérito)",
+          "reponse": [
+            "se firmó"
+          ],
+          "explication": "Pasiva refleja au passé simple : se + firmó (3e personne du singulier, accordé avec « el contrato »). Attention à la tilde sur le ó final !"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el tratado de libre comercio",
-        "trad": "l'accord de libre-échange",
-        "exemple": "La UE y la India firmaron un tratado de libre comercio en Bruselas."
+        "mot": "la licitación",
+        "trad": "l'appel d'offres",
+        "exemple": "La empresa se presentó a una licitación pública en Andalucía."
       },
       {
-        "mot": "el cupo",
-        "trad": "le quota, le contingent",
-        "exemple": "Las importaciones de coches tendrán un cupo anual."
+        "mot": "el subcontratista",
+        "trad": "le sous-traitant",
+        "exemple": "El subcontratista no entregó las piezas a tiempo."
       },
       {
-        "mot": "ratificar",
-        "trad": "ratifier",
-        "exemple": "El Parlamento Europeo todavía tiene que ratificar el acuerdo."
+        "mot": "las previsiones",
+        "trad": "les prévisions",
+        "exemple": "Las previsiones de ventas para 2027 son muy optimistas."
       },
       {
-        "mot": "la contraoferta",
-        "trad": "la contre-proposition",
-        "exemple": "El cliente rechazó el precio y nos hizo una contraoferta."
+        "mot": "el donativo",
+        "trad": "le don (d'argent)",
+        "exemple": "La policía investiga varios donativos al partido."
       },
       {
-        "mot": "la ventaja competitiva",
-        "trad": "l'avantage concurrentiel",
-        "exemple": "La calidad del producto es nuestra principal ventaja competitiva."
+        "mot": "la sede",
+        "trad": "le siège (social)",
+        "exemple": "La sede de la empresa está en Barcelona."
       }
     ],
     "oral": {
       "repeter": [
-        "Pongamos las cartas sobre la mesa.",
-        "¿Podríamos ir a medias con el transporte?",
-        "Así los dos salimos ganando."
+        "Si bajaran el precio, compraríamos más.",
+        "Se firmó el contrato la semana pasada.",
+        "Hay que poner las cartas sobre la mesa."
       ],
-      "question": "Un cliente mexicano te pide un descuento del 15 %. ¿Qué contraoferta le haces y cómo la defiendes?",
-      "aide": "Utilise au moins trois expressions (cartas sobre la mesa, ir a medias, salir ganando, cerrar el trato) et deux mots du jour (contraoferta, ventaja competitiva). Adoucis avec le conditionnel (podríamos, sería). Parle 45 secondes sans t'arrêter, comme en vrai rendez-vous."
+      "question": "Un proveedor español te pide un anticipo del 50 % y tú solo quieres pagar el 20 %. ¿Qué le propones para cerrar el trato?",
+      "aide": "Utilise au moins une phrase avec si + imparfait du subjonctif (Si aceptaran…, nosotros…), une pasiva refleja (Se puede pagar…) et une expression de vendredi (cerrar un trato, tira y afloja). Parle 45 secondes en articulant bien les accents toniques (fac-TU-ra, al-ma-CÉN)."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire dans une entreprise de cidre breton. Un importateur espagnol refuse ton prix et te fait une contre-proposition. Écris-lui un e-mail (80 à 100 mots) : remercie-le, explique ta position honnêtement et propose de partager les frais de transport pour conclure.",
+      "sujet": "Tu es stagiaire dans une entreprise d'import-export à Rennes. Un fournisseur de Valence exige un acompte de 50 % avant d'envoyer la marchandise. Écris-lui un e-mail (80 à 100 mots) pour proposer un compromis : un acompte plus faible et le reste à la livraison.",
       "mots_imposes": [
-        "contraoferta",
-        "ir a medias",
-        "cerrar el trato"
+        "el anticipo",
+        "la factura",
+        "cerrar un trato"
       ],
-      "conseils": "Commence par « Estimado Sr./Estimada Sra. … » et « Gracias por su contraoferta ». Utilise le vouvoiement (usted) et le conditionnel pour proposer. Termine par « Quedo a la espera de su respuesta. Un cordial saludo »."
+      "conseils": "Structure : salut (Estimado señor…), remerciement, ta proposition avec une hypothèse (Si aceptaran un anticipo del 20 %, podríamos…), une pasiva refleja (El resto se pagaría a la recepción de la factura), conclusion (Esperamos cerrar el trato pronto). Termine par « Un cordial saludo ». Vérifie les tildes !"
     }
   }
 }

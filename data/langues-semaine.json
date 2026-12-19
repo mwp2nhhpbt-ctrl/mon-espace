@@ -1,200 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-12",
-      "en": {
-        "titre": "Révision : present perfect ou prétérit, must/have to, le -ed et les expressions de réunion",
-        "mots": [
-          {
-            "mot": "a follow-up",
-            "trad": "une relance, un suivi",
-            "exemple": "I sent a follow-up email two days after the trade fair."
-          },
-          {
-            "mot": "a deadline",
-            "trad": "une date limite, une échéance",
-            "exemple": "The deadline for the bid is next Friday."
-          },
-          {
-            "mot": "a sample",
-            "trad": "un échantillon",
-            "exemple": "Could you send us a free sample before we place an order?"
-          },
-          {
-            "mot": "to outsource",
-            "trad": "sous-traiter, externaliser",
-            "exemple": "Many companies outsource their logistics to specialists."
-          },
-          {
-            "mot": "a market share",
-            "trad": "une part de marché",
-            "exemple": "Our market share in Ireland grew by two points this year."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "We ___ (sign) the contract last Monday.",
-            "reponse": [
-              "signed"
-            ],
-            "explication": "« Last Monday » = moment précis et terminé → prétérit."
-          },
-          {
-            "type": "qcm",
-            "question": "« Je n'ai pas encore reçu le paiement. »",
-            "choix": [
-              "I didn't receive the payment yet.",
-              "I haven't received the payment yet.",
-              "I don't have received the payment yet."
-            ],
-            "reponse": 1,
-            "explication": "« Yet » + résultat qui compte maintenant → present perfect à la forme négative : haven't + participe passé."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase veut dire « Il est interdit de fumer dans l'entrepôt » ?",
-            "choix": [
-              "You don't have to smoke in the warehouse.",
-              "You mustn't smoke in the warehouse.",
-              "You haven't to smoke in the warehouse."
-            ],
-            "reponse": 1,
-            "explication": "Mustn't = interdiction. Don't have to = absence d'obligation."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans quel mot le -ed se prononce-t-il /ɪd/ (syllabe en plus) ?",
-            "choix": [
-              "shipped",
-              "ordered",
-              "needed"
-            ],
-            "reponse": 2,
-            "explication": "« Need » finit par un d : après t ou d, -ed se prononce /ɪd/ (NEE-did)."
-          },
-          {
-            "type": "trou",
-            "phrase": "We collected more than fifty ___ (contacts commerciaux) at our booth.",
-            "reponse": [
-              "leads"
-            ],
-            "explication": "A lead = un contact commercial, un prospect."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je vous tiendrai informé de la livraison",
-            "mots": [
-              "loop",
-              "I'll",
-              "the",
-              "keep",
-              "in",
-              "delivery",
-              "you",
-              "about",
-              "the"
-            ],
-            "reponse": "I'll keep you in the loop about the delivery"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Repaso : por/para, cuando + subjonctif, tildes diacríticas y expresiones de la oficina",
-        "mots": [
-          {
-            "mot": "el seguimiento",
-            "trad": "le suivi, la relance",
-            "exemple": "Haré el seguimiento de los contactos de la feria la semana que viene."
-          },
-          {
-            "mot": "la muestra",
-            "trad": "l'échantillon",
-            "exemple": "Le enviamos una muestra gratuita de nuestros productos."
-          },
-          {
-            "mot": "el plazo",
-            "trad": "le délai, l'échéance",
-            "exemple": "El plazo para presentar la oferta termina el viernes."
-          },
-          {
-            "mot": "subcontratar",
-            "trad": "sous-traiter",
-            "exemple": "La empresa decidió subcontratar el transporte internacional."
-          },
-          {
-            "mot": "la cuota de mercado",
-            "trad": "la part de marché",
-            "exemple": "Nuestra cuota de mercado en México ha crecido un dos por ciento."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Merci pour votre commande. »",
-            "choix": [
-              "Gracias para su pedido.",
-              "Gracias por su pedido.",
-              "Gracias de su pedido."
-            ],
-            "reponse": 1,
-            "explication": "On remercie POR quelque chose (cause) : gracias por."
-          },
-          {
-            "type": "trou",
-            "phrase": "Necesito el presupuesto ___ (pour) el viernes.",
-            "reponse": [
-              "para"
-            ],
-            "explication": "Échéance, date limite → para."
-          },
-          {
-            "type": "trou",
-            "phrase": "Te llamaré cuando ___ (llegar) los documentos.",
-            "reponse": [
-              "lleguen"
-            ],
-            "explication": "Cuando + action future → subjonctif présent : lleguen."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correctement accentuée ?",
-            "choix": [
-              "¿Porque no vienes? Por qué estoy cansado.",
-              "¿Por qué no vienes? Porque estoy cansado.",
-              "¿Porqué no vienes? Por que estoy cansado."
-            ],
-            "reponse": 1,
-            "explication": "Question = por qué (deux mots, accent) ; réponse = porque (un mot, sans accent)."
-          },
-          {
-            "type": "qcm",
-            "question": "« Il faut qu'on se bouge avant que le client annule. »",
-            "choix": [
-              "Tenemos que ponernos las pilas antes de que el cliente cancele.",
-              "Tenemos que ponernos las pilas antes de que el cliente cancela.",
-              "Tenemos que ponernos las pilas antes que el cliente cancelará."
-            ],
-            "reponse": 0,
-            "explication": "Antes de que est toujours suivi du subjonctif : cancele."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous voulons attirer des clients au salon",
-            "mots": [
-              "la",
-              "clientes",
-              "Queremos",
-              "en",
-              "captar",
-              "feria"
-            ],
-            "reponse": "Queremos captar clientes en la feria"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-13",
       "en": {
         "titre": "Révision légère : raconter l'actu de la semaine avec le prétérit, le present perfect et must/have to",
@@ -1375,6 +1181,201 @@
               "acuerdo"
             ],
             "reponse": "Tras semanas de tira y afloja llegaron a un acuerdo"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "en": {
+        "titre": "Révision : conditionnels, voix passive, accent tonique et expressions de négociation",
+        "mots": [
+          {
+            "mot": "a tender",
+            "trad": "un appel d'offres",
+            "exemple": "Our company is going to respond to a public tender in Denmark."
+          },
+          {
+            "mot": "a subcontractor",
+            "trad": "un sous-traitant",
+            "exemple": "General Motors will act as a subcontractor for Raytheon."
+          },
+          {
+            "mot": "a shortfall",
+            "trad": "un manque, un déficit",
+            "exemple": "We have a shortfall of 200 units, so the delivery will be late."
+          },
+          {
+            "mot": "to scale up",
+            "trad": "augmenter (la production), passer à l'échelle",
+            "exemple": "The factory needs to scale up production to meet demand."
+          },
+          {
+            "mot": "a forecast",
+            "trad": "une prévision",
+            "exemple": "Our sales forecast for 2027 is very optimistic."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "If they ___ the price, we would order 1,000 units.",
+            "choix": [
+              "lower",
+              "lowered",
+              "will lower"
+            ],
+            "reponse": 1,
+            "explication": "Second conditional (hypothèse) : if + prétérit (lowered), puis would dans l'autre partie."
+          },
+          {
+            "type": "trou",
+            "phrase": "The goods ___ (ship) from Le Havre last Monday.",
+            "reponse": [
+              "were shipped"
+            ],
+            "explication": "Voix passive au prétérit : were + participe passé (shipped), car « goods » est pluriel."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans « Our exports to India are growing », où tombe l'accent de « exports » ?",
+            "choix": [
+              "EX-ports, sur la 1re syllabe",
+              "ex-PORTS, sur la 2e syllabe",
+              "Les deux syllabes sont accentuées pareil"
+            ],
+            "reponse": 0,
+            "explication": "« Exports » est un nom ici : l'accent va sur la 1re syllabe. Le verbe « to export » se dit ex-PORT."
+          },
+          {
+            "type": "qcm",
+            "question": "Une facture qui n'a pas été payée à la date prévue est…",
+            "choix": [
+              "overdue",
+              "overhead",
+              "outsourced"
+            ],
+            "reponse": 0,
+            "explication": "Overdue = en retard (de paiement). Overheads = frais généraux, to outsource = sous-traiter."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous pouvons faire un pas vers vous sur le prix",
+            "mots": [
+              "halfway",
+              "We",
+              "the",
+              "you",
+              "on",
+              "can",
+              "price",
+              "meet"
+            ],
+            "reponse": "We can meet you halfway on the price"
+          },
+          {
+            "type": "trou",
+            "phrase": "If you ___ (pay) by wire transfer, we will ship the order tomorrow.",
+            "reponse": [
+              "pay"
+            ],
+            "explication": "First conditional (offre réelle) : if + présent simple (pay), puis will. Pas de « will » après if !"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso : si + imperfecto de subjuntivo, pasiva refleja, tildes y expresiones para negociar",
+        "mots": [
+          {
+            "mot": "la licitación",
+            "trad": "l'appel d'offres",
+            "exemple": "La empresa se presentó a una licitación pública en Andalucía."
+          },
+          {
+            "mot": "el subcontratista",
+            "trad": "le sous-traitant",
+            "exemple": "El subcontratista no entregó las piezas a tiempo."
+          },
+          {
+            "mot": "las previsiones",
+            "trad": "les prévisions",
+            "exemple": "Las previsiones de ventas para 2027 son muy optimistas."
+          },
+          {
+            "mot": "el donativo",
+            "trad": "le don (d'argent)",
+            "exemple": "La policía investiga varios donativos al partido."
+          },
+          {
+            "mot": "la sede",
+            "trad": "le siège (social)",
+            "exemple": "La sede de la empresa está en Barcelona."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Si ___ más tiempo, visitaríamos la feria de Madrid.",
+            "choix": [
+              "tenemos",
+              "tuviéramos",
+              "tendríamos"
+            ],
+            "reponse": 1,
+            "explication": "Hypothèse : si + imperfecto de subjuntivo (tuviéramos), puis conditionnel (visitaríamos). Jamais de conditionnel après si."
+          },
+          {
+            "type": "trou",
+            "phrase": "En esta tienda ___ (vender) productos bretones.",
+            "reponse": [
+              "se venden"
+            ],
+            "explication": "Pasiva refleja : se + verbe accordé avec « productos » (pluriel) → se venden."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle orthographe est correcte ?",
+            "choix": [
+              "almacen",
+              "almacén",
+              "álmacen"
+            ],
+            "reponse": 1,
+            "explication": "Almacén est aguda (accent sur la dernière syllabe) et finit par -n : elle prend une tilde."
+          },
+          {
+            "type": "qcm",
+            "question": "« El anticipo » signifie :",
+            "choix": [
+              "l'acompte",
+              "l'anticipation",
+              "le retard"
+            ],
+            "reponse": 0,
+            "explication": "El anticipo = l'acompte, la somme payée d'avance. Le retard de paiement = el impago / el retraso en el pago."
+          },
+          {
+            "type": "ordre",
+            "fr": "Il faut jouer cartes sur table",
+            "mots": [
+              "mesa",
+              "Hay",
+              "las",
+              "sobre",
+              "poner",
+              "cartas",
+              "que",
+              "la"
+            ],
+            "reponse": "Hay que poner las cartas sobre la mesa"
+          },
+          {
+            "type": "trou",
+            "phrase": "Ayer ___ (firmar) el contrato con el distribuidor. (pasiva refleja, pretérito)",
+            "reponse": [
+              "se firmó"
+            ],
+            "explication": "Pasiva refleja au passé simple : se + firmó (3e personne du singulier, accordé avec « el contrato »). Attention à la tilde sur le ó final !"
           }
         ]
       }

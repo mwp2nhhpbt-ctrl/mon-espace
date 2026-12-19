@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-18",
-  "synthese": "L'Union européenne et l'Inde ont signé à Bruxelles le plus grand accord de libre-échange du monde : la plupart des droits de douane vont tomber, par exemple de 110 % à 10 % sur les voitures européennes, mais il doit encore être ratifié. En Espagne, Vox réclame l'expulsion de « millions de personnes » en échange de son soutien à Alberto Núñez Feijóo (PP), alors que les deux partis négocient l'investiture. Aux États-Unis, la Chambre des représentants a rejeté le budget de défense de 1 150 milliards de dollars, une première qui menace une loi votée chaque année depuis 1961. En Europe du Nord, la marine russe escorte désormais sa « flotte fantôme » de pétroliers en mer Baltique, ce qui fait monter la tension avec l'OTAN. Côté sport, la finale de la MLS se joue ce vendredi soir entre New England et Vancouver.",
+  "date": "2026-12-19",
+  "synthese": "Ce samedi, l'Allemagne confirme son réarmement massif : après avoir validé environ 20 milliards d'euros de programmes militaires, elle commande pour 1,9 milliard de dollars de systèmes Patriot plus mobiles, pensés contre les drones. En Espagne, les affaires judiciaires visent l'extrême droite et les populistes : la police enquête sur le financement du parti d'Alvise Pérez, tandis que le Parlement européen doit se prononcer sur l'immunité de l'eurodéputé Vox Jorge Buxadé. À Cuba, les États-Unis sont devenus le premier partenaire commercial de l'île pour la première fois depuis 1959, car ils lui fournissent désormais tout son carburant, ce qui leur donne un puissant moyen de pression. En France, la liste des candidats à la présidentielle 2027 se précise à quatre mois du premier tour. Côté sport, Liverpool reçoit Tottenham ce soir à 18 h 30 dans un duel de clubs en reconstruction.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,127 +27,120 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "L'UE et l'Inde signent le plus grand accord de libre-échange au monde",
-      "resume": "Signé le 16 décembre lors de la visite de Narendra Modi à Bruxelles, l'accord supprime les droits de douane sur 93 % des exportations européennes vers l'Inde (voitures de 110 % à 10 %, vins de 150 % à 20-30 %). C'est important pour l'export européen, qui pourrait doubler, mais le Parlement européen doit encore le ratifier et le bœuf, le sucre ou le riz restent protégés.",
+      "titre": "Présidentielle 2027 : la liste des candidats déclarés prend forme",
+      "resume": "À quatre mois du premier tour, plusieurs responsables se sont déclarés ou ont été désignés par leur parti, mais la liste reste provisoire tant que le Conseil constitutionnel n'a pas validé les candidatures. C'est le bon moment pour repérer qui sera vraiment dans la course.",
       "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/l-ue-et-l-inde-signent-un-accord-commercial-creant-la-plus-grande-zone-de-libre-echange-au-monde/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : Vox exige des expulsions massives pour soutenir Feijóo",
-      "resume": "La députée Vox Rocío de Meer parle désormais de 10,43 millions de personnes à « renvoyer », soit environ 20 % de la population, comme condition à l'investiture du chef du PP. Ce chiffre flou montre jusqu'où l'extrême droite peut peser sur le futur gouvernement de droite en Espagne.",
+      "titre": "Espagne : la police vise le financement du parti d'Alvise Pérez",
+      "resume": "Trois chefs d'entreprise ont été arrêtés et un quatrième mis en cause : la police estime à environ 180 000 euros le financement potentiellement illégal du lancement de « Se Acabó la Fiesta » en 2024. Le parti populiste de l'eurodéputé dénonce des dons « petits et déclarés », mais l'enquête de la Cour suprême s'alourdit.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
+      "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : Gabriel Attal mise sur une « Europe souveraine »",
-      "resume": "Le candidat propose de protéger le marché européen face à la Chine, de renforcer l'industrie et évoque même des « États-Unis d'Europe ». L'Europe devient un vrai sujet de clivage dans la campagne présidentielle.",
-      "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/"
+      "titre": "Vox : l'immunité de Jorge Buxadé en jeu au Parlement européen",
+      "resume": "Le Parlement européen doit décider s'il lève l'immunité de l'eurodéputé Vox, soupçonné d'avoir payé des assistants avec l'argent de Bruxelles pour travailler pour le parti. L'affaire rappelle celle qui a fait condamner Marine Le Pen, et embarrasse le PP, futur partenaire possible de Vox.",
+      "source": "elDiario.es",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/politica/consiste-levantamiento-inmunidad-buxade-parece-caso-condeno-le-pen_1_13744831.html",
+      "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ?",
-      "resume": "Le gouvernement veut que sa loi s'applique au 1er avril 2027, avec une dérogation possible à 13-14 ans si les parents sont d'accord. La France veut aller vite, alors que l'UE réfléchit à une règle commune.",
-      "source": "Toute l'Europe",
+      "titre": "Russie : l'économie de guerre tombe-t-elle dans le piège de la dette ?",
+      "resume": "En 2026, la dette publique russe devrait dépasser pour la première fois depuis 2020 les recettes du budget fédéral. Signe que la guerre en Ukraine coûte de plus en plus cher à Moscou, qui doit emprunter davantage pour financer son armée.",
+      "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://www.touteleurope.eu/societe/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-francais-souhaite-que-son-projet-de-loi-s-applique-des-le-1er-avril-2027/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/17/economie-russe-moscou-est-il-en-train-de-tomber-dans-le-piege-de-la-dette/"
     },
     {
       "rubrique": "geo",
-      "titre": "Mer Baltique : la marine russe escorte sa « flotte fantôme »",
-      "resume": "Des navires de guerre russes accompagnent désormais les vieux pétroliers qui contournent les sanctions sur le pétrole russe. Pour l'Estonie, le risque d'incident avec les pays de l'OTAN augmente fortement.",
+      "titre": "Cuba : les États-Unis deviennent son premier partenaire commercial, une première depuis 1959",
+      "resume": "Depuis que le Venezuela et le Mexique ont coupé leurs livraisons de pétrole, les États-Unis fournissent tout le carburant importé par l'île (plus de 1,3 milliard de dollars d'exportations sur dix mois). Washington peut s'en servir comme moyen de pression sur le régime cubain.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/17/en-escortant-sa-flotte-fantome-la-russie-fait-monter-la-tension-en-mer-baltique/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/17/pour-la-premiere-fois-depuis-1959-les-etats-unis-sont-devenus-le-principal-partenaire-commercial-de-cuba/"
     },
     {
       "rubrique": "geo",
-      "titre": "IA : les modèles chinois ne sont plus moins chers",
-      "resume": "Les modèles d'intelligence artificielle chinois ont perdu leur avantage sur les prix et sur les performances face aux américains. Le secteur pourrait se concentrer autour de quelques grands acteurs, surtout aux États-Unis.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/16/les-modeles-dia-chinois-perdent-leur-avantage-sur-les-prix/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Antilles françaises : la cocaïne fait exploser la violence",
-      "resume": "La Martinique, la Guadeloupe et Saint-Martin sont devenues des points de passage de la cocaïne vers l'Europe. Résultat : plus de violence et de corruption sur des territoires français.",
+      "titre": "Yémen : les Houthis bousculent l'équilibre régional",
+      "resume": "Depuis l'été, les combats ont repris entre les rebelles houthis et l'Arabie saoudite. L'IRIS explique comment ce conflit fragilise la sécurité saoudienne et modifie la place de l'Iran, allié des Houthis, au Moyen-Orient.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/les-antilles-francaises-dans-la-tourmente-des-trafics-de-cocaine/"
+      "url": "https://www.iris-france.org/yemen-quand-les-houthis-bousculent-les-rapports-de-force-regionaux/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Élargissement de l'UE : quels pays sont les plus proches d'entrer ?",
+      "resume": "Turquie, Monténégro, Ukraine, Albanie… le point sur chaque pays candidat et l'avancée de ses négociations. Utile pour comprendre pourquoi l'élargissement est redevenu un sujet central depuis la guerre en Ukraine.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/turquie-montenegro-ukraine-quels-pays-sont-les-plus-avances-pour-rejoindre-l-union-europeenne/"
     },
     {
       "rubrique": "defense",
-      "titre": "États-Unis : la Chambre rejette le budget de défense, une première",
-      "resume": "Le texte de 1 150 milliards de dollars a été rejeté par 216 voix contre 205 : les démocrates refusent de financer la guerre contre l'Iran, et quelques républicains trouvent la dépense trop lourde. Si rien n'est voté, les hausses de solde des soldats et les nouveaux projets seront retardés.",
+      "titre": "L'Allemagne commande des Patriot sur camion pour 1,9 milliard de dollars",
+      "resume": "Raytheon va livrer des unités de défense antiaérienne Patriot plus mobiles et mieux équipées contre les drones, une leçon tirée de la guerre en Ukraine. Berlin a aussi validé cette semaine 15 programmes pour environ 20 milliards d'euros (75 chars Leopard 2 A8, missiles Taurus NEO…) avec l'objectif d'avoir la première armée d'Europe d'ici 2039.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Canon électrique, lasers, essaims de drones : l'UE finance l'armement de demain",
-      "resume": "Le Fonds européen de la défense prévoit 1 milliard d'euros en 2027 pour des projets communs, dont 24 millions pour un canon électromagnétique (railgun) et 40 millions pour un laser de forte puissance. MBDA décroche aussi 100 millions pour un intercepteur hypersonique européen.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "L'armée de Terre veut des quads et des buggys",
-      "resume": "Un marché est lancé pour équiper l'armée de Terre de véhicules tout-terrain légers, dont certains à chenilles. Ces engins rapides servent à déplacer des petites équipes et du matériel sur des terrains difficiles.",
+      "titre": "Le Danemark veut davantage de SAMP/T NG franco-italiens",
+      "resume": "Lors de la visite de la ministre des Armées Catherine Vautrin, Copenhague a annoncé l'achat de systèmes de défense aérienne SAMP/T NG supplémentaires et envisage de produire des missiles Aster sur son sol. Un succès pour l'industrie européenne face au Patriot américain.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/"
+      "url": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/"
     },
     {
-      "rubrique": "sport",
-      "titre": "Finale de la MLS ce soir : New England contre Vancouver",
-      "resume": "Le gardien Matt Turner, écarté de la sélection américaine pendant le Mondial, veut prendre sa revanche face aux Whitecaps de Thomas Müller. C'est le dernier grand match du football américain de l'année.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner",
+      "rubrique": "defense",
+      "titre": "Le Brésil achète 16 Gripen de plus pour 2,1 milliards de dollars",
+      "resume": "Avec cet avenant au contrat signé avec le suédois Saab, l'armée de l'air brésilienne comptera 52 avions de combat Gripen, livrés jusqu'en 2036. C'est l'un des plus gros contrats d'armement en Amérique latine.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Naples éliminé de la Coupe d'Italie, McTominay exclu après une bagarre",
-      "resume": "La Fiorentina a sorti Naples aux tirs au but, et l'Écossais Scott McTominay a pris un carton rouge dans une échauffourée à la fin du match. Un coup dur pour le champion d'Italie.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card",
+      "titre": "Liverpool – Tottenham ce samedi : deux clubs en reconstruction",
+      "resume": "Liverpool (Andoni Iraola) reçoit Tottenham (Roberto De Zerbi) à Anfield à 18 h 30, heure de Paris. Les Reds ont des difficultés à domicile et beaucoup de blessés, tandis que Spurs manquent d'efficacité en attaque.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "La Belgique envisage de saisir la justice dans l'affaire Balogun",
-      "resume": "La fédération belge demande des comptes à la FIFA, qui a allégé la suspension de l'attaquant américain Folarin Balogun. L'affaire pose la question de l'égalité des règles entre sélections.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+      "titre": "Ligue des champions féminine : Arsenal tombe sur le PSG en barrages",
+      "resume": "Le tirage a placé Arsenal face au Paris Saint-Germain et Manchester City face à Benfica. En cas de qualification, Arsenal pourrait retrouver Barcelone en quarts de finale.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Pochettino : Manchester United reste attractif malgré la lutte pour le maintien",
+      "resume": "L'entraîneur assure que le club reste plus attirant que « 90 % des clubs du monde » pour les recrues, alors qu'il se bat contre la relégation. Le mercato de janvier sera décisif pour sauver la saison.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Floyd Mayweather attaque 50 Cent en justice",
-      "resume": "Le boxeur poursuit le rappeur pour avoir publié un de ses documents fiscaux. Les deux anciens amis sont en guerre ouverte depuis des années sur les réseaux sociaux.",
+      "titre": "Young Thug soutient YNW Melly avant son nouveau procès pour meurtre",
+      "resume": "Le rappeur d'Atlanta s'est rendu au tribunal pour soutenir son ami, rejugé pour un double meurtre. La peine de mort a été abandonnée, mais YNW Melly risque toujours la prison à vie.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/floyd-mayweather-sues-50-cent-irs-document-passport/",
+      "url": "https://www.xxlmag.com/young-thug-supports-ynw-melly-court-trial/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Eminem atteint 400 millions de ventes certifiées et prépare un album",
-      "resume": "Eminem franchit la barre des 400 millions d'unités certifiées aux États-Unis, et son entourage confirme qu'il est en studio. 50 Cent promet un album « fou ».",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/eminem-riaa-400-million-certified-units-recovery-album-diamond/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Estrella Morente et Deacon Blue en tête d'affiche d'Intermodal 2027",
-      "resume": "La chanteuse de flamenco et le groupe écossais seront les têtes d'affiche du festival de La Corogne. Un mélange de styles typique des festivals espagnols.",
+      "titre": "Dellafuente annonce cinq concerts à Madrid",
+      "resume": "L'artiste de Grenade, qui mélange rap, flamenco et R&B, revient sur scène l'an prochain avec cinq dates dans la capitale espagnole. Signe de son statut de star de la scène urbaine en Espagne.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/estrella-morente-deacon-intermodal/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/dellafuente-cinco-conciertos/",
       "vo": "es"
     }
   ],
@@ -156,89 +149,89 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "House rejects $1.15 trillion defense bill in historic vote",
-      "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "titre": "Germany signs $1.9 billion Patriot deal as it rearms at speed",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
       "texte": [
-        "For more than six decades, the National Defense Authorization Act has been one of the few pieces of legislation that Washington could always agree on. That streak is now in jeopardy. On Wednesday, the House of Representatives voted down the $1.15 trillion bill by 216 votes to 205, raising the prospect that Congress could fail to pass it for the first time since 1961.",
-        "The defeat exposed divisions on both sides of the aisle. Most Democrats refused to back the bill because of extra spending linked to the war with Iran, which President Trump launched alongside Israel in February without congressional authorization. Only four Democrats voted in favor. Meanwhile, a small group of fiscally conservative Republicans opposed higher military spending at a time of record budget deficits. With a slim 218-213 majority, Speaker Mike Johnson could not afford many defections.",
-        "It is worth noting that the NDAA authorizes Pentagon programs but does not actually fund them; the money comes from a separate spending bill. A failure would therefore not shut down the military. However, it would delay pay raises for troops, new construction projects and a long list of policy changes.",
-        "The Senate may still vote on its own version in the coming days, but its leaders see no bipartisan compromise on limiting the Iran war. Another option is to wait until January, when Democrats will hold larger majorities after the midterm elections. Some lawmakers now support a 'skinny' bill limited to essential measures. For Defense Secretary Pete Hegseth, who has lobbied hard for a major spending increase, the setback is a clear political blow."
+        "Germany has taken another major step in its rearmament drive. Raytheon, a subsidiary of the American defense giant RTX, has been awarded a $1.9 billion contract to build truck-mounted Patriot air and missile defense fire units for the German armed forces. The deal was announced on Wednesday, in a week when Berlin approved a record wave of military spending.",
+        "The new systems are designed to be far more mobile than the ones they replace. Mounted on trucks and fitted with next-generation sensors, they will allow troops to disperse quickly and keep moving, rather than staying in one exposed position. According to Raytheon, the design draws directly on lessons learned in Ukraine, where cheap drones have proved capable of hitting large, static targets with alarming accuracy.",
+        "The Patriot contract is only one piece of a much larger puzzle. This week, the German government signed off on fifteen defense programs worth around €20 billion. The shopping list includes 75 Leopard 2 A8 tanks, Taurus NEO long-range cruise missiles, sonar buoys to track submarines, anti-tank mines and systems to protect German satellites in space. In parallel, the firm Diehl Defence struck a multibillion-dollar agreement with Israel's Elbit Systems to produce precision rockets in Germany.",
+        "Behind these figures lies a clear strategic goal: Berlin wants to build Europe's strongest conventional army by 2039. Faced with sabotage, drone incursions and other forms of hybrid warfare, the government has also made training mandatory for reservists and plans to expand the reserve from about 60,000 to 200,000 people by 2033. For European industry, this spending spree is a huge opportunity, but it also raises a question: how much of the money will end up in American rather than European factories?"
       ],
       "vocab": [
         {
-          "mot": "to vote down",
-          "trad": "rejeter (par un vote)"
+          "mot": "a rearmament drive",
+          "trad": "un effort de réarmement"
         },
         {
-          "mot": "a streak",
-          "trad": "une série (ininterrompue)"
+          "mot": "to be awarded a contract",
+          "trad": "remporter un contrat"
         },
         {
-          "mot": "in jeopardy",
-          "trad": "menacé, en péril"
+          "mot": "to disperse",
+          "trad": "se disperser"
         },
         {
-          "mot": "on both sides of the aisle",
-          "trad": "dans les deux camps (démocrates et républicains)"
+          "mot": "to sign off on",
+          "trad": "approuver, valider"
         },
         {
-          "mot": "a budget deficit",
-          "trad": "un déficit budgétaire"
+          "mot": "a shopping list",
+          "trad": "une liste d'achats"
         },
         {
-          "mot": "a defection",
-          "trad": "une défection, un vote contre son camp"
+          "mot": "to strike an agreement",
+          "trad": "conclure un accord"
         },
         {
-          "mot": "to lobby hard for",
-          "trad": "faire pression pour obtenir"
+          "mot": "a spending spree",
+          "trad": "une frénésie de dépenses"
         },
         {
-          "mot": "a setback",
-          "trad": "un revers"
+          "mot": "hybrid warfare",
+          "trad": "la guerre hybride"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "EU defence fund bets on railguns, lasers and drone swarms",
-      "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+      "rubrique": "sport",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Liverpool vs Spurs: two clubs still searching for their identity",
+      "url": "https://www.skysports.com/football/news/12040/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
       "texte": [
-        "The European Union is stepping up its investment in the weapons of tomorrow. Under its 2027 work program, the European Defence Fund (EDF) plans to spend around €1 billion on joint research and development, with roughly €300 million going to research and €723 million to development projects.",
-        "The shopping list reads like science fiction. The fund will set aside €24 million for a full-scale electromagnetic railgun demonstrator and €40 million for a high-power laser of more than 100 kilowatts. A further €21 million will go to testing swarms of drones, while €45 million will finance networked sensors able to track hypersonic missiles. Naval surveillance, long-range drone munitions and the rapid launch of small satellites are also on the list, along with a new short-range air-to-air missile.",
-        "In a separate announcement, the missile maker MBDA said its Hydis consortium had been selected for €100 million to keep working on a sovereign European hypersonic interceptor, beating a rival bid led by Spanish and German companies. MBDA hopes to fly a demonstrator by 2030.",
-        "Created in 2021, the EDF has already funded 288 projects worth about €5 billion. Yet critics point out that it has not delivered a single operational weapon system so far, even if some projects have reached the prototype stage. To widen participation, Brussels has doubled to 10% the funding bonus for projects that include small and medium-sized enterprises. The message is clear: Europe wants to depend less on American technology, but turning research money into real military capabilities will take time."
+        "When Liverpool host Tottenham at Anfield on Saturday evening, the match will bring together two famous clubs going through the same uncomfortable phase: transition. Both have new ideas on the bench, expensive squads and supporters who expect results now rather than later.",
+        "For Andoni Iraola, in his first season at Liverpool, the biggest headache has been injuries. Virgil van Dijk, Ryan Gravenberch, Bradley Barcola and Alexis Mac Allister have all missed games recently, stretching a squad that was already thin in midfield. At home, the record is far from convincing: three wins, three draws and two defeats in eight league games. Yet there are encouraging signs. The team presses higher, looks more solid at the back and Florian Wirtz is becoming increasingly influential. The board is reportedly looking for another midfielder in January, while the contracts of Van Dijk and Alisson run out next summer.",
+        "Roberto De Zerbi faces a different problem at Tottenham: scoring goals. Savio is injured again, Omar Marmoush has had a disappointing start and Dominic Solanke has stopped finding the net. Mohammed Kudus is capable of brilliance but remains inconsistent. The Italian coach, who kept Spurs in the Premier League last season, still enjoys the backing of the fans, but a poor display at Hull showed how fragile the team can be.",
+        "Realistically, Tottenham are aiming for seventh or eighth place, which could mean a Conference League spot, while Champions League qualification is the bare minimum for Liverpool. A win on Saturday would not end either club's transition, but it would buy its manager some valuable time."
       ],
       "vocab": [
         {
-          "mot": "to step up",
-          "trad": "intensifier, augmenter"
+          "mot": "to host",
+          "trad": "recevoir (à domicile)"
         },
         {
-          "mot": "a work program",
-          "trad": "un programme de travail"
+          "mot": "a headache",
+          "trad": "un casse-tête, un souci"
         },
         {
-          "mot": "to set aside",
-          "trad": "réserver, mettre de côté (une somme)"
+          "mot": "to stretch a squad",
+          "trad": "mettre un effectif à rude épreuve"
         },
         {
-          "mot": "a bid",
-          "trad": "une offre, une candidature (appel d'offres)"
+          "mot": "to find the net",
+          "trad": "marquer, trouver le chemin des filets"
         },
         {
-          "mot": "sovereign",
-          "trad": "souverain, indépendant"
+          "mot": "the backing of",
+          "trad": "le soutien de"
         },
         {
-          "mot": "so far",
-          "trad": "jusqu'à présent"
+          "mot": "the bare minimum",
+          "trad": "le strict minimum"
         },
         {
-          "mot": "SMEs (small and medium-sized enterprises)",
-          "trad": "les PME"
+          "mot": "to buy (someone) time",
+          "trad": "faire gagner du temps à quelqu'un"
         }
       ]
     },
@@ -246,46 +239,46 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Vox pone la 'remigración' sobre la mesa de la negociación con el PP",
-      "url": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
+      "titre": "La Policía cerca la financiación del partido de Alvise Pérez",
+      "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
       "texte": [
-        "En plena negociación para la investidura de Alberto Núñez Feijóo, Vox ha vuelto a subir el tono. La diputada Rocío de Meer defendió este jueves en Antena 3 la necesidad de «iniciar actuaciones» para que millones de personas regresen a sus países de origen, una propuesta que el partido de Santiago Abascal presenta como condición para apoyar al líder del PP.",
-        "La cifra que manejó De Meer es llamativa: 10,43 millones de personas, es decir, alrededor del 20 % de la población española. En julio de 2025 la misma diputada había hablado de unos ocho millones, incluida la segunda generación. Ahora reconoce que no sabe con exactitud cuántas personas habría que expulsar, porque, según ella, faltan datos. Su lista de perfiles es muy amplia: quienes entran de forma irregular, quienes viven del delito, quienes «imponen sus costumbres» o quienes dependen de ayudas públicas.",
-        "Para justificar su postura, la dirigente compara la España actual con la de los años noventa, cuando los inmigrantes representaban en torno al 2 % de la población, frente a más del 20 % hoy. Sin embargo, la propuesta sigue siendo imprecisa y plantea serias dudas jurídicas, ya que afectaría a personas con residencia legal e incluso con nacionalidad española.",
-        "El concepto de «remigración», nacido en círculos de extrema derecha en Alemania y Austria, ha pasado en pocos años de los márgenes al centro del debate político. Para el PP, el dilema es evidente: necesita los votos de Vox para gobernar, pero aceptar estas exigencias podría alejarle de los votantes moderados y de sus socios europeos."
+        "La Policía Nacional ha dado un nuevo paso en la investigación sobre la financiación de Se Acabó la Fiesta (SALF), el partido del eurodiputado Alvise Pérez. Agentes de la Comisaría General de Información detuvieron el jueves a tres empresarios, dos en Madrid y uno en Alicante, que quedaron en libertad a la espera de ser citados a declarar por el juez del Tribunal Supremo que instruye la causa.",
+        "Según el informe policial incorporado al sumario, la financiación potencialmente ilegal del nacimiento de SALF superaría los 180.000 euros. Los investigadores sostienen que los empresarios, que mantenían relaciones societarias desde antes de la creación del partido en 2024, habrían coordinado sus aportaciones para ocultar su verdadero origen. Parte del dinero habría pasado por sociedades instrumentales y por personas de su entorno, en pagos fraccionados de pocos miles de euros. Un cuarto empresario, del sector inmobiliario, pasa además a ser investigado por un donativo de 8.000 euros.",
+        "Alvise Pérez, que irrumpió en las elecciones europeas con un discurso contra la corrupción de los partidos tradicionales, se defiende asegurando que los imputados apenas donaron pequeñas cantidades de forma legal y declarada. Sin embargo, la causa por financiación irregular es ya la más voluminosa de las que tiene abiertas en el Supremo, donde también se le investiga por presunto acoso a dos eurodiputados y a una fiscal.",
+        "El caso llega en un momento delicado para la derecha española, con Vox también bajo la lupa de la Fiscalía Europea. Para un partido que nació prometiendo limpiar la política, la paradoja es evidente: su credibilidad depende ahora de lo que decida un juez."
       ],
       "vocab": [
         {
-          "mot": "en plena negociación",
-          "trad": "en pleine négociation"
+          "mot": "cercar",
+          "trad": "encercler, resserrer l'étau sur"
         },
         {
-          "mot": "subir el tono",
-          "trad": "hausser le ton"
+          "mot": "quedar en libertad",
+          "trad": "être remis en liberté"
         },
         {
-          "mot": "la investidura",
-          "trad": "le vote d'investiture (du chef du gouvernement)"
+          "mot": "citar a declarar",
+          "trad": "convoquer pour être entendu"
         },
         {
-          "mot": "llamativo",
-          "trad": "frappant, voyant"
+          "mot": "el sumario",
+          "trad": "le dossier d'instruction"
         },
         {
-          "mot": "manejar una cifra",
-          "trad": "avancer un chiffre"
+          "mot": "una sociedad instrumental",
+          "trad": "une société écran"
         },
         {
-          "mot": "las ayudas públicas",
-          "trad": "les aides publiques"
+          "mot": "el donativo",
+          "trad": "le don"
         },
         {
-          "mot": "plantear dudas",
-          "trad": "soulever des doutes"
+          "mot": "irrumpir",
+          "trad": "faire irruption"
         },
         {
-          "mot": "alejar de",
-          "trad": "éloigner de"
+          "mot": "estar bajo la lupa",
+          "trad": "être sous la loupe, surveillé de près"
         }
       ]
     }
