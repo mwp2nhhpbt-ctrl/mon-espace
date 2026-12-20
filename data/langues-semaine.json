@@ -1,204 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-13",
-      "en": {
-        "titre": "Révision légère : raconter l'actu de la semaine avec le prétérit, le present perfect et must/have to",
-        "mots": [
-          {
-            "mot": "a supplier",
-            "trad": "un fournisseur",
-            "exemple": "We are looking for a new supplier in Portugal."
-          },
-          {
-            "mot": "a shipment",
-            "trad": "un envoi, une expédition (de marchandises)",
-            "exemple": "The shipment left Le Havre on Monday."
-          },
-          {
-            "mot": "a quote",
-            "trad": "un devis",
-            "exemple": "Could you send me a quote for 300 units?"
-          },
-          {
-            "mot": "overheads",
-            "trad": "les frais généraux",
-            "exemple": "Rising energy prices have pushed up our overheads."
-          },
-          {
-            "mot": "a loan",
-            "trad": "un prêt",
-            "exemple": "The bank agreed to give the company a loan to buy new machines."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "The Senate ___ (pass) the funding bill on Thursday.",
-            "reponse": [
-              "passed"
-            ],
-            "explication": "« On Thursday » = moment précis et terminé → prétérit. Le -ed se prononce /t/ après le son « s »."
-          },
-          {
-            "type": "qcm",
-            "question": "« Le Congrès n'a pas encore voté le budget. »",
-            "choix": [
-              "Congress didn't vote on the budget yet.",
-              "Congress hasn't voted on the budget yet.",
-              "Congress doesn't have voted on the budget yet."
-            ],
-            "reponse": 1,
-            "explication": "« Yet » + résultat qui compte maintenant → present perfect négatif : hasn't + participe passé."
-          },
-          {
-            "type": "qcm",
-            "question": "« Vous n'êtes pas obligé de signer aujourd'hui. »",
-            "choix": [
-              "You mustn't sign today.",
-              "You don't have to sign today.",
-              "You haven't to sign today."
-            ],
-            "reponse": 1,
-            "explication": "Don't have to = absence d'obligation. Mustn't = interdiction."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans quel mot le -ed se prononce-t-il /t/ ?",
-            "choix": [
-              "funded",
-              "approved",
-              "passed"
-            ],
-            "reponse": 2,
-            "explication": "« Pass » finit par un son sourd (s) → /t/. Funded = /ɪd/ (après d), approved = /d/ (après un son sonore)."
-          },
-          {
-            "type": "trou",
-            "phrase": "Our supplier sent us a ___ (devis) for 500 units.",
-            "reponse": [
-              "quote",
-              "quotation"
-            ],
-            "explication": "A quote (ou a quotation) = un devis. Attention : « a devis » n'existe pas en anglais."
-          },
-          {
-            "type": "ordre",
-            "fr": "Pouvez-vous nous donner un ordre de grandeur pour l'envoi",
-            "mots": [
-              "figure",
-              "us",
-              "the",
-              "Can",
-              "give",
-              "ballpark",
-              "for",
-              "you",
-              "a",
-              "shipment"
-            ],
-            "reponse": "Can you give us a ballpark figure for the shipment"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Repaso ligero : contar la actualidad con por/para, cuando + subjonctif et les tildes",
-        "mots": [
-          {
-            "mot": "el proveedor",
-            "trad": "le fournisseur",
-            "exemple": "Buscamos un nuevo proveedor de envases en Portugal."
-          },
-          {
-            "mot": "el envío",
-            "trad": "l'envoi, l'expédition",
-            "exemple": "El envío salió del puerto de Valencia el lunes."
-          },
-          {
-            "mot": "el presupuesto",
-            "trad": "le devis ; le budget",
-            "exemple": "¿Nos puede mandar un presupuesto para 300 unidades?"
-          },
-          {
-            "mot": "los gastos generales",
-            "trad": "les frais généraux",
-            "exemple": "La subida de la luz ha disparado los gastos generales."
-          },
-          {
-            "mot": "el préstamo",
-            "trad": "le prêt",
-            "exemple": "El banco nos concedió un préstamo para comprar maquinaria."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Puigdemont est rentré pour défendre l'indépendance. »",
-            "choix": [
-              "Puigdemont volvió por defender la independencia.",
-              "Puigdemont volvió para defender la independencia.",
-              "Puigdemont volvió a defender por la independencia."
-            ],
-            "reponse": 1,
-            "explication": "But → para + infinitif."
-          },
-          {
-            "type": "trou",
-            "phrase": "El Gobierno belga cayó ___ (à cause d') un desacuerdo sobre el presupuesto.",
-            "reponse": [
-              "por"
-            ],
-            "explication": "Cause → por."
-          },
-          {
-            "type": "trou",
-            "phrase": "Le enviaré el presupuesto en cuanto ___ (tener) los precios del proveedor.",
-            "reponse": [
-              "tenga"
-            ],
-            "explication": "En cuanto + action future → subjonctif présent : tenga."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correctement accentuée ?",
-            "choix": [
-              "Él dijo que si, que volvería.",
-              "Él dijo que sí, que volvería.",
-              "El dijo que sí, que volvería."
-            ],
-            "reponse": 1,
-            "explication": "Él (pronom « lui ») et sí (« oui ») portent un accent ; el (article) et si (condition) n'en ont pas."
-          },
-          {
-            "type": "qcm",
-            "question": "« Les frais généraux ont augmenté. »",
-            "choix": [
-              "Los gastos generales han aumentado.",
-              "Los gastos generales han aumentados.",
-              "Las gastas generales han aumentado."
-            ],
-            "reponse": 0,
-            "explication": "Los gastos generales = les frais généraux. Avec haber, le participe reste invariable : han aumentado."
-          },
-          {
-            "type": "ordre",
-            "fr": "Il faut aller droit au but avec le fournisseur",
-            "mots": [
-              "grano",
-              "con",
-              "Hay",
-              "al",
-              "proveedor",
-              "que",
-              "el",
-              "ir"
-            ],
-            "reponse": "Hay que ir al grano con el proveedor"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-14",
       "en": {
         "titre": "Négocier avec « if » : first conditional ou second conditional ?",
@@ -1376,6 +1178,195 @@
               "se firmó"
             ],
             "explication": "Pasiva refleja au passé simple : se + firmó (3e personne du singulier, accordé avec « el contrato »). Attention à la tilde sur le ó final !"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "en": {
+        "titre": "Révision légère : raconter un gros contrat avec la voix passive, « if » et les mots du paiement",
+        "mots": [
+          {
+            "mot": "a bottleneck",
+            "trad": "un goulot d'étranglement",
+            "exemple": "The lack of TNT is a major bottleneck for ammunition production."
+          },
+          {
+            "mot": "to outsource",
+            "trad": "externaliser, sous-traiter",
+            "exemple": "Many companies outsource their logistics to save money."
+          },
+          {
+            "mot": "a joint venture",
+            "trad": "une coentreprise",
+            "exemple": "The two firms created a joint venture to build ships."
+          },
+          {
+            "mot": "a lease",
+            "trad": "un bail, un contrat de location",
+            "exemple": "Our office lease ends in June, so we need to negotiate."
+          },
+          {
+            "mot": "a safety stock",
+            "trad": "un stock de sécurité",
+            "exemple": "We keep a safety stock to avoid running out of goods."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "A new TNT plant ___ (build) in Sweden right now.",
+            "reponse": [
+              "is being built"
+            ],
+            "explication": "Passive au présent continu : is being + participe passé (built), car l'action est en cours."
+          },
+          {
+            "type": "qcm",
+            "question": "If GM ___ more workers, it would produce parts faster.",
+            "choix": [
+              "hires",
+              "hired",
+              "will hire"
+            ],
+            "reponse": 1,
+            "explication": "Hypothèse (second conditional) : if + prétérit (hired), puis would."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans « Sales will increase next year », où tombe l'accent de « increase » ?",
+            "choix": [
+              "IN-crease, sur la 1re syllabe",
+              "in-CREASE, sur la 2e syllabe"
+            ],
+            "reponse": 1,
+            "explication": "Ici « increase » est un verbe (will increase) : accent sur la 2e syllabe. Le nom se dit an IN-crease."
+          },
+          {
+            "type": "trou",
+            "phrase": "If the customer ___ (pay) the down payment today, we will ship on Monday.",
+            "reponse": [
+              "pays"
+            ],
+            "explication": "First conditional : if + présent (pays, avec -s à la 3e personne), puis will."
+          },
+          {
+            "type": "qcm",
+            "question": "« A subcontractor » est :",
+            "choix": [
+              "un fournisseur de matières premières",
+              "une entreprise qui réalise une partie du travail pour une autre",
+              "un client important"
+            ],
+            "reponse": 1,
+            "explication": "A subcontractor = un sous-traitant, comme GM qui fabrique des pièces pour Raytheon."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le contrat a été signé la semaine dernière",
+            "mots": [
+              "week",
+              "was",
+              "The",
+              "last",
+              "contract",
+              "signed"
+            ],
+            "reponse": "The contract was signed last week"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso ligero : contar un contrato con la pasiva refleja, el si hipotético y las tildes",
+        "mots": [
+          {
+            "mot": "el cuello de botella",
+            "trad": "le goulot d'étranglement",
+            "exemple": "La falta de TNT es un cuello de botella para la industria."
+          },
+          {
+            "mot": "externalizar",
+            "trad": "externaliser",
+            "exemple": "Muchas empresas externalizan la logística para ahorrar costes."
+          },
+          {
+            "mot": "la empresa conjunta",
+            "trad": "la coentreprise",
+            "exemple": "Las dos compañías crearon una empresa conjunta en México."
+          },
+          {
+            "mot": "el arrendamiento",
+            "trad": "la location, le bail",
+            "exemple": "El contrato de arrendamiento del almacén vence en junio."
+          },
+          {
+            "mot": "el plazo de entrega",
+            "trad": "le délai de livraison",
+            "exemple": "El cliente exige un plazo de entrega de dos semanas."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "La semana pasada ___ (firmar) dos contratos importantes. (pasiva refleja, pretérito)",
+            "reponse": [
+              "se firmaron"
+            ],
+            "explication": "Pasiva refleja au pluriel : se + firmaron, accordé avec « dos contratos »."
+          },
+          {
+            "type": "qcm",
+            "question": "Si la empresa ___ más trabajadores, produciría más rápido.",
+            "choix": [
+              "contrata",
+              "contratara",
+              "contrataría"
+            ],
+            "reponse": 1,
+            "explication": "Hypothèse : si + imperfecto de subjuntivo (contratara), puis conditionnel (produciría)."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle orthographe est correcte ?",
+            "choix": [
+              "economico",
+              "económico",
+              "economicó"
+            ],
+            "reponse": 1,
+            "explication": "Económico est esdrújula (accent sur l'antépénultième syllabe) : la tilde est obligatoire."
+          },
+          {
+            "type": "trou",
+            "phrase": "Si el cliente paga el anticipo hoy, ___ (enviar, nosotros) la mercancía el lunes.",
+            "reponse": [
+              "enviaremos"
+            ],
+            "explication": "Condition réaliste : si + présent (paga), puis futur (enviaremos)."
+          },
+          {
+            "type": "qcm",
+            "question": "« La licitación » signifie :",
+            "choix": [
+              "la licence",
+              "l'appel d'offres",
+              "la liquidation"
+            ],
+            "reponse": 1,
+            "explication": "La licitación = l'appel d'offres. Attention au faux ami : la licence = la licencia."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le contrat a été signé hier",
+            "mots": [
+              "contrato",
+              "ayer",
+              "Se",
+              "el",
+              "firmó"
+            ],
+            "reponse": "Se firmó el contrato ayer"
           }
         ]
       }

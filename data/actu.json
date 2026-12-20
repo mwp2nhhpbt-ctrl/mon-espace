@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-19",
-  "synthese": "Ce samedi, l'Allemagne confirme son réarmement massif : après avoir validé environ 20 milliards d'euros de programmes militaires, elle commande pour 1,9 milliard de dollars de systèmes Patriot plus mobiles, pensés contre les drones. En Espagne, les affaires judiciaires visent l'extrême droite et les populistes : la police enquête sur le financement du parti d'Alvise Pérez, tandis que le Parlement européen doit se prononcer sur l'immunité de l'eurodéputé Vox Jorge Buxadé. À Cuba, les États-Unis sont devenus le premier partenaire commercial de l'île pour la première fois depuis 1959, car ils lui fournissent désormais tout son carburant, ce qui leur donne un puissant moyen de pression. En France, la liste des candidats à la présidentielle 2027 se précise à quatre mois du premier tour. Côté sport, Liverpool reçoit Tottenham ce soir à 18 h 30 dans un duel de clubs en reconstruction.",
+  "date": "2026-12-20",
+  "synthese": "Dimanche calme côté actualité, mais trois fils rouges ressortent. En Europe, la sécurité devient une question industrielle : après l'explosion d'une usine serbe, on découvre que le continent manque de TNT pour fabriquer des obus, pendant que les sabotages attribués à la Russie se multiplient. Aux États-Unis, Donald Trump durcit le ton contre Cuba, entre menaces, sanctions et rumeurs d'opération militaire. En France, la campagne présidentielle prend forme : Raphaël Glucksmann présente sa vision de la fonction, et l'IRIS compare les positions des candidats sur le Proche-Orient. Côté sport, Vancouver décroche son premier titre en MLS et offre à Thomas Müller le 36e trophée de sa carrière.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,120 +27,119 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : la liste des candidats déclarés prend forme",
-      "resume": "À quatre mois du premier tour, plusieurs responsables se sont déclarés ou ont été désignés par leur parti, mais la liste reste provisoire tant que le Conseil constitutionnel n'a pas validé les candidatures. C'est le bon moment pour repérer qui sera vraiment dans la course.",
-      "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Espagne : la police vise le financement du parti d'Alvise Pérez",
-      "resume": "Trois chefs d'entreprise ont été arrêtés et un quatrième mis en cause : la police estime à environ 180 000 euros le financement potentiellement illégal du lancement de « Se Acabó la Fiesta » en 2024. Le parti populiste de l'eurodéputé dénonce des dons « petits et déclarés », mais l'enquête de la Cour suprême s'alourdit.",
-      "source": "elDiario.es",
-      "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Vox : l'immunité de Jorge Buxadé en jeu au Parlement européen",
-      "resume": "Le Parlement européen doit décider s'il lève l'immunité de l'eurodéputé Vox, soupçonné d'avoir payé des assistants avec l'argent de Bruxelles pour travailler pour le parti. L'affaire rappelle celle qui a fait condamner Marine Le Pen, et embarrasse le PP, futur partenaire possible de Vox.",
-      "source": "elDiario.es",
-      "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/consiste-levantamiento-inmunidad-buxade-parece-caso-condeno-le-pen_1_13744831.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Russie : l'économie de guerre tombe-t-elle dans le piège de la dette ?",
-      "resume": "En 2026, la dette publique russe devrait dépasser pour la première fois depuis 2020 les recettes du budget fédéral. Signe que la guerre en Ukraine coûte de plus en plus cher à Moscou, qui doit emprunter davantage pour financer son armée.",
+      "titre": "Présidentielle : Raphaël Glucksmann détaille sa vision du rôle de président",
+      "resume": "Dans un long entretien, le candidat du PS et de Place publique explique comment il veut exercer la fonction, avec une place centrale donnée au droit et aux institutions. À quatre mois du scrutin, c'est l'un des premiers programmes de gauche présentés en détail sur la façon de gouverner.",
       "source": "Le Grand Continent",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/17/economie-russe-moscou-est-il-en-train-de-tomber-dans-le-piege-de-la-dette/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/"
     },
     {
-      "rubrique": "geo",
-      "titre": "Cuba : les États-Unis deviennent son premier partenaire commercial, une première depuis 1959",
-      "resume": "Depuis que le Venezuela et le Mexique ont coupé leurs livraisons de pétrole, les États-Unis fournissent tout le carburant importé par l'île (plus de 1,3 milliard de dollars d'exportations sur dix mois). Washington peut s'en servir comme moyen de pression sur le régime cubain.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/17/pour-la-premiere-fois-depuis-1959-les-etats-unis-sont-devenus-le-principal-partenaire-commercial-de-cuba/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Yémen : les Houthis bousculent l'équilibre régional",
-      "resume": "Depuis l'été, les combats ont repris entre les rebelles houthis et l'Arabie saoudite. L'IRIS explique comment ce conflit fragilise la sécurité saoudienne et modifie la place de l'Iran, allié des Houthis, au Moyen-Orient.",
+      "rubrique": "politique",
+      "titre": "Proche-Orient : ce que proposent les candidats à la présidentielle",
+      "resume": "L'IRIS compare les positions des candidats sur la reconnaissance d'un État palestinien, les relations avec Israël et d'éventuelles sanctions. Le constat : peu d'entre eux expliquent concrètement comment arriver à une solution à deux États, un sujet qui divise fortement l'électorat.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/yemen-quand-les-houthis-bousculent-les-rapports-de-force-regionaux/"
+      "bord": "centre",
+      "url": "https://www.iris-france.org/les-candidats-a-la-presidentielle-et-le-conflit-au-proche-orient/"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Espagne : l'affaire « Kitchen » ramène l'ombre de Mariano Rajoy",
+      "resume": "Le directeur d'elDiario.es estime que les éléments des affaires Kitchen et Gürtel désignent l'ancien chef du gouvernement (PP), qui n'a jamais été mis en examen pour la comptabilité occulte de son parti. C'est un éditorial engagé à gauche, utile pour comprendre le climat politique espagnol très polarisé.",
+      "source": "elDiario.es",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/blog/el-boletin-del-director/m-rajoy-alguien-entorno_132_13748065.html",
+      "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Élargissement de l'UE : quels pays sont les plus proches d'entrer ?",
-      "resume": "Turquie, Monténégro, Ukraine, Albanie… le point sur chaque pays candidat et l'avancée de ses négociations. Utile pour comprendre pourquoi l'élargissement est redevenu un sujet central depuis la guerre en Ukraine.",
-      "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/turquie-montenegro-ukraine-quels-pays-sont-les-plus-avances-pour-rejoindre-l-union-europeenne/"
+      "titre": "Cuba : Trump promet « quelque chose de très spectaculaire » d'ici deux ans",
+      "resume": "Le président américain multiplie les menaces contre le gouvernement cubain, alors que plusieurs médias américains évoquent des plans militaires et que Washington a sanctionné 5 personnes et 11 entités liées à l'île. Depuis la capture de Nicolás Maduro en janvier, les États-Unis privent Cuba de pétrole vénézuélien pour forcer un changement politique.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Europe : 24 actes hostiles contre des infrastructures en une semaine",
+      "resume": "Le Grand Continent a recensé 24 sabotages ou actions hostiles en Europe entre le 12 et le 18 décembre, dont dix attribués ou soupçonnés d'être liés à la Russie. C'est la « guerre hybride » : frapper câbles, réseaux ou usines sans déclarer la guerre.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Climat : la Chine a fait de l'écologie une industrie, l'Europe doit-elle copier ?",
+      "resume": "L'Europe mise sur un prix du carbone pour réduire les émissions, la Chine sur une production massive et bon marché d'énergie propre (solaire, batteries, voitures électriques). Ce choix pèse directement sur la compétitivité des entreprises européennes et sur le commerce mondial.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/la-chine-a-industrialise-lecologie-est-ce-la-bonne-strategie/"
     },
     {
       "rubrique": "defense",
-      "titre": "L'Allemagne commande des Patriot sur camion pour 1,9 milliard de dollars",
-      "resume": "Raytheon va livrer des unités de défense antiaérienne Patriot plus mobiles et mieux équipées contre les drones, une leçon tirée de la guerre en Ukraine. Berlin a aussi validé cette semaine 15 programmes pour environ 20 milliards d'euros (75 chars Leopard 2 A8, missiles Taurus NEO…) avec l'objectif d'avoir la première armée d'Europe d'ici 2039.",
+      "titre": "Après l'explosion mortelle en Serbie, l'Europe court après le TNT",
+      "resume": "L'explosion d'une usine d'explosifs serbe le 12 décembre (14 morts) a rappelé que l'Europe ne compte qu'un grand producteur de TNT hors Russie, en Pologne. La Suède, la Finlande et la Grèce lancent de nouvelles usines, car sans TNT, pas d'obus pour l'Ukraine.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Le Danemark veut davantage de SAMP/T NG franco-italiens",
-      "resume": "Lors de la visite de la ministre des Armées Catherine Vautrin, Copenhague a annoncé l'achat de systèmes de défense aérienne SAMP/T NG supplémentaires et envisage de produire des missiles Aster sur son sol. Un succès pour l'industrie européenne face au Patriot américain.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le Brésil achète 16 Gripen de plus pour 2,1 milliards de dollars",
-      "resume": "Avec cet avenant au contrat signé avec le suédois Saab, l'armée de l'air brésilienne comptera 52 avions de combat Gripen, livrés jusqu'en 2036. C'est l'un des plus gros contrats d'armement en Amérique latine.",
+      "titre": "General Motors va fabriquer des pièces de missiles Tomahawk",
+      "resume": "Le constructeur automobile sous-traitera des composants pour Raytheon, qui doit accélérer la production de ce missile de croisière dans le cadre d'un contrat de 22,9 milliards de dollars. Les industriels civils sont de plus en plus mobilisés pour produire des armes plus vite.",
       "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+      "url": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "L'armée de Terre lance un appel d'offres pour ses véhicules légers",
+      "resume": "Une dizaine de types de véhicules tout-terrain (quads, buggys, véhicules protégés, certains à chenilles) doivent équiper les unités. L'objectif : gagner en mobilité, une leçon tirée de la guerre en Ukraine où les petits véhicules rapides sont essentiels.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "MLS : Vancouver remporte son premier titre, Thomas Müller son 36e trophée",
+      "resume": "Les Whitecaps ont battu New England 1-0 en finale devant 54 620 spectateurs, un an après leur défaite face à l'Inter Miami de Messi. Le club, pourtant à vendre et menacé de déménagement, offre à Müller un titre « pour toute une ville ».",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Liverpool – Tottenham ce samedi : deux clubs en reconstruction",
-      "resume": "Liverpool (Andoni Iraola) reçoit Tottenham (Roberto De Zerbi) à Anfield à 18 h 30, heure de Paris. Les Reds ont des difficultés à domicile et beaucoup de blessés, tandis que Spurs manquent d'efficacité en attaque.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+      "titre": "Roberto Martínez proche de remplacer Pochettino à la tête des États-Unis",
+      "resume": "La fédération américaine serait en phase finale de négociation avec l'ancien sélectionneur de la Belgique et du Portugal. Le poste est stratégique après la Coupe du monde 2026 organisée sur le sol américain.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Ligue des champions féminine : Arsenal tombe sur le PSG en barrages",
-      "resume": "Le tirage a placé Arsenal face au Paris Saint-Germain et Manchester City face à Benfica. En cas de qualification, Arsenal pourrait retrouver Barcelone en quarts de finale.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Pochettino : Manchester United reste attractif malgré la lutte pour le maintien",
-      "resume": "L'entraîneur assure que le club reste plus attirant que « 90 % des clubs du monde » pour les recrues, alors qu'il se bat contre la relégation. Le mercato de janvier sera décisif pour sauver la saison.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+      "titre": "Serie A : la Lazio de Gattuso écrase Frosinone et reste invaincue en tête",
+      "resume": "Victoire 6-2 pour le leader, qui finit l'année sans défaite en championnat. Gattuso plaisante en disant que l'objectif de début de saison, le maintien, est atteint.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50821749/gattuso-quips-leader-lazio-safety-goal-rout-frosinone",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Young Thug soutient YNW Melly avant son nouveau procès pour meurtre",
-      "resume": "Le rappeur d'Atlanta s'est rendu au tribunal pour soutenir son ami, rejugé pour un double meurtre. La peine de mort a été abandonnée, mais YNW Melly risque toujours la prison à vie.",
+      "titre": "Kendrick Lamar quitterait le film comique des créateurs de South Park",
+      "resume": "Selon plusieurs informations relayées par XXL, le rappeur se serait retiré du projet de long métrage. L'information n'est pas encore confirmée officiellement par l'artiste.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/young-thug-supports-ynw-melly-court-trial/",
+      "url": "https://www.xxlmag.com/kendrick-lamar-leaves-south-park-creators-comedy-film/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Dellafuente annonce cinq concerts à Madrid",
-      "resume": "L'artiste de Grenade, qui mélange rap, flamenco et R&B, revient sur scène l'an prochain avec cinq dates dans la capitale espagnole. Signe de son statut de star de la scène urbaine en Espagne.",
+      "titre": "2016, l'année où la trap a pris le pouvoir dans le rap français",
+      "resume": "L'Abcdr du Son revient sur seize sorties marquantes de 2016, l'année où la trap a donné un nouvel élan au rap francophone. Une bonne playlist pour comprendre d'où vient le son actuel.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/articles/2016-trap-francaise/"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "La Pegatina sort un single solidaire avec la Banque alimentaire de Barcelone",
+      "resume": "Le groupe catalan présente « En Moviment », créé avec le Banc dels Aliments de Barcelone. Un exemple de musique engagée pour la période des fêtes.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/dellafuente-cinco-conciertos/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/la-pegatina-en-moviment/",
       "vo": "es"
     }
   ],
@@ -149,136 +148,140 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Germany signs $1.9 billion Patriot deal as it rearms at speed",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+      "titre": "After a deadly blast in Serbia, Europe scrambles for TNT",
+      "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
       "texte": [
-        "Germany has taken another major step in its rearmament drive. Raytheon, a subsidiary of the American defense giant RTX, has been awarded a $1.9 billion contract to build truck-mounted Patriot air and missile defense fire units for the German armed forces. The deal was announced on Wednesday, in a week when Berlin approved a record wave of military spending.",
-        "The new systems are designed to be far more mobile than the ones they replace. Mounted on trucks and fitted with next-generation sensors, they will allow troops to disperse quickly and keep moving, rather than staying in one exposed position. According to Raytheon, the design draws directly on lessons learned in Ukraine, where cheap drones have proved capable of hitting large, static targets with alarming accuracy.",
-        "The Patriot contract is only one piece of a much larger puzzle. This week, the German government signed off on fifteen defense programs worth around €20 billion. The shopping list includes 75 Leopard 2 A8 tanks, Taurus NEO long-range cruise missiles, sonar buoys to track submarines, anti-tank mines and systems to protect German satellites in space. In parallel, the firm Diehl Defence struck a multibillion-dollar agreement with Israel's Elbit Systems to produce precision rockets in Germany.",
-        "Behind these figures lies a clear strategic goal: Berlin wants to build Europe's strongest conventional army by 2039. Faced with sabotage, drone incursions and other forms of hybrid warfare, the government has also made training mandatory for reservists and plans to expand the reserve from about 60,000 to 200,000 people by 2033. For European industry, this spending spree is a huge opportunity, but it also raises a question: how much of the money will end up in American rather than European factories?"
+        "A deadly chain of explosions at a state-controlled explosives plant in Serbia has exposed one of Europe's most worrying weaknesses: it simply does not produce enough TNT. The blast, which hit the Prva Iskra factory in Barič on December 12, killed 14 people and left more than 1,700 injured or in need of medical care. Investigators say they cannot rule out human error, a technical failure or sabotage.",
+        "The plant mattered far beyond Serbia. It supplied companies that manufacture ammunition for Ukraine, including the 155 mm artillery shells that Kyiv fires every day. Since Russia's full-scale invasion, demand for explosives has soared, and Europe now has only one large-scale TNT producer outside Russia: the Nitro-Chem plant in Bydgoszcz, Poland, owned by the state defense group PGZ. Warsaw is now tightening security there, as Russian hybrid attacks on European defense firms multiply.",
+        "Several countries are trying to close the gap. In Sweden, the start-up Swebal broke ground in October on a plant designed to produce more than 4,000 metric tons a year, with output expected in 2028. Finland and Greece are pursuing similar projects. Swebal's chief executive warns, however, that permitting is painfully slow: his company has been waiting for more than two years.",
+        "Industry leaders insist the new sites will be safer than the 1938 Serbian facility, where homes had crept close to the walls and more explosives were stored than allowed. The bottom line is clear: without a secure supply of TNT, Europe's promise to rearm, and to keep Ukraine supplied, may remain on paper."
       ],
       "vocab": [
         {
-          "mot": "a rearmament drive",
-          "trad": "un effort de réarmement"
+          "mot": "to scramble for",
+          "trad": "se précipiter pour obtenir"
         },
         {
-          "mot": "to be awarded a contract",
-          "trad": "remporter un contrat"
+          "mot": "a blast",
+          "trad": "une explosion"
         },
         {
-          "mot": "to disperse",
-          "trad": "se disperser"
+          "mot": "to rule out",
+          "trad": "exclure (une hypothèse)"
         },
         {
-          "mot": "to sign off on",
-          "trad": "approuver, valider"
+          "mot": "to soar",
+          "trad": "s'envoler (prix, demande)"
         },
         {
-          "mot": "a shopping list",
-          "trad": "une liste d'achats"
+          "mot": "to break ground",
+          "trad": "lancer les travaux"
         },
         {
-          "mot": "to strike an agreement",
-          "trad": "conclure un accord"
+          "mot": "permitting",
+          "trad": "l'obtention des autorisations"
         },
         {
-          "mot": "a spending spree",
-          "trad": "une frénésie de dépenses"
+          "mot": "to close the gap",
+          "trad": "combler le retard"
         },
         {
-          "mot": "hybrid warfare",
-          "trad": "la guerre hybride"
+          "mot": "to remain on paper",
+          "trad": "rester lettre morte"
         }
       ]
     },
     {
       "langue": "en",
       "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Liverpool vs Spurs: two clubs still searching for their identity",
-      "url": "https://www.skysports.com/football/news/12040/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+      "source": "Rédigé d'après ESPN",
+      "titre": "Vancouver finally lifts the MLS Cup, but its future is uncertain",
+      "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
       "texte": [
-        "When Liverpool host Tottenham at Anfield on Saturday evening, the match will bring together two famous clubs going through the same uncomfortable phase: transition. Both have new ideas on the bench, expensive squads and supporters who expect results now rather than later.",
-        "For Andoni Iraola, in his first season at Liverpool, the biggest headache has been injuries. Virgil van Dijk, Ryan Gravenberch, Bradley Barcola and Alexis Mac Allister have all missed games recently, stretching a squad that was already thin in midfield. At home, the record is far from convincing: three wins, three draws and two defeats in eight league games. Yet there are encouraging signs. The team presses higher, looks more solid at the back and Florian Wirtz is becoming increasingly influential. The board is reportedly looking for another midfielder in January, while the contracts of Van Dijk and Alisson run out next summer.",
-        "Roberto De Zerbi faces a different problem at Tottenham: scoring goals. Savio is injured again, Omar Marmoush has had a disappointing start and Dominic Solanke has stopped finding the net. Mohammed Kudus is capable of brilliance but remains inconsistent. The Italian coach, who kept Spurs in the Premier League last season, still enjoys the backing of the fans, but a poor display at Hull showed how fragile the team can be.",
-        "Realistically, Tottenham are aiming for seventh or eighth place, which could mean a Conference League spot, while Champions League qualification is the bare minimum for Liverpool. A win on Saturday would not end either club's transition, but it would buy its manager some valuable time."
+        "One year after losing the final to Lionel Messi's Inter Miami, the Vancouver Whitecaps have won their first MLS Cup. On Friday night at BC Place, they beat the New England Revolution 1-0 in front of a sold-out crowd of 54,620, a club record. The winning goal came in the 62nd minute from substitute Mathías Laborda, who was named the game's most valuable player.",
+        "Vancouver dominated from the start, outshooting their opponents 14 to 1 in the first half. Only an outstanding performance by New England goalkeeper Matt Turner, who made six saves before the break, kept the game close. For the Revolution, the defeat is painfully familiar: the club has now lost six MLS Cup finals without ever lifting the trophy.",
+        "For Thomas Müller, the former Bayern Munich star, it was the 36th title of his career, but he said it felt special because it was the first one \"for a whole city\". The arrival of Müller and of coach Jesper Sørensen turned Vancouver into the best team in the Western Conference this season.",
+        "Yet the celebration had a bittersweet taste. The club is up for sale, and its management says the lease at BC Place, a stadium owned by the provincial government, is not economically viable. Fans chanted \"Save the Whitecaps\" throughout the match. The club insists it wants to stay and is negotiating with the city, but relocation has not been ruled out. For supporters, winning the title may have been the easy part; keeping their team could be a much harder fight."
       ],
       "vocab": [
         {
-          "mot": "to host",
-          "trad": "recevoir (à domicile)"
+          "mot": "to lift a trophy",
+          "trad": "soulever un trophée, gagner"
         },
         {
-          "mot": "a headache",
-          "trad": "un casse-tête, un souci"
+          "mot": "a substitute",
+          "trad": "un remplaçant"
         },
         {
-          "mot": "to stretch a squad",
-          "trad": "mettre un effectif à rude épreuve"
+          "mot": "to outshoot",
+          "trad": "tirer plus que (l'adversaire)"
         },
         {
-          "mot": "to find the net",
-          "trad": "marquer, trouver le chemin des filets"
+          "mot": "a save",
+          "trad": "un arrêt (gardien)"
         },
         {
-          "mot": "the backing of",
-          "trad": "le soutien de"
+          "mot": "bittersweet",
+          "trad": "doux-amer"
         },
         {
-          "mot": "the bare minimum",
-          "trad": "le strict minimum"
+          "mot": "up for sale",
+          "trad": "à vendre"
         },
         {
-          "mot": "to buy (someone) time",
-          "trad": "faire gagner du temps à quelqu'un"
+          "mot": "a lease",
+          "trad": "un bail, une location"
+        },
+        {
+          "mot": "relocation",
+          "trad": "le déménagement (d'un club)"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "politique",
+      "rubrique": "geo",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "La Policía cerca la financiación del partido de Alvise Pérez",
-      "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+      "titre": "Trump endurece el tono contra Cuba y no descarta una operación",
+      "url": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
       "texte": [
-        "La Policía Nacional ha dado un nuevo paso en la investigación sobre la financiación de Se Acabó la Fiesta (SALF), el partido del eurodiputado Alvise Pérez. Agentes de la Comisaría General de Información detuvieron el jueves a tres empresarios, dos en Madrid y uno en Alicante, que quedaron en libertad a la espera de ser citados a declarar por el juez del Tribunal Supremo que instruye la causa.",
-        "Según el informe policial incorporado al sumario, la financiación potencialmente ilegal del nacimiento de SALF superaría los 180.000 euros. Los investigadores sostienen que los empresarios, que mantenían relaciones societarias desde antes de la creación del partido en 2024, habrían coordinado sus aportaciones para ocultar su verdadero origen. Parte del dinero habría pasado por sociedades instrumentales y por personas de su entorno, en pagos fraccionados de pocos miles de euros. Un cuarto empresario, del sector inmobiliario, pasa además a ser investigado por un donativo de 8.000 euros.",
-        "Alvise Pérez, que irrumpió en las elecciones europeas con un discurso contra la corrupción de los partidos tradicionales, se defiende asegurando que los imputados apenas donaron pequeñas cantidades de forma legal y declarada. Sin embargo, la causa por financiación irregular es ya la más voluminosa de las que tiene abiertas en el Supremo, donde también se le investiga por presunto acoso a dos eurodiputados y a una fiscal.",
-        "El caso llega en un momento delicado para la derecha española, con Vox también bajo la lupa de la Fiscalía Europea. Para un partido que nació prometiendo limpiar la política, la paradoja es evidente: su credibilidad depende ahora de lo que decida un juez."
+        "Donald Trump ha vuelto a apuntar contra Cuba. Desde su residencia de Mar-a-Lago, en Florida, el presidente estadounidense aseguró que algo \"muy dramático y positivo\" ocurrirá en la isla en menos de dos años, \"quizá antes\", y que algunos dirigentes cubanos \"no tendrán más opción que caer\". Aunque evitó hablar abiertamente de derrocar al Gobierno, calificó a sus responsables de \"hostiles\".",
+        "Sus palabras llegan en un momento de máxima tensión. Según la revista The Atlantic y la cadena CNN, el Pentágono estudia planes para una posible operación contra la cúpula cubana, basada sobre todo en fuerzas especiales. En una reunión celebrada esta semana participaron los jefes del Comando Sur y del Mando Conjunto de Operaciones Especiales. Las fuentes recuerdan que Washington ya no tiene en el Caribe el despliegue que precedió a la captura de Nicolás Maduro, pero podría apoyarse en bases de Florida, Puerto Rico o Guantánamo.",
+        "La presión también es económica. El viernes, Washington sancionó a cinco personas y once entidades vinculadas a Cuba, entre ellas dos empresas que importaban paneles solares chinos y un banco con sede en el Reino Unido controlado por el banco central cubano. Además, desde enero, Estados Unidos bloquea el envío de crudo venezolano, que era el principal suministro energético de la isla.",
+        "Para La Habana, que atraviesa una grave crisis energética y económica, el margen de maniobra se estrecha cada vez más. Washington, por su parte, insiste en que solo un cambio político profundo en la isla podrá aliviar la presión, mientras crece la inquietud en toda la región ante una posible escalada militar en el Caribe."
       ],
       "vocab": [
         {
-          "mot": "cercar",
-          "trad": "encercler, resserrer l'étau sur"
+          "mot": "apuntar contra",
+          "trad": "viser, s'en prendre à"
         },
         {
-          "mot": "quedar en libertad",
-          "trad": "être remis en liberté"
+          "mot": "derrocar",
+          "trad": "renverser (un gouvernement)"
         },
         {
-          "mot": "citar a declarar",
-          "trad": "convoquer pour être entendu"
+          "mot": "la cúpula",
+          "trad": "la direction, les dirigeants"
         },
         {
-          "mot": "el sumario",
-          "trad": "le dossier d'instruction"
+          "mot": "el despliegue",
+          "trad": "le déploiement"
         },
         {
-          "mot": "una sociedad instrumental",
-          "trad": "une société écran"
+          "mot": "sancionar",
+          "trad": "sanctionner"
         },
         {
-          "mot": "el donativo",
-          "trad": "le don"
+          "mot": "el crudo",
+          "trad": "le pétrole brut"
         },
         {
-          "mot": "irrumpir",
-          "trad": "faire irruption"
+          "mot": "el apagón",
+          "trad": "la coupure de courant"
         },
         {
-          "mot": "estar bajo la lupa",
-          "trad": "être sous la loupe, surveillé de près"
+          "mot": "el margen de maniobra",
+          "trad": "la marge de manœuvre"
         }
       ]
     }

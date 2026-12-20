@@ -1,285 +1,279 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "en": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Révision : conditionnels, voix passive, accent tonique et expressions de négociation",
+      "type": "Révision légère",
+      "titre": "Révision légère : raconter un gros contrat avec la voix passive, « if » et les mots du paiement",
       "explication": [
-        "Samedi = révision ! Cette semaine, tu as vu cinq points. On les reprend en une seule situation : **tu négocies un contrat d'export**. Relis bien chaque règle, puis fais les 6 exercices : ils mélangent tout, comme dans un vrai échange professionnel.",
-        "**Les conditionnels (lundi).** Offre réaliste : **if + présent, will** → *If you pay by wire transfer, we will ship tomorrow.* Hypothèse moins probable : **if + prétérit, would** → *If they lowered the price, we would order more.* Jamais de *would* juste après *if* !",
-        "**La voix passive (jeudi)** : **be conjugué + participe passé**, quand l'action compte plus que celui qui la fait : *The goods were shipped on Monday. The order is being processed.* **Le vocabulaire du paiement (mardi)** : *an invoice* (une facture), *a down payment* (un acompte), *overdue* (en retard de paiement).",
-        "**L'accent tonique (mercredi)** : nom = accent sur la 1re syllabe (**an EX**port, **an IN**crease), verbe = sur la 2e (to ex**PORT**, to in**CREASE**). **Les expressions (vendredi)** : *to meet halfway* (faire un compromis), *the bottom line* (l'essentiel), *a deal-breaker* (un point bloquant), *a win-win deal*."
+        "Dimanche = révision légère, sans nouvelle règle. L'idée : être capable de **raconter une actu économique de la semaine** (Germany signs a Patriot deal, GM makes Tomahawk parts…) avec les outils vus depuis lundi. Prends ton temps, puis pense à faire **l'évaluation de la semaine** dans l'appli.",
+        "**Voix passive** : on l'utilise beaucoup dans la presse éco, car le contrat compte plus que la personne qui signe. *A $1.9 billion deal **was signed** on Wednesday. New plants **are being built** in Sweden.* Forme : **be conjugué + participe passé**.",
+        "**If** : pour une conséquence réaliste, **if + présent, will** (*If the plant opens in 2028, Europe will produce more TNT*). Pour une hypothèse, **if + prétérit, would** (*If Europe had more TNT, it would make more shells*).",
+        "**Accent tonique et vocabulaire** : un **IN**crease / to in**CREASE**, an **EX**port / to ex**PORT**. Et les mots de la semaine : *an invoice*, *a down payment*, *overdue*, *a tender*, *a subcontractor*, *to scale up*."
       ],
       "exemples": [
         {
-          "vo": "If you increase your order, we will meet you halfway on the price.",
-          "fr": "Si vous augmentez votre commande, nous ferons un pas vers vous sur le prix."
+          "vo": "A $1.9 billion contract was awarded to Raytheon last week.",
+          "fr": "Un contrat de 1,9 milliard de dollars a été attribué à Raytheon la semaine dernière."
         },
         {
-          "vo": "If the invoice were overdue, we would charge a late fee.",
-          "fr": "Si la facture était en retard, nous facturerions des pénalités."
+          "vo": "Tomahawk parts will be made by a car manufacturer.",
+          "fr": "Des pièces de Tomahawk seront fabriquées par un constructeur automobile."
         },
         {
-          "vo": "The down payment was received yesterday and the goods are being packed.",
-          "fr": "L'acompte a été reçu hier et les marchandises sont en cours d'emballage."
+          "vo": "If the new plant opens on time, production will triple.",
+          "fr": "Si la nouvelle usine ouvre à temps, la production triplera."
         },
         {
-          "vo": "Our EXports are growing, so we plan to exPORT to India next year.",
-          "fr": "Nos exportations augmentent, donc nous prévoyons d'exporter en Inde l'an prochain."
+          "vo": "If we had a bigger budget, we would bid for the tender.",
+          "fr": "Si nous avions un budget plus important, nous répondrions à l'appel d'offres."
         }
       ],
       "exercices": [
         {
+          "type": "trou",
+          "phrase": "A new TNT plant ___ (build) in Sweden right now.",
+          "reponse": [
+            "is being built"
+          ],
+          "explication": "Passive au présent continu : is being + participe passé (built), car l'action est en cours."
+        },
+        {
           "type": "qcm",
-          "question": "If they ___ the price, we would order 1,000 units.",
+          "question": "If GM ___ more workers, it would produce parts faster.",
           "choix": [
-            "lower",
-            "lowered",
-            "will lower"
+            "hires",
+            "hired",
+            "will hire"
           ],
           "reponse": 1,
-          "explication": "Second conditional (hypothèse) : if + prétérit (lowered), puis would dans l'autre partie."
+          "explication": "Hypothèse (second conditional) : if + prétérit (hired), puis would."
+        },
+        {
+          "type": "qcm",
+          "question": "Dans « Sales will increase next year », où tombe l'accent de « increase » ?",
+          "choix": [
+            "IN-crease, sur la 1re syllabe",
+            "in-CREASE, sur la 2e syllabe"
+          ],
+          "reponse": 1,
+          "explication": "Ici « increase » est un verbe (will increase) : accent sur la 2e syllabe. Le nom se dit an IN-crease."
         },
         {
           "type": "trou",
-          "phrase": "The goods ___ (ship) from Le Havre last Monday.",
+          "phrase": "If the customer ___ (pay) the down payment today, we will ship on Monday.",
           "reponse": [
-            "were shipped"
+            "pays"
           ],
-          "explication": "Voix passive au prétérit : were + participe passé (shipped), car « goods » est pluriel."
+          "explication": "First conditional : if + présent (pays, avec -s à la 3e personne), puis will."
         },
         {
           "type": "qcm",
-          "question": "Dans « Our exports to India are growing », où tombe l'accent de « exports » ?",
+          "question": "« A subcontractor » est :",
           "choix": [
-            "EX-ports, sur la 1re syllabe",
-            "ex-PORTS, sur la 2e syllabe",
-            "Les deux syllabes sont accentuées pareil"
+            "un fournisseur de matières premières",
+            "une entreprise qui réalise une partie du travail pour une autre",
+            "un client important"
           ],
-          "reponse": 0,
-          "explication": "« Exports » est un nom ici : l'accent va sur la 1re syllabe. Le verbe « to export » se dit ex-PORT."
-        },
-        {
-          "type": "qcm",
-          "question": "Une facture qui n'a pas été payée à la date prévue est…",
-          "choix": [
-            "overdue",
-            "overhead",
-            "outsourced"
-          ],
-          "reponse": 0,
-          "explication": "Overdue = en retard (de paiement). Overheads = frais généraux, to outsource = sous-traiter."
+          "reponse": 1,
+          "explication": "A subcontractor = un sous-traitant, comme GM qui fabrique des pièces pour Raytheon."
         },
         {
           "type": "ordre",
-          "fr": "Nous pouvons faire un pas vers vous sur le prix",
+          "fr": "Le contrat a été signé la semaine dernière",
           "mots": [
-            "halfway",
-            "We",
-            "the",
-            "you",
-            "on",
-            "can",
-            "price",
-            "meet"
+            "week",
+            "was",
+            "The",
+            "last",
+            "contract",
+            "signed"
           ],
-          "reponse": "We can meet you halfway on the price"
-        },
-        {
-          "type": "trou",
-          "phrase": "If you ___ (pay) by wire transfer, we will ship the order tomorrow.",
-          "reponse": [
-            "pay"
-          ],
-          "explication": "First conditional (offre réelle) : if + présent simple (pay), puis will. Pas de « will » après if !"
+          "reponse": "The contract was signed last week"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a tender",
-        "trad": "un appel d'offres",
-        "exemple": "Our company is going to respond to a public tender in Denmark."
+        "mot": "a bottleneck",
+        "trad": "un goulot d'étranglement",
+        "exemple": "The lack of TNT is a major bottleneck for ammunition production."
       },
       {
-        "mot": "a subcontractor",
-        "trad": "un sous-traitant",
-        "exemple": "General Motors will act as a subcontractor for Raytheon."
+        "mot": "to outsource",
+        "trad": "externaliser, sous-traiter",
+        "exemple": "Many companies outsource their logistics to save money."
       },
       {
-        "mot": "a shortfall",
-        "trad": "un manque, un déficit",
-        "exemple": "We have a shortfall of 200 units, so the delivery will be late."
+        "mot": "a joint venture",
+        "trad": "une coentreprise",
+        "exemple": "The two firms created a joint venture to build ships."
       },
       {
-        "mot": "to scale up",
-        "trad": "augmenter (la production), passer à l'échelle",
-        "exemple": "The factory needs to scale up production to meet demand."
+        "mot": "a lease",
+        "trad": "un bail, un contrat de location",
+        "exemple": "Our office lease ends in June, so we need to negotiate."
       },
       {
-        "mot": "a forecast",
-        "trad": "une prévision",
-        "exemple": "Our sales forecast for 2027 is very optimistic."
+        "mot": "a safety stock",
+        "trad": "un stock de sécurité",
+        "exemple": "We keep a safety stock to avoid running out of goods."
       }
     ],
     "oral": {
       "repeter": [
-        "If you pay by wire transfer, we will ship tomorrow.",
-        "The down payment was received yesterday.",
-        "We can meet you halfway, but late delivery is a deal-breaker."
+        "A new contract was signed on Wednesday.",
+        "If production increases, we will need a bigger warehouse.",
+        "The lack of TNT is a bottleneck for Europe."
       ],
-      "question": "A German customer wants to order 1,000 units but asks for a 10% discount and delivery in two weeks. Explain what you can offer and what is a deal-breaker for you.",
-      "aide": "Utilise un first conditional (If you…, we will…), une phrase à la voix passive (The order will be shipped…) et une expression de vendredi (meet halfway, bottom line, deal-breaker). Fais attention à l'accent : un INcrease (nom) mais to inCREASE (verbe). Parle 45 secondes."
+      "question": "Choose one business or defense story from this week. What happened, and what will happen next if things go well?",
+      "aide": "Raconte en 45 secondes : 1 phrase passive (A deal was signed…), 1 first conditional (If…, it will…), et 1 mot nouveau (bottleneck, joint venture…). Parle lentement et marque bien l'accent tonique : to in-CREASE, an EX-port."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire dans une PME bretonne de cidre. Un client allemand n'a pas payé sa facture de novembre, mais il veut passer une nouvelle commande. Écris-lui un e-mail (80 à 100 mots) : rappelle poliment la facture en retard, propose une solution et explique à quelle condition la nouvelle commande sera expédiée.",
+      "sujet": "Tu fais une courte revue de presse en anglais pour ton maître de stage. Écris un message (80 à 100 mots) qui résume une actu économique de la semaine (au choix : un gros contrat, une usine, un rachat…) et explique en une phrase ce que cela pourrait changer pour une entreprise exportatrice.",
       "mots_imposes": [
-        "overdue",
-        "down payment",
-        "meet halfway"
+        "was signed",
+        "a bottleneck",
+        "if"
       ],
-      "conseils": "Structure : formule d'ouverture (I hope you are well), rappel de la facture (Our invoice no. … is now overdue), condition au first conditional (If you settle the invoice by Friday, we will…), une phrase passive (Your order will be shipped as soon as…), conclusion positive (I'm sure we can find a win-win solution). Termine par « Best regards »."
+      "conseils": "Structure : contexte (This week, …), le fait principal à la voix passive (A €1 billion contract was signed…), la conséquence avec if (If…, it will…), puis ton avis (In my opinion…). Phrases courtes, termine par « Kind regards »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Repaso : si + imperfecto de subjuntivo, pasiva refleja, tildes y expresiones para negociar",
+      "type": "Révision légère",
+      "titre": "Repaso ligero : contar un contrato con la pasiva refleja, el si hipotético y las tildes",
       "explication": [
-        "Samedi = révision ! On reprend les cinq points de la semaine dans une même situation : **tu négocies avec un fournisseur espagnol**. Relis chaque règle, puis fais les 6 exercices qui mélangent tout.",
-        "**Si + imparfait du subjonctif (lundi).** Pour une hypothèse : **si + imperfecto de subjuntivo, conditionnel** → *Si bajaran el precio, compraríamos más.* Comme en français, jamais de conditionnel après *si* ! Les formes : *tuviera, pudiera, hiciera, fuera, pagaran*…",
-        "**La pasiva refleja (jeudi)** : **se + verbe à la 3e personne**, qui s'accorde avec la chose : *Se vende piso / Se venden pisos*, *Se firmó el contrato*. **Le vocabulaire du paiement (mardi)** : *la factura*, *el anticipo* (l'acompte), *la transferencia bancaria*, *el impago* (le défaut de paiement).",
-        "**Les accents (mercredi)** : les **agudas** (accent sur la dernière syllabe) prennent une tilde si elles finissent par voyelle, **n** ou **s** (*almacén*, *además*) ; les **llanas** si elles NE finissent PAS par voyelle, n ou s (*fácil*, *difícil*) ; les **esdrújulas** toujours (*económico*, *márgenes*). **Les expressions (vendredi)** : *cerrar un trato*, *el tira y afloja* (le bras de fer), *poner las cartas sobre la mesa*."
+        "Dimanche = révision légère, sans nouvelle règle. Objectif : **raconter une actu économique en espagnol** comme un journaliste, avec les points vus cette semaine. Pense ensuite à faire **l'évaluation de la semaine** dans l'appli.",
+        "**La pasiva refleja** : très fréquente dans la presse. *Se firmó un contrato de 1.900 millones. Se construyen nuevas fábricas en Suecia.* Le verbe s'accorde avec le sujet : *se firmó **un** contrato* / *se firmaron **dos** contratos*.",
+        "**Si hipotético** : si + imperfecto de subjuntivo, puis conditionnel. *Si Europa **tuviera** más TNT, **fabricaría** más proyectiles.* Pour une condition réaliste : si + présent, puis futur (*Si la fábrica abre en 2028, **producirá** más*).",
+        "**Las tildes** : aguda finissant par voyelle, -n ou -s (*almacén, envió*), esdrújula toujours (*económico, crédito*). Et les mots de la semaine : *la factura*, *el anticipo*, *la licitación*, *el subcontratista*, *cerrar un trato*."
       ],
       "exemples": [
         {
-          "vo": "Si nos hicieran un descuento del 10 %, cerraríamos el trato hoy mismo.",
-          "fr": "Si vous nous faisiez une remise de 10 %, nous conclurions l'affaire aujourd'hui même."
+          "vo": "Se firmó un contrato de 1.900 millones de dólares con Alemania.",
+          "fr": "Un contrat de 1,9 milliard de dollars a été signé avec l'Allemagne."
         },
         {
-          "vo": "Se recibió el anticipo y ya se están preparando los pedidos.",
-          "fr": "L'acompte a été reçu et les commandes sont déjà en préparation."
+          "vo": "Se construirán nuevas fábricas de explosivos en Suecia y Finlandia.",
+          "fr": "De nouvelles usines d'explosifs seront construites en Suède et en Finlande."
         },
         {
-          "vo": "El almacén envía la factura electrónica por correo.",
-          "fr": "L'entrepôt envoie la facture électronique par e-mail."
+          "vo": "Si la fábrica abre a tiempo, la producción se triplicará.",
+          "fr": "Si l'usine ouvre à temps, la production triplera."
         },
         {
-          "vo": "Después de mucho tira y afloja, pusimos las cartas sobre la mesa.",
-          "fr": "Après un long bras de fer, nous avons joué cartes sur table."
+          "vo": "Si tuviéramos más presupuesto, nos presentaríamos a la licitación.",
+          "fr": "Si nous avions plus de budget, nous répondrions à l'appel d'offres."
         }
       ],
       "exercices": [
         {
-          "type": "qcm",
-          "question": "Si ___ más tiempo, visitaríamos la feria de Madrid.",
-          "choix": [
-            "tenemos",
-            "tuviéramos",
-            "tendríamos"
+          "type": "trou",
+          "phrase": "La semana pasada ___ (firmar) dos contratos importantes. (pasiva refleja, pretérito)",
+          "reponse": [
+            "se firmaron"
           ],
-          "reponse": 1,
-          "explication": "Hypothèse : si + imperfecto de subjuntivo (tuviéramos), puis conditionnel (visitaríamos). Jamais de conditionnel après si."
+          "explication": "Pasiva refleja au pluriel : se + firmaron, accordé avec « dos contratos »."
         },
         {
-          "type": "trou",
-          "phrase": "En esta tienda ___ (vender) productos bretones.",
-          "reponse": [
-            "se venden"
+          "type": "qcm",
+          "question": "Si la empresa ___ más trabajadores, produciría más rápido.",
+          "choix": [
+            "contrata",
+            "contratara",
+            "contrataría"
           ],
-          "explication": "Pasiva refleja : se + verbe accordé avec « productos » (pluriel) → se venden."
+          "reponse": 1,
+          "explication": "Hypothèse : si + imperfecto de subjuntivo (contratara), puis conditionnel (produciría)."
         },
         {
           "type": "qcm",
           "question": "Quelle orthographe est correcte ?",
           "choix": [
-            "almacen",
-            "almacén",
-            "álmacen"
+            "economico",
+            "económico",
+            "economicó"
           ],
           "reponse": 1,
-          "explication": "Almacén est aguda (accent sur la dernière syllabe) et finit par -n : elle prend une tilde."
-        },
-        {
-          "type": "qcm",
-          "question": "« El anticipo » signifie :",
-          "choix": [
-            "l'acompte",
-            "l'anticipation",
-            "le retard"
-          ],
-          "reponse": 0,
-          "explication": "El anticipo = l'acompte, la somme payée d'avance. Le retard de paiement = el impago / el retraso en el pago."
-        },
-        {
-          "type": "ordre",
-          "fr": "Il faut jouer cartes sur table",
-          "mots": [
-            "mesa",
-            "Hay",
-            "las",
-            "sobre",
-            "poner",
-            "cartas",
-            "que",
-            "la"
-          ],
-          "reponse": "Hay que poner las cartas sobre la mesa"
+          "explication": "Económico est esdrújula (accent sur l'antépénultième syllabe) : la tilde est obligatoire."
         },
         {
           "type": "trou",
-          "phrase": "Ayer ___ (firmar) el contrato con el distribuidor. (pasiva refleja, pretérito)",
+          "phrase": "Si el cliente paga el anticipo hoy, ___ (enviar, nosotros) la mercancía el lunes.",
           "reponse": [
-            "se firmó"
+            "enviaremos"
           ],
-          "explication": "Pasiva refleja au passé simple : se + firmó (3e personne du singulier, accordé avec « el contrato »). Attention à la tilde sur le ó final !"
+          "explication": "Condition réaliste : si + présent (paga), puis futur (enviaremos)."
+        },
+        {
+          "type": "qcm",
+          "question": "« La licitación » signifie :",
+          "choix": [
+            "la licence",
+            "l'appel d'offres",
+            "la liquidation"
+          ],
+          "reponse": 1,
+          "explication": "La licitación = l'appel d'offres. Attention au faux ami : la licence = la licencia."
+        },
+        {
+          "type": "ordre",
+          "fr": "Le contrat a été signé hier",
+          "mots": [
+            "contrato",
+            "ayer",
+            "Se",
+            "el",
+            "firmó"
+          ],
+          "reponse": "Se firmó el contrato ayer"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la licitación",
-        "trad": "l'appel d'offres",
-        "exemple": "La empresa se presentó a una licitación pública en Andalucía."
+        "mot": "el cuello de botella",
+        "trad": "le goulot d'étranglement",
+        "exemple": "La falta de TNT es un cuello de botella para la industria."
       },
       {
-        "mot": "el subcontratista",
-        "trad": "le sous-traitant",
-        "exemple": "El subcontratista no entregó las piezas a tiempo."
+        "mot": "externalizar",
+        "trad": "externaliser",
+        "exemple": "Muchas empresas externalizan la logística para ahorrar costes."
       },
       {
-        "mot": "las previsiones",
-        "trad": "les prévisions",
-        "exemple": "Las previsiones de ventas para 2027 son muy optimistas."
+        "mot": "la empresa conjunta",
+        "trad": "la coentreprise",
+        "exemple": "Las dos compañías crearon una empresa conjunta en México."
       },
       {
-        "mot": "el donativo",
-        "trad": "le don (d'argent)",
-        "exemple": "La policía investiga varios donativos al partido."
+        "mot": "el arrendamiento",
+        "trad": "la location, le bail",
+        "exemple": "El contrato de arrendamiento del almacén vence en junio."
       },
       {
-        "mot": "la sede",
-        "trad": "le siège (social)",
-        "exemple": "La sede de la empresa está en Barcelona."
+        "mot": "el plazo de entrega",
+        "trad": "le délai de livraison",
+        "exemple": "El cliente exige un plazo de entrega de dos semanas."
       }
     ],
     "oral": {
       "repeter": [
-        "Si bajaran el precio, compraríamos más.",
-        "Se firmó el contrato la semana pasada.",
-        "Hay que poner las cartas sobre la mesa."
+        "Se firmó un contrato muy importante el miércoles.",
+        "Si la producción aumenta, necesitaremos un almacén más grande.",
+        "La falta de TNT es un cuello de botella para Europa."
       ],
-      "question": "Un proveedor español te pide un anticipo del 50 % y tú solo quieres pagar el 20 %. ¿Qué le propones para cerrar el trato?",
-      "aide": "Utilise au moins une phrase avec si + imparfait du subjonctif (Si aceptaran…, nosotros…), une pasiva refleja (Se puede pagar…) et une expression de vendredi (cerrar un trato, tira y afloja). Parle 45 secondes en articulant bien les accents toniques (fac-TU-ra, al-ma-CÉN)."
+      "question": "Elige una noticia económica de esta semana. ¿Qué pasó y qué podría cambiar para las empresas exportadoras?",
+      "aide": "Parle 45 secondes : 1 pasiva refleja (Se firmó…, Se construyen…), 1 phrase avec si (Si…, las empresas podrían…) et 1 mot nouveau (cuello de botella, plazo de entrega…). Articule bien les tildes : e-co-NÓ-mi-co, al-ma-CÉN."
     },
     "ecrit": {
-      "sujet": "Tu es stagiaire dans une entreprise d'import-export à Rennes. Un fournisseur de Valence exige un acompte de 50 % avant d'envoyer la marchandise. Écris-lui un e-mail (80 à 100 mots) pour proposer un compromis : un acompte plus faible et le reste à la livraison.",
+      "sujet": "Ton maître de stage te demande un court résumé en espagnol pour un client de Séville. Écris un message (80 à 100 mots) qui résume une actu économique de la semaine et explique ce qu'elle pourrait changer pour vos délais de livraison ou vos prix.",
       "mots_imposes": [
-        "el anticipo",
-        "la factura",
-        "cerrar un trato"
+        "se firmó",
+        "el plazo de entrega",
+        "si"
       ],
-      "conseils": "Structure : salut (Estimado señor…), remerciement, ta proposition avec une hypothèse (Si aceptaran un anticipo del 20 %, podríamos…), une pasiva refleja (El resto se pagaría a la recepción de la factura), conclusion (Esperamos cerrar el trato pronto). Termine par « Un cordial saludo ». Vérifie les tildes !"
+      "conseils": "Structure : saludo (Estimado/a…), le fait à la pasiva refleja (Esta semana se firmó…), la conséquence avec si (Si…, el plazo de entrega podría…), conclusion (Quedamos a su disposición). Termine par « Un cordial saludo » et vérifie les tildes."
     }
   }
 }
