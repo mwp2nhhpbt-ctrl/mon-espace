@@ -1,279 +1,283 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "en": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Révision légère : raconter un gros contrat avec la voix passive, « if » et les mots du paiement",
+      "type": "Grammaire",
+      "titre": "Present perfect ou prétérit : « has signed » ou « signed » ?",
       "explication": [
-        "Dimanche = révision légère, sans nouvelle règle. L'idée : être capable de **raconter une actu économique de la semaine** (Germany signs a Patriot deal, GM makes Tomahawk parts…) avec les outils vus depuis lundi. Prends ton temps, puis pense à faire **l'évaluation de la semaine** dans l'appli.",
-        "**Voix passive** : on l'utilise beaucoup dans la presse éco, car le contrat compte plus que la personne qui signe. *A $1.9 billion deal **was signed** on Wednesday. New plants **are being built** in Sweden.* Forme : **be conjugué + participe passé**.",
-        "**If** : pour une conséquence réaliste, **if + présent, will** (*If the plant opens in 2028, Europe will produce more TNT*). Pour une hypothèse, **if + prétérit, would** (*If Europe had more TNT, it would make more shells*).",
-        "**Accent tonique et vocabulaire** : un **IN**crease / to in**CREASE**, an **EX**port / to ex**PORT**. Et les mots de la semaine : *an invoice*, *a down payment*, *overdue*, *a tender*, *a subcontractor*, *to scale up*."
+        "En anglais, le passé composé français se traduit de **deux façons** selon le moment. C'est l'erreur la plus fréquente des francophones, surtout à l'oral et dans les e-mails professionnels.",
+        "**Prétérit (past simple)** : action terminée à un **moment précis du passé**, souvent avec un marqueur de temps (*yesterday, last week, in 2025, on Friday, two days ago*). *L3Harris **broke** ground **on Friday**. We **sent** the invoice **last week**.*",
+        "**Present perfect (have/has + participe passé)** : pas de date précise, on insiste sur le **résultat aujourd'hui** ou sur une période **qui continue** (*already, yet, just, ever, since, for, this year*). *L3Harris **has broken** ground on a new campus* (c'est l'info du jour). *We **have worked** with this client **since** 2024* (et ça continue).",
+        "Astuce : si tu peux répondre à « **quand exactement ?** », utilise le prétérit. Et attention : on ne dit jamais *~~I have sent it yesterday~~* : avec *yesterday*, c'est **I sent it yesterday**. Pour une durée qui dure encore, le français dit « depuis » + présent, l'anglais **have + participe** : *I have lived in Rennes for three years.*"
       ],
       "exemples": [
         {
-          "vo": "A $1.9 billion contract was awarded to Raytheon last week.",
-          "fr": "Un contrat de 1,9 milliard de dollars a été attribué à Raytheon la semaine dernière."
+          "vo": "The company has just opened a new factory in Virginia.",
+          "fr": "L'entreprise vient d'ouvrir une nouvelle usine en Virginie."
         },
         {
-          "vo": "Tomahawk parts will be made by a car manufacturer.",
-          "fr": "Des pièces de Tomahawk seront fabriquées par un constructeur automobile."
+          "vo": "Congress didn't pass the defense bill last week.",
+          "fr": "Le Congrès n'a pas voté la loi sur la défense la semaine dernière."
         },
         {
-          "vo": "If the new plant opens on time, production will triple.",
-          "fr": "Si la nouvelle usine ouvre à temps, la production triplera."
+          "vo": "Have you ever worked for an export company?",
+          "fr": "As-tu déjà travaillé pour une entreprise exportatrice ?"
         },
         {
-          "vo": "If we had a bigger budget, we would bid for the tender.",
-          "fr": "Si nous avions un budget plus important, nous répondrions à l'appel d'offres."
+          "vo": "We have been partners since 2023.",
+          "fr": "Nous sommes partenaires depuis 2023."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "A new TNT plant ___ (build) in Sweden right now.",
-          "reponse": [
-            "is being built"
-          ],
-          "explication": "Passive au présent continu : is being + participe passé (built), car l'action est en cours."
-        },
-        {
           "type": "qcm",
-          "question": "If GM ___ more workers, it would produce parts faster.",
+          "question": "We ___ the contract last Monday.",
           "choix": [
-            "hires",
-            "hired",
-            "will hire"
+            "have signed",
+            "signed",
+            "have sign"
           ],
           "reponse": 1,
-          "explication": "Hypothèse (second conditional) : if + prétérit (hired), puis would."
-        },
-        {
-          "type": "qcm",
-          "question": "Dans « Sales will increase next year », où tombe l'accent de « increase » ?",
-          "choix": [
-            "IN-crease, sur la 1re syllabe",
-            "in-CREASE, sur la 2e syllabe"
-          ],
-          "reponse": 1,
-          "explication": "Ici « increase » est un verbe (will increase) : accent sur la 2e syllabe. Le nom se dit an IN-crease."
+          "explication": "« Last Monday » est un moment précis et terminé : prétérit (signed)."
         },
         {
           "type": "trou",
-          "phrase": "If the customer ___ (pay) the down payment today, we will ship on Monday.",
+          "phrase": "I ___ (already / send) the invoice, you should receive it soon.",
           "reponse": [
-            "pays"
+            "have already sent",
+            "'ve already sent",
+            "already sent"
           ],
-          "explication": "First conditional : if + présent (pays, avec -s à la 3e personne), puis will."
+          "explication": "« Already » + résultat aujourd'hui : present perfect (have already sent). « Already sent » est accepté en anglais américain."
         },
         {
           "type": "qcm",
-          "question": "« A subcontractor » est :",
+          "question": "Comment traduire « Je travaille ici depuis deux ans » ?",
           "choix": [
-            "un fournisseur de matières premières",
-            "une entreprise qui réalise une partie du travail pour une autre",
-            "un client important"
+            "I work here since two years.",
+            "I have worked here for two years.",
+            "I worked here for two years."
           ],
           "reponse": 1,
-          "explication": "A subcontractor = un sous-traitant, comme GM qui fabrique des pièces pour Raytheon."
+          "explication": "Action commencée dans le passé et qui continue : present perfect + for (durée). « Since » s'emploie avec un point de départ (since 2024)."
+        },
+        {
+          "type": "trou",
+          "phrase": "The Bucks ___ (pay) a $15 million fine two days ago.",
+          "reponse": [
+            "paid"
+          ],
+          "explication": "« Two days ago » = moment précis : prétérit. Pay est irrégulier : pay, paid, paid."
+        },
+        {
+          "type": "qcm",
+          "question": "___ you ever ___ to a trade fair?",
+          "choix": [
+            "Did / go",
+            "Have / been",
+            "Have / went"
+          ],
+          "reponse": 1,
+          "explication": "« Ever » (au cours de ta vie, sans date) : present perfect. Pour une expérience, on dit souvent « have been to »."
         },
         {
           "type": "ordre",
-          "fr": "Le contrat a été signé la semaine dernière",
+          "fr": "Nous n'avons pas encore reçu le paiement",
           "mots": [
-            "week",
-            "was",
-            "The",
-            "last",
-            "contract",
-            "signed"
+            "received",
+            "the",
+            "We",
+            "yet",
+            "haven't",
+            "payment"
           ],
-          "reponse": "The contract was signed last week"
+          "reponse": "We haven't received the payment yet"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a bottleneck",
-        "trad": "un goulot d'étranglement",
-        "exemple": "The lack of TNT is a major bottleneck for ammunition production."
+        "mot": "a fine",
+        "trad": "une amende",
+        "exemple": "The company had to pay a heavy fine for breaking the rules."
       },
       {
-        "mot": "to outsource",
-        "trad": "externaliser, sous-traiter",
-        "exemple": "Many companies outsource their logistics to save money."
+        "mot": "to break ground",
+        "trad": "lancer les travaux d'un chantier",
+        "exemple": "The firm broke ground on its new warehouse in March."
       },
       {
-        "mot": "a joint venture",
-        "trad": "une coentreprise",
-        "exemple": "The two firms created a joint venture to build ships."
+        "mot": "a deadline",
+        "trad": "une date limite, une échéance",
+        "exemple": "The deadline for the tender is January 15."
       },
       {
-        "mot": "a lease",
-        "trad": "un bail, un contrat de location",
-        "exemple": "Our office lease ends in June, so we need to negotiate."
+        "mot": "a merger",
+        "trad": "une fusion (d'entreprises)",
+        "exemple": "The merger created the largest shipping group in Europe."
       },
       {
-        "mot": "a safety stock",
-        "trad": "un stock de sécurité",
-        "exemple": "We keep a safety stock to avoid running out of goods."
+        "mot": "headcount",
+        "trad": "les effectifs, le nombre d'employés",
+        "exemple": "The new plant will increase our headcount by 350 people."
       }
     ],
     "oral": {
       "repeter": [
-        "A new contract was signed on Wednesday.",
-        "If production increases, we will need a bigger warehouse.",
-        "The lack of TNT is a bottleneck for Europe."
+        "We have just signed a new contract.",
+        "I sent the invoice last Friday.",
+        "Have you ever missed a deadline?"
       ],
-      "question": "Choose one business or defense story from this week. What happened, and what will happen next if things go well?",
-      "aide": "Raconte en 45 secondes : 1 phrase passive (A deal was signed…), 1 first conditional (If…, it will…), et 1 mot nouveau (bottleneck, joint venture…). Parle lentement et marque bien l'accent tonique : to in-CREASE, an EX-port."
+      "question": "What have you done this month to find your internship, and what did you do last week?",
+      "aide": "Commence au present perfect pour le bilan (This month, I have sent… I have applied…), puis passe au prétérit pour la semaine dernière (Last week, I called… I met…). Parle 45 secondes, lentement, et prononce bien le « -ed » : sent, called [kɔːld], applied [əˈplaɪd]."
     },
     "ecrit": {
-      "sujet": "Tu fais une courte revue de presse en anglais pour ton maître de stage. Écris un message (80 à 100 mots) qui résume une actu économique de la semaine (au choix : un gros contrat, une usine, un rachat…) et explique en une phrase ce que cela pourrait changer pour une entreprise exportatrice.",
+      "sujet": "Ton maître de stage te demande un point d'avancement en anglais sur une commande pour un client britannique. Écris un e-mail (80 à 100 mots) : ce qui est déjà fait (present perfect), ce que tu as fait à une date précise (prétérit) et la prochaine échéance.",
       "mots_imposes": [
-        "was signed",
-        "a bottleneck",
-        "if"
+        "already",
+        "last week",
+        "a deadline"
       ],
-      "conseils": "Structure : contexte (This week, …), le fait principal à la voix passive (A €1 billion contract was signed…), la conséquence avec if (If…, it will…), puis ton avis (In my opinion…). Phrases courtes, termine par « Kind regards »."
+      "conseils": "Structure : Hi …, I'm writing to update you on… / We have already… / Last week, I… / The next deadline is… / Kind regards. Vérifie chaque verbe : y a-t-il une date précise ? Si oui, prétérit."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Repaso ligero : contar un contrato con la pasiva refleja, el si hipotético y las tildes",
+      "type": "Grammaire",
+      "titre": "Pretérito perfecto ou indefinido : « he firmado » ou « firmé » ?",
       "explication": [
-        "Dimanche = révision légère, sans nouvelle règle. Objectif : **raconter une actu économique en espagnol** comme un journaliste, avec les points vus cette semaine. Pense ensuite à faire **l'évaluation de la semaine** dans l'appli.",
-        "**La pasiva refleja** : très fréquente dans la presse. *Se firmó un contrato de 1.900 millones. Se construyen nuevas fábricas en Suecia.* Le verbe s'accorde avec le sujet : *se firmó **un** contrato* / *se firmaron **dos** contratos*.",
-        "**Si hipotético** : si + imperfecto de subjuntivo, puis conditionnel. *Si Europa **tuviera** más TNT, **fabricaría** más proyectiles.* Pour une condition réaliste : si + présent, puis futur (*Si la fábrica abre en 2028, **producirá** más*).",
-        "**Las tildes** : aguda finissant par voyelle, -n ou -s (*almacén, envió*), esdrújula toujours (*económico, crédito*). Et les mots de la semaine : *la factura*, *el anticipo*, *la licitación*, *el subcontratista*, *cerrar un trato*."
+        "En espagnol aussi, le passé composé français a **deux équivalents**. Tu les connais sûrement, mais la nuance est clé à l'écrit pro et en traduction LEA.",
+        "**Pretérito indefinido** (*firmé, enviaste, ganó*) : action terminée dans une **période terminée**, souvent avec un marqueur : *ayer, la semana pasada, en 2025, el 29 de noviembre, hace dos días*. *El PSOE **perdió** las elecciones **el 29 de noviembre**.*",
+        "**Pretérito perfecto** (*he firmado, has enviado, ha ganado*) : action dans une **période qui n'est pas finie** (*hoy, esta semana, este año, todavía, ya, nunca, alguna vez*) ou liée au présent. *Esta semana **hemos cerrado** dos contratos. ¿**Has trabajado** alguna vez en el extranjero?*",
+        "**Attention** : en Espagne on suit cette règle ; en Amérique latine et aux Canaries, on emploie beaucoup plus l'indefinido (*Hoy firmé el contrato*). Les deux sont corrects, mais pour un client espagnol, garde la norme péninsulaire. Et retiens les irréguliers fréquents : *hacer → hecho / hice*, *poner → puesto / puse*, *decir → dicho / dije*."
       ],
       "exemples": [
         {
-          "vo": "Se firmó un contrato de 1.900 millones de dólares con Alemania.",
-          "fr": "Un contrat de 1,9 milliard de dollars a été signé avec l'Allemagne."
+          "vo": "Este año la empresa ha aumentado sus exportaciones un 12 %.",
+          "fr": "Cette année, l'entreprise a augmenté ses exportations de 12 %."
         },
         {
-          "vo": "Se construirán nuevas fábricas de explosivos en Suecia y Finlandia.",
-          "fr": "De nouvelles usines d'explosifs seront construites en Suède et en Finlande."
+          "vo": "El año pasado abrimos una sucursal en Lima.",
+          "fr": "L'année dernière, nous avons ouvert une filiale à Lima."
         },
         {
-          "vo": "Si la fábrica abre a tiempo, la producción se triplicará.",
-          "fr": "Si l'usine ouvre à temps, la production triplera."
+          "vo": "Todavía no hemos recibido el pago.",
+          "fr": "Nous n'avons toujours pas reçu le paiement."
         },
         {
-          "vo": "Si tuviéramos más presupuesto, nos presentaríamos a la licitación.",
-          "fr": "Si nous avions plus de budget, nous répondrions à l'appel d'offres."
+          "vo": "Ayer el cliente nos dijo que aceptaba la oferta.",
+          "fr": "Hier, le client nous a dit qu'il acceptait l'offre."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "La semana pasada ___ (firmar) dos contratos importantes. (pasiva refleja, pretérito)",
-          "reponse": [
-            "se firmaron"
-          ],
-          "explication": "Pasiva refleja au pluriel : se + firmaron, accordé avec « dos contratos »."
-        },
-        {
           "type": "qcm",
-          "question": "Si la empresa ___ más trabajadores, produciría más rápido.",
+          "question": "La semana pasada ___ el contrato con el proveedor.",
           "choix": [
-            "contrata",
-            "contratara",
-            "contrataría"
+            "hemos firmado",
+            "firmamos",
+            "firmábamos"
           ],
           "reponse": 1,
-          "explication": "Hypothèse : si + imperfecto de subjuntivo (contratara), puis conditionnel (produciría)."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle orthographe est correcte ?",
-          "choix": [
-            "economico",
-            "económico",
-            "economicó"
-          ],
-          "reponse": 1,
-          "explication": "Económico est esdrújula (accent sur l'antépénultième syllabe) : la tilde est obligatoire."
+          "explication": "« La semana pasada » est une période terminée : indefinido (firmamos)."
         },
         {
           "type": "trou",
-          "phrase": "Si el cliente paga el anticipo hoy, ___ (enviar, nosotros) la mercancía el lunes.",
+          "phrase": "Esta mañana ___ (enviar, yo) la factura al cliente.",
           "reponse": [
-            "enviaremos"
+            "he enviado"
           ],
-          "explication": "Condition réaliste : si + présent (paga), puis futur (enviaremos)."
+          "explication": "« Esta mañana » appartient à aujourd'hui, période non terminée : pretérito perfecto (he enviado)."
         },
         {
           "type": "qcm",
-          "question": "« La licitación » signifie :",
+          "question": "Quel participe passé est correct ?",
           "choix": [
-            "la licence",
-            "l'appel d'offres",
-            "la liquidation"
+            "He hacido el informe.",
+            "He hecho el informe.",
+            "He hizo el informe."
           ],
           "reponse": 1,
-          "explication": "La licitación = l'appel d'offres. Attention au faux ami : la licence = la licencia."
+          "explication": "Hacer a un participe irrégulier : hecho. Hizo est l'indefinido (él hizo)."
+        },
+        {
+          "type": "trou",
+          "phrase": "En 2025 la empresa ___ (vender) más de un millón de unidades.",
+          "reponse": [
+            "vendió"
+          ],
+          "explication": "Année terminée : indefinido, 3e personne (vendió, avec tilde)."
+        },
+        {
+          "type": "qcm",
+          "question": "¿___ alguna vez en una feria comercial?",
+          "choix": [
+            "Estuviste",
+            "Has estado",
+            "Estabas"
+          ],
+          "reponse": 1,
+          "explication": "« Alguna vez » (expérience, sans date) appelle le pretérito perfecto en Espagne : has estado."
         },
         {
           "type": "ordre",
-          "fr": "Le contrat a été signé hier",
+          "fr": "Nous n'avons pas encore reçu la commande",
           "mots": [
-            "contrato",
-            "ayer",
-            "Se",
+            "pedido",
+            "no",
+            "Todavía",
+            "recibido",
             "el",
-            "firmó"
+            "hemos"
           ],
-          "reponse": "Se firmó el contrato ayer"
+          "reponse": "Todavía no hemos recibido el pedido"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el cuello de botella",
-        "trad": "le goulot d'étranglement",
-        "exemple": "La falta de TNT es un cuello de botella para la industria."
+        "mot": "la multa",
+        "trad": "l'amende",
+        "exemple": "La empresa tuvo que pagar una multa de quince millones."
       },
       {
-        "mot": "externalizar",
-        "trad": "externaliser",
-        "exemple": "Muchas empresas externalizan la logística para ahorrar costes."
+        "mot": "la plantilla",
+        "trad": "le personnel, les effectifs",
+        "exemple": "La nueva fábrica ampliará la plantilla con 350 empleados."
       },
       {
-        "mot": "la empresa conjunta",
-        "trad": "la coentreprise",
-        "exemple": "Las dos compañías crearon una empresa conjunta en México."
+        "mot": "la fusión",
+        "trad": "la fusion (d'entreprises)",
+        "exemple": "La fusión de los dos bancos creó el mayor grupo del país."
       },
       {
-        "mot": "el arrendamiento",
-        "trad": "la location, le bail",
-        "exemple": "El contrato de arrendamiento del almacén vence en junio."
+        "mot": "el accionista",
+        "trad": "l'actionnaire",
+        "exemple": "Los accionistas aprobaron el plan de expansión."
       },
       {
-        "mot": "el plazo de entrega",
-        "trad": "le délai de livraison",
-        "exemple": "El cliente exige un plazo de entrega de dos semanas."
+        "mot": "la puesta en marcha",
+        "trad": "le lancement, la mise en service",
+        "exemple": "La puesta en marcha de la planta está prevista para 2027."
       }
     ],
     "oral": {
       "repeter": [
-        "Se firmó un contrato muy importante el miércoles.",
-        "Si la producción aumenta, necesitaremos un almacén más grande.",
-        "La falta de TNT es un cuello de botella para Europa."
+        "Esta semana hemos cerrado dos contratos.",
+        "El año pasado abrimos una sucursal en México.",
+        "Todavía no hemos recibido el pago."
       ],
-      "question": "Elige una noticia económica de esta semana. ¿Qué pasó y qué podría cambiar para las empresas exportadoras?",
-      "aide": "Parle 45 secondes : 1 pasiva refleja (Se firmó…, Se construyen…), 1 phrase avec si (Si…, las empresas podrían…) et 1 mot nouveau (cuello de botella, plazo de entrega…). Articule bien les tildes : e-co-NÓ-mi-co, al-ma-CÉN."
+      "question": "¿Qué has hecho este mes para encontrar tus prácticas y qué hiciste la semana pasada?",
+      "aide": "Fais le bilan au pretérito perfecto (Este mes he enviado… he hablado con…), puis raconte la semaine dernière à l'indefinido (La semana pasada llamé… fui…). Parle 45 secondes et appuie bien l'accent des formes en -ó : envió, llamó."
     },
     "ecrit": {
-      "sujet": "Ton maître de stage te demande un court résumé en espagnol pour un client de Séville. Écris un message (80 à 100 mots) qui résume une actu économique de la semaine et explique ce qu'elle pourrait changer pour vos délais de livraison ou vos prix.",
+      "sujet": "Tu fais un point hebdomadaire en espagnol pour un client de Madrid sur sa commande. Écris un message (80 à 100 mots) : ce que vous avez déjà fait cette semaine, ce qui s'est passé à une date précise, et la prochaine étape.",
       "mots_imposes": [
-        "se firmó",
-        "el plazo de entrega",
-        "si"
+        "ya",
+        "ayer",
+        "la puesta en marcha"
       ],
-      "conseils": "Structure : saludo (Estimado/a…), le fait à la pasiva refleja (Esta semana se firmó…), la conséquence avec si (Si…, el plazo de entrega podría…), conclusion (Quedamos a su disposición). Termine par « Un cordial saludo » et vérifie les tildes."
+      "conseils": "Structure : Estimado/a…, Le escribo para informarle de… / Esta semana ya hemos… / Ayer el transportista… / La próxima etapa será… / Un cordial saludo. Pour chaque verbe, demande-toi si la période est terminée."
     }
   }
 }

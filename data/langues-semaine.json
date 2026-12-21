@@ -1,200 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-14",
-      "en": {
-        "titre": "Négocier avec « if » : first conditional ou second conditional ?",
-        "mots": [
-          {
-            "mot": "a discount",
-            "trad": "une remise, une réduction",
-            "exemple": "We can offer a 5% discount on orders over 1,000 euros."
-          },
-          {
-            "mot": "payment terms",
-            "trad": "les conditions de paiement",
-            "exemple": "Our payment terms are 30 days from the invoice date."
-          },
-          {
-            "mot": "a distributor",
-            "trad": "un distributeur",
-            "exemple": "We are looking for a distributor in Latin America."
-          },
-          {
-            "mot": "turnover",
-            "trad": "le chiffre d'affaires (UK)",
-            "exemple": "The company's turnover rose by 12% last year."
-          },
-          {
-            "mot": "a purchase order",
-            "trad": "un bon de commande",
-            "exemple": "Please send us a purchase order before we ship the goods."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "If you sign today, we ___ (deliver) next week.",
-            "reponse": [
-              "will deliver",
-              "'ll deliver"
-            ],
-            "explication": "Proposition réaliste → first conditional : if + présent, will + verbe."
-          },
-          {
-            "type": "qcm",
-            "question": "« Si vous commandez avant vendredi, la livraison sera gratuite. »",
-            "choix": [
-              "If you will order before Friday, delivery is free.",
-              "If you order before Friday, delivery will be free.",
-              "If you ordered before Friday, delivery will be free."
-            ],
-            "reponse": 1,
-            "explication": "Jamais de « will » après « if ». If + présent, puis will dans l'autre partie."
-          },
-          {
-            "type": "trou",
-            "phrase": "If we ___ (have) more money, we would open an office in Madrid.",
-            "reponse": [
-              "had"
-            ],
-            "explication": "Situation imaginaire (on n'a pas l'argent) → second conditional : if + prétérit (had), would + verbe."
-          },
-          {
-            "type": "qcm",
-            "question": "« À ta place, je demanderais une remise. »",
-            "choix": [
-              "If I was you, I will ask for a discount.",
-              "If I am you, I would ask for a discount.",
-              "If I were you, I would ask for a discount."
-            ],
-            "reponse": 2,
-            "explication": "Expression figée du conseil : If I were you, I would… (were, même avec I)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est la plus prudente et polie en négociation ?",
-            "choix": [
-              "Will you accept 60 days if we order more?",
-              "Would you accept 60 days if we ordered more?",
-              "You accept 60 days if we order more?"
-            ],
-            "reponse": 1,
-            "explication": "Le second conditional (would + prétérit) présente l'offre comme une hypothèse : c'est plus diplomatique."
-          },
-          {
-            "type": "ordre",
-            "fr": "Si le prix baisse nous augmenterons notre commande",
-            "mots": [
-              "our",
-              "price",
-              "If",
-              "will",
-              "we",
-              "drops",
-              "the",
-              "increase",
-              "order"
-            ],
-            "reponse": "If the price drops we will increase our order"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Si + imperfecto de subjuntivo : « Si bajaran el precio, compraríamos más »",
-        "mots": [
-          {
-            "mot": "el distribuidor",
-            "trad": "le distributeur",
-            "exemple": "Buscamos un distribuidor exclusivo para el mercado chileno."
-          },
-          {
-            "mot": "la facturación",
-            "trad": "le chiffre d'affaires",
-            "exemple": "La facturación de la empresa creció un 8 % en 2026."
-          },
-          {
-            "mot": "las condiciones de pago",
-            "trad": "les conditions de paiement",
-            "exemple": "Nuestras condiciones de pago son a 60 días fecha factura."
-          },
-          {
-            "mot": "el socio comercial",
-            "trad": "le partenaire commercial",
-            "exemple": "Francia es el primer socio comercial de España."
-          },
-          {
-            "mot": "rebajar",
-            "trad": "baisser, réduire (un prix)",
-            "exemple": "Si rebajaran el precio, haríamos un pedido mayor."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "Si ___ (tener, nosotros) más presupuesto, abriríamos una oficina en Lima.",
-            "reponse": [
-              "tuviéramos",
-              "tuviésemos"
-            ],
-            "explication": "Hypothèse → si + imperfecto de subjuntivo. Tuvieron → tuvie- → tuviéramos (accent sur la 1re pers. du pluriel)."
-          },
-          {
-            "type": "qcm",
-            "question": "« S'ils nous faisaient une remise, nous signerions. »",
-            "choix": [
-              "Si nos hacían un descuento, firmaríamos.",
-              "Si nos hicieran un descuento, firmaríamos.",
-              "Si nos harían un descuento, firmaríamos."
-            ],
-            "reponse": 1,
-            "explication": "Après « si » hypothétique : imperfecto de subjuntivo (hicieran), jamais l'indicatif imparfait ni le conditionnel."
-          },
-          {
-            "type": "qcm",
-            "question": "« Si vous commandez avant vendredi, la livraison est gratuite. »",
-            "choix": [
-              "Si pedís antes del viernes, el envío es gratuito.",
-              "Si pidáis antes del viernes, el envío es gratuito.",
-              "Si pediréis antes del viernes, el envío es gratuito."
-            ],
-            "reponse": 0,
-            "explication": "Condition réelle → si + présent de l'indicatif. Ni subjonctif présent ni futur après « si »."
-          },
-          {
-            "type": "trou",
-            "phrase": "Si el cliente ___ (pagar) por adelantado, le haríamos un 5 % de descuento.",
-            "reponse": [
-              "pagara",
-              "pagase"
-            ],
-            "explication": "Hypothèse + condicional (haríamos) → pagaron → pagara / pagase."
-          },
-          {
-            "type": "trou",
-            "phrase": "Si fueras más flexible con los plazos, ___ (cerrar, nosotros) el trato hoy.",
-            "reponse": [
-              "cerraríamos"
-            ],
-            "explication": "Après la condition au subjonctif imparfait, la conséquence est au conditionnel : cerraríamos."
-          },
-          {
-            "type": "ordre",
-            "fr": "Si nous avions un distributeur nous vendrions plus",
-            "mots": [
-              "más",
-              "venderíamos",
-              "Si",
-              "distribuidor",
-              "tuviéramos",
-              "un"
-            ],
-            "reponse": "Si tuviéramos un distribuidor venderíamos más"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-15",
       "en": {
         "titre": "Payer et se faire payer à l'international : invoice, wire transfer, letter of credit…",
@@ -1367,6 +1173,199 @@
               "firmó"
             ],
             "reponse": "Se firmó el contrato ayer"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "en": {
+        "titre": "Present perfect ou prétérit : « has signed » ou « signed » ?",
+        "mots": [
+          {
+            "mot": "a fine",
+            "trad": "une amende",
+            "exemple": "The company had to pay a heavy fine for breaking the rules."
+          },
+          {
+            "mot": "to break ground",
+            "trad": "lancer les travaux d'un chantier",
+            "exemple": "The firm broke ground on its new warehouse in March."
+          },
+          {
+            "mot": "a deadline",
+            "trad": "une date limite, une échéance",
+            "exemple": "The deadline for the tender is January 15."
+          },
+          {
+            "mot": "a merger",
+            "trad": "une fusion (d'entreprises)",
+            "exemple": "The merger created the largest shipping group in Europe."
+          },
+          {
+            "mot": "headcount",
+            "trad": "les effectifs, le nombre d'employés",
+            "exemple": "The new plant will increase our headcount by 350 people."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "We ___ the contract last Monday.",
+            "choix": [
+              "have signed",
+              "signed",
+              "have sign"
+            ],
+            "reponse": 1,
+            "explication": "« Last Monday » est un moment précis et terminé : prétérit (signed)."
+          },
+          {
+            "type": "trou",
+            "phrase": "I ___ (already / send) the invoice, you should receive it soon.",
+            "reponse": [
+              "have already sent",
+              "'ve already sent",
+              "already sent"
+            ],
+            "explication": "« Already » + résultat aujourd'hui : present perfect (have already sent). « Already sent » est accepté en anglais américain."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment traduire « Je travaille ici depuis deux ans » ?",
+            "choix": [
+              "I work here since two years.",
+              "I have worked here for two years.",
+              "I worked here for two years."
+            ],
+            "reponse": 1,
+            "explication": "Action commencée dans le passé et qui continue : present perfect + for (durée). « Since » s'emploie avec un point de départ (since 2024)."
+          },
+          {
+            "type": "trou",
+            "phrase": "The Bucks ___ (pay) a $15 million fine two days ago.",
+            "reponse": [
+              "paid"
+            ],
+            "explication": "« Two days ago » = moment précis : prétérit. Pay est irrégulier : pay, paid, paid."
+          },
+          {
+            "type": "qcm",
+            "question": "___ you ever ___ to a trade fair?",
+            "choix": [
+              "Did / go",
+              "Have / been",
+              "Have / went"
+            ],
+            "reponse": 1,
+            "explication": "« Ever » (au cours de ta vie, sans date) : present perfect. Pour une expérience, on dit souvent « have been to »."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous n'avons pas encore reçu le paiement",
+            "mots": [
+              "received",
+              "the",
+              "We",
+              "yet",
+              "haven't",
+              "payment"
+            ],
+            "reponse": "We haven't received the payment yet"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Pretérito perfecto ou indefinido : « he firmado » ou « firmé » ?",
+        "mots": [
+          {
+            "mot": "la multa",
+            "trad": "l'amende",
+            "exemple": "La empresa tuvo que pagar una multa de quince millones."
+          },
+          {
+            "mot": "la plantilla",
+            "trad": "le personnel, les effectifs",
+            "exemple": "La nueva fábrica ampliará la plantilla con 350 empleados."
+          },
+          {
+            "mot": "la fusión",
+            "trad": "la fusion (d'entreprises)",
+            "exemple": "La fusión de los dos bancos creó el mayor grupo del país."
+          },
+          {
+            "mot": "el accionista",
+            "trad": "l'actionnaire",
+            "exemple": "Los accionistas aprobaron el plan de expansión."
+          },
+          {
+            "mot": "la puesta en marcha",
+            "trad": "le lancement, la mise en service",
+            "exemple": "La puesta en marcha de la planta está prevista para 2027."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "La semana pasada ___ el contrato con el proveedor.",
+            "choix": [
+              "hemos firmado",
+              "firmamos",
+              "firmábamos"
+            ],
+            "reponse": 1,
+            "explication": "« La semana pasada » est une période terminée : indefinido (firmamos)."
+          },
+          {
+            "type": "trou",
+            "phrase": "Esta mañana ___ (enviar, yo) la factura al cliente.",
+            "reponse": [
+              "he enviado"
+            ],
+            "explication": "« Esta mañana » appartient à aujourd'hui, période non terminée : pretérito perfecto (he enviado)."
+          },
+          {
+            "type": "qcm",
+            "question": "Quel participe passé est correct ?",
+            "choix": [
+              "He hacido el informe.",
+              "He hecho el informe.",
+              "He hizo el informe."
+            ],
+            "reponse": 1,
+            "explication": "Hacer a un participe irrégulier : hecho. Hizo est l'indefinido (él hizo)."
+          },
+          {
+            "type": "trou",
+            "phrase": "En 2025 la empresa ___ (vender) más de un millón de unidades.",
+            "reponse": [
+              "vendió"
+            ],
+            "explication": "Année terminée : indefinido, 3e personne (vendió, avec tilde)."
+          },
+          {
+            "type": "qcm",
+            "question": "¿___ alguna vez en una feria comercial?",
+            "choix": [
+              "Estuviste",
+              "Has estado",
+              "Estabas"
+            ],
+            "reponse": 1,
+            "explication": "« Alguna vez » (expérience, sans date) appelle le pretérito perfecto en Espagne : has estado."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous n'avons pas encore reçu la commande",
+            "mots": [
+              "pedido",
+              "no",
+              "Todavía",
+              "recibido",
+              "el",
+              "hemos"
+            ],
+            "reponse": "Todavía no hemos recibido el pedido"
           }
         ]
       }

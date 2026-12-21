@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-20",
-  "synthese": "Dimanche calme côté actualité, mais trois fils rouges ressortent. En Europe, la sécurité devient une question industrielle : après l'explosion d'une usine serbe, on découvre que le continent manque de TNT pour fabriquer des obus, pendant que les sabotages attribués à la Russie se multiplient. Aux États-Unis, Donald Trump durcit le ton contre Cuba, entre menaces, sanctions et rumeurs d'opération militaire. En France, la campagne présidentielle prend forme : Raphaël Glucksmann présente sa vision de la fonction, et l'IRIS compare les positions des candidats sur le Proche-Orient. Côté sport, Vancouver décroche son premier titre en MLS et offre à Thomas Müller le 36e trophée de sa carrière.",
+  "date": "2026-12-21",
+  "synthese": "Début de semaine sous le signe de la politique. En Espagne, le PSOE, battu aux élections du 29 novembre, se divise sur le calendrier de la succession de Pedro Sánchez, tandis que le PP prépare la bataille du Tribunal constitutionnel. En France, la liste des candidats à la présidentielle d'avril 2027 se précise. Côté défense, l'industrie tourne à plein régime : L3Harris lance une usine géante de moteurs de missiles aux États-Unis, l'Allemagne commande des Patriot et le Danemark veut produire des missiles Aster sur son sol. En sport, la NBA frappe fort contre les Milwaukee Bucks, sanctionnés pour avoir contourné le plafond salarial.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,119 +27,120 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle : Raphaël Glucksmann détaille sa vision du rôle de président",
-      "resume": "Dans un long entretien, le candidat du PS et de Place publique explique comment il veut exercer la fonction, avec une place centrale donnée au droit et aux institutions. À quatre mois du scrutin, c'est l'un des premiers programmes de gauche présentés en détail sur la façon de gouverner.",
-      "source": "Le Grand Continent",
+      "titre": "Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+      "resume": "Toute l'Europe fait le point sur les candidats du centre, de la droite, de la gauche et de l'extrême droite pour l'élection d'avril 2027. La liste reste provisoire : le Conseil constitutionnel ne validera les parrainages que le 12 mars 2027.",
+      "source": "Toute l'Europe",
       "bord": "centre",
-      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
     },
     {
       "rubrique": "politique",
-      "titre": "Proche-Orient : ce que proposent les candidats à la présidentielle",
-      "resume": "L'IRIS compare les positions des candidats sur la reconnaissance d'un État palestinien, les relations avec Israël et d'éventuelles sanctions. Le constat : peu d'entre eux expliquent concrètement comment arriver à une solution à deux États, un sujet qui divise fortement l'électorat.",
-      "source": "IRIS",
-      "bord": "centre",
-      "url": "https://www.iris-france.org/les-candidats-a-la-presidentielle-et-le-conflit-au-proche-orient/"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Espagne : l'affaire « Kitchen » ramène l'ombre de Mariano Rajoy",
-      "resume": "Le directeur d'elDiario.es estime que les éléments des affaires Kitchen et Gürtel désignent l'ancien chef du gouvernement (PP), qui n'a jamais été mis en examen pour la comptabilité occulte de son parti. C'est un éditorial engagé à gauche, utile pour comprendre le climat politique espagnol très polarisé.",
+      "titre": "Espagne : le PSOE se déchire sur la succession de Pedro Sánchez",
+      "resume": "Après sa défaite du 29 novembre, le parti socialiste hésite : six fédérations veulent élire un nouveau chef avant les élections locales de mai, cinq préfèrent attendre l'été. C'est important car la gauche espagnole doit se reconstruire face à un PP désormais au pouvoir.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/blog/el-boletin-del-director/m-rajoy-alguien-entorno_132_13748065.html",
+      "url": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
       "vo": "es"
     },
     {
-      "rubrique": "geo",
-      "titre": "Cuba : Trump promet « quelque chose de très spectaculaire » d'ici deux ans",
-      "resume": "Le président américain multiplie les menaces contre le gouvernement cubain, alors que plusieurs médias américains évoquent des plans militaires et que Washington a sanctionné 5 personnes et 11 entités liées à l'île. Depuis la capture de Nicolás Maduro en janvier, les États-Unis privent Cuba de pétrole vénézuélien pour forcer un changement politique.",
+      "rubrique": "politique",
+      "titre": "Espagne : le PP veut placer des juges « durs » au Tribunal constitutionnel",
+      "resume": "Les parlements régionaux contrôlés par la droite proposent des candidats très conservateurs pour les sièges que désigne le Sénat, bloqués depuis plus d'un an. Faute de majorité des trois cinquièmes, le PP devra pourtant négocier avec les socialistes.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
+      "bord": "gauche",
+      "url": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Europe : 24 actes hostiles contre des infrastructures en une semaine",
-      "resume": "Le Grand Continent a recensé 24 sabotages ou actions hostiles en Europe entre le 12 et le 18 décembre, dont dix attribués ou soupçonnés d'être liés à la Russie. C'est la « guerre hybride » : frapper câbles, réseaux ou usines sans déclarer la guerre.",
+      "titre": "Chine : les purges de Xi Jinping fragilisent le régime",
+      "resume": "L'éviction de hauts dirigeants comme Zhang Youxia, Chen Jining ou Ma Xingrui marque un tournant. Pour Le Grand Continent, ce renouvellement forcé des élites concentre le pouvoir mais rend le régime plus fragile.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/"
     },
     {
       "rubrique": "geo",
-      "titre": "Climat : la Chine a fait de l'écologie une industrie, l'Europe doit-elle copier ?",
-      "resume": "L'Europe mise sur un prix du carbone pour réduire les émissions, la Chine sur une production massive et bon marché d'énergie propre (solaire, batteries, voitures électriques). Ce choix pèse directement sur la compétitivité des entreprises européennes et sur le commerce mondial.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/18/la-chine-a-industrialise-lecologie-est-ce-la-bonne-strategie/"
+      "titre": "Yémen : les Houthis bousculent l'équilibre régional",
+      "resume": "Depuis l'été 2026, les combats ont repris entre les Houthis et l'Arabie saoudite, après la trêve de 2022. Leurs gains territoriaux remettent en cause la capacité de Riyad à assurer sa sécurité, sur fond de crise humanitaire grave.",
+      "source": "IRIS",
+      "url": "https://www.iris-france.org/yemen-quand-les-houthis-bousculent-les-rapports-de-force-regionaux/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Élargissement de l'UE : quels pays sont les plus avancés ?",
+      "resume": "Turquie, Monténégro, Ukraine… Toute l'Europe explique les étapes pour entrer dans l'Union, de la candidature à l'ouverture des négociations. Chaque étape exige l'unanimité des États membres, ce qui donne un droit de blocage à chacun.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/turquie-montenegro-ukraine-quels-pays-sont-les-plus-avances-pour-rejoindre-l-union-europeenne/"
     },
     {
       "rubrique": "defense",
-      "titre": "Après l'explosion mortelle en Serbie, l'Europe court après le TNT",
-      "resume": "L'explosion d'une usine d'explosifs serbe le 12 décembre (14 morts) a rappelé que l'Europe ne compte qu'un grand producteur de TNT hors Russie, en Pologne. La Suède, la Finlande et la Grèce lancent de nouvelles usines, car sans TNT, pas d'obus pour l'Ukraine.",
+      "titre": "L3Harris investit plus d'un milliard pour tripler sa production de moteurs de missiles",
+      "resume": "Le groupe américain agrandit son site de Virginie et ouvre une usine qui sortira un moteur de missile Javelin toutes les 14 minutes. Mais le blocage du budget de la défense au Congrès menace certains contrats pluriannuels.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+      "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "General Motors va fabriquer des pièces de missiles Tomahawk",
-      "resume": "Le constructeur automobile sous-traitera des composants pour Raytheon, qui doit accélérer la production de ce missile de croisière dans le cadre d'un contrat de 22,9 milliards de dollars. Les industriels civils sont de plus en plus mobilisés pour produire des armes plus vite.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+      "titre": "L'Allemagne commande des Patriot pour 1,9 milliard de dollars",
+      "resume": "Raytheon fabriquera des unités de tir Patriot montées sur camion pour la Bundeswehr. Ce contrat fait partie d'un paquet d'environ 22 milliards de dollars : Berlin veut la première armée d'Europe d'ici 2039.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "L'armée de Terre lance un appel d'offres pour ses véhicules légers",
-      "resume": "Une dizaine de types de véhicules tout-terrain (quads, buggys, véhicules protégés, certains à chenilles) doivent équiper les unités. L'objectif : gagner en mobilité, une leçon tirée de la guerre en Ukraine où les petits véhicules rapides sont essentiels.",
+      "titre": "Le Danemark achète plus de SAMP/T NG et veut produire des missiles Aster",
+      "resume": "Lors de la visite de la ministre des Armées Catherine Vautrin, Copenhague a annoncé de nouveaux systèmes de défense aérienne franco-italiens. Un projet de production de missiles Aster au Danemark est aussi à l'étude : un succès pour l'industrie française.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/"
+      "url": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/"
     },
     {
-      "rubrique": "sport",
-      "titre": "MLS : Vancouver remporte son premier titre, Thomas Müller son 36e trophée",
-      "resume": "Les Whitecaps ont battu New England 1-0 en finale devant 54 620 spectateurs, un an après leur défaite face à l'Inter Miami de Messi. Le club, pourtant à vendre et menacé de déménagement, offre à Müller un titre « pour toute une ville ».",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
+      "rubrique": "defense",
+      "titre": "Fincantieri construira des navires espions pour l'Italie et des navires de débarquement pour l'US Navy",
+      "resume": "Avec Leonardo, le chantier italien fournira jusqu'à deux navires de renseignement pour environ 1,1 milliard d'euros. Il décroche aussi 1,2 milliard de dollars pour quatre navires de débarquement américains.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Roberto Martínez proche de remplacer Pochettino à la tête des États-Unis",
-      "resume": "La fédération américaine serait en phase finale de négociation avec l'ancien sélectionneur de la Belgique et du Portugal. Le poste est stratégique après la Coupe du monde 2026 organisée sur le sol américain.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+      "titre": "NBA : les Bucks lourdement sanctionnés pour avoir triché sur le plafond salarial",
+      "resume": "Milwaukee avait promis à Gary Trent Jr un gros contrat futur en échange d'un salaire réduit : 15 millions de dollars d'amende, deux choix de draft perdus et le manager suspendu. C'est la deuxième sanction de ce type cette année après les Clippers.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/nba/news/12040/13626027/milwaukee-bucks-fined-15m-and-general-manager-suspended-for-nba-salary-cap-rules-breach-over-gary-trent-jr-deal",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Serie A : la Lazio de Gattuso écrase Frosinone et reste invaincue en tête",
-      "resume": "Victoire 6-2 pour le leader, qui finit l'année sans défaite en championnat. Gattuso plaisante en disant que l'objectif de début de saison, le maintien, est atteint.",
+      "titre": "Real Madrid : Mourinho ferme la porte à un départ d'Endrick",
+      "resume": "Le coach madrilène assure que la porte est « encore plus fermée » pour un départ du jeune attaquant brésilien. Un signal fort avant le mercato d'hiver qui ouvre en janvier.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50821749/gattuso-quips-leader-lazio-safety-goal-rout-frosinone",
+      "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Tennis : Andy Murray salue l'« incroyable » carrière de Stan Wawrinka",
+      "resume": "Le Suisse a fait ses adieux lors d'un double d'exhibition à Genève, avec aussi Roger Federer. Murray estime que son ancien rival, triple vainqueur en Grand Chelem, ne doit avoir aucun regret.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/tennis/news/12040/13626016/stan-wawrinka-andy-murray-pays-tribute-to-former-tennis-rivals-amazing-career-after-farewell-match-also-featuring-roger-federer",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Kendrick Lamar quitterait le film comique des créateurs de South Park",
-      "resume": "Selon plusieurs informations relayées par XXL, le rappeur se serait retiré du projet de long métrage. L'information n'est pas encore confirmée officiellement par l'artiste.",
+      "titre": "Procès de YNW Melly : Fredo Bang obligé de témoigner",
+      "resume": "Le rappeur de Baton Rouge pourrait être appelé à la barre dans le nouveau procès pour double meurtre de YNW Melly. Une affaire suivie de près, où Young Thug est venu soutenir l'accusé.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/kendrick-lamar-leaves-south-park-creators-comedy-film/",
+      "url": "https://www.xxlmag.com/fredo-bang-ordered-testify-ynw-melly-double-murder-retrial/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "2016, l'année où la trap a pris le pouvoir dans le rap français",
-      "resume": "L'Abcdr du Son revient sur seize sorties marquantes de 2016, l'année où la trap a donné un nouvel élan au rap francophone. Une bonne playlist pour comprendre d'où vient le son actuel.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/articles/2016-trap-francaise/"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "La Pegatina sort un single solidaire avec la Banque alimentaire de Barcelone",
-      "resume": "Le groupe catalan présente « En Moviment », créé avec le Banc dels Aliments de Barcelone. Un exemple de musique engagée pour la période des fêtes.",
+      "titre": "Bunbury fêtera ses 60 ans avec deux concerts uniques",
+      "resume": "L'ancien chanteur d'Héroes del Silencio jouera deux dates exceptionnelles en septembre, dont une au festival Vive Latino. Une légende du rock espagnol qui reste très populaire en Amérique latine.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/la-pegatina-en-moviment/",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/bunbury-sesenta-cumpleanos/",
       "vo": "es"
     }
   ],
@@ -148,140 +149,143 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "After a deadly blast in Serbia, Europe scrambles for TNT",
-      "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+      "titre": "L3Harris bets $1 billion on rocket motors while Congress stalls",
+      "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
       "texte": [
-        "A deadly chain of explosions at a state-controlled explosives plant in Serbia has exposed one of Europe's most worrying weaknesses: it simply does not produce enough TNT. The blast, which hit the Prva Iskra factory in Barič on December 12, killed 14 people and left more than 1,700 injured or in need of medical care. Investigators say they cannot rule out human error, a technical failure or sabotage.",
-        "The plant mattered far beyond Serbia. It supplied companies that manufacture ammunition for Ukraine, including the 155 mm artillery shells that Kyiv fires every day. Since Russia's full-scale invasion, demand for explosives has soared, and Europe now has only one large-scale TNT producer outside Russia: the Nitro-Chem plant in Bydgoszcz, Poland, owned by the state defense group PGZ. Warsaw is now tightening security there, as Russian hybrid attacks on European defense firms multiply.",
-        "Several countries are trying to close the gap. In Sweden, the start-up Swebal broke ground in October on a plant designed to produce more than 4,000 metric tons a year, with output expected in 2028. Finland and Greece are pursuing similar projects. Swebal's chief executive warns, however, that permitting is painfully slow: his company has been waiting for more than two years.",
-        "Industry leaders insist the new sites will be safer than the 1938 Serbian facility, where homes had crept close to the walls and more explosives were stored than allowed. The bottom line is clear: without a secure supply of TNT, Europe's promise to rearm, and to keep Ukraine supplied, may remain on paper."
+        "American defense contractor L3Harris has broken ground on a major expansion of its solid rocket motor campus in Orange County, Virginia. The project is worth more than $1 billion and will add around 800,000 square feet of factory space to a site that currently has 256,000. The company says the investment will triple its munitions output and create more than 350 jobs.",
+        "On the same day, L3Harris opened a new facility dedicated to the Javelin anti-tank missile. Once it is fully up and running in the first half of 2027, the plant should produce one Javelin motor every 14 minutes. Thanks to automation, the time needed to build each motor has been cut by half.",
+        "Solid rocket motors have become one of the main bottlenecks in Western weapons production. The war in Ukraine and tensions in Asia have drained stockpiles, and only a handful of suppliers can make these components. According to Ken Bedingfield, who heads the company's missile business, demand is \"the strongest we've seen in decades.\"",
+        "Yet the timing is awkward. Congress has still not passed the annual National Defense Authorization Act for fiscal year 2027. Without it, a provision allowing seven-year contracts for five key weapons systems could lapse when the new session begins on January 3. Industry leaders argue that such multiyear deals give them the visibility they need to hire workers and invest in new plants.",
+        "The Pentagon remains upbeat. Officials point out that private companies have invested more than $80 billion in new capacity over the past two years. For firms like L3Harris, however, the message is clear: factories can be built quickly, but only if long-term orders follow."
       ],
       "vocab": [
         {
-          "mot": "to scramble for",
-          "trad": "se précipiter pour obtenir"
-        },
-        {
-          "mot": "a blast",
-          "trad": "une explosion"
-        },
-        {
-          "mot": "to rule out",
-          "trad": "exclure (une hypothèse)"
-        },
-        {
-          "mot": "to soar",
-          "trad": "s'envoler (prix, demande)"
-        },
-        {
           "mot": "to break ground",
-          "trad": "lancer les travaux"
+          "trad": "lancer les travaux, poser la première pierre"
         },
         {
-          "mot": "permitting",
-          "trad": "l'obtention des autorisations"
+          "mot": "a defense contractor",
+          "trad": "un industriel de la défense, un fournisseur de l'armée"
         },
         {
-          "mot": "to close the gap",
-          "trad": "combler le retard"
+          "mot": "output",
+          "trad": "la production (volume produit)"
         },
         {
-          "mot": "to remain on paper",
-          "trad": "rester lettre morte"
+          "mot": "up and running",
+          "trad": "opérationnel, en service"
+        },
+        {
+          "mot": "to drain stockpiles",
+          "trad": "épuiser les stocks"
+        },
+        {
+          "mot": "to lapse",
+          "trad": "expirer, devenir caduc"
+        },
+        {
+          "mot": "a multiyear deal",
+          "trad": "un contrat pluriannuel"
+        },
+        {
+          "mot": "upbeat",
+          "trad": "optimiste"
         }
       ]
     },
     {
       "langue": "en",
       "rubrique": "sport",
-      "source": "Rédigé d'après ESPN",
-      "titre": "Vancouver finally lifts the MLS Cup, but its future is uncertain",
-      "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "NBA hits Milwaukee Bucks with record punishment over secret deal",
+      "url": "https://www.skysports.com/nba/news/12040/13626027/milwaukee-bucks-fined-15m-and-general-manager-suspended-for-nba-salary-cap-rules-breach-over-gary-trent-jr-deal",
       "texte": [
-        "One year after losing the final to Lionel Messi's Inter Miami, the Vancouver Whitecaps have won their first MLS Cup. On Friday night at BC Place, they beat the New England Revolution 1-0 in front of a sold-out crowd of 54,620, a club record. The winning goal came in the 62nd minute from substitute Mathías Laborda, who was named the game's most valuable player.",
-        "Vancouver dominated from the start, outshooting their opponents 14 to 1 in the first half. Only an outstanding performance by New England goalkeeper Matt Turner, who made six saves before the break, kept the game close. For the Revolution, the defeat is painfully familiar: the club has now lost six MLS Cup finals without ever lifting the trophy.",
-        "For Thomas Müller, the former Bayern Munich star, it was the 36th title of his career, but he said it felt special because it was the first one \"for a whole city\". The arrival of Müller and of coach Jesper Sørensen turned Vancouver into the best team in the Western Conference this season.",
-        "Yet the celebration had a bittersweet taste. The club is up for sale, and its management says the lease at BC Place, a stadium owned by the provincial government, is not economically viable. Fans chanted \"Save the Whitecaps\" throughout the match. The club insists it wants to stay and is negotiating with the city, but relocation has not been ruled out. For supporters, winning the title may have been the easy part; keeping their team could be a much harder fight."
+        "The NBA has handed the Milwaukee Bucks one of the heaviest penalties in its history after ruling that the team broke salary cap rules. The franchise must pay a $15 million fine and give up two first-round draft picks, in 2031 and 2032. General manager Jon Horst has been suspended without pay until the end of August 2027.",
+        "According to the league's investigation, the Bucks and guard Gary Trent Jr reached a secret agreement in 2025. The player accepted a cheap one-year contract, on the understanding that he would receive a much bigger deal the following summer, once the club had more room under the cap. In July, he duly signed a four-year contract worth $64 million.",
+        "For the NBA, this kind of side arrangement undermines the whole system. The salary cap exists to keep competition fair: every team works with the same budget, and rich owners cannot simply buy the best players. Trent's contract will now be voided after this season, and he will become a free agent who is not allowed to return to Milwaukee. His agent has been suspended and the agency fined $750,000.",
+        "The Bucks said they accepted the findings and took full responsibility. Trent insisted he never intended to break any rules.",
+        "The case comes only months after the Los Angeles Clippers were punished in a similar affair involving Kawhi Leonard, with a $30 million fine and the loss of five first-round picks. The message from the league office is clear: any attempt to get around the rules will come at a very high price."
       ],
       "vocab": [
         {
-          "mot": "to lift a trophy",
-          "trad": "soulever un trophée, gagner"
+          "mot": "a fine",
+          "trad": "une amende"
         },
         {
-          "mot": "a substitute",
-          "trad": "un remplaçant"
+          "mot": "a draft pick",
+          "trad": "un choix de draft (sélection de jeunes joueurs)"
         },
         {
-          "mot": "to outshoot",
-          "trad": "tirer plus que (l'adversaire)"
+          "mot": "a side arrangement",
+          "trad": "un accord parallèle, un arrangement en coulisses"
         },
         {
-          "mot": "a save",
-          "trad": "un arrêt (gardien)"
+          "mot": "to undermine",
+          "trad": "saper, fragiliser"
         },
         {
-          "mot": "bittersweet",
-          "trad": "doux-amer"
+          "mot": "to be voided",
+          "trad": "être annulé"
         },
         {
-          "mot": "up for sale",
-          "trad": "à vendre"
+          "mot": "a free agent",
+          "trad": "un joueur libre (sans contrat)"
         },
         {
-          "mot": "a lease",
-          "trad": "un bail, une location"
+          "mot": "the findings",
+          "trad": "les conclusions (d'une enquête)"
         },
         {
-          "mot": "relocation",
-          "trad": "le déménagement (d'un club)"
+          "mot": "to get around the rules",
+          "trad": "contourner les règles"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "geo",
+      "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Trump endurece el tono contra Cuba y no descarta una operación",
-      "url": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
+      "titre": "El PSOE, dividido sobre cuándo elegir al sucesor de Pedro Sánchez",
+      "url": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
       "texte": [
-        "Donald Trump ha vuelto a apuntar contra Cuba. Desde su residencia de Mar-a-Lago, en Florida, el presidente estadounidense aseguró que algo \"muy dramático y positivo\" ocurrirá en la isla en menos de dos años, \"quizá antes\", y que algunos dirigentes cubanos \"no tendrán más opción que caer\". Aunque evitó hablar abiertamente de derrocar al Gobierno, calificó a sus responsables de \"hostiles\".",
-        "Sus palabras llegan en un momento de máxima tensión. Según la revista The Atlantic y la cadena CNN, el Pentágono estudia planes para una posible operación contra la cúpula cubana, basada sobre todo en fuerzas especiales. En una reunión celebrada esta semana participaron los jefes del Comando Sur y del Mando Conjunto de Operaciones Especiales. Las fuentes recuerdan que Washington ya no tiene en el Caribe el despliegue que precedió a la captura de Nicolás Maduro, pero podría apoyarse en bases de Florida, Puerto Rico o Guantánamo.",
-        "La presión también es económica. El viernes, Washington sancionó a cinco personas y once entidades vinculadas a Cuba, entre ellas dos empresas que importaban paneles solares chinos y un banco con sede en el Reino Unido controlado por el banco central cubano. Además, desde enero, Estados Unidos bloquea el envío de crudo venezolano, que era el principal suministro energético de la isla.",
-        "Para La Habana, que atraviesa una grave crisis energética y económica, el margen de maniobra se estrecha cada vez más. Washington, por su parte, insiste en que solo un cambio político profundo en la isla podrá aliviar la presión, mientras crece la inquietud en toda la región ante una posible escalada militar en el Caribe."
+        "Tres semanas después de la derrota en las elecciones generales del 29 de noviembre, el Partido Socialista afronta una pregunta incómoda: ¿cuándo elegir a quien sustituya a Pedro Sánchez, que deja el liderazgo tras doce años? Por ahora, la respuesta divide a las federaciones territoriales.",
+        "Seis de ellas, entre ellas Andalucía, Madrid y Euskadi, quieren celebrar primarias cuanto antes, probablemente en febrero, para llegar a las elecciones autonómicas y municipales de mayo con un líder reforzado. Otras cinco, como Asturias, Extremadura o Castilla-La Mancha, prefieren esperar al verano y mantener mientras tanto a la gestora que preside Francina Armengol. El resto, como Cataluña o Galicia, todavía no se ha pronunciado.",
+        "Armengol intenta evitar que el debate salte a los medios. Su estrategia es escuchar a todos y buscar un consenso, sin fijar fechas de manera precipitada. Esta semana están previstas reuniones en la sede de Ferraz, justo antes de la constitución de las nuevas Cortes el miércoles 23.",
+        "Detrás del calendario hay una lucha de poder. Los partidarios de adelantar el congreso acusan a sus rivales de esperar a que los ministros candidatos pierdan en mayo para debilitar al sector cercano a Sánchez. Los otros responden que las prisas solo buscan atar el partido antes de perder más poder. Mientras tanto, muchos alcaldes temen que una guerra interna les cueste votos en la campaña municipal.",
+        "Ningún nombre se impone todavía. Barones como Emiliano García-Page o Adrián Barbón tienen peso, pero el partido sabe que el próximo líder heredará una tarea difícil: reconstruir la izquierda desde la oposición."
       ],
       "vocab": [
         {
-          "mot": "apuntar contra",
-          "trad": "viser, s'en prendre à"
+          "mot": "la derrota",
+          "trad": "la défaite"
         },
         {
-          "mot": "derrocar",
-          "trad": "renverser (un gouvernement)"
+          "mot": "la gestora",
+          "trad": "la direction provisoire (d'un parti)"
         },
         {
-          "mot": "la cúpula",
-          "trad": "la direction, les dirigeants"
+          "mot": "las primarias",
+          "trad": "les primaires"
         },
         {
-          "mot": "el despliegue",
-          "trad": "le déploiement"
+          "mot": "pronunciarse",
+          "trad": "prendre position"
         },
         {
-          "mot": "sancionar",
-          "trad": "sanctionner"
+          "mot": "precipitado",
+          "trad": "hâtif, précipité"
         },
         {
-          "mot": "el crudo",
-          "trad": "le pétrole brut"
+          "mot": "adelantar",
+          "trad": "avancer (une date)"
         },
         {
-          "mot": "el apagón",
-          "trad": "la coupure de courant"
+          "mot": "atar el partido",
+          "trad": "verrouiller le parti"
         },
         {
-          "mot": "el margen de maniobra",
-          "trad": "la marge de manœuvre"
+          "mot": "los barones",
+          "trad": "les poids lourds régionaux d'un parti"
         }
       ]
     }
