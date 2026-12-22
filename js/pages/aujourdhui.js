@@ -2,6 +2,7 @@ import { store, isoLocal, rdvDuJour } from '../store.js';
 import { icon } from '../modules.js';
 import { loadActu } from '../actu-data.js';
 import { loadLangues, LANGS } from '../langues-data.js';
+import { monterNotifs } from '../notifs.js';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const iso = isoLocal;
@@ -39,6 +40,8 @@ export function render(el) {
       <div><strong>10</strong><span>mots du jour</span></div>
     </div>
   </header>
+
+  <div data-notifs></div>
 
   <div class="grid">
     <section class="card" id="card-rdv">
@@ -88,6 +91,8 @@ export function render(el) {
       <div class="bubbles" data-actu></div>
     </section>
   </div>`;
+
+  monterNotifs(el.querySelector('[data-notifs]')).catch(() => {});
 
   // Actu : un article par rubrique, chargé depuis data/actu.json
   loadActu().then((a) => {

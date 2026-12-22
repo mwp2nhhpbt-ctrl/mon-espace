@@ -13,6 +13,11 @@ Appli web statique (HTML/CSS/JS, sans outil de build), installable comme une app
 ## Tester en local
 `python3 -m http.server 8765` dans ce dossier, puis ouvrir http://localhost:8765
 
+## Notifications iPhone
+Deux par jour (actu à 15h, leçon à 20h, heure de Paris), envoyées par `.github/workflows/notifs.yml` et `notifs/envoyer.mjs`.
+L'activation se fait dans l'appli (`js/notifs.js`), qui crée un code à coller dans le secret GitHub `IPHONE`. Ne jamais écrire ce code dans le dépôt.
+Test des textes et des heures : `npm test` dans `notifs/`.
+
 ## En ligne
 Site : https://mwp2nhhpbt-ctrl.github.io/mon-espace/
 L'actu est mise à jour chaque matin par une tâche Claude programmée (voir `AUTOMATISATION.md`).

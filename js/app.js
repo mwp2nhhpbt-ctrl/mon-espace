@@ -39,4 +39,6 @@ route();
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
+  // Appui sur une notification alors que l'appli est déjà ouverte
+  navigator.serviceWorker.addEventListener('message', (e) => { if (e.data?.page) location.hash = e.data.page; });
 }
