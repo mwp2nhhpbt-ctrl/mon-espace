@@ -1,0 +1,41 @@
+# Envoie les deux notifications quotidiennes sur l'iPhone (15h et 20h, heure de Paris).
+# GitHub lance souvent les tâches programmées en retard : on démarre donc 68 minutes
+# plus tôt, puis notifs/envoyer.mjs attend l'heure exacte.
+# Pour changer une heure : modifier le cron ici ET l'heure dans notifs/envoyer.mjs.
+name: Notifications iPhone
+
+on:
+  schedule:
+    - cron: '52 13 * * *'
+      timezone: 'Europe/Paris'
+    - cron: '52 18 * * *'
+      timezone: 'Europe/Paris'
+  # Envoi immédiat, pour tester
+  workflow_dispatch:
+    inputs:
+      notif:
+        description: Notification à envoyer tout de suite
+        type: choice
+        options: [actu, langues]
+  repository_dispatch:
+    types: [test-notif]
+
+permissions:
+  contents: read
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: npm ci --ignore-scripts
+        working-directory: notifs
+      - run: node notifs/envoyer.mjs
+        env:
+          # Code créé sur l'iPhone par l'appli (abonnement + clé privée). Ne jamais l'écrire dans le dépôt.
+          IPHONE: ${{ secrets.IPHONE }}
+          NOTIF: ${{ github.event.schedule == '52 13 * * *' && 'actu' || github.event.schedule == '52 18 * * *' && 'langues' || inputs.notif || 'actu' }}
+          ATTENDRE: ${{ github.event_name == 'schedule' && 'oui' || 'non' }}

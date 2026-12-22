@@ -1,0 +1,7 @@
+{
+  "name": "mon-espace-notifs",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "dependencies": { "web-push": "4.0.0" }
+}

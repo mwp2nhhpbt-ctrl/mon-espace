@@ -1,6 +1,6 @@
 // Service worker : met l'appli en cache pour qu'elle s'ouvre même hors ligne.
 // Pensez à changer VERSION à chaque mise à jour pour forcer le rafraîchissement.
-const VERSION = 'v12';
+const VERSION = 'v13';
 const CACHE = `mon-espace-${VERSION}`;
 const FILES = [
   './',
@@ -10,6 +10,7 @@ const FILES = [
   './js/app.js',
   './js/store.js',
   './js/modules.js',
+  './js/notifs.js',
   './js/pages/aujourdhui.js',
   './js/pages/bientot.js',
   './js/pages/calendrier.js',
@@ -56,4 +57,26 @@ self.addEventListener('fetch', (e) => {
       })
       .catch(() => caches.match(e.request).then((r) => r || caches.match('./index.html')))
   );
+});
+
+// Notifications envoyées par .github/workflows/notifs.yml.
+// L'iPhone retire l'autorisation si un message reçu n'affiche rien : on affiche toujours quelque chose.
+self.addEventListener('push', (e) => {
+  let m = {};
+  try { m = e.data.json(); } catch {}
+  e.waitUntil(self.registration.showNotification(m.titre || 'Mon Espace', {
+    body: m.texte || "Ton espace t'attend.",
+    icon: 'icons/icon-192.png',
+    data: { page: m.page || '#/aujourdhui' }
+  }));
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const { page } = e.notification.data;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((ouvertes) => {
+    if (!ouvertes.length) return self.clients.openWindow(new URL(page, self.registration.scope).href);
+    ouvertes[0].postMessage({ page });
+    return ouvertes[0].focus();
+  }));
 });
