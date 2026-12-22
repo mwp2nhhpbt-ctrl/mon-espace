@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-21",
-  "synthese": "Début de semaine sous le signe de la politique. En Espagne, le PSOE, battu aux élections du 29 novembre, se divise sur le calendrier de la succession de Pedro Sánchez, tandis que le PP prépare la bataille du Tribunal constitutionnel. En France, la liste des candidats à la présidentielle d'avril 2027 se précise. Côté défense, l'industrie tourne à plein régime : L3Harris lance une usine géante de moteurs de missiles aux États-Unis, l'Allemagne commande des Patriot et le Danemark veut produire des missiles Aster sur son sol. En sport, la NBA frappe fort contre les Milwaukee Bucks, sanctionnés pour avoir contourné le plafond salarial.",
+  "date": "2026-12-22",
+  "synthese": "En Espagne, la droite et l'extrême droite signent leur premier accord depuis les élections : le PP présidera les deux chambres du Parlement, pendant que le gouvernement sortant gracie l'ex-procureur général. En France, Marine Le Pen reste en tête des sondages pour 2027, mais la bataille pour la deuxième place se resserre. La tension avec Moscou monte : le renseignement américain soupçonne la Russie d'avoir saboté une usine d'explosifs en Serbie, et Vladimir Poutine relève encore la taille de son armée. Le réarmement continue ailleurs, du Japon au Vietnam, alors qu'aux États-Unis le Sénat bloque la grande loi sur la défense. En football, Manchester United passera Noël à la dernière place de Premier League.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,121 +27,121 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
-      "resume": "Toute l'Europe fait le point sur les candidats du centre, de la droite, de la gauche et de l'extrême droite pour l'élection d'avril 2027. La liste reste provisoire : le Conseil constitutionnel ne validera les parrainages que le 12 mars 2027.",
+      "titre": "Présidentielle 2027 : Le Pen en tête, Lisnard se rapproche de Mélenchon",
+      "resume": "À quatre mois du premier tour, la moyenne des sondages calculée le 18 décembre donne Marine Le Pen à 32,5 %, devant Jean-Luc Mélenchon (18,5 %) et David Lisnard (15,8 %). Rien n'est joué : les sondages ne sont pas des prévisions, et la candidature de Marine Le Pen dépend encore d'une décision de la Cour de cassation.",
       "source": "Toute l'Europe",
-      "bord": "centre",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon/",
+      "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le PSOE se déchire sur la succession de Pedro Sánchez",
-      "resume": "Après sa défaite du 29 novembre, le parti socialiste hésite : six fédérations veulent élire un nouveau chef avant les élections locales de mai, cinq préfèrent attendre l'été. C'est important car la gauche espagnole doit se reconstruire face à un PP désormais au pouvoir.",
+      "titre": "Espagne : premier accord entre le PP et Vox pour diriger le Parlement",
+      "resume": "La droite (PP) présidera le Congrès et le Sénat, et l'extrême droite (Vox) obtiendra des postes à la direction des deux chambres, qui s'installent mercredi. C'est leur premier accord depuis les élections du 29 novembre, mais le pacte pour gouverner n'est pas prêt : la nouvelle date limite est le 30 décembre.",
       "source": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le PP veut placer des juges « durs » au Tribunal constitutionnel",
-      "resume": "Les parlements régionaux contrôlés par la droite proposent des candidats très conservateurs pour les sièges que désigne le Sénat, bloqués depuis plus d'un an. Faute de majorité des trois cinquièmes, le PP devra pourtant négocier avec les socialistes.",
+      "titre": "Espagne : le gouvernement sortant gracie l'ex-procureur général",
+      "resume": "Álvaro García Ortiz avait été condamné pour la fuite d'un document sur les délits fiscaux du compagnon d'alors d'Isabel Díaz Ayuso, la présidente de la région de Madrid. La grâce partielle réduit son interdiction d'exercer mais n'efface pas la condamnation ; la droite y voit un mépris de la justice.",
       "source": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Terres rares : l'Espagne attire de nouveaux projets miniers",
+      "resume": "Grandes fortunes, groupe australien et ingénierie espagnole s'intéressent à ces métaux indispensables à la défense, à l'énergie et à la tech. L'enjeu est de moins dépendre de la Chine, qui détient environ 60 % des réserves mondiales, mais les risques pour l'environnement inquiètent sur place.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/economia/grandes-fortunas-empresa-australiana-ibex-nuevos-proyectos-tierras-raras-espana_1_13743352.html",
+      "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Chine : les purges de Xi Jinping fragilisent le régime",
-      "resume": "L'éviction de hauts dirigeants comme Zhang Youxia, Chen Jining ou Ma Xingrui marque un tournant. Pour Le Grand Continent, ce renouvellement forcé des élites concentre le pouvoir mais rend le régime plus fragile.",
+      "titre": "Serbie : les États-Unis soupçonnent la Russie d'avoir saboté une usine d'explosifs",
+      "resume": "L'explosion de l'usine Prva Iskra, le 12 décembre, a fait 16 morts et plus de 1 700 blessés. Selon le New York Times, le renseignement américain l'attribue au GRU russe ; ce n'est pas confirmé officiellement, mais l'usine comptait dans l'approvisionnement de l'Ukraine en munitions.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/"
     },
     {
       "rubrique": "geo",
-      "titre": "Yémen : les Houthis bousculent l'équilibre régional",
-      "resume": "Depuis l'été 2026, les combats ont repris entre les Houthis et l'Arabie saoudite, après la trêve de 2022. Leurs gains territoriaux remettent en cause la capacité de Riyad à assurer sa sécurité, sur fond de crise humanitaire grave.",
+      "titre": "Poutine relève encore la taille de l'armée russe",
+      "resume": "Un décret du 18 décembre fixe le plafond à 1 552 700 militaires, soit 53 % de plus qu'avant l'invasion de l'Ukraine en 2022. C'est un objectif et non un effectif réel : le recrutement ralentit et sert surtout à remplacer les pertes au front.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/poutine-veut-recruter-plus-dun-demi-million-de-soldats-supplementaires/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Le Japon accélère son réarmement",
+      "resume": "Tokyo prévoit environ 383 milliards d'euros pour sa défense entre 2027 et 2031, soit 54 % de plus que sur la période précédente, et envisage pour la première fois des sous-marins à propulsion nucléaire. Le pays s'inquiète de la Chine, de la Corée du Nord et des incertitudes sur l'allié américain.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/yemen-quand-les-houthis-bousculent-les-rapports-de-force-regionaux/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Élargissement de l'UE : quels pays sont les plus avancés ?",
-      "resume": "Turquie, Monténégro, Ukraine… Toute l'Europe explique les étapes pour entrer dans l'Union, de la candidature à l'ouverture des négociations. Chaque étape exige l'unanimité des États membres, ce qui donne un droit de blocage à chacun.",
-      "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/turquie-montenegro-ukraine-quels-pays-sont-les-plus-avances-pour-rejoindre-l-union-europeenne/"
+      "url": "https://www.iris-france.org/defense-japonaise-le-tournant-strategique-du-gouvernement-takaichi/"
     },
     {
       "rubrique": "defense",
-      "titre": "L3Harris investit plus d'un milliard pour tripler sa production de moteurs de missiles",
-      "resume": "Le groupe américain agrandit son site de Virginie et ouvre une usine qui sortira un moteur de missile Javelin toutes les 14 minutes. Mais le blocage du budget de la défense au Congrès menace certains contrats pluriannuels.",
+      "titre": "États-Unis : le Sénat bloque la grande loi sur la défense",
+      "resume": "Le texte, qui porte sur 1 150 milliards de dollars, a obtenu 56 voix sur les 60 nécessaires et devrait passer au prochain Congrès, dominé par les démocrates. Ce serait la première année sans loi de ce type depuis 65 ans, sur fond de colère contre la guerre en Iran.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "L'Allemagne commande des Patriot pour 1,9 milliard de dollars",
-      "resume": "Raytheon fabriquera des unités de tir Patriot montées sur camion pour la Bundeswehr. Ce contrat fait partie d'un paquet d'environ 22 milliards de dollars : Berlin veut la première armée d'Europe d'ici 2039.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le Danemark achète plus de SAMP/T NG et veut produire des missiles Aster",
-      "resume": "Lors de la visite de la ministre des Armées Catherine Vautrin, Copenhague a annoncé de nouveaux systèmes de défense aérienne franco-italiens. Un projet de production de missiles Aster au Danemark est aussi à l'étude : un succès pour l'industrie française.",
+      "titre": "Missiles hypersoniques : l'Europe choisit le projet mené par MBDA",
+      "resume": "Le Fonds européen de la défense accorde 100 millions d'euros au projet HYDIS et à son intercepteur Aquila, préféré à un consortium germano-espagnol. Un premier vol est visé d'ici la fin de la décennie, pour combler une vraie lacune de la défense antimissile européenne.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/"
+      "url": "https://forcesoperations.com/laventure-europeenne-continue-pour-hydis-et-aquila/"
     },
     {
       "rubrique": "defense",
-      "titre": "Fincantieri construira des navires espions pour l'Italie et des navires de débarquement pour l'US Navy",
-      "resume": "Avec Leonardo, le chantier italien fournira jusqu'à deux navires de renseignement pour environ 1,1 milliard d'euros. Il décroche aussi 1,2 milliard de dollars pour quatre navires de débarquement américains.",
+      "titre": "Le Vietnam veut dépendre moins des armes russes",
+      "resume": "Hanoï développe sa propre industrie et achète aux États-Unis trois avions de transport C-130J pour 650 millions de dollars. Changer de fournisseur reste compliqué : le matériel occidental coûte plus cher et demande une nouvelle logistique.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "NBA : les Bucks lourdement sanctionnés pour avoir triché sur le plafond salarial",
-      "resume": "Milwaukee avait promis à Gary Trent Jr un gros contrat futur en échange d'un salaire réduit : 15 millions de dollars d'amende, deux choix de draft perdus et le manager suspendu. C'est la deuxième sanction de ce type cette année après les Clippers.",
+      "titre": "Premier League : Chelsea chute encore à domicile",
+      "resume": "Aston Villa s'est imposé 2-0 lundi soir grâce à un doublé d'Alysson, malgré l'expulsion de João Gomes en seconde période. Avec cette septième défaite en championnat, Chelsea passera Noël à la 10e place.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/nba/news/12040/13626027/milwaukee-bucks-fined-15m-and-general-manager-suspended-for-nba-salary-cap-rules-breach-over-gary-trent-jr-deal",
+      "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Real Madrid : Mourinho ferme la porte à un départ d'Endrick",
-      "resume": "Le coach madrilène assure que la porte est « encore plus fermée » pour un départ du jeune attaquant brésilien. Un signal fort avant le mercato d'hiver qui ouvre en janvier.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Tennis : Andy Murray salue l'« incroyable » carrière de Stan Wawrinka",
-      "resume": "Le Suisse a fait ses adieux lors d'un double d'exhibition à Genève, avec aussi Roger Federer. Murray estime que son ancien rival, triple vainqueur en Grand Chelem, ne doit avoir aucun regret.",
+      "titre": "Manchester United dernier de Premier League à Noël",
+      "resume": "Battu 3-2 à Arsenal dimanche, le club de Mauricio Pochettino n'a que 11 points en 16 matchs. Les réceptions de Nottingham Forest (27 décembre) et de Sunderland (30 décembre) sont déjà décisives pour le maintien.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/tennis/news/12040/13626016/stan-wawrinka-andy-murray-pays-tribute-to-former-tennis-rivals-amazing-career-after-farewell-match-also-featuring-roger-federer",
+      "url": "https://www.skysports.com/football/news/12040/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Manchester City attend le verdict de son appel",
+      "resume": "Reconnu coupable en septembre d'avoir enfreint les règles financières de la Premier League, le club conteste la décision et nie toute faute. La réponse est attendue vers le 20 janvier ; en cas d'échec, une autre audience fixera la sanction.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Procès de YNW Melly : Fredo Bang obligé de témoigner",
-      "resume": "Le rappeur de Baton Rouge pourrait être appelé à la barre dans le nouveau procès pour double meurtre de YNW Melly. Une affaire suivie de près, où Young Thug est venu soutenir l'accusé.",
+      "titre": "Tirs chez Rihanna et A$AP Rocky : l'accusée aurait interrogé ChatGPT",
+      "resume": "Selon un enquêteur, la femme accusée d'avoir tiré sur leur maison en mars avait demandé l'adresse de la chanteuse au chatbot, qui aurait refusé de donner l'adresse exacte. Elle plaide non coupable ; l'affaire relance le débat sur l'usage de l'IA et la sécurité des célébrités.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/fredo-bang-ordered-testify-ynw-melly-double-murder-retrial/",
+      "url": "https://www.xxlmag.com/rihanna-asap-rocky-home-shooter-chatgpt-address/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Bunbury fêtera ses 60 ans avec deux concerts uniques",
-      "resume": "L'ancien chanteur d'Héroes del Silencio jouera deux dates exceptionnelles en septembre, dont une au festival Vive Latino. Une légende du rock espagnol qui reste très populaire en Amérique latine.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/bunbury-sesenta-cumpleanos/",
-      "vo": "es"
+      "titre": "Corée du Sud : une nouvelle génération bouscule le rap",
+      "resume": "Loin des concours télévisés et de la K-pop, des artistes comme YONGCHOO ou baehyuni mélangent les genres et s'engagent politiquement. Le reportage montre aussi la place grandissante des rappeuses dans une scène devenue très commerciale.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/articles/rap-coreen-nouvelle-generation-2026/"
     }
   ],
   "lecture": [
@@ -149,47 +149,47 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "L3Harris bets $1 billion on rocket motors while Congress stalls",
-      "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+      "titre": "Vietnam shops around for new weapons suppliers",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
       "texte": [
-        "American defense contractor L3Harris has broken ground on a major expansion of its solid rocket motor campus in Orange County, Virginia. The project is worth more than $1 billion and will add around 800,000 square feet of factory space to a site that currently has 256,000. The company says the investment will triple its munitions output and create more than 350 jobs.",
-        "On the same day, L3Harris opened a new facility dedicated to the Javelin anti-tank missile. Once it is fully up and running in the first half of 2027, the plant should produce one Javelin motor every 14 minutes. Thanks to automation, the time needed to build each motor has been cut by half.",
-        "Solid rocket motors have become one of the main bottlenecks in Western weapons production. The war in Ukraine and tensions in Asia have drained stockpiles, and only a handful of suppliers can make these components. According to Ken Bedingfield, who heads the company's missile business, demand is \"the strongest we've seen in decades.\"",
-        "Yet the timing is awkward. Congress has still not passed the annual National Defense Authorization Act for fiscal year 2027. Without it, a provision allowing seven-year contracts for five key weapons systems could lapse when the new session begins on January 3. Industry leaders argue that such multiyear deals give them the visibility they need to hire workers and invest in new plants.",
-        "The Pentagon remains upbeat. Officials point out that private companies have invested more than $80 billion in new capacity over the past two years. For firms like L3Harris, however, the message is clear: factories can be built quickly, but only if long-term orders follow."
+        "For decades, Vietnam bought most of its military equipment from a single source: first the Soviet Union, then Russia. That habit is now slowly changing. As it modernizes its armed forces, Hanoi is building more weapons at home and opening the door to Western suppliers.",
+        "The shift was on display at VIDEX 2026, a defense trade show held in the Vietnamese capital from December 10 to 13. About 370 companies attended, including 280 from abroad. Local firms, led by the army-owned group Viettel, presented hundreds of products, from a coastal missile system to a long-range drone shown in public for the first time.",
+        "Washington is also gaining ground. On December 14, the two countries concluded a deal for three C-130J transport aircraft worth $650 million, the largest American military sale to Vietnam so far. Even so, Hanoi remains cautious. Its purchases from the United States cover training, transport and surveillance, not frontline combat equipment.",
+        "Switching suppliers is not as simple as signing a new contract. According to Carlyle Thayer, an expert on the region, Vietnam must set up new maintenance networks, deal with stricter legal requirements and make systems from different vendors work together. Western equipment also tends to be more expensive, whereas Moscow used to offer flexible financing, including countertrade, in which goods are used as payment.",
+        "Money is available, however. The defense budget for 2027 will rise by 12.5% to about $13.7 billion, the third largest in Southeast Asia. For now, Vietnam is not a major arms exporter, although Viettel signed two training contracts with Indonesia and the Philippines during the show. Its priority is to find partners willing to share technology, so that one day it can rely less on everyone else."
       ],
       "vocab": [
         {
-          "mot": "to break ground",
-          "trad": "lancer les travaux, poser la première pierre"
+          "mot": "to shop around",
+          "trad": "comparer les offres, faire jouer la concurrence"
         },
         {
-          "mot": "a defense contractor",
-          "trad": "un industriel de la défense, un fournisseur de l'armée"
+          "mot": "a trade show",
+          "trad": "un salon professionnel"
         },
         {
-          "mot": "output",
-          "trad": "la production (volume produit)"
+          "mot": "to gain ground",
+          "trad": "gagner du terrain"
         },
         {
-          "mot": "up and running",
-          "trad": "opérationnel, en service"
+          "mot": "a requirement",
+          "trad": "une exigence, une obligation"
         },
         {
-          "mot": "to drain stockpiles",
-          "trad": "épuiser les stocks"
+          "mot": "a vendor",
+          "trad": "un fournisseur, un vendeur"
         },
         {
-          "mot": "to lapse",
-          "trad": "expirer, devenir caduc"
+          "mot": "whereas",
+          "trad": "alors que, tandis que"
         },
         {
-          "mot": "a multiyear deal",
-          "trad": "un contrat pluriannuel"
+          "mot": "countertrade",
+          "trad": "le commerce de compensation (payer en marchandises)"
         },
         {
-          "mot": "upbeat",
-          "trad": "optimiste"
+          "mot": "to rely on",
+          "trad": "dépendre de, compter sur"
         }
       ]
     },
@@ -197,47 +197,48 @@
       "langue": "en",
       "rubrique": "sport",
       "source": "Rédigé d'après Sky Sports",
-      "titre": "NBA hits Milwaukee Bucks with record punishment over secret deal",
-      "url": "https://www.skysports.com/nba/news/12040/13626027/milwaukee-bucks-fined-15m-and-general-manager-suspended-for-nba-salary-cap-rules-breach-over-gary-trent-jr-deal",
+      "titre": "Manchester City face an anxious wait over financial case",
+      "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
       "texte": [
-        "The NBA has handed the Milwaukee Bucks one of the heaviest penalties in its history after ruling that the team broke salary cap rules. The franchise must pay a $15 million fine and give up two first-round draft picks, in 2031 and 2032. General manager Jon Horst has been suspended without pay until the end of August 2027.",
-        "According to the league's investigation, the Bucks and guard Gary Trent Jr reached a secret agreement in 2025. The player accepted a cheap one-year contract, on the understanding that he would receive a much bigger deal the following summer, once the club had more room under the cap. In July, he duly signed a four-year contract worth $64 million.",
-        "For the NBA, this kind of side arrangement undermines the whole system. The salary cap exists to keep competition fair: every team works with the same budget, and rich owners cannot simply buy the best players. Trent's contract will now be voided after this season, and he will become a free agent who is not allowed to return to Milwaukee. His agent has been suspended and the agency fined $750,000.",
-        "The Bucks said they accepted the findings and took full responsibility. Trent insisted he never intended to break any rules.",
-        "The case comes only months after the Los Angeles Clippers were punished in a similar affair involving Kawhi Leonard, with a $30 million fine and the loss of five first-round picks. The message from the league office is clear: any attempt to get around the rules will come at a very high price."
+        "Manchester City will have to wait until the new year to learn whether they have saved their reputation. The hearing of their appeal against a damaging ruling on the club's finances has now ended in London, and a decision is expected by January 20.",
+        "In September, an independent commission found the club guilty of breaking the Premier League's financial rules. It concluded that City had inflated their revenues by £830 million through sponsorship agreements that it described as a sham. In the commission's view, these deals allowed the owners to put more money into the team than the rules permit.",
+        "City deny any wrongdoing. They argue that the sponsorship payments were allowed because they genuinely promoted Abu Dhabi, and that the commission was wrong to reject evidence from there. The club lodged its appeal on October 1, and the hearing opened on December 14 before a panel of three people. No new evidence or witnesses were permitted.",
+        "Manager Enzo Maresca has said in public that he expects to win. Outside the club, the mood is different. Sky Sports reports that most legal experts believe City will find it very difficult to overturn the decision.",
+        "What happens next depends on the panel. If the appeal succeeds, the club could finally put the affair behind it. If it fails, the case will return to the original commission, which will hold a separate hearing to decide on a penalty. Either side could then challenge that penalty too.",
+        "The stakes go far beyond one club. The case is a test of whether a league can enforce its own rules against one of its richest and most powerful members. For supporters, rivals and sponsors alike, January promises to be a long month."
       ],
       "vocab": [
         {
-          "mot": "a fine",
-          "trad": "une amende"
+          "mot": "a hearing",
+          "trad": "une audience (au tribunal)"
         },
         {
-          "mot": "a draft pick",
-          "trad": "un choix de draft (sélection de jeunes joueurs)"
+          "mot": "a ruling",
+          "trad": "une décision de justice"
         },
         {
-          "mot": "a side arrangement",
-          "trad": "un accord parallèle, un arrangement en coulisses"
+          "mot": "to inflate revenues",
+          "trad": "gonfler les recettes"
         },
         {
-          "mot": "to undermine",
-          "trad": "saper, fragiliser"
+          "mot": "a sham",
+          "trad": "une imposture, un trompe-l'œil"
         },
         {
-          "mot": "to be voided",
-          "trad": "être annulé"
+          "mot": "wrongdoing",
+          "trad": "une faute, un acte répréhensible"
         },
         {
-          "mot": "a free agent",
-          "trad": "un joueur libre (sans contrat)"
+          "mot": "to lodge an appeal",
+          "trad": "faire appel, déposer un recours"
         },
         {
-          "mot": "the findings",
-          "trad": "les conclusions (d'une enquête)"
+          "mot": "to overturn a decision",
+          "trad": "annuler une décision"
         },
         {
-          "mot": "to get around the rules",
-          "trad": "contourner les règles"
+          "mot": "the stakes",
+          "trad": "les enjeux"
         }
       ]
     },
@@ -245,47 +246,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "El PSOE, dividido sobre cuándo elegir al sucesor de Pedro Sánchez",
-      "url": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
+      "titre": "La carrera por las tierras raras llega a España",
+      "url": "https://www.eldiario.es/economia/grandes-fortunas-empresa-australiana-ibex-nuevos-proyectos-tierras-raras-espana_1_13743352.html",
       "texte": [
-        "Tres semanas después de la derrota en las elecciones generales del 29 de noviembre, el Partido Socialista afronta una pregunta incómoda: ¿cuándo elegir a quien sustituya a Pedro Sánchez, que deja el liderazgo tras doce años? Por ahora, la respuesta divide a las federaciones territoriales.",
-        "Seis de ellas, entre ellas Andalucía, Madrid y Euskadi, quieren celebrar primarias cuanto antes, probablemente en febrero, para llegar a las elecciones autonómicas y municipales de mayo con un líder reforzado. Otras cinco, como Asturias, Extremadura o Castilla-La Mancha, prefieren esperar al verano y mantener mientras tanto a la gestora que preside Francina Armengol. El resto, como Cataluña o Galicia, todavía no se ha pronunciado.",
-        "Armengol intenta evitar que el debate salte a los medios. Su estrategia es escuchar a todos y buscar un consenso, sin fijar fechas de manera precipitada. Esta semana están previstas reuniones en la sede de Ferraz, justo antes de la constitución de las nuevas Cortes el miércoles 23.",
-        "Detrás del calendario hay una lucha de poder. Los partidarios de adelantar el congreso acusan a sus rivales de esperar a que los ministros candidatos pierdan en mayo para debilitar al sector cercano a Sánchez. Los otros responden que las prisas solo buscan atar el partido antes de perder más poder. Mientras tanto, muchos alcaldes temen que una guerra interna les cueste votos en la campaña municipal.",
-        "Ningún nombre se impone todavía. Barones como Emiliano García-Page o Adrián Barbón tienen peso, pero el partido sabe que el próximo líder heredará una tarea difícil: reconstruir la izquierda desde la oposición."
+        "Son diecisiete elementos de nombre casi desconocido, pero sin ellos sería difícil fabricar muchos de los productos que mueven la economía actual. Las tierras raras se utilizan en la defensa, la energía y la tecnología, y China concentra cerca del 60 % de las reservas mundiales. Por eso, la Unión Europea busca ganar autonomía, y varias empresas han puesto la mirada en el subsuelo español.",
+        "El proyecto más avanzado se llama Orión y está en la provincia de Jaén. Ya cuenta con autorización para investigar una superficie de unos 228 kilómetros cuadrados. Detrás está la empresa australiana Osmond Resources, con la ingeniería española Técnicas Reunidas como socio tecnológico. La compañía calcula que necesitará unos 270 millones de euros de financiación.",
+        "No es el único. En Despeñaperros, entre Jaén y Ciudad Real, otra sociedad, vinculada a un grupo industrial de Castellón, quiere realizar 31 sondeos en tres años, con un presupuesto de unos cuatro millones. El Ministerio le denegó un permiso en junio, pero la empresa volvió a presentar la solicitud en julio con una superficie menor.",
+        "Las dudas, sin embargo, son numerosas. La zona se encuentra cerca de un parque natural, y la Junta de Andalucía ha pedido más información ambiental. En el Campo de Montiel, otro proyecto ha provocado un fuerte rechazo entre los vecinos. En Fuerteventura, tres iniciativas se abandonaron después de hacerse públicas en 2024.",
+        "España dispone de un plan de materias primas dotado con 414 millones de euros hasta 2030, aunque su ley de minas data de 1973. Además, ninguno de estos proyectos figura en la lista de iniciativas estratégicas que la Comisión Europea publicó en 2025. El reto será, por tanto, encontrar un equilibrio entre la independencia industrial y la protección del territorio. Mientras tanto, habrá que convencer a quienes viven encima del yacimiento."
       ],
       "vocab": [
         {
-          "mot": "la derrota",
-          "trad": "la défaite"
+          "mot": "las tierras raras",
+          "trad": "les terres rares"
         },
         {
-          "mot": "la gestora",
-          "trad": "la direction provisoire (d'un parti)"
+          "mot": "poner la mirada en",
+          "trad": "s'intéresser à, viser"
         },
         {
-          "mot": "las primarias",
-          "trad": "les primaires"
+          "mot": "el subsuelo",
+          "trad": "le sous-sol"
         },
         {
-          "mot": "pronunciarse",
-          "trad": "prendre position"
+          "mot": "el sondeo",
+          "trad": "le forage d'exploration (aussi : le sondage)"
         },
         {
-          "mot": "precipitado",
-          "trad": "hâtif, précipité"
+          "mot": "denegar un permiso",
+          "trad": "refuser une autorisation"
         },
         {
-          "mot": "adelantar",
-          "trad": "avancer (une date)"
+          "mot": "el rechazo",
+          "trad": "le rejet, l'opposition"
         },
         {
-          "mot": "atar el partido",
-          "trad": "verrouiller le parti"
+          "mot": "dotado con",
+          "trad": "doté de (un budget)"
         },
         {
-          "mot": "los barones",
-          "trad": "les poids lourds régionaux d'un parti"
+          "mot": "el yacimiento",
+          "trad": "le gisement"
         }
       ]
     }

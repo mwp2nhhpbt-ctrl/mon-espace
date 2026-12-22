@@ -1,283 +1,290 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Present perfect ou prétérit : « has signed » ou « signed » ?",
+      "type": "Vocabulaire thématique",
+      "titre": "Décrocher un stage en anglais : apply for, a cover letter, available from…",
       "explication": [
-        "En anglais, le passé composé français se traduit de **deux façons** selon le moment. C'est l'erreur la plus fréquente des francophones, surtout à l'oral et dans les e-mails professionnels.",
-        "**Prétérit (past simple)** : action terminée à un **moment précis du passé**, souvent avec un marqueur de temps (*yesterday, last week, in 2025, on Friday, two days ago*). *L3Harris **broke** ground **on Friday**. We **sent** the invoice **last week**.*",
-        "**Present perfect (have/has + participe passé)** : pas de date précise, on insiste sur le **résultat aujourd'hui** ou sur une période **qui continue** (*already, yet, just, ever, since, for, this year*). *L3Harris **has broken** ground on a new campus* (c'est l'info du jour). *We **have worked** with this client **since** 2024* (et ça continue).",
-        "Astuce : si tu peux répondre à « **quand exactement ?** », utilise le prétérit. Et attention : on ne dit jamais *~~I have sent it yesterday~~* : avec *yesterday*, c'est **I sent it yesterday**. Pour une durée qui dure encore, le français dit « depuis » + présent, l'anglais **have + participe** : *I have lived in Rennes for three years.*"
+        "Pour ta recherche de stage, commence par le bon mot : **un stage = an internship** (américain et international) ou **a work placement** (britannique). Le mot anglais *a stage* existe, mais il veut dire « une scène » ou « une étape ». Le stagiaire est **an intern** ou **a trainee**.",
+        "**Candidater** se dit **to apply** : *to apply **for** a position* (postuler à un poste), mais *to apply **to** a company* (postuler dans une entreprise). Tu envoies **an application** (une candidature) avec **a CV** (ou **a résumé** aux États-Unis) et **a cover letter** (une lettre de motivation).",
+        "**En entretien (a job interview)**, trois formules suffisent pour te présenter : *I'm **in my third year of** a degree in…* (je suis en 3e année de…), *I **was in charge of**…* (j'étais chargé de…), *I'm **available from** April* (je suis disponible à partir d'avril).",
+        "**Trois faux amis à éviter** : *une formation* = **a degree, a course, training** (pas *a formation*) ; *actuellement* = **currently** (*actually* veut dire « en fait ») ; *assister à une réunion* = **to attend a meeting** (*to assist* veut dire « aider »)."
       ],
       "exemples": [
         {
-          "vo": "The company has just opened a new factory in Virginia.",
-          "fr": "L'entreprise vient d'ouvrir une nouvelle usine en Virginie."
+          "vo": "I'm applying for the export assistant internship.",
+          "fr": "Je postule au stage d'assistant export."
         },
         {
-          "vo": "Congress didn't pass the defense bill last week.",
-          "fr": "Le Congrès n'a pas voté la loi sur la défense la semaine dernière."
+          "vo": "Please find attached my CV and cover letter.",
+          "fr": "Veuillez trouver ci-joint mon CV et ma lettre de motivation."
         },
         {
-          "vo": "Have you ever worked for an export company?",
-          "fr": "As-tu déjà travaillé pour une entreprise exportatrice ?"
+          "vo": "I'm currently in my third year of a degree in international trade.",
+          "fr": "Je suis actuellement en troisième année de licence de commerce international."
         },
         {
-          "vo": "We have been partners since 2023.",
-          "fr": "Nous sommes partenaires depuis 2023."
+          "vo": "I'm available from April for a period of three months.",
+          "fr": "Je suis disponible à partir d'avril pour une durée de trois mois."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "We ___ the contract last Monday.",
+          "question": "I would like to apply ___ the internship advertised on your website.",
           "choix": [
-            "have signed",
-            "signed",
-            "have sign"
+            "to",
+            "for",
+            "at"
           ],
           "reponse": 1,
-          "explication": "« Last Monday » est un moment précis et terminé : prétérit (signed)."
-        },
-        {
-          "type": "trou",
-          "phrase": "I ___ (already / send) the invoice, you should receive it soon.",
-          "reponse": [
-            "have already sent",
-            "'ve already sent",
-            "already sent"
-          ],
-          "explication": "« Already » + résultat aujourd'hui : present perfect (have already sent). « Already sent » est accepté en anglais américain."
+          "explication": "On postule à un poste ou à un stage : apply for. « Apply to » s'emploie avec l'entreprise (apply to a company)."
         },
         {
           "type": "qcm",
-          "question": "Comment traduire « Je travaille ici depuis deux ans » ?",
+          "question": "Comment dire « Je fais un stage dans une entreprise d'export » ?",
           "choix": [
-            "I work here since two years.",
-            "I have worked here for two years.",
-            "I worked here for two years."
+            "I'm doing a stage in an export company.",
+            "I'm doing an internship at an export company.",
+            "I'm doing a formation at an export company."
           ],
           "reponse": 1,
-          "explication": "Action commencée dans le passé et qui continue : present perfect + for (durée). « Since » s'emploie avec un point de départ (since 2024)."
+          "explication": "Un stage = an internship. « A stage » est une scène ou une étape."
         },
         {
           "type": "trou",
-          "phrase": "The Bucks ___ (pay) a $15 million fine two days ago.",
+          "phrase": "I'm available ___ April for three months.",
           "reponse": [
-            "paid"
+            "from",
+            "starting",
+            "starting from",
+            "as of"
           ],
-          "explication": "« Two days ago » = moment précis : prétérit. Pay est irrégulier : pay, paid, paid."
+          "explication": "« À partir de » + date : available from April."
         },
         {
           "type": "qcm",
-          "question": "___ you ever ___ to a trade fair?",
+          "question": "« Actually, I'm working in Rennes » veut dire…",
           "choix": [
-            "Did / go",
-            "Have / been",
-            "Have / went"
+            "Actuellement, je travaille à Rennes.",
+            "En fait, je travaille à Rennes.",
+            "Activement, je travaille à Rennes."
           ],
           "reponse": 1,
-          "explication": "« Ever » (au cours de ta vie, sans date) : present perfect. Pour une expérience, on dit souvent « have been to »."
+          "explication": "Faux ami : actually = en fait. Pour « actuellement », dis currently."
+        },
+        {
+          "type": "trou",
+          "phrase": "Last summer, I was in charge ___ customer orders.",
+          "reponse": [
+            "of"
+          ],
+          "explication": "« Être chargé de » = to be in charge of."
         },
         {
           "type": "ordre",
-          "fr": "Nous n'avons pas encore reçu le paiement",
+          "fr": "J'ai joint ma lettre de motivation à cet e-mail",
           "mots": [
-            "received",
-            "the",
-            "We",
-            "yet",
-            "haven't",
-            "payment"
+            "attached",
+            "this",
+            "I",
+            "letter",
+            "email",
+            "my",
+            "have",
+            "to",
+            "cover"
           ],
-          "reponse": "We haven't received the payment yet"
+          "reponse": "I have attached my cover letter to this email"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a fine",
-        "trad": "une amende",
-        "exemple": "The company had to pay a heavy fine for breaking the rules."
+        "mot": "a cover letter",
+        "trad": "une lettre de motivation",
+        "exemple": "Keep your cover letter short: one page is enough."
       },
       {
-        "mot": "to break ground",
-        "trad": "lancer les travaux d'un chantier",
-        "exemple": "The firm broke ground on its new warehouse in March."
+        "mot": "a hiring manager",
+        "trad": "un responsable du recrutement",
+        "exemple": "The hiring manager will call you back next week."
       },
       {
-        "mot": "a deadline",
-        "trad": "une date limite, une échéance",
-        "exemple": "The deadline for the tender is January 15."
+        "mot": "an asset",
+        "trad": "un atout",
+        "exemple": "Speaking Spanish is a real asset in international trade."
       },
       {
-        "mot": "a merger",
-        "trad": "une fusion (d'entreprises)",
-        "exemple": "The merger created the largest shipping group in Europe."
+        "mot": "a track record",
+        "trad": "des résultats passés, un bilan qui fait ses preuves",
+        "exemple": "She has a strong track record in sales."
       },
       {
-        "mot": "headcount",
-        "trad": "les effectifs, le nombre d'employés",
-        "exemple": "The new plant will increase our headcount by 350 people."
+        "mot": "to be willing to",
+        "trad": "être prêt à, être disposé à",
+        "exemple": "I'm willing to travel and learn on the job."
       }
     ],
     "oral": {
       "repeter": [
-        "We have just signed a new contract.",
-        "I sent the invoice last Friday.",
-        "Have you ever missed a deadline?"
+        "I'm applying for the internship in your export team.",
+        "Speaking Spanish is a real asset.",
+        "I'm available from April for three months."
       ],
-      "question": "What have you done this month to find your internship, and what did you do last week?",
-      "aide": "Commence au present perfect pour le bilan (This month, I have sent… I have applied…), puis passe au prétérit pour la semaine dernière (Last week, I called… I met…). Parle 45 secondes, lentement, et prononce bien le « -ed » : sent, called [kɔːld], applied [əˈplaɪd]."
+      "question": "Tell me about yourself: what do you study, what are you good at, and why do you want this internship?",
+      "aide": "C'est LA question d'ouverture d'un entretien. Fais 4 phrases : études (I'm in my third year of…), expérience (I was in charge of…), atout (… is a real asset), motivation (I'd like to join you because…). Parle 45 secondes, fais une pause après chaque idée, et accentue « INternship » sur la première syllabe."
     },
     "ecrit": {
-      "sujet": "Ton maître de stage te demande un point d'avancement en anglais sur une commande pour un client britannique. Écris un e-mail (80 à 100 mots) : ce qui est déjà fait (present perfect), ce que tu as fait à une date précise (prétérit) et la prochaine échéance.",
+      "sujet": "Une entreprise d'export irlandaise propose un stage de trois mois. Écris l'e-mail de candidature en anglais (80 à 100 mots) : le poste visé, tes études, un atout concret et tes disponibilités.",
       "mots_imposes": [
-        "already",
-        "last week",
-        "a deadline"
+        "apply for",
+        "an asset",
+        "available from"
       ],
-      "conseils": "Structure : Hi …, I'm writing to update you on… / We have already… / Last week, I… / The next deadline is… / Kind regards. Vérifie chaque verbe : y a-t-il une date précise ? Si oui, prétérit."
+      "conseils": "Structure : Dear Ms/Mr…, I am writing to apply for… / I am currently in my third year of… / My… is a real asset because… / I am available from… / Please find attached my CV and cover letter. / Kind regards. Donne un exemple précis plutôt que « I am motivated »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Pretérito perfecto ou indefinido : « he firmado » ou « firmé » ?",
+      "type": "Vocabulaire thématique",
+      "titre": "Conseguir unas prácticas : la candidatura, el puesto, incorporarse…",
       "explication": [
-        "En espagnol aussi, le passé composé français a **deux équivalents**. Tu les connais sûrement, mais la nuance est clé à l'écrit pro et en traduction LEA.",
-        "**Pretérito indefinido** (*firmé, enviaste, ganó*) : action terminée dans une **période terminée**, souvent avec un marqueur : *ayer, la semana pasada, en 2025, el 29 de noviembre, hace dos días*. *El PSOE **perdió** las elecciones **el 29 de noviembre**.*",
-        "**Pretérito perfecto** (*he firmado, has enviado, ha ganado*) : action dans une **période qui n'est pas finie** (*hoy, esta semana, este año, todavía, ya, nunca, alguna vez*) ou liée au présent. *Esta semana **hemos cerrado** dos contratos. ¿**Has trabajado** alguna vez en el extranjero?*",
-        "**Attention** : en Espagne on suit cette règle ; en Amérique latine et aux Canaries, on emploie beaucoup plus l'indefinido (*Hoy firmé el contrato*). Les deux sont corrects, mais pour un client espagnol, garde la norme péninsulaire. Et retiens les irréguliers fréquents : *hacer → hecho / hice*, *poner → puesto / puse*, *decir → dicho / dije*."
+        "En espagnol, **un stage = las prácticas**, presque toujours au **pluriel** : *hacer **unas prácticas** en una empresa*, *buscar **prácticas***. Le stagiaire est **el becario / la becaria** (courant) ou **el estudiante en prácticas** (plus neutre dans un e-mail). *El estage* s'entend parfois, mais évite-le.",
+        "**Candidater** : *presentar una **candidatura*** ou *solicitar un **puesto***. Sous l'influence de l'anglais, on entend *aplicar a un puesto*, surtout en Amérique latine ; en Espagne, préfère **solicitar** ou **presentarse a**. Tu envoies **el currículum** et **la carta de presentación** (la lettre de motivation).",
+        "**Pour parler de ton parcours** : *estoy **cursando** tercero de…* (je suis en 3e année de…), *me **encargaba de**…* (j'étais chargé de…), ***desempeñar** un cargo* (occuper une fonction), ***incorporarse** a un equipo* (rejoindre une équipe).",
+        "**Pièges pour un francophone** : *el cargo* (la fonction) n'est pas *la carga* (le chargement) ; *la plaza* est la place à pourvoir ; *contestar* veut dire « répondre », pas « contester ». Et dans un e-mail formel, garde **usted / ustedes** du début à la fin."
       ],
       "exemples": [
         {
-          "vo": "Este año la empresa ha aumentado sus exportaciones un 12 %.",
-          "fr": "Cette année, l'entreprise a augmenté ses exportations de 12 %."
+          "vo": "Me gustaría presentar mi candidatura para las prácticas en el departamento de exportación.",
+          "fr": "J'aimerais présenter ma candidature pour le stage au service export."
         },
         {
-          "vo": "El año pasado abrimos una sucursal en Lima.",
-          "fr": "L'année dernière, nous avons ouvert une filiale à Lima."
+          "vo": "Le adjunto mi currículum y mi carta de presentación.",
+          "fr": "Je vous joins mon CV et ma lettre de motivation."
         },
         {
-          "vo": "Todavía no hemos recibido el pago.",
-          "fr": "Nous n'avons toujours pas reçu le paiement."
+          "vo": "Podría incorporarme a su equipo a partir de abril.",
+          "fr": "Je pourrais rejoindre votre équipe à partir d'avril."
         },
         {
-          "vo": "Ayer el cliente nos dijo que aceptaba la oferta.",
-          "fr": "Hier, le client nous a dit qu'il acceptait l'offre."
+          "vo": "En mi último trabajo me encargaba de atender a los clientes.",
+          "fr": "Dans mon dernier emploi, j'étais chargé de m'occuper des clients."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "La semana pasada ___ el contrato con el proveedor.",
+          "question": "Comment dire « Je cherche un stage » ?",
           "choix": [
-            "hemos firmado",
-            "firmamos",
-            "firmábamos"
+            "Busco un estadio.",
+            "Busco unas prácticas.",
+            "Busco una formación."
           ],
           "reponse": 1,
-          "explication": "« La semana pasada » est une période terminée : indefinido (firmamos)."
+          "explication": "Un stage = unas prácticas (au pluriel). « Un estadio » est un stade."
         },
         {
           "type": "trou",
-          "phrase": "Esta mañana ___ (enviar, yo) la factura al cliente.",
+          "phrase": "Me gustaría incorporarme ___ su equipo en abril.",
           "reponse": [
-            "he enviado"
+            "a"
           ],
-          "explication": "« Esta mañana » appartient à aujourd'hui, période non terminée : pretérito perfecto (he enviado)."
+          "explication": "On dit incorporarse a : incorporarse a un equipo, a una empresa."
         },
         {
           "type": "qcm",
-          "question": "Quel participe passé est correct ?",
+          "question": "En Espagne, quelle phrase est la plus soignée dans un e-mail ?",
           "choix": [
-            "He hacido el informe.",
-            "He hecho el informe.",
-            "He hizo el informe."
+            "Quiero aplicar al puesto.",
+            "Deseo solicitar el puesto.",
+            "Quiero postular por la carga."
           ],
           "reponse": 1,
-          "explication": "Hacer a un participe irrégulier : hecho. Hizo est l'indefinido (él hizo)."
+          "explication": "« Solicitar un puesto » est la formule soignée. « Aplicar a » est un calque de l'anglais, et « la carga » est un chargement."
         },
         {
           "type": "trou",
-          "phrase": "En 2025 la empresa ___ (vender) más de un millón de unidades.",
+          "phrase": "En la tienda me ___ (encargarse, imperfecto, yo) de los pedidos.",
           "reponse": [
-            "vendió"
+            "encargaba"
           ],
-          "explication": "Année terminée : indefinido, 3e personne (vendió, avec tilde)."
+          "explication": "Une tâche habituelle dans le passé s'exprime à l'imparfait : me encargaba de."
         },
         {
           "type": "qcm",
-          "question": "¿___ alguna vez en una feria comercial?",
+          "question": "« La empresa todavía no ha contestado » veut dire…",
           "choix": [
-            "Estuviste",
-            "Has estado",
-            "Estabas"
+            "L'entreprise n'a pas encore contesté.",
+            "L'entreprise n'a pas encore répondu.",
+            "L'entreprise n'a pas encore confirmé."
           ],
           "reponse": 1,
-          "explication": "« Alguna vez » (expérience, sans date) appelle le pretérito perfecto en Espagne : has estado."
+          "explication": "Faux ami : contestar = répondre. « Contester » se dit impugnar ou cuestionar."
         },
         {
           "type": "ordre",
-          "fr": "Nous n'avons pas encore reçu la commande",
+          "fr": "Je vous joins ma lettre de motivation et mon CV",
           "mots": [
-            "pedido",
-            "no",
-            "Todavía",
-            "recibido",
-            "el",
-            "hemos"
+            "carta",
+            "currículum",
+            "Le",
+            "presentación",
+            "mi",
+            "y",
+            "adjunto",
+            "de",
+            "mi"
           ],
-          "reponse": "Todavía no hemos recibido el pedido"
+          "reponse": "Le adjunto mi carta de presentación y mi currículum"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la multa",
-        "trad": "l'amende",
-        "exemple": "La empresa tuvo que pagar una multa de quince millones."
+        "mot": "la carta de presentación",
+        "trad": "la lettre de motivation",
+        "exemple": "Adapte la carta de presentación a cada empresa."
       },
       {
-        "mot": "la plantilla",
-        "trad": "le personnel, les effectifs",
-        "exemple": "La nueva fábrica ampliará la plantilla con 350 empleados."
+        "mot": "la candidatura",
+        "trad": "la candidature",
+        "exemple": "Hemos recibido su candidatura y la estamos estudiando."
       },
       {
-        "mot": "la fusión",
-        "trad": "la fusion (d'entreprises)",
-        "exemple": "La fusión de los dos bancos creó el mayor grupo del país."
+        "mot": "incorporarse",
+        "trad": "rejoindre (une entreprise), prendre son poste",
+        "exemple": "La nueva becaria se incorporará el lunes."
       },
       {
-        "mot": "el accionista",
-        "trad": "l'actionnaire",
-        "exemple": "Los accionistas aprobaron el plan de expansión."
+        "mot": "desempeñar",
+        "trad": "exercer, occuper (une fonction)",
+        "exemple": "Desempeñó el cargo de directora comercial durante diez años."
       },
       {
-        "mot": "la puesta en marcha",
-        "trad": "le lancement, la mise en service",
-        "exemple": "La puesta en marcha de la planta está prevista para 2027."
+        "mot": "la disponibilidad",
+        "trad": "la disponibilité",
+        "exemple": "Indique su disponibilidad en el correo."
       }
     ],
     "oral": {
       "repeter": [
-        "Esta semana hemos cerrado dos contratos.",
-        "El año pasado abrimos una sucursal en México.",
-        "Todavía no hemos recibido el pago."
+        "Me gustaría presentar mi candidatura para las prácticas.",
+        "Podría incorporarme a su equipo a partir de abril.",
+        "Me encargaba de atender a los clientes."
       ],
-      "question": "¿Qué has hecho este mes para encontrar tus prácticas y qué hiciste la semana pasada?",
-      "aide": "Fais le bilan au pretérito perfecto (Este mes he enviado… he hablado con…), puis raconte la semaine dernière à l'indefinido (La semana pasada llamé… fui…). Parle 45 secondes et appuie bien l'accent des formes en -ó : envió, llamó."
+      "question": "Háblame de ti: ¿qué estudias, qué experiencia tienes y por qué te interesan estas prácticas?",
+      "aide": "L'espagnol est ton point fort : vise la fluidité et le registre pro. Enchaîne études (estoy cursando…), expérience (me encargaba de…), motivation (me interesa porque…). Parle une minute, et prononce bien la jota de « trabajo » et le « ñ » de « desempeñar »."
     },
     "ecrit": {
-      "sujet": "Tu fais un point hebdomadaire en espagnol pour un client de Madrid sur sa commande. Écris un message (80 à 100 mots) : ce que vous avez déjà fait cette semaine, ce qui s'est passé à une date précise, et la prochaine étape.",
+      "sujet": "Une entreprise de Valence qui exporte des produits alimentaires cherche un stagiaire. Écris l'e-mail de candidature en espagnol (80 à 100 mots) : le poste visé, tes études, une expérience concrète et tes disponibilités.",
       "mots_imposes": [
-        "ya",
-        "ayer",
-        "la puesta en marcha"
+        "la candidatura",
+        "incorporarse",
+        "la disponibilidad"
       ],
-      "conseils": "Structure : Estimado/a…, Le escribo para informarle de… / Esta semana ya hemos… / Ayer el transportista… / La próxima etapa será… / Un cordial saludo. Pour chaque verbe, demande-toi si la période est terminée."
+      "conseils": "Structure : Estimado/a Sr./Sra.…: / Me dirijo a usted para presentar mi candidatura… / Actualmente estoy cursando… / En… me encargaba de… / Podría incorporarme… / Quedo a su disposición para una entrevista. / Un cordial saludo. Garde « usted » partout."
     }
   }
 }

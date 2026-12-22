@@ -1,203 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-15",
-      "en": {
-        "titre": "Payer et se faire payer à l'international : invoice, wire transfer, letter of credit…",
-        "mots": [
-          {
-            "mot": "an invoice",
-            "trad": "une facture",
-            "exemple": "We will send you the invoice as soon as the goods are shipped."
-          },
-          {
-            "mot": "a wire transfer",
-            "trad": "un virement bancaire",
-            "exemple": "The customer paid by wire transfer this morning."
-          },
-          {
-            "mot": "a down payment",
-            "trad": "un acompte",
-            "exemple": "A 30% down payment is required with every order."
-          },
-          {
-            "mot": "a letter of credit",
-            "trad": "une lettre de crédit, un crédit documentaire",
-            "exemple": "For new clients abroad, we only accept payment by letter of credit."
-          },
-          {
-            "mot": "overdue",
-            "trad": "en retard (de paiement), impayé",
-            "exemple": "Three invoices are overdue, so we must send a reminder."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment dit-on « une facture » en anglais ?",
-            "choix": [
-              "a bill of lading",
-              "an invoice",
-              "a receipt"
-            ],
-            "reponse": 1,
-            "explication": "An invoice = une facture. A receipt = un reçu (déjà vu), a bill of lading = un connaissement (document de transport maritime)."
-          },
-          {
-            "type": "trou",
-            "phrase": "We require a 30% ___ (acompte) before production starts.",
-            "reponse": [
-              "down payment",
-              "deposit"
-            ],
-            "explication": "A down payment (ou a deposit) = un acompte versé avant la livraison."
-          },
-          {
-            "type": "qcm",
-            "question": "« Cette facture est impayée depuis un mois. »",
-            "choix": [
-              "This invoice is one month overdue.",
-              "This invoice is one month overpaid.",
-              "This invoice is one month overtime."
-            ],
-            "reponse": 0,
-            "explication": "Overdue = en retard (de paiement). Overpaid = trop payé, overtime = heures sup."
-          },
-          {
-            "type": "trou",
-            "phrase": "Could you please ___ (régler) the invoice by Friday?",
-            "reponse": [
-              "settle",
-              "pay"
-            ],
-            "explication": "To settle an invoice = régler une facture (plus professionnel que « to pay »)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quel document permet à la banque de l'acheteur de garantir le paiement à l'export ?",
-            "choix": [
-              "a wire transfer",
-              "a letter of credit",
-              "a purchase order"
-            ],
-            "reponse": 1,
-            "explication": "A letter of credit (crédit documentaire) sécurise le paiement. A purchase order = un bon de commande."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le paiement sera effectué par virement",
-            "mots": [
-              "transfer",
-              "will",
-              "The",
-              "made",
-              "payment",
-              "by",
-              "be",
-              "wire"
-            ],
-            "reponse": "The payment will be made by wire transfer"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Cobrar y pagar en el comercio exterior : la factura, la transferencia, el anticipo…",
-        "mots": [
-          {
-            "mot": "la factura",
-            "trad": "la facture",
-            "exemple": "Le enviaremos la factura en cuanto salga la mercancía."
-          },
-          {
-            "mot": "la transferencia bancaria",
-            "trad": "le virement bancaire",
-            "exemple": "El cliente ha pagado por transferencia bancaria esta mañana."
-          },
-          {
-            "mot": "el anticipo",
-            "trad": "l'acompte",
-            "exemple": "Exigimos un anticipo del 30 % en todos los pedidos."
-          },
-          {
-            "mot": "la carta de crédito",
-            "trad": "la lettre de crédit, le crédit documentaire",
-            "exemple": "Con los clientes nuevos solo aceptamos el pago mediante carta de crédito."
-          },
-          {
-            "mot": "el impago",
-            "trad": "l'impayé, le défaut de paiement",
-            "exemple": "Los impagos ponen en peligro la tesorería de muchas pymes."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Nous n'avons pas encore encaissé la facture. »",
-            "choix": [
-              "Todavía no hemos pagado la factura.",
-              "Todavía no hemos cobrado la factura.",
-              "Todavía no hemos cargado la factura."
-            ],
-            "reponse": 1,
-            "explication": "Cobrar = encaisser (côté vendeur). Pagar = payer (côté acheteur)."
-          },
-          {
-            "type": "trou",
-            "phrase": "Pedimos un ___ (acompte) del 30 % antes de empezar la producción.",
-            "reponse": [
-              "anticipo",
-              "adelanto"
-            ],
-            "explication": "El anticipo (ou el adelanto) = l'acompte."
-          },
-          {
-            "type": "qcm",
-            "question": "Un client qui paie systématiquement en retard est…",
-            "choix": [
-              "un cliente moroso",
-              "un cliente vencido",
-              "un cliente caducado"
-            ],
-            "reponse": 0,
-            "explication": "Moroso = mauvais payeur. Vencido s'emploie pour la facture (échue), pas pour la personne."
-          },
-          {
-            "type": "trou",
-            "phrase": "El ___ (montant) total de la factura es de 4.500 euros.",
-            "reponse": [
-              "importe"
-            ],
-            "explication": "El importe = le montant (d'une facture, d'un paiement)."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment dit-on « la date d'échéance » ?",
-            "choix": [
-              "la fecha de caducidad",
-              "la fecha de vencimiento",
-              "la fecha de entrega"
-            ],
-            "reponse": 1,
-            "explication": "La fecha de vencimiento = date d'échéance d'un paiement. Caducidad = date d'expiration (carte, produit), entrega = livraison."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le paiement se fera par virement bancaire",
-            "mots": [
-              "bancaria",
-              "El",
-              "por",
-              "se",
-              "transferencia",
-              "pago",
-              "hará"
-            ],
-            "reponse": "El pago se hará por transferencia bancaria"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-16",
       "en": {
         "titre": "Un mot, deux accents : an EXport / to exPORT, an INcrease / to inCREASE",
@@ -1366,6 +1169,206 @@
               "hemos"
             ],
             "reponse": "Todavía no hemos recibido el pedido"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "en": {
+        "titre": "Décrocher un stage en anglais : apply for, a cover letter, available from…",
+        "mots": [
+          {
+            "mot": "a cover letter",
+            "trad": "une lettre de motivation",
+            "exemple": "Keep your cover letter short: one page is enough."
+          },
+          {
+            "mot": "a hiring manager",
+            "trad": "un responsable du recrutement",
+            "exemple": "The hiring manager will call you back next week."
+          },
+          {
+            "mot": "an asset",
+            "trad": "un atout",
+            "exemple": "Speaking Spanish is a real asset in international trade."
+          },
+          {
+            "mot": "a track record",
+            "trad": "des résultats passés, un bilan qui fait ses preuves",
+            "exemple": "She has a strong track record in sales."
+          },
+          {
+            "mot": "to be willing to",
+            "trad": "être prêt à, être disposé à",
+            "exemple": "I'm willing to travel and learn on the job."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "I would like to apply ___ the internship advertised on your website.",
+            "choix": [
+              "to",
+              "for",
+              "at"
+            ],
+            "reponse": 1,
+            "explication": "On postule à un poste ou à un stage : apply for. « Apply to » s'emploie avec l'entreprise (apply to a company)."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment dire « Je fais un stage dans une entreprise d'export » ?",
+            "choix": [
+              "I'm doing a stage in an export company.",
+              "I'm doing an internship at an export company.",
+              "I'm doing a formation at an export company."
+            ],
+            "reponse": 1,
+            "explication": "Un stage = an internship. « A stage » est une scène ou une étape."
+          },
+          {
+            "type": "trou",
+            "phrase": "I'm available ___ April for three months.",
+            "reponse": [
+              "from",
+              "starting",
+              "starting from",
+              "as of"
+            ],
+            "explication": "« À partir de » + date : available from April."
+          },
+          {
+            "type": "qcm",
+            "question": "« Actually, I'm working in Rennes » veut dire…",
+            "choix": [
+              "Actuellement, je travaille à Rennes.",
+              "En fait, je travaille à Rennes.",
+              "Activement, je travaille à Rennes."
+            ],
+            "reponse": 1,
+            "explication": "Faux ami : actually = en fait. Pour « actuellement », dis currently."
+          },
+          {
+            "type": "trou",
+            "phrase": "Last summer, I was in charge ___ customer orders.",
+            "reponse": [
+              "of"
+            ],
+            "explication": "« Être chargé de » = to be in charge of."
+          },
+          {
+            "type": "ordre",
+            "fr": "J'ai joint ma lettre de motivation à cet e-mail",
+            "mots": [
+              "attached",
+              "this",
+              "I",
+              "letter",
+              "email",
+              "my",
+              "have",
+              "to",
+              "cover"
+            ],
+            "reponse": "I have attached my cover letter to this email"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Conseguir unas prácticas : la candidatura, el puesto, incorporarse…",
+        "mots": [
+          {
+            "mot": "la carta de presentación",
+            "trad": "la lettre de motivation",
+            "exemple": "Adapte la carta de presentación a cada empresa."
+          },
+          {
+            "mot": "la candidatura",
+            "trad": "la candidature",
+            "exemple": "Hemos recibido su candidatura y la estamos estudiando."
+          },
+          {
+            "mot": "incorporarse",
+            "trad": "rejoindre (une entreprise), prendre son poste",
+            "exemple": "La nueva becaria se incorporará el lunes."
+          },
+          {
+            "mot": "desempeñar",
+            "trad": "exercer, occuper (une fonction)",
+            "exemple": "Desempeñó el cargo de directora comercial durante diez años."
+          },
+          {
+            "mot": "la disponibilidad",
+            "trad": "la disponibilité",
+            "exemple": "Indique su disponibilidad en el correo."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Comment dire « Je cherche un stage » ?",
+            "choix": [
+              "Busco un estadio.",
+              "Busco unas prácticas.",
+              "Busco una formación."
+            ],
+            "reponse": 1,
+            "explication": "Un stage = unas prácticas (au pluriel). « Un estadio » est un stade."
+          },
+          {
+            "type": "trou",
+            "phrase": "Me gustaría incorporarme ___ su equipo en abril.",
+            "reponse": [
+              "a"
+            ],
+            "explication": "On dit incorporarse a : incorporarse a un equipo, a una empresa."
+          },
+          {
+            "type": "qcm",
+            "question": "En Espagne, quelle phrase est la plus soignée dans un e-mail ?",
+            "choix": [
+              "Quiero aplicar al puesto.",
+              "Deseo solicitar el puesto.",
+              "Quiero postular por la carga."
+            ],
+            "reponse": 1,
+            "explication": "« Solicitar un puesto » est la formule soignée. « Aplicar a » est un calque de l'anglais, et « la carga » est un chargement."
+          },
+          {
+            "type": "trou",
+            "phrase": "En la tienda me ___ (encargarse, imperfecto, yo) de los pedidos.",
+            "reponse": [
+              "encargaba"
+            ],
+            "explication": "Une tâche habituelle dans le passé s'exprime à l'imparfait : me encargaba de."
+          },
+          {
+            "type": "qcm",
+            "question": "« La empresa todavía no ha contestado » veut dire…",
+            "choix": [
+              "L'entreprise n'a pas encore contesté.",
+              "L'entreprise n'a pas encore répondu.",
+              "L'entreprise n'a pas encore confirmé."
+            ],
+            "reponse": 1,
+            "explication": "Faux ami : contestar = répondre. « Contester » se dit impugnar ou cuestionar."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je vous joins ma lettre de motivation et mon CV",
+            "mots": [
+              "carta",
+              "currículum",
+              "Le",
+              "presentación",
+              "mi",
+              "y",
+              "adjunto",
+              "de",
+              "mi"
+            ],
+            "reponse": "Le adjunto mi carta de presentación y mi currículum"
           }
         ]
       }
