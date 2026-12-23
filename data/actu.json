@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-22",
-  "synthese": "En Espagne, la droite et l'extrême droite signent leur premier accord depuis les élections : le PP présidera les deux chambres du Parlement, pendant que le gouvernement sortant gracie l'ex-procureur général. En France, Marine Le Pen reste en tête des sondages pour 2027, mais la bataille pour la deuxième place se resserre. La tension avec Moscou monte : le renseignement américain soupçonne la Russie d'avoir saboté une usine d'explosifs en Serbie, et Vladimir Poutine relève encore la taille de son armée. Le réarmement continue ailleurs, du Japon au Vietnam, alors qu'aux États-Unis le Sénat bloque la grande loi sur la défense. En football, Manchester United passera Noël à la dernière place de Premier League.",
+  "date": "2026-12-23",
+  "synthese": "En France, les budgets 2027 sont définitivement adoptés, avec un déficit encore prévu à 5 % du PIB. En Espagne, le PP et Vox prennent la tête du Parlement ce mercredi, mais leur accord pour gouverner n'est pas encore conclu. Le commerce mondial résiste bien aux droits de douane : les marchandises changent surtout de route. Côté sécurité, le Pentagone affirme que la Chine a tiré un missile depuis l'espace, pendant que l'Allemagne achète 75 chars de plus et que des régions russes coupent les aides aux familles de soldats tués. Et en Espagne, le Gordo de Noël fait pleuvoir environ 808 millions d'euros sur la petite ville d'Aranda de Duero.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,218 +27,219 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : Le Pen en tête, Lisnard se rapproche de Mélenchon",
-      "resume": "À quatre mois du premier tour, la moyenne des sondages calculée le 18 décembre donne Marine Le Pen à 32,5 %, devant Jean-Luc Mélenchon (18,5 %) et David Lisnard (15,8 %). Rien n'est joué : les sondages ne sont pas des prévisions, et la candidature de Marine Le Pen dépend encore d'une décision de la Cour de cassation.",
+      "titre": "France : les budgets 2027 définitivement adoptés",
+      "resume": "Le gouvernement Lecornu a utilisé le 49.3 et survécu aux dernières motions de censure le 18 décembre. L'objectif est de ramener le déficit public à 5 % du PIB, avec le gel des APL et la fin de la réduction d'impôt pour frais de scolarité (183 € par étudiant) ; le Conseil constitutionnel doit encore se prononcer.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon/",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : premier accord entre le PP et Vox pour diriger le Parlement",
-      "resume": "La droite (PP) présidera le Congrès et le Sénat, et l'extrême droite (Vox) obtiendra des postes à la direction des deux chambres, qui s'installent mercredi. C'est leur premier accord depuis les élections du 29 novembre, mais le pacte pour gouverner n'est pas prêt : la nouvelle date limite est le 30 décembre.",
+      "titre": "Espagne : Cayetana Álvarez de Toledo choisie pour présider le Congrès",
+      "resume": "Le chef du PP, Alberto Núñez Feijóo, a désigné cette députée connue pour ses positions tranchées ; elle doit être élue ce mercredi avec les voix de Vox. L'accord pour gouverner n'est toujours pas conclu, et Vox prévient qu'il pourrait ne pas l'être avant les consultations avec le roi.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+      "url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le gouvernement sortant gracie l'ex-procureur général",
-      "resume": "Álvaro García Ortiz avait été condamné pour la fuite d'un document sur les délits fiscaux du compagnon d'alors d'Isabel Díaz Ayuso, la présidente de la région de Madrid. La grâce partielle réduit son interdiction d'exercer mais n'efface pas la condamnation ; la droite y voit un mépris de la justice.",
+      "titre": "Espagne : la « priorité nationale » suspendue dans la région de Valence",
+      "resume": "Le Tribunal constitutionnel examine le recours du gouvernement contre une loi régionale votée par le PP et Vox, ce qui suspend automatiquement les articles contestés. Elle limitait notamment l'accès au logement et aux aides sociales ; c'est un test pour les idées que Vox veut appliquer à tout le pays.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
+      "url": "https://www.eldiario.es/comunitat-valenciana/tribunal-consitucional-paraliza-prioridad-nacional-aprobada-pp-vox-comunitat-valenciana_1_13753655.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Terres rares : l'Espagne attire de nouveaux projets miniers",
-      "resume": "Grandes fortunes, groupe australien et ingénierie espagnole s'intéressent à ces métaux indispensables à la défense, à l'énergie et à la tech. L'enjeu est de moins dépendre de la Chine, qui détient environ 60 % des réserves mondiales, mais les risques pour l'environnement inquiètent sur place.",
+      "titre": "Fonds européens : l'Espagne proche de son dernier gros chèque",
+      "resume": "Bruxelles a validé en partie la dernière demande de l'Espagne au titre du plan de relance, soit 25,9 milliards d'euros avant réductions. Une partie sera perdue, car certaines réformes promises n'ont pas été faites, comme la hausse de la taxe sur le diesel.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/grandes-fortunas-empresa-australiana-ibex-nuevos-proyectos-tierras-raras-espana_1_13743352.html",
+      "url": "https://www.eldiario.es/economia/comision-europea-oficial-ultimo-pago-25-900-millones-euros-fondos-next-gen-espana_1_13753307.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Serbie : les États-Unis soupçonnent la Russie d'avoir saboté une usine d'explosifs",
-      "resume": "L'explosion de l'usine Prva Iskra, le 12 décembre, a fait 16 morts et plus de 1 700 blessés. Selon le New York Times, le renseignement américain l'attribue au GRU russe ; ce n'est pas confirmé officiellement, mais l'usine comptait dans l'approvisionnement de l'Ukraine en munitions.",
+      "titre": "Commerce maritime : les échanges augmentent malgré les tensions",
+      "resume": "Le commerce mondial de biens progresserait d'environ 7 % en 2026, malgré les droits de douane et les attaques de navires. Les taxes détournent les flux plus qu'elles ne les arrêtent : les produits passent par des pays comme le Vietnam ou le Mexique, et la Chine pèse 37 % des exportations par conteneur.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/le-commerce-maritime-est-en-train-dexploser/"
     },
     {
       "rubrique": "geo",
-      "titre": "Poutine relève encore la taille de l'armée russe",
-      "resume": "Un décret du 18 décembre fixe le plafond à 1 552 700 militaires, soit 53 % de plus qu'avant l'invasion de l'Ukraine en 2022. C'est un objectif et non un effectif réel : le recrutement ralentit et sert surtout à remplacer les pertes au front.",
+      "titre": "Russie : des régions coupent les aides aux familles de soldats tués",
+      "resume": "Plus d'un quart des régions russes réduisent les aides aux vétérans et à leurs proches, selon une analyse du Moscow Times. Leur budget pour ces aides baisserait d'environ 17 % en 2027 ; les versements de l'État fédéral, eux, ne changent pas.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/21/poutine-veut-recruter-plus-dun-demi-million-de-soldats-supplementaires/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/22/face-aux-difficultes-de-leconomie-russe-le-regime-de-poutine-coupe-les-indemnites-des-soldats-morts-au-front/"
     },
     {
       "rubrique": "geo",
-      "titre": "Le Japon accélère son réarmement",
-      "resume": "Tokyo prévoit environ 383 milliards d'euros pour sa défense entre 2027 et 2031, soit 54 % de plus que sur la période précédente, et envisage pour la première fois des sous-marins à propulsion nucléaire. Le pays s'inquiète de la Chine, de la Corée du Nord et des incertitudes sur l'allié américain.",
+      "titre": "Le Groenland veut tirer profit de la présence militaire",
+      "resume": "Depuis l'accord de septembre avec Washington et Copenhague, l'île attend deux nouvelles bases américaines et espère des contrats pour ses entreprises. Le but est de moins dépendre des aides danoises, mais le manque de main-d'œuvre et de logements pourrait limiter les bénéfices.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Amérique latine : la réélection de Lula freine la vague de droite",
+      "resume": "Au Brésil, Lula a remporté le second tour le 25 octobre et entamera un quatrième mandat en janvier. Sa victoire interrompt une série de succès de la droite et de l'extrême droite, notamment en Colombie, au Pérou et au Honduras.",
       "source": "IRIS",
-      "url": "https://www.iris-france.org/defense-japonaise-le-tournant-strategique-du-gouvernement-takaichi/"
+      "url": "https://www.iris-france.org/lannee-2026-en-amerique-latine-nouveau-cycle-economique-et-persistances-des-confrontations-politiques/"
     },
     {
       "rubrique": "defense",
-      "titre": "États-Unis : le Sénat bloque la grande loi sur la défense",
-      "resume": "Le texte, qui porte sur 1 150 milliards de dollars, a obtenu 56 voix sur les 60 nécessaires et devrait passer au prochain Congrès, dominé par les démocrates. Ce serait la première année sans loi de ce type depuis 65 ans, sur fond de colère contre la guerre en Iran.",
+      "titre": "Espace : la Chine aurait tiré un missile depuis un satellite",
+      "resume": "Selon le Pentagone, un satellite chinois a effectué ce tir en octobre, une capacité que les États-Unis n'ont pas encore démontrée. Pékin n'a pas reconnu l'essai et se dit opposé aux armes dans l'espace ; Washington prépare un test similaire pour 2027.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+      "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Missiles hypersoniques : l'Europe choisit le projet mené par MBDA",
-      "resume": "Le Fonds européen de la défense accorde 100 millions d'euros au projet HYDIS et à son intercepteur Aquila, préféré à un consortium germano-espagnol. Un premier vol est visé d'ici la fin de la décennie, pour combler une vraie lacune de la défense antimissile européenne.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/laventure-europeenne-continue-pour-hydis-et-aquila/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le Vietnam veut dépendre moins des armes russes",
-      "resume": "Hanoï développe sa propre industrie et achète aux États-Unis trois avions de transport C-130J pour 650 millions de dollars. Changer de fournisseur reste compliqué : le matériel occidental coûte plus cher et demande une nouvelle logistique.",
+      "titre": "L'Allemagne commande 75 chars Leopard 2 A8 de plus",
+      "resume": "Le total atteint 198 exemplaires, pour une nouvelle commande estimée à un peu moins de 2 milliards d'euros. Berlin veut agrandir sa flotte et remplacer les chars donnés à l'Ukraine ; la brigade allemande en Lituanie sera servie en premier.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Premier League : Chelsea chute encore à domicile",
-      "resume": "Aston Villa s'est imposé 2-0 lundi soir grâce à un doublé d'Alysson, malgré l'expulsion de João Gomes en seconde période. Avec cette septième défaite en championnat, Chelsea passera Noël à la 10e place.",
+      "titre": "Manchester United pense à Ivan Toney pour se sauver",
+      "resume": "Dernier de Premier League, le club étudie l'arrivée en janvier de l'attaquant d'Al Ahli, auteur de 24 buts en 23 matchs cette saison. Rien n'est lancé : d'autres joueurs sont prioritaires et son salaire serait un gros obstacle.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+      "url": "https://www.skysports.com/football/news/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester United dernier de Premier League à Noël",
-      "resume": "Battu 3-2 à Arsenal dimanche, le club de Mauricio Pochettino n'a que 11 points en 16 matchs. Les réceptions de Nottingham Forest (27 décembre) et de Sunderland (30 décembre) sont déjà décisives pour le maintien.",
+      "titre": "Mercato anglais : ce que préparent Arsenal et Chelsea",
+      "resume": "Le marché ouvre le 1er janvier et ferme le 1er février. Arsenal cherche du renfort sur le côté gauche de l'attaque, tandis que Chelsea vise surtout l'été, même si Xabi Alonso aimerait un défenseur central.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester City attend le verdict de son appel",
-      "resume": "Reconnu coupable en septembre d'avoir enfreint les règles financières de la Premier League, le club conteste la décision et nie toute faute. La réponse est attendue vers le 20 janvier ; en cas d'échec, une autre audience fixera la sanction.",
+      "titre": "Foot féminin : Sam Kerr revient à Chelsea",
+      "resume": "L'attaquante australienne de 33 ans quitte Gotham FC et signe pour trois ans et demi, quelques mois après son départ. Avec 116 buts, elle est la co-meilleure buteuse de l'histoire du club, actuel leader du championnat anglais.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+      "url": "https://www.skysports.com/football/news/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Tirs chez Rihanna et A$AP Rocky : l'accusée aurait interrogé ChatGPT",
-      "resume": "Selon un enquêteur, la femme accusée d'avoir tiré sur leur maison en mars avait demandé l'adresse de la chanteuse au chatbot, qui aurait refusé de donner l'adresse exacte. Elle plaide non coupable ; l'affaire relance le débat sur l'usage de l'IA et la sécurité des célébrités.",
+      "titre": "50 Cent gracié pour ses condamnations de 1994",
+      "resume": "La gouverneure de New York, Kathy Hochul, a accordé sa clémence à 15 personnes, dont le rappeur, condamné à 19 ans dans des affaires de drogue. Il explique que ce casier compliquait encore ses voyages, ses affaires et ses actions caritatives.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/rihanna-asap-rocky-home-shooter-chatgpt-address/",
+      "url": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Corée du Sud : une nouvelle génération bouscule le rap",
-      "resume": "Loin des concours télévisés et de la K-pop, des artistes comme YONGCHOO ou baehyuni mélangent les genres et s'engagent politiquement. Le reportage montre aussi la place grandissante des rappeuses dans une scène devenue très commerciale.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/articles/rap-coreen-nouvelle-generation-2026/"
+      "titre": "Amaia remplit le Palau Sant Jordi de Barcelone",
+      "resume": "La chanteuse espagnole a terminé sa tournée le 20 décembre devant environ 15 000 personnes, avec Judeline et Alizzz en invités. Mondo Sonoro lui donne 9/10 et la place parmi les meilleures artistes du pays.",
+      "source": "Mondo Sonoro",
+      "url": "https://www.mondosonoro.com/criticas/conciertos-musica/amaia-concierto-barcelona-palau-sant-jordi/",
+      "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "defense",
+      "rubrique": "geo",
       "source": "Rédigé d'après Defense News",
-      "titre": "Vietnam shops around for new weapons suppliers",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
+      "titre": "Greenland hopes soldiers will bring business",
+      "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
       "texte": [
-        "For decades, Vietnam bought most of its military equipment from a single source: first the Soviet Union, then Russia. That habit is now slowly changing. As it modernizes its armed forces, Hanoi is building more weapons at home and opening the door to Western suppliers.",
-        "The shift was on display at VIDEX 2026, a defense trade show held in the Vietnamese capital from December 10 to 13. About 370 companies attended, including 280 from abroad. Local firms, led by the army-owned group Viettel, presented hundreds of products, from a coastal missile system to a long-range drone shown in public for the first time.",
-        "Washington is also gaining ground. On December 14, the two countries concluded a deal for three C-130J transport aircraft worth $650 million, the largest American military sale to Vietnam so far. Even so, Hanoi remains cautious. Its purchases from the United States cover training, transport and surveillance, not frontline combat equipment.",
-        "Switching suppliers is not as simple as signing a new contract. According to Carlyle Thayer, an expert on the region, Vietnam must set up new maintenance networks, deal with stricter legal requirements and make systems from different vendors work together. Western equipment also tends to be more expensive, whereas Moscow used to offer flexible financing, including countertrade, in which goods are used as payment.",
-        "Money is available, however. The defense budget for 2027 will rise by 12.5% to about $13.7 billion, the third largest in Southeast Asia. For now, Vietnam is not a major arms exporter, although Viettel signed two training contracts with Indonesia and the Philippines during the show. Its priority is to find partners willing to share technology, so that one day it can rely less on everyone else."
+        "For most of this year, Greenland was worried about losing control of its future. Now it is trying to make money from the soldiers who came to protect it. The island's leaders want the growing Danish and American military presence to become a new pillar of an economy that still depends on fishing and on grants from Denmark.",
+        "The change follows a security deal signed in September by the United States, Denmark and Greenland. It ended a crisis caused by President Trump's repeated threats to take over the territory. Washington may build two new bases, and it has promised to award contracts to local firms whenever possible. Denmark, for its part, has pledged $6 billion for Arctic defence.",
+        "Some companies are already feeling the benefits. Arctic Import, a supplier with about 40 employees on the island, says its deliveries to the military have doubled in a year. In early December, around 100 local businesses attended a meeting in Nuuk to learn how to become suppliers to the armed forces.",
+        "However, the island has only about 57,000 inhabitants, and turning soldiers into growth will not be easy. Workers are scarce, and so are housing and hotel rooms. In February, the Danish military even had to charter a ship to accommodate its extra troops. The head of Greenland's Economic Council warns that much of the work could go to foreign labour, which would limit the spillover for local people.",
+        "Prime Minister Jens-Frederik Nielsen believes that small firms should join forces to compete for larger contracts. Business leaders point to Guam, a Pacific island where the military and tourism drive the economy. The long-term goal is clear: Greenland wants to stand on its own feet, and perhaps one day become independent."
       ],
       "vocab": [
         {
-          "mot": "to shop around",
-          "trad": "comparer les offres, faire jouer la concurrence"
+          "mot": "a grant",
+          "trad": "une subvention"
         },
         {
-          "mot": "a trade show",
-          "trad": "un salon professionnel"
+          "mot": "to take over",
+          "trad": "prendre le contrôle de"
         },
         {
-          "mot": "to gain ground",
-          "trad": "gagner du terrain"
+          "mot": "to award a contract",
+          "trad": "attribuer un contrat"
         },
         {
-          "mot": "a requirement",
-          "trad": "une exigence, une obligation"
+          "mot": "to pledge",
+          "trad": "promettre, s'engager à verser"
         },
         {
-          "mot": "a vendor",
-          "trad": "un fournisseur, un vendeur"
+          "mot": "scarce",
+          "trad": "rare, en quantité insuffisante"
         },
         {
-          "mot": "whereas",
-          "trad": "alors que, tandis que"
+          "mot": "to charter a ship",
+          "trad": "affréter un navire"
         },
         {
-          "mot": "countertrade",
-          "trad": "le commerce de compensation (payer en marchandises)"
+          "mot": "the spillover",
+          "trad": "les retombées"
         },
         {
-          "mot": "to rely on",
-          "trad": "dépendre de, compter sur"
+          "mot": "to stand on one's own feet",
+          "trad": "se débrouiller seul, être autonome"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Manchester City face an anxious wait over financial case",
-      "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+      "rubrique": "rap",
+      "source": "Rédigé d'après XXL",
+      "titre": "50 Cent wins a pardon, three decades later",
+      "url": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
       "texte": [
-        "Manchester City will have to wait until the new year to learn whether they have saved their reputation. The hearing of their appeal against a damaging ruling on the club's finances has now ended in London, and a decision is expected by January 20.",
-        "In September, an independent commission found the club guilty of breaking the Premier League's financial rules. It concluded that City had inflated their revenues by £830 million through sponsorship agreements that it described as a sham. In the commission's view, these deals allowed the owners to put more money into the team than the rules permit.",
-        "City deny any wrongdoing. They argue that the sponsorship payments were allowed because they genuinely promoted Abu Dhabi, and that the commission was wrong to reject evidence from there. The club lodged its appeal on October 1, and the hearing opened on December 14 before a panel of three people. No new evidence or witnesses were permitted.",
-        "Manager Enzo Maresca has said in public that he expects to win. Outside the club, the mood is different. Sky Sports reports that most legal experts believe City will find it very difficult to overturn the decision.",
-        "What happens next depends on the panel. If the appeal succeeds, the club could finally put the affair behind it. If it fails, the case will return to the original commission, which will hold a separate hearing to decide on a penalty. Either side could then challenge that penalty too.",
-        "The stakes go far beyond one club. The case is a test of whether a league can enforce its own rules against one of its richest and most powerful members. For supporters, rivals and sponsors alike, January promises to be a long month."
+        "More than thirty years after his arrest, 50 Cent has finally cleared one of the oldest shadows over his career. On Tuesday, New York Governor Kathy Hochul granted clemency to fifteen people, and the rapper, whose real name is Curtis Jackson, was on the list.",
+        "The case dates back to 1994, long before the hit records and the television shows. Jackson, then a teenager, pleaded guilty to two drug offences and was sentenced to three to nine years in prison. Instead of serving the full term, he chose a strict military-style programme, known as a boot camp, where he reportedly spent six months.",
+        "According to the governor's office, the people selected had stayed out of trouble for a significant period, shown remorse and given something back to their communities. Hochul also says she wants to make the clemency process fairer and more transparent, a commitment she made when she took office.",
+        "In a message on Instagram, the artist thanked her and said that mistakes made decades ago do not define the man he is today. He explained that his criminal record was more than a bad memory. It still created barriers when he wanted to travel abroad, do business or carry out charity work. He insisted that he had not asked for special treatment, only for a fair review of his application.",
+        "The rapper says the decision will help him expand his foundation, G-Unity, which supports young people in underserved neighbourhoods. His story also raises a wider question. A conviction at nineteen can follow a person for life, closing doors to jobs and travel. Few people have the fame of 50 Cent, but many former offenders are hoping for the same second chance."
       ],
       "vocab": [
         {
-          "mot": "a hearing",
-          "trad": "une audience (au tribunal)"
+          "mot": "to grant clemency",
+          "trad": "accorder la clémence, gracier"
         },
         {
-          "mot": "a ruling",
-          "trad": "une décision de justice"
+          "mot": "to plead guilty",
+          "trad": "plaider coupable"
         },
         {
-          "mot": "to inflate revenues",
-          "trad": "gonfler les recettes"
+          "mot": "an offence",
+          "trad": "une infraction, un délit"
         },
         {
-          "mot": "a sham",
-          "trad": "une imposture, un trompe-l'œil"
+          "mot": "remorse",
+          "trad": "le remords"
         },
         {
-          "mot": "wrongdoing",
-          "trad": "une faute, un acte répréhensible"
+          "mot": "a criminal record",
+          "trad": "un casier judiciaire"
         },
         {
-          "mot": "to lodge an appeal",
-          "trad": "faire appel, déposer un recours"
+          "mot": "to carry out",
+          "trad": "mener, réaliser"
         },
         {
-          "mot": "to overturn a decision",
-          "trad": "annuler une décision"
+          "mot": "underserved",
+          "trad": "défavorisé, mal desservi"
         },
         {
-          "mot": "the stakes",
-          "trad": "les enjeux"
+          "mot": "a conviction",
+          "trad": "une condamnation (faux ami !)"
         }
       ]
     },
@@ -246,47 +247,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "La carrera por las tierras raras llega a España",
-      "url": "https://www.eldiario.es/economia/grandes-fortunas-empresa-australiana-ibex-nuevos-proyectos-tierras-raras-espana_1_13743352.html",
+      "titre": "El Gordo hace millonaria a la clase trabajadora de Aranda",
+      "url": "https://www.eldiario.es/castilla-y-leon/sociedad/11-076-gordo-navidad-200-series-aranda-808-millones_1_13753203.html",
       "texte": [
-        "Son diecisiete elementos de nombre casi desconocido, pero sin ellos sería difícil fabricar muchos de los productos que mueven la economía actual. Las tierras raras se utilizan en la defensa, la energía y la tecnología, y China concentra cerca del 60 % de las reservas mundiales. Por eso, la Unión Europea busca ganar autonomía, y varias empresas han puesto la mirada en el subsuelo español.",
-        "El proyecto más avanzado se llama Orión y está en la provincia de Jaén. Ya cuenta con autorización para investigar una superficie de unos 228 kilómetros cuadrados. Detrás está la empresa australiana Osmond Resources, con la ingeniería española Técnicas Reunidas como socio tecnológico. La compañía calcula que necesitará unos 270 millones de euros de financiación.",
-        "No es el único. En Despeñaperros, entre Jaén y Ciudad Real, otra sociedad, vinculada a un grupo industrial de Castellón, quiere realizar 31 sondeos en tres años, con un presupuesto de unos cuatro millones. El Ministerio le denegó un permiso en junio, pero la empresa volvió a presentar la solicitud en julio con una superficie menor.",
-        "Las dudas, sin embargo, son numerosas. La zona se encuentra cerca de un parque natural, y la Junta de Andalucía ha pedido más información ambiental. En el Campo de Montiel, otro proyecto ha provocado un fuerte rechazo entre los vecinos. En Fuerteventura, tres iniciativas se abandonaron después de hacerse públicas en 2024.",
-        "España dispone de un plan de materias primas dotado con 414 millones de euros hasta 2030, aunque su ley de minas data de 1973. Además, ninguno de estos proyectos figura en la lista de iniciativas estratégicas que la Comisión Europea publicó en 2025. El reto será, por tanto, encontrar un equilibrio entre la independencia industrial y la protección del territorio. Mientras tanto, habrá que convencer a quienes viven encima del yacimiento."
+        "Aranda de Duero, en la provincia de Burgos, tardará mucho en olvidar el 22 de diciembre de 2026. Poco antes de las once y media de la mañana, los niños del colegio de San Ildefonso cantaron en el Teatro Real de Madrid el número 11.076, el Gordo de la Lotería de Navidad. Casi todas las series premiadas, 202 de 205, se habían vendido en esta localidad castellana.",
+        "Las cifras marean. Cada décimo está premiado con 400.000 euros, lo que supone unos 808 millones para los compradores de Aranda. Una parte importante corresponde al sindicato USO, que había repartido cerca de 1.450 décimos, sobre todo entre los trabajadores de la fábrica de Michelin. Es una vieja costumbre: cada año, los sindicatos de la planta eligen un número y lo ofrecen a sus afiliados.",
+        "Entre los afortunados está Sergio, un vecino que ya había ganado el segundo premio en 2012. Cuenta que por la calle solo se veían sonrisas. Su primer capricho será modesto: un buen chuletón para compartir con su hijo. Después piensa pagar algunos gastos pendientes y administrar el resto con cabeza.",
+        "Hacienda también celebra el sorteo. Los primeros 40.000 euros de cada décimo están exentos, pero el resto tributa al 20 %. Así, quien tenga un décimo del Gordo pagará 72.000 euros y se quedará con 328.000. Los premios de hasta 2.000 euros se cobran en cualquier administración de lotería; los mayores, en un banco autorizado.",
+        "Más allá del dinero, el sorteo sigue siendo un rito colectivo que marca el inicio de la Navidad en España. Muchos compran el número de la empresa por miedo a ser los únicos que se queden sin premio. Este año repartía 2.870 millones de euros, 98 más que en 2025. A la mayoría, como siempre, le quedará el consuelo de la salud."
       ],
       "vocab": [
         {
-          "mot": "las tierras raras",
-          "trad": "les terres rares"
+          "mot": "el décimo",
+          "trad": "le dixième (billet de loterie)"
         },
         {
-          "mot": "poner la mirada en",
-          "trad": "s'intéresser à, viser"
+          "mot": "marear",
+          "trad": "donner le tournis"
         },
         {
-          "mot": "el subsuelo",
-          "trad": "le sous-sol"
+          "mot": "el sindicato",
+          "trad": "le syndicat"
         },
         {
-          "mot": "el sondeo",
-          "trad": "le forage d'exploration (aussi : le sondage)"
+          "mot": "el capricho",
+          "trad": "la petite folie, l'envie"
         },
         {
-          "mot": "denegar un permiso",
-          "trad": "refuser une autorisation"
+          "mot": "el chuletón",
+          "trad": "la côte de bœuf"
         },
         {
-          "mot": "el rechazo",
-          "trad": "le rejet, l'opposition"
+          "mot": "Hacienda",
+          "trad": "le fisc, l'administration fiscale"
         },
         {
-          "mot": "dotado con",
-          "trad": "doté de (un budget)"
+          "mot": "tributar",
+          "trad": "être imposé, payer des impôts"
         },
         {
-          "mot": "el yacimiento",
-          "trad": "le gisement"
+          "mot": "el consuelo",
+          "trad": "la consolation"
         }
       ]
     }

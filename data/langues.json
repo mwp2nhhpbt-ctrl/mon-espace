@@ -1,290 +1,284 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "en": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Décrocher un stage en anglais : apply for, a cover letter, available from…",
+      "type": "Orthographe et prononciation",
+      "titre": "Dire les chiffres sans se tromper : thirteen ou thirty, 1,250 ou 1.25 ?",
       "explication": [
-        "Pour ta recherche de stage, commence par le bon mot : **un stage = an internship** (américain et international) ou **a work placement** (britannique). Le mot anglais *a stage* existe, mais il veut dire « une scène » ou « une étape ». Le stagiaire est **an intern** ou **a trainee**.",
-        "**Candidater** se dit **to apply** : *to apply **for** a position* (postuler à un poste), mais *to apply **to** a company* (postuler dans une entreprise). Tu envoies **an application** (une candidature) avec **a CV** (ou **a résumé** aux États-Unis) et **a cover letter** (une lettre de motivation).",
-        "**En entretien (a job interview)**, trois formules suffisent pour te présenter : *I'm **in my third year of** a degree in…* (je suis en 3e année de…), *I **was in charge of**…* (j'étais chargé de…), *I'm **available from** April* (je suis disponible à partir d'avril).",
-        "**Trois faux amis à éviter** : *une formation* = **a degree, a course, training** (pas *a formation*) ; *actuellement* = **currently** (*actually* veut dire « en fait ») ; *assister à une réunion* = **to attend a meeting** (*to assist* veut dire « aider »)."
+        "En commerce, confondre **13** et **30** peut coûter cher. La différence s'entend surtout à l'accent tonique : **thirTEEN**, **fourTEEN**, **fifTEEN** (fin longue et accentuée), mais **THIRty**, **FORty**, **FIFty** (début accentué, fin courte). En cas de doute, demande : *Is that one-three or three-zero?*",
+        "**Le « th » de three, thirteen, thirty, thousand** : place le bout de la langue entre les dents et souffle, sans faire vibrer la gorge. Attention à *three* : si tu dis « tree », on entend « arbre ».",
+        "**À l'écrit, tout est inversé par rapport au français** : la **virgule** sépare les milliers (*1,250* = mille deux cent cinquante) et le **point** marque les décimales (*1.25* = un virgule vingt-cinq, qui se lit *one **point** two five*).",
+        "**Trois pièges d'orthographe** : *four, fourteen*, mais **forty** (sans u) ; *five*, mais **fifteen, fifty** ; et pas de -s à *hundred, thousand, million* après un nombre : **two hundred** units, **three million** euros."
       ],
       "exemples": [
         {
-          "vo": "I'm applying for the export assistant internship.",
-          "fr": "Je postule au stage d'assistant export."
+          "vo": "The unit price is thirteen euros, not thirty.",
+          "fr": "Le prix unitaire est de treize euros, pas trente."
         },
         {
-          "vo": "Please find attached my CV and cover letter.",
-          "fr": "Veuillez trouver ci-joint mon CV et ma lettre de motivation."
+          "vo": "We ordered one thousand two hundred and fifty units.",
+          "fr": "Nous avons commandé mille deux cent cinquante unités."
         },
         {
-          "vo": "I'm currently in my third year of a degree in international trade.",
-          "fr": "Je suis actuellement en troisième année de licence de commerce international."
+          "vo": "Sales rose by two point five percent.",
+          "fr": "Les ventes ont augmenté de deux virgule cinq pour cent."
         },
         {
-          "vo": "I'm available from April for a period of three months.",
-          "fr": "Je suis disponible à partir d'avril pour une durée de trois mois."
+          "vo": "Sorry, is that one-five or five-zero?",
+          "fr": "Pardon, c'est quinze ou cinquante ?"
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "I would like to apply ___ the internship advertised on your website.",
+          "question": "Ton client accentue la fin du mot : « fifTEEN boxes ». Combien de cartons veut-il ?",
           "choix": [
-            "to",
-            "for",
-            "at"
+            "50",
+            "15",
+            "5"
           ],
           "reponse": 1,
-          "explication": "On postule à un poste ou à un stage : apply for. « Apply to » s'emploie avec l'entreprise (apply to a company)."
+          "explication": "Accent sur la fin = -teen, donc 15. Pour 50, on dit FIFty, avec l'accent au début."
         },
         {
           "type": "qcm",
-          "question": "Comment dire « Je fais un stage dans une entreprise d'export » ?",
+          "question": "Comment lit-on « €2.5 million » ?",
           "choix": [
-            "I'm doing a stage in an export company.",
-            "I'm doing an internship at an export company.",
-            "I'm doing a formation at an export company."
+            "two comma five millions euros",
+            "two point five million euros",
+            "two point five millions of euros"
           ],
           "reponse": 1,
-          "explication": "Un stage = an internship. « A stage » est une scène ou une étape."
+          "explication": "Le point décimal se dit « point », et million ne prend pas de -s après un nombre."
         },
         {
           "type": "trou",
-          "phrase": "I'm available ___ April for three months.",
+          "phrase": "The invoice is for ___ (40, en lettres) dollars.",
           "reponse": [
-            "from",
-            "starting",
-            "starting from",
-            "as of"
+            "forty"
           ],
-          "explication": "« À partir de » + date : available from April."
+          "explication": "Forty s'écrit sans u, contrairement à four et fourteen."
         },
         {
           "type": "qcm",
-          "question": "« Actually, I'm working in Rennes » veut dire…",
+          "question": "Sur un devis américain, tu lis « 3,500 units ». Cela veut dire…",
           "choix": [
-            "Actuellement, je travaille à Rennes.",
-            "En fait, je travaille à Rennes.",
-            "Activement, je travaille à Rennes."
+            "3 unités et demie",
+            "3 500 unités",
+            "35 000 unités"
           ],
           "reponse": 1,
-          "explication": "Faux ami : actually = en fait. Pour « actuellement », dis currently."
+          "explication": "En anglais, la virgule sépare les milliers : three thousand five hundred units."
         },
         {
           "type": "trou",
-          "phrase": "Last summer, I was in charge ___ customer orders.",
+          "phrase": "We shipped three ___ (100, en lettres) units last week.",
           "reponse": [
-            "of"
+            "hundred"
           ],
-          "explication": "« Être chargé de » = to be in charge of."
+          "explication": "Après un nombre précis, hundred reste invariable : three hundred."
         },
         {
           "type": "ordre",
-          "fr": "J'ai joint ma lettre de motivation à cet e-mail",
+          "fr": "Pouvez-vous confirmer que le prix est de treize euros",
           "mots": [
-            "attached",
-            "this",
-            "I",
-            "letter",
-            "email",
-            "my",
-            "have",
-            "to",
-            "cover"
+            "price",
+            "Can",
+            "thirteen",
+            "you",
+            "the",
+            "is",
+            "confirm",
+            "euros",
+            "that"
           ],
-          "reponse": "I have attached my cover letter to this email"
+          "reponse": "Can you confirm that the price is thirteen euros"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a cover letter",
-        "trad": "une lettre de motivation",
-        "exemple": "Keep your cover letter short: one page is enough."
+        "mot": "a surcharge",
+        "trad": "un supplément, une majoration",
+        "exemple": "There is a surcharge of fifteen percent for express delivery."
       },
       {
-        "mot": "a hiring manager",
-        "trad": "un responsable du recrutement",
-        "exemple": "The hiring manager will call you back next week."
+        "mot": "VAT",
+        "trad": "la TVA (value added tax)",
+        "exemple": "All our prices are shown without VAT."
       },
       {
-        "mot": "an asset",
-        "trad": "un atout",
-        "exemple": "Speaking Spanish is a real asset in international trade."
+        "mot": "to double-check",
+        "trad": "revérifier",
+        "exemple": "Please double-check the figures before you send the quote."
       },
       {
-        "mot": "a track record",
-        "trad": "des résultats passés, un bilan qui fait ses preuves",
-        "exemple": "She has a strong track record in sales."
+        "mot": "a typo",
+        "trad": "une faute de frappe",
+        "exemple": "There was a typo in the price: it should be 13, not 30."
       },
       {
-        "mot": "to be willing to",
-        "trad": "être prêt à, être disposé à",
-        "exemple": "I'm willing to travel and learn on the job."
+        "mot": "to round up",
+        "trad": "arrondir au chiffre supérieur",
+        "exemple": "Let's round up the total to two thousand euros."
       }
     ],
     "oral": {
       "repeter": [
-        "I'm applying for the internship in your export team.",
-        "Speaking Spanish is a real asset.",
-        "I'm available from April for three months."
+        "The price is thirteen euros, not thirty.",
+        "Is that one-five or five-zero?",
+        "Let me double-check the figures."
       ],
-      "question": "Tell me about yourself: what do you study, what are you good at, and why do you want this internship?",
-      "aide": "C'est LA question d'ouverture d'un entretien. Fais 4 phrases : études (I'm in my third year of…), expérience (I was in charge of…), atout (… is a real asset), motivation (I'd like to join you because…). Parle 45 secondes, fais une pause après chaque idée, et accentue « INternship » sur la première syllabe."
+      "question": "A client calls you to order 1,250 units at €13.50 each, with delivery in 30 days. Can you repeat the order back and check every figure?",
+      "aide": "Répète toujours les chiffres au téléphone, c'est un réflexe de pro. Commence par « Let me read that back to you », lis 1,250 (one thousand two hundred and fifty) puis €13.50 (thirteen euros fifty). Exagère l'accent : thirTEEN, THIRty. Termine par « Is that correct? »."
     },
     "ecrit": {
-      "sujet": "Une entreprise d'export irlandaise propose un stage de trois mois. Écris l'e-mail de candidature en anglais (80 à 100 mots) : le poste visé, tes études, un atout concret et tes disponibilités.",
+      "sujet": "Tu as repéré une erreur sur la facture d'un fournisseur anglais : il a écrit 30 € par unité au lieu de 13 €. Écris-lui un e-mail poli en anglais (80 à 100 mots) : l'erreur, le bon montant et la correction demandée.",
       "mots_imposes": [
-        "apply for",
-        "an asset",
-        "available from"
+        "a typo",
+        "double-check",
+        "VAT"
       ],
-      "conseils": "Structure : Dear Ms/Mr…, I am writing to apply for… / I am currently in my third year of… / My… is a real asset because… / I am available from… / Please find attached my CV and cover letter. / Kind regards. Donne un exemple précis plutôt que « I am motivated »."
+      "conseils": "Structure : Dear…, / Thank you for your invoice. / I think there is a typo in… / The unit price should be… instead of… / Could you please double-check… and send us a corrected invoice? / Kind regards. Écris les nombres à l'anglaise : 1,250 pour mille deux cent cinquante."
     }
   },
   "es": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Conseguir unas prácticas : la candidatura, el puesto, incorporarse…",
+      "type": "Orthographe et prononciation",
+      "titre": "Mismo sonido, otra letra : pagar → pagué, recoger → recojo, buscar → busqué",
       "explication": [
-        "En espagnol, **un stage = las prácticas**, presque toujours au **pluriel** : *hacer **unas prácticas** en una empresa*, *buscar **prácticas***. Le stagiaire est **el becario / la becaria** (courant) ou **el estudiante en prácticas** (plus neutre dans un e-mail). *El estage* s'entend parfois, mais évite-le.",
-        "**Candidater** : *presentar una **candidatura*** ou *solicitar un **puesto***. Sous l'influence de l'anglais, on entend *aplicar a un puesto*, surtout en Amérique latine ; en Espagne, préfère **solicitar** ou **presentarse a**. Tu envoies **el currículum** et **la carta de presentación** (la lettre de motivation).",
-        "**Pour parler de ton parcours** : *estoy **cursando** tercero de…* (je suis en 3e année de…), *me **encargaba de**…* (j'étais chargé de…), ***desempeñar** un cargo* (occuper une fonction), ***incorporarse** a un equipo* (rejoindre une équipe).",
-        "**Pièges pour un francophone** : *el cargo* (la fonction) n'est pas *la carga* (le chargement) ; *la plaza* est la place à pourvoir ; *contestar* veut dire « répondre », pas « contester ». Et dans un e-mail formel, garde **usted / ustedes** du début à la fin."
+        "Certains verbes réguliers changent de lettre **pour garder le même son**. Ce n'est pas une irrégularité, c'est une règle d'orthographe, et même les bons niveaux l'oublient à l'écrit.",
+        "**Devant un e** (passé simple à *yo* et tout le subjonctif présent) : **-gar → gu** (*pagar → pagué, pague*), **-car → qu** (*buscar → busqué, busque*), **-zar → c** (*empezar → empecé, empiece*). Le **u** de *pagué* et de *busqué* ne se prononce pas.",
+        "**Devant un o ou un a** : **-ger / -gir → j** (*recoger → recojo, recoja* ; *exigir → exijo, exija*). Sans ce changement, *recogo* se lirait avec le g de « gare ». Le son à garder est la **jota**, raclée au fond de la gorge.",
+        "**Au passé simple, seul *yo* change** : *pagué*, mais *pagaste, pagó, pagaron*. Au **subjonctif présent**, toutes les personnes changent : *pague, pagues, pague, paguemos, paguéis, paguen*. Pense à la tilde : *pagué* (j'ai payé) n'est pas *pague* (payez)."
       ],
       "exemples": [
         {
-          "vo": "Me gustaría presentar mi candidatura para las prácticas en el departamento de exportación.",
-          "fr": "J'aimerais présenter ma candidature pour le stage au service export."
+          "vo": "Ayer pagué la factura del transportista.",
+          "fr": "Hier, j'ai payé la facture du transporteur."
         },
         {
-          "vo": "Le adjunto mi currículum y mi carta de presentación.",
-          "fr": "Je vous joins mon CV et ma lettre de motivation."
+          "vo": "Recojo el paquete a las cinco.",
+          "fr": "Je récupère le colis à cinq heures."
         },
         {
-          "vo": "Podría incorporarme a su equipo a partir de abril.",
-          "fr": "Je pourrais rejoindre votre équipe à partir d'avril."
+          "vo": "Busqué otro proveedor, pero no encontré ninguno.",
+          "fr": "J'ai cherché un autre fournisseur, mais je n'en ai trouvé aucun."
         },
         {
-          "vo": "En mi último trabajo me encargaba de atender a los clientes.",
-          "fr": "Dans mon dernier emploi, j'étais chargé de m'occuper des clients."
+          "vo": "Le ruego que me entregue la mercancía cuando llegue.",
+          "fr": "Je vous prie de me remettre la marchandise quand elle arrivera."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment dire « Je cherche un stage » ?",
+          "question": "Comment écrit-on « j'ai payé » au passé simple ?",
           "choix": [
-            "Busco un estadio.",
-            "Busco unas prácticas.",
-            "Busco una formación."
+            "pagé",
+            "pagué",
+            "pagüé"
           ],
           "reponse": 1,
-          "explication": "Un stage = unas prácticas (au pluriel). « Un estadio » est un stade."
+          "explication": "Il faut un u muet pour garder le son g devant e : pagué. « Pagé » se lirait avec une jota."
         },
         {
           "type": "trou",
-          "phrase": "Me gustaría incorporarme ___ su equipo en abril.",
+          "phrase": "Ayer ___ (empezar, indefinido, yo) las prácticas en Sevilla.",
           "reponse": [
-            "a"
+            "empecé"
           ],
-          "explication": "On dit incorporarse a : incorporarse a un equipo, a una empresa."
+          "explication": "Devant e, le z devient c : empecé, avec une tilde sur la dernière syllabe."
         },
         {
           "type": "qcm",
-          "question": "En Espagne, quelle phrase est la plus soignée dans un e-mail ?",
+          "question": "Quelle phrase est bien orthographiée ?",
           "choix": [
-            "Quiero aplicar al puesto.",
-            "Deseo solicitar el puesto.",
-            "Quiero postular por la carga."
+            "Exigo una respuesta hoy.",
+            "Exijo una respuesta hoy.",
+            "Exiguo una respuesta hoy."
           ],
           "reponse": 1,
-          "explication": "« Solicitar un puesto » est la formule soignée. « Aplicar a » est un calque de l'anglais, et « la carga » est un chargement."
+          "explication": "Verbes en -gir : g devient j devant o. Exigir → exijo."
         },
         {
           "type": "trou",
-          "phrase": "En la tienda me ___ (encargarse, imperfecto, yo) de los pedidos.",
+          "phrase": "Espero que el cliente ___ (pagar, subjuntivo) antes del viernes.",
           "reponse": [
-            "encargaba"
+            "pague"
           ],
-          "explication": "Une tâche habituelle dans le passé s'exprime à l'imparfait : me encargaba de."
+          "explication": "Espero que + subjonctif, et g devient gu devant e : pague, sans tilde."
         },
         {
           "type": "qcm",
-          "question": "« La empresa todavía no ha contestado » veut dire…",
+          "question": "« Buscar » au passé simple : quelle série est correcte ?",
           "choix": [
-            "L'entreprise n'a pas encore contesté.",
-            "L'entreprise n'a pas encore répondu.",
-            "L'entreprise n'a pas encore confirmé."
+            "busqué, buscaste, buscó",
+            "busqué, busquaste, busquó",
+            "buscé, buscaste, buscó"
           ],
-          "reponse": 1,
-          "explication": "Faux ami : contestar = répondre. « Contester » se dit impugnar ou cuestionar."
+          "reponse": 0,
+          "explication": "Seul « yo » change, car c'est la seule terminaison en e."
         },
         {
           "type": "ordre",
-          "fr": "Je vous joins ma lettre de motivation et mon CV",
+          "fr": "Je veux que vous récupériez le colis demain",
           "mots": [
-            "carta",
-            "currículum",
-            "Le",
-            "presentación",
-            "mi",
-            "y",
-            "adjunto",
-            "de",
-            "mi"
+            "paquete",
+            "Quiero",
+            "mañana",
+            "recoja",
+            "el",
+            "que"
           ],
-          "reponse": "Le adjunto mi carta de presentación y mi currículum"
+          "reponse": "Quiero que recoja el paquete mañana"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la carta de presentación",
-        "trad": "la lettre de motivation",
-        "exemple": "Adapte la carta de presentación a cada empresa."
+        "mot": "el recargo",
+        "trad": "le supplément, la majoration",
+        "exemple": "La entrega urgente lleva un recargo del quince por ciento."
       },
       {
-        "mot": "la candidatura",
-        "trad": "la candidature",
-        "exemple": "Hemos recibido su candidatura y la estamos estudiando."
+        "mot": "el IVA",
+        "trad": "la TVA",
+        "exemple": "Los precios del catálogo no incluyen el IVA."
       },
       {
-        "mot": "incorporarse",
-        "trad": "rejoindre (une entreprise), prendre son poste",
-        "exemple": "La nueva becaria se incorporará el lunes."
+        "mot": "el importe",
+        "trad": "le montant",
+        "exemple": "Compruebe el importe antes de firmar."
       },
       {
-        "mot": "desempeñar",
-        "trad": "exercer, occuper (une fonction)",
-        "exemple": "Desempeñó el cargo de directora comercial durante diez años."
+        "mot": "la errata",
+        "trad": "la faute de frappe, la coquille",
+        "exemple": "Hay una errata en el precio: son 13 euros, no 30."
       },
       {
-        "mot": "la disponibilidad",
-        "trad": "la disponibilité",
-        "exemple": "Indique su disponibilidad en el correo."
+        "mot": "redondear",
+        "trad": "arrondir",
+        "exemple": "Podemos redondear el total a dos mil euros."
       }
     ],
     "oral": {
       "repeter": [
-        "Me gustaría presentar mi candidatura para las prácticas.",
-        "Podría incorporarme a su equipo a partir de abril.",
-        "Me encargaba de atender a los clientes."
+        "Ayer pagué el importe con el IVA incluido.",
+        "Busqué la errata y la corregí.",
+        "Exijo una respuesta antes del viernes."
       ],
-      "question": "Háblame de ti: ¿qué estudias, qué experiencia tienes y por qué te interesan estas prácticas?",
-      "aide": "L'espagnol est ton point fort : vise la fluidité et le registre pro. Enchaîne études (estoy cursando…), expérience (me encargaba de…), motivation (me interesa porque…). Parle une minute, et prononce bien la jota de « trabajo » et le « ñ » de « desempeñar »."
+      "question": "Cuenta un problema que resolviste en el trabajo o en los estudios: ¿qué buscaste, a quién llamaste y cómo terminó?",
+      "aide": "Raconte au passé simple avec au moins quatre verbes à « yo » : busqué, llamé, expliqué, empecé. Appuie bien sur la dernière syllabe, sinon « busqué » devient « busque ». Parle une minute et soigne la jota de « trabajo »."
     },
     "ecrit": {
-      "sujet": "Une entreprise de Valence qui exporte des produits alimentaires cherche un stagiaire. Écris l'e-mail de candidature en espagnol (80 à 100 mots) : le poste visé, tes études, une expérience concrète et tes disponibilités.",
+      "sujet": "Un fournisseur mexicain t'a facturé deux fois le même supplément. Écris-lui un e-mail en espagnol (80 à 100 mots) : ce que tu as payé, l'erreur constatée et ce que tu demandes.",
       "mots_imposes": [
-        "la candidatura",
-        "incorporarse",
-        "la disponibilidad"
+        "el importe",
+        "el recargo",
+        "la errata"
       ],
-      "conseils": "Structure : Estimado/a Sr./Sra.…: / Me dirijo a usted para presentar mi candidatura… / Actualmente estoy cursando… / En… me encargaba de… / Podría incorporarme… / Quedo a su disposición para una entrevista. / Un cordial saludo. Garde « usted » partout."
+      "conseils": "Structure : Estimado/a Sr./Sra.…: / El… pagué la factura n.º… / Al revisarla, comprobé que… / Le ruego que corrija… y que nos devuelva… / Un cordial saludo. Vérifie tes verbes : pagué, busqué, corrija, devuelva."
     }
   }
 }

@@ -1,205 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-16",
-      "en": {
-        "titre": "Un mot, deux accents : an EXport / to exPORT, an INcrease / to inCREASE",
-        "mots": [
-          {
-            "mot": "a trade fair",
-            "trad": "un salon professionnel",
-            "exemple": "We met three new distributors at the trade fair in Cologne."
-          },
-          {
-            "mot": "a tariff",
-            "trad": "un droit de douane",
-            "exemple": "The new tariff on steel will make our products more expensive in the US."
-          },
-          {
-            "mot": "lead time",
-            "trad": "le délai de livraison / de production",
-            "exemple": "Our lead time is usually four weeks after the order."
-          },
-          {
-            "mot": "a stakeholder",
-            "trad": "une partie prenante",
-            "exemple": "All the stakeholders must approve the project before January."
-          },
-          {
-            "mot": "a backlog",
-            "trad": "un retard accumulé, des commandes en attente",
-            "exemple": "We have a backlog of orders because of the strike."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« We export cheese to Canada. » Où est l'accent sur export ?",
-            "choix": [
-              "EX-port",
-              "ex-PORT",
-              "Sur les deux syllabes"
-            ],
-            "reponse": 1,
-            "explication": "Ici, export est un verbe (we export) : accent sur la 2e syllabe, ex-PORT."
-          },
-          {
-            "type": "qcm",
-            "question": "« There was a sharp increase in sales. » Comment prononcer increase ?",
-            "choix": [
-              "IN-crease",
-              "in-CREASE",
-              "in-crea-SE"
-            ],
-            "reponse": 0,
-            "explication": "Après « a sharp », increase est un nom : accent sur la 1re syllabe, IN-crease."
-          },
-          {
-            "type": "trou",
-            "phrase": "Please don't forget to ___ (enregistrer) the video call with the client.",
-            "reponse": [
-              "record"
-            ],
-            "explication": "To record (verbe) = enregistrer, prononcé re-CORD. A record (nom) = un enregistrement, un record, prononcé RE-cord."
-          },
-          {
-            "type": "qcm",
-            "question": "« The factory will produce 500 units a day. » Comment dit-on produce ?",
-            "choix": [
-              "PRO-duce",
-              "pro-DUCE",
-              "PRO-duct"
-            ],
-            "reponse": 1,
-            "explication": "Will produce = verbe, donc pro-DUCE. Le nom PRO-duce désigne les produits frais (fruits et légumes)."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous importons du café et nous exportons du vin",
-            "mots": [
-              "export",
-              "coffee",
-              "We",
-              "wine",
-              "and",
-              "import"
-            ],
-            "reponse": "We import coffee and export wine"
-          },
-          {
-            "type": "ordre",
-            "fr": "Il y a eu une hausse des ventes ce mois-ci",
-            "mots": [
-              "sales",
-              "an",
-              "this",
-              "There",
-              "in",
-              "increase",
-              "month",
-              "was"
-            ],
-            "reponse": "There was an increase in sales this month"
-          }
-        ]
-      },
-      "es": {
-        "titre": "¿Lleva tilde? Agudas, llanas y esdrújulas : factura, almacén, económico",
-        "mots": [
-          {
-            "mot": "la feria comercial",
-            "trad": "le salon professionnel",
-            "exemple": "Conocimos a tres distribuidores en la feria comercial de Madrid."
-          },
-          {
-            "mot": "el embalaje",
-            "trad": "l'emballage",
-            "exemple": "El embalaje debe proteger la mercancía durante el transporte."
-          },
-          {
-            "mot": "la sucursal",
-            "trad": "la succursale, la filiale (agence)",
-            "exemple": "La empresa abrirá una sucursal en Ciudad de México."
-          },
-          {
-            "mot": "el inventario",
-            "trad": "l'inventaire, les stocks",
-            "exemple": "Hacemos el inventario del almacén cada fin de mes."
-          },
-          {
-            "mot": "el beneficio",
-            "trad": "le bénéfice",
-            "exemple": "El beneficio neto ha subido un 8 % este año."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Quel mot est mal orthographié ?",
-            "choix": [
-              "almacén",
-              "factúra",
-              "económico"
-            ],
-            "reponse": 1,
-            "explication": "Factura est une llana qui finit par une voyelle : pas de tilde. Almacén (aguda en -n) et económico (esdrújula) en portent une."
-          },
-          {
-            "type": "qcm",
-            "question": "Pourquoi « dólar » porte-t-il une tilde ?",
-            "choix": [
-              "C'est une aguda qui finit par -r",
-              "C'est une llana qui ne finit ni par voyelle, ni par n, ni par s",
-              "C'est une esdrújula"
-            ],
-            "reponse": 1,
-            "explication": "DÓ-lar : accent sur l'avant-dernière syllabe (llana) et fin en -r, donc tilde obligatoire."
-          },
-          {
-            "type": "trou",
-            "phrase": "La empresa ha alquilado dos ___ (almacén, au pluriel) cerca del puerto.",
-            "reponse": [
-              "almacenes"
-            ],
-            "explication": "Almacenes devient une llana terminée par -s : la tilde disparaît."
-          },
-          {
-            "type": "trou",
-            "phrase": "¿Me puedes dar el ___ (numéro) de teléfono del proveedor?",
-            "reponse": [
-              "número"
-            ],
-            "explication": "NÚ-me-ro est une esdrújula : elle porte toujours une tilde."
-          },
-          {
-            "type": "qcm",
-            "question": "Quel est le bon pluriel de « exportación » ?",
-            "choix": [
-              "exportaciónes",
-              "exportaciones",
-              "exportacíones"
-            ],
-            "reponse": 1,
-            "explication": "Ex-por-ta-CIO-nes est une llana en -s : pas de tilde."
-          },
-          {
-            "type": "ordre",
-            "fr": "La logistique est un secteur très rentable",
-            "mots": [
-              "sector",
-              "La",
-              "rentable",
-              "es",
-              "muy",
-              "logística",
-              "un"
-            ],
-            "reponse": "La logística es un sector muy rentable"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-17",
       "en": {
         "titre": "La voix passive : « The goods were shipped », « The order is being processed »",
@@ -1369,6 +1170,200 @@
               "mi"
             ],
             "reponse": "Le adjunto mi carta de presentación y mi currículum"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "en": {
+        "titre": "Dire les chiffres sans se tromper : thirteen ou thirty, 1,250 ou 1.25 ?",
+        "mots": [
+          {
+            "mot": "a surcharge",
+            "trad": "un supplément, une majoration",
+            "exemple": "There is a surcharge of fifteen percent for express delivery."
+          },
+          {
+            "mot": "VAT",
+            "trad": "la TVA (value added tax)",
+            "exemple": "All our prices are shown without VAT."
+          },
+          {
+            "mot": "to double-check",
+            "trad": "revérifier",
+            "exemple": "Please double-check the figures before you send the quote."
+          },
+          {
+            "mot": "a typo",
+            "trad": "une faute de frappe",
+            "exemple": "There was a typo in the price: it should be 13, not 30."
+          },
+          {
+            "mot": "to round up",
+            "trad": "arrondir au chiffre supérieur",
+            "exemple": "Let's round up the total to two thousand euros."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Ton client accentue la fin du mot : « fifTEEN boxes ». Combien de cartons veut-il ?",
+            "choix": [
+              "50",
+              "15",
+              "5"
+            ],
+            "reponse": 1,
+            "explication": "Accent sur la fin = -teen, donc 15. Pour 50, on dit FIFty, avec l'accent au début."
+          },
+          {
+            "type": "qcm",
+            "question": "Comment lit-on « €2.5 million » ?",
+            "choix": [
+              "two comma five millions euros",
+              "two point five million euros",
+              "two point five millions of euros"
+            ],
+            "reponse": 1,
+            "explication": "Le point décimal se dit « point », et million ne prend pas de -s après un nombre."
+          },
+          {
+            "type": "trou",
+            "phrase": "The invoice is for ___ (40, en lettres) dollars.",
+            "reponse": [
+              "forty"
+            ],
+            "explication": "Forty s'écrit sans u, contrairement à four et fourteen."
+          },
+          {
+            "type": "qcm",
+            "question": "Sur un devis américain, tu lis « 3,500 units ». Cela veut dire…",
+            "choix": [
+              "3 unités et demie",
+              "3 500 unités",
+              "35 000 unités"
+            ],
+            "reponse": 1,
+            "explication": "En anglais, la virgule sépare les milliers : three thousand five hundred units."
+          },
+          {
+            "type": "trou",
+            "phrase": "We shipped three ___ (100, en lettres) units last week.",
+            "reponse": [
+              "hundred"
+            ],
+            "explication": "Après un nombre précis, hundred reste invariable : three hundred."
+          },
+          {
+            "type": "ordre",
+            "fr": "Pouvez-vous confirmer que le prix est de treize euros",
+            "mots": [
+              "price",
+              "Can",
+              "thirteen",
+              "you",
+              "the",
+              "is",
+              "confirm",
+              "euros",
+              "that"
+            ],
+            "reponse": "Can you confirm that the price is thirteen euros"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Mismo sonido, otra letra : pagar → pagué, recoger → recojo, buscar → busqué",
+        "mots": [
+          {
+            "mot": "el recargo",
+            "trad": "le supplément, la majoration",
+            "exemple": "La entrega urgente lleva un recargo del quince por ciento."
+          },
+          {
+            "mot": "el IVA",
+            "trad": "la TVA",
+            "exemple": "Los precios del catálogo no incluyen el IVA."
+          },
+          {
+            "mot": "el importe",
+            "trad": "le montant",
+            "exemple": "Compruebe el importe antes de firmar."
+          },
+          {
+            "mot": "la errata",
+            "trad": "la faute de frappe, la coquille",
+            "exemple": "Hay una errata en el precio: son 13 euros, no 30."
+          },
+          {
+            "mot": "redondear",
+            "trad": "arrondir",
+            "exemple": "Podemos redondear el total a dos mil euros."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Comment écrit-on « j'ai payé » au passé simple ?",
+            "choix": [
+              "pagé",
+              "pagué",
+              "pagüé"
+            ],
+            "reponse": 1,
+            "explication": "Il faut un u muet pour garder le son g devant e : pagué. « Pagé » se lirait avec une jota."
+          },
+          {
+            "type": "trou",
+            "phrase": "Ayer ___ (empezar, indefinido, yo) las prácticas en Sevilla.",
+            "reponse": [
+              "empecé"
+            ],
+            "explication": "Devant e, le z devient c : empecé, avec une tilde sur la dernière syllabe."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est bien orthographiée ?",
+            "choix": [
+              "Exigo una respuesta hoy.",
+              "Exijo una respuesta hoy.",
+              "Exiguo una respuesta hoy."
+            ],
+            "reponse": 1,
+            "explication": "Verbes en -gir : g devient j devant o. Exigir → exijo."
+          },
+          {
+            "type": "trou",
+            "phrase": "Espero que el cliente ___ (pagar, subjuntivo) antes del viernes.",
+            "reponse": [
+              "pague"
+            ],
+            "explication": "Espero que + subjonctif, et g devient gu devant e : pague, sans tilde."
+          },
+          {
+            "type": "qcm",
+            "question": "« Buscar » au passé simple : quelle série est correcte ?",
+            "choix": [
+              "busqué, buscaste, buscó",
+              "busqué, busquaste, busquó",
+              "buscé, buscaste, buscó"
+            ],
+            "reponse": 0,
+            "explication": "Seul « yo » change, car c'est la seule terminaison en e."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je veux que vous récupériez le colis demain",
+            "mots": [
+              "paquete",
+              "Quiero",
+              "mañana",
+              "recoja",
+              "el",
+              "que"
+            ],
+            "reponse": "Quiero que recoja el paquete mañana"
           }
         ]
       }
