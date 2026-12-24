@@ -1,284 +1,280 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "en": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Dire les chiffres sans se tromper : thirteen ou thirty, 1,250 ou 1.25 ?",
+      "type": "Grammaire",
+      "titre": "Verbe + -ing ou to + verbe ? « look forward to hearing », « agree to pay »",
       "explication": [
-        "En commerce, confondre **13** et **30** peut coûter cher. La différence s'entend surtout à l'accent tonique : **thirTEEN**, **fourTEEN**, **fifTEEN** (fin longue et accentuée), mais **THIRty**, **FORty**, **FIFty** (début accentué, fin courte). En cas de doute, demande : *Is that one-three or three-zero?*",
-        "**Le « th » de three, thirteen, thirty, thousand** : place le bout de la langue entre les dents et souffle, sans faire vibrer la gorge. Attention à *three* : si tu dis « tree », on entend « arbre ».",
-        "**À l'écrit, tout est inversé par rapport au français** : la **virgule** sépare les milliers (*1,250* = mille deux cent cinquante) et le **point** marque les décimales (*1.25* = un virgule vingt-cinq, qui se lit *one **point** two five*).",
-        "**Trois pièges d'orthographe** : *four, fourteen*, mais **forty** (sans u) ; *five*, mais **fifteen, fifty** ; et pas de -s à *hundred, thousand, million* après un nombre : **two hundred** units, **three million** euros."
+        "En français, on enchaîne deux verbes avec l'infinitif : « éviter de payer », « accepter de payer ». En anglais, c'est le **premier verbe** qui décide : « avoid **paying** », mais « agree **to pay** ». Il faut donc apprendre le verbe avec sa construction.",
+        "**Suivis de -ing** : « avoid, consider, suggest, recommend, enjoy, finish, keep, postpone ». **Suivis de to + verbe** : « agree, decide, plan, offer, refuse, promise, manage, want, hope, expect ».",
+        "**Après une préposition, toujours -ing** : « thank you **for sending**, interested **in working**, before **signing** ». Le piège du mail pro : dans « look forward **to** », « to » est une préposition. On écrit donc « I look forward to **hearing** from you », jamais « hear ».",
+        "**Trois verbes changent de sens** : « stop **working** » (arrêter de travailler) / « stop **to work** » (s'arrêter pour travailler) ; « remember **to send** » (penser à envoyer) / « remember **sending** » (se souvenir d'avoir envoyé) ; « I regret **to inform** you » (j'ai le regret de vous informer) / « I regret **saying** that » (je regrette d'avoir dit cela)."
       ],
       "exemples": [
         {
-          "vo": "The unit price is thirteen euros, not thirty.",
-          "fr": "Le prix unitaire est de treize euros, pas trente."
+          "vo": "We look forward to doing business with you.",
+          "fr": "Nous nous réjouissons de travailler avec vous."
         },
         {
-          "vo": "We ordered one thousand two hundred and fifty units.",
-          "fr": "Nous avons commandé mille deux cent cinquante unités."
+          "vo": "The supplier agreed to lower the price.",
+          "fr": "Le fournisseur a accepté de baisser le prix."
         },
         {
-          "vo": "Sales rose by two point five percent.",
-          "fr": "Les ventes ont augmenté de deux virgule cinq pour cent."
+          "vo": "We should avoid shipping during the holidays.",
+          "fr": "Nous devrions éviter d'expédier pendant les fêtes."
         },
         {
-          "vo": "Sorry, is that one-five or five-zero?",
-          "fr": "Pardon, c'est quinze ou cinquante ?"
+          "vo": "Please remember to attach the invoice.",
+          "fr": "Pensez à joindre la facture, s'il vous plaît."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Ton client accentue la fin du mot : « fifTEEN boxes ». Combien de cartons veut-il ?",
+          "question": "Quelle formule est correcte à la fin d'un e-mail ?",
           "choix": [
-            "50",
-            "15",
-            "5"
+            "I look forward to hear from you.",
+            "I look forward to hearing from you.",
+            "I look forward hearing from you."
           ],
           "reponse": 1,
-          "explication": "Accent sur la fin = -teen, donc 15. Pour 50, on dit FIFty, avec l'accent au début."
-        },
-        {
-          "type": "qcm",
-          "question": "Comment lit-on « €2.5 million » ?",
-          "choix": [
-            "two comma five millions euros",
-            "two point five million euros",
-            "two point five millions of euros"
-          ],
-          "reponse": 1,
-          "explication": "Le point décimal se dit « point », et million ne prend pas de -s après un nombre."
+          "explication": "Dans look forward to, « to » est une préposition : le verbe qui suit prend -ing."
         },
         {
           "type": "trou",
-          "phrase": "The invoice is for ___ (40, en lettres) dollars.",
+          "phrase": "They agreed ___ (sign) the contract in January.",
           "reponse": [
-            "forty"
+            "to sign"
           ],
-          "explication": "Forty s'écrit sans u, contrairement à four et fourteen."
-        },
-        {
-          "type": "qcm",
-          "question": "Sur un devis américain, tu lis « 3,500 units ». Cela veut dire…",
-          "choix": [
-            "3 unités et demie",
-            "3 500 unités",
-            "35 000 unités"
-          ],
-          "reponse": 1,
-          "explication": "En anglais, la virgule sépare les milliers : three thousand five hundred units."
+          "explication": "Agree est suivi de to + verbe."
         },
         {
           "type": "trou",
-          "phrase": "We shipped three ___ (100, en lettres) units last week.",
+          "phrase": "We should avoid ___ (pay) in cash.",
           "reponse": [
-            "hundred"
+            "paying"
           ],
-          "explication": "Après un nombre précis, hundred reste invariable : three hundred."
+          "explication": "Avoid est toujours suivi de -ing."
+        },
+        {
+          "type": "qcm",
+          "question": "« I stopped to call the client » veut dire…",
+          "choix": [
+            "J'ai arrêté d'appeler le client.",
+            "Je me suis arrêté pour appeler le client.",
+            "J'ai oublié d'appeler le client."
+          ],
+          "reponse": 1,
+          "explication": "Stop to + verbe = s'arrêter pour faire autre chose. « Arrêter d'appeler » = stop calling."
+        },
+        {
+          "type": "trou",
+          "phrase": "Thank you for ___ (send) the samples so quickly.",
+          "reponse": [
+            "sending"
+          ],
+          "explication": "Après une préposition comme for, le verbe prend -ing."
         },
         {
           "type": "ordre",
-          "fr": "Pouvez-vous confirmer que le prix est de treize euros",
+          "fr": "Nous envisageons d'ouvrir un bureau à Madrid",
           "mots": [
-            "price",
-            "Can",
-            "thirteen",
-            "you",
-            "the",
-            "is",
-            "confirm",
-            "euros",
-            "that"
+            "opening",
+            "are",
+            "in",
+            "We",
+            "office",
+            "considering",
+            "Madrid",
+            "an"
           ],
-          "reponse": "Can you confirm that the price is thirteen euros"
+          "reponse": "We are considering opening an office in Madrid"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a surcharge",
-        "trad": "un supplément, une majoration",
-        "exemple": "There is a surcharge of fifteen percent for express delivery."
+        "mot": "compliance",
+        "trad": "la conformité (aux règles)",
+        "exemple": "Compliance with the new EU rules takes time."
       },
       {
-        "mot": "VAT",
-        "trad": "la TVA (value added tax)",
-        "exemple": "All our prices are shown without VAT."
+        "mot": "traceability",
+        "trad": "la traçabilité",
+        "exemple": "Buyers now ask for full traceability of the cocoa."
       },
       {
-        "mot": "to double-check",
-        "trad": "revérifier",
-        "exemple": "Please double-check the figures before you send the quote."
+        "mot": "a loophole",
+        "trad": "une faille juridique",
+        "exemple": "The company found a loophole in the tax law."
       },
       {
-        "mot": "a typo",
-        "trad": "une faute de frappe",
-        "exemple": "There was a typo in the price: it should be 13, not 30."
+        "mot": "to postpone",
+        "trad": "reporter, remettre à plus tard",
+        "exemple": "They postponed signing the deal until January."
       },
       {
-        "mot": "to round up",
-        "trad": "arrondir au chiffre supérieur",
-        "exemple": "Let's round up the total to two thousand euros."
+        "mot": "raw materials",
+        "trad": "les matières premières",
+        "exemple": "The price of raw materials is rising again."
       }
     ],
     "oral": {
       "repeter": [
-        "The price is thirteen euros, not thirty.",
-        "Is that one-five or five-zero?",
-        "Let me double-check the figures."
+        "I look forward to hearing from you.",
+        "We agreed to postpone the meeting.",
+        "Thank you for sending the documents."
       ],
-      "question": "A client calls you to order 1,250 units at €13.50 each, with delivery in 30 days. Can you repeat the order back and check every figure?",
-      "aide": "Répète toujours les chiffres au téléphone, c'est un réflexe de pro. Commence par « Let me read that back to you », lis 1,250 (one thousand two hundred and fifty) puis €13.50 (thirteen euros fifty). Exagère l'accent : thirTEEN, THIRty. Termine par « Is that correct? »."
+      "question": "Your company imports coffee and must follow new European rules on 30 December. What do you plan to do, and what should you avoid doing?",
+      "aide": "Parle 45 secondes et utilise au moins deux verbes de chaque groupe : « We plan to check… », « We decided to ask our suppliers… », « We should avoid buying… », « I recommend checking… ». Prononce bien le -ing sans ajouter un « g » dur à la fin."
     },
     "ecrit": {
-      "sujet": "Tu as repéré une erreur sur la facture d'un fournisseur anglais : il a écrit 30 € par unité au lieu de 13 €. Écris-lui un e-mail poli en anglais (80 à 100 mots) : l'erreur, le bon montant et la correction demandée.",
+      "sujet": "Ton entreprise importe du cacao. Écris en anglais à un fournisseur (80 à 100 mots) pour lui expliquer la nouvelle règle européenne contre la déforestation, lui demander d'où vient la marchandise et proposer un appel en janvier.",
       "mots_imposes": [
-        "a typo",
-        "double-check",
-        "VAT"
+        "traceability",
+        "compliance",
+        "look forward to"
       ],
-      "conseils": "Structure : Dear…, / Thank you for your invoice. / I think there is a typo in… / The unit price should be… instead of… / Could you please double-check… and send us a corrected invoice? / Kind regards. Écris les nombres à l'anglaise : 1,250 pour mille deux cent cinquante."
+      "conseils": "Structure : Dear…, / Thank you for sending… / From 30 December, we need to… / Could you please confirm where… ? / We would like to arrange a call in January. / I look forward to hearing from you. / Kind regards. Avant d'envoyer, vérifie chaque deuxième verbe : -ing ou to ?"
     }
   },
   "es": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Mismo sonido, otra letra : pagar → pagué, recoger → recojo, buscar → busqué",
+      "type": "Grammaire",
+      "titre": "Pronombres dobles : « te lo envío », « se lo envío », « envíeselo »",
       "explication": [
-        "Certains verbes réguliers changent de lettre **pour garder le même son**. Ce n'est pas une irrégularité, c'est une règle d'orthographe, et même les bons niveaux l'oublient à l'écrit.",
-        "**Devant un e** (passé simple à *yo* et tout le subjonctif présent) : **-gar → gu** (*pagar → pagué, pague*), **-car → qu** (*buscar → busqué, busque*), **-zar → c** (*empezar → empecé, empiece*). Le **u** de *pagué* et de *busqué* ne se prononce pas.",
-        "**Devant un o ou un a** : **-ger / -gir → j** (*recoger → recojo, recoja* ; *exigir → exijo, exija*). Sans ce changement, *recogo* se lirait avec le g de « gare ». Le son à garder est la **jota**, raclée au fond de la gorge.",
-        "**Au passé simple, seul *yo* change** : *pagué*, mais *pagaste, pagó, pagaron*. Au **subjonctif présent**, toutes les personnes changent : *pague, pagues, pague, paguemos, paguéis, paguen*. Pense à la tilde : *pagué* (j'ai payé) n'est pas *pague* (payez)."
+        "Quand deux pronoms se suivent, l'ordre espagnol est toujours le même : **la personne d'abord, la chose ensuite**. « Te lo envío » = je te l'envoie ; « nos los han entregado » = ils nous les ont livrés. Attention, le français inverse à la 3e personne : « je **le lui** envoie », mais « **se lo** envío ».",
+        "**Le et les deviennent se** devant « lo, la, los, las ». On ne dit jamais « le lo » : « Envío la factura al cliente → **Se la** envío ». Ce « se » peut vouloir dire à lui, à elle, à eux ou à vous (usted). Pour préciser, on ajoute la personne : « Se la envío **a usted** ».",
+        "**La place** : devant un verbe conjugué (« se lo explico »), mais **collés à la fin** d'un impératif affirmatif, d'un infinitif ou d'un gérondif : « envíemelo, para explicárselo, enviándotelo ». Avec deux verbes, tu as le choix : « **se lo** voy a enviar » = « voy a enviár**selo** ». À l'impératif négatif, ils repassent devant : « no **se lo** envíe ».",
+        "**L'accent écrit** : en ajoutant deux pronoms, la syllabe forte ne bouge pas, donc il faut un tilde : « enviar → envi**á**rselo », « explique → expl**í**quemelo », « diga → d**í**gamelo »."
       ],
       "exemples": [
         {
-          "vo": "Ayer pagué la factura del transportista.",
-          "fr": "Hier, j'ai payé la facture du transporteur."
+          "vo": "El presupuesto está listo: se lo envío ahora mismo.",
+          "fr": "Le devis est prêt : je vous l'envoie tout de suite."
         },
         {
-          "vo": "Recojo el paquete a las cinco.",
-          "fr": "Je récupère le colis à cinq heures."
+          "vo": "Si necesitas las muestras, te las mando hoy.",
+          "fr": "Si tu as besoin des échantillons, je te les envoie aujourd'hui."
         },
         {
-          "vo": "Busqué otro proveedor, pero no encontré ninguno.",
-          "fr": "J'ai cherché un autre fournisseur, mais je n'en ai trouvé aucun."
+          "vo": "¿Puede explicármelo otra vez, por favor?",
+          "fr": "Pouvez-vous me l'expliquer encore une fois, s'il vous plaît ?"
         },
         {
-          "vo": "Le ruego que me entregue la mercancía cuando llegue.",
-          "fr": "Je vous prie de me remettre la marchandise quand elle arrivera."
+          "vo": "No se lo diga todavía al proveedor.",
+          "fr": "Ne le dites pas encore au fournisseur."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment écrit-on « j'ai payé » au passé simple ?",
+          "question": "« Envío el contrato a la directora » → avec deux pronoms :",
           "choix": [
-            "pagé",
-            "pagué",
-            "pagüé"
+            "Le lo envío.",
+            "Se lo envío.",
+            "Lo se envío."
           ],
           "reponse": 1,
-          "explication": "Il faut un u muet pour garder le son g devant e : pagué. « Pagé » se lirait avec une jota."
+          "explication": "Le devient se devant lo, et la personne passe avant la chose."
         },
         {
           "type": "trou",
-          "phrase": "Ayer ___ (empezar, indefinido, yo) las prácticas en Sevilla.",
+          "phrase": "¿Las facturas? Ya ___ ___ he mandado a los clientes. (deux pronoms)",
           "reponse": [
-            "empecé"
+            "se las"
           ],
-          "explication": "Devant e, le z devient c : empecé, avec une tilde sur la dernière syllabe."
+          "explication": "Les → se devant las ; las reprend « las facturas »."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase est bien orthographiée ?",
+          "question": "Quelle forme est bien écrite ?",
           "choix": [
-            "Exigo una respuesta hoy.",
-            "Exijo una respuesta hoy.",
-            "Exiguo una respuesta hoy."
-          ],
-          "reponse": 1,
-          "explication": "Verbes en -gir : g devient j devant o. Exigir → exijo."
-        },
-        {
-          "type": "trou",
-          "phrase": "Espero que el cliente ___ (pagar, subjuntivo) antes del viernes.",
-          "reponse": [
-            "pague"
-          ],
-          "explication": "Espero que + subjonctif, et g devient gu devant e : pague, sans tilde."
-        },
-        {
-          "type": "qcm",
-          "question": "« Buscar » au passé simple : quelle série est correcte ?",
-          "choix": [
-            "busqué, buscaste, buscó",
-            "busqué, busquaste, busquó",
-            "buscé, buscaste, buscó"
+            "Envíemelo hoy.",
+            "Enviemelo hoy.",
+            "Me lo envíe hoy, por favor (ordre direct)."
           ],
           "reponse": 0,
-          "explication": "Seul « yo » change, car c'est la seule terminaison en e."
+          "explication": "À l'impératif affirmatif, les pronoms sont collés à la fin, et la syllabe forte garde un tilde : envíemelo."
+        },
+        {
+          "type": "trou",
+          "phrase": "Quiero ___ (explicar + a usted + el problema) en persona.",
+          "reponse": [
+            "explicárselo"
+          ],
+          "explication": "Infinitif + se + lo, avec un tilde pour garder l'accent sur -car : explicárselo."
+        },
+        {
+          "type": "qcm",
+          "question": "Quelle phrase dit « Ne le lui dites pas » ?",
+          "choix": [
+            "No dígaselo.",
+            "No se lo diga.",
+            "No le lo diga."
+          ],
+          "reponse": 1,
+          "explication": "À l'impératif négatif, les pronoms passent devant le verbe : no se lo diga."
         },
         {
           "type": "ordre",
-          "fr": "Je veux que vous récupériez le colis demain",
+          "fr": "Nous allons vous l'envoyer demain",
           "mots": [
-            "paquete",
-            "Quiero",
+            "a",
             "mañana",
-            "recoja",
-            "el",
-            "que"
+            "vamos",
+            "lo",
+            "enviar",
+            "Se"
           ],
-          "reponse": "Quiero que recoja el paquete mañana"
+          "reponse": "Se lo vamos a enviar mañana"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el recargo",
-        "trad": "le supplément, la majoration",
-        "exemple": "La entrega urgente lleva un recargo del quince por ciento."
+        "mot": "la trazabilidad",
+        "trad": "la traçabilité",
+        "exemple": "El cliente exige la trazabilidad del café."
       },
       {
-        "mot": "el IVA",
-        "trad": "la TVA",
-        "exemple": "Los precios del catálogo no incluyen el IVA."
+        "mot": "el cumplimiento",
+        "trad": "le respect (d'une règle), la conformité",
+        "exemple": "El cumplimiento de la norma es obligatorio."
       },
       {
-        "mot": "el importe",
-        "trad": "le montant",
-        "exemple": "Compruebe el importe antes de firmar."
+        "mot": "adjuntar",
+        "trad": "joindre (à un e-mail)",
+        "exemple": "Le adjunto el catálogo en este correo."
       },
       {
-        "mot": "la errata",
-        "trad": "la faute de frappe, la coquille",
-        "exemple": "Hay una errata en el precio: son 13 euros, no 30."
+        "mot": "la materia prima",
+        "trad": "la matière première",
+        "exemple": "La materia prima se ha encarecido este año."
       },
       {
-        "mot": "redondear",
-        "trad": "arrondir",
-        "exemple": "Podemos redondear el total a dos mil euros."
+        "mot": "aplazar",
+        "trad": "reporter, remettre à plus tard",
+        "exemple": "Han aplazado la reunión hasta enero."
       }
     ],
     "oral": {
       "repeter": [
-        "Ayer pagué el importe con el IVA incluido.",
-        "Busqué la errata y la corregí.",
-        "Exijo una respuesta antes del viernes."
+        "Se lo envío ahora mismo.",
+        "¿Puede explicármelo otra vez?",
+        "No se lo diga todavía al proveedor."
       ],
-      "question": "Cuenta un problema que resolviste en el trabajo o en los estudios: ¿qué buscaste, a quién llamaste y cómo terminó?",
-      "aide": "Raconte au passé simple avec au moins quatre verbes à « yo » : busqué, llamé, expliqué, empecé. Appuie bien sur la dernière syllabe, sinon « busqué » devient « busque ». Parle une minute et soigne la jota de « trabajo »."
+      "question": "Un cliente te llama: no ha recibido ni la factura ni las muestras. ¿Qué le dices y qué le propones?",
+      "aide": "Remplace les noms par des pronoms dès que tu les as cités une fois : « La factura se la envío ahora mismo », « Las muestras se las mandamos el lunes ». Termine par une proposition : « Si quiere, se lo confirmo por correo »."
     },
     "ecrit": {
-      "sujet": "Un fournisseur mexicain t'a facturé deux fois le même supplément. Écris-lui un e-mail en espagnol (80 à 100 mots) : ce que tu as payé, l'erreur constatée et ce que tu demandes.",
+      "sujet": "Un client espagnol te demande un devis, un catalogue et des échantillons de café. Réponds-lui par e-mail en espagnol (80 à 100 mots) : dis ce que tu lui envoies aujourd'hui, ce que tu lui enverras en janvier et pourquoi.",
       "mots_imposes": [
-        "el importe",
-        "el recargo",
-        "la errata"
+        "las muestras",
+        "la trazabilidad",
+        "aplazar"
       ],
-      "conseils": "Structure : Estimado/a Sr./Sra.…: / El… pagué la factura n.º… / Al revisarla, comprobé que… / Le ruego que corrija… y que nos devuelva… / Un cordial saludo. Vérifie tes verbes : pagué, busqué, corrija, devuelva."
+      "conseils": "Structure : Estimado/a…: / Gracias por su interés en… / Le adjunto… / En cuanto a las muestras, se las enviaremos en… porque hemos tenido que aplazar… / Con la trazabilidad… / Quedo a su disposición. / Un cordial saludo. Utilise au moins une fois se lo ou se las. Vérifie que tu n'as jamais écrit « le lo » et que les pronoms collés ont leur tilde."
     }
   }
 }

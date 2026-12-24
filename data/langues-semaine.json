@@ -1,204 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-17",
-      "en": {
-        "titre": "La voix passive : « The goods were shipped », « The order is being processed »",
-        "mots": [
-          {
-            "mot": "a warehouse",
-            "trad": "un entrepôt",
-            "exemple": "The goods are stored in a warehouse near the port."
-          },
-          {
-            "mot": "a bill of lading",
-            "trad": "un connaissement (document de transport maritime)",
-            "exemple": "The bill of lading was issued when the container was loaded."
-          },
-          {
-            "mot": "a batch",
-            "trad": "un lot (de production)",
-            "exemple": "This batch was produced in October and checked twice."
-          },
-          {
-            "mot": "a product recall",
-            "trad": "un rappel de produit",
-            "exemple": "A product recall was announced after a safety problem was found."
-          },
-          {
-            "mot": "a supply chain",
-            "trad": "une chaîne d'approvisionnement",
-            "exemple": "Our supply chain was disrupted by the strike at the port."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Le contrat a été signé hier. » Quelle phrase est correcte ?",
-            "choix": [
-              "The contract was signed yesterday.",
-              "The contract has signed yesterday.",
-              "The contract was sign yesterday."
-            ],
-            "reponse": 0,
-            "explication": "Avec « yesterday » (moment précis passé) : prétérit passif was + participe passé signed."
-          },
-          {
-            "type": "trou",
-            "phrase": "Your payment has ___ (recevoir) and your order is on its way.",
-            "reponse": [
-              "been received"
-            ],
-            "explication": "Present perfect passif : has been + participe passé (received)."
-          },
-          {
-            "type": "qcm",
-            "question": "« Votre commande est en cours de traitement. »",
-            "choix": [
-              "Your order is processing by us.",
-              "Your order is being processed.",
-              "Your order is processed now."
-            ],
-            "reponse": 1,
-            "explication": "Action en cours au moment où l'on parle : is being + participe passé."
-          },
-          {
-            "type": "trou",
-            "phrase": "The samples will ___ (envoyer) to the client tomorrow.",
-            "reponse": [
-              "be sent"
-            ],
-            "explication": "Futur passif : will be + participe passé. Send → sent (irrégulier)."
-          },
-          {
-            "type": "ordre",
-            "fr": "On nous a proposé une remise de dix pour cent",
-            "mots": [
-              "offered",
-              "We",
-              "discount",
-              "a",
-              "were",
-              "ten",
-              "percent"
-            ],
-            "reponse": "We were offered a ten percent discount"
-          },
-          {
-            "type": "ordre",
-            "fr": "Les marchandises sont stockées dans notre entrepôt",
-            "mots": [
-              "in",
-              "goods",
-              "stored",
-              "our",
-              "The",
-              "are",
-              "warehouse"
-            ],
-            "reponse": "The goods are stored in our warehouse"
-          }
-        ]
-      },
-      "es": {
-        "titre": "La pasiva refleja : « Se venden pisos », « Se firmó el contrato »",
-        "mots": [
-          {
-            "mot": "el albarán",
-            "trad": "le bon de livraison",
-            "exemple": "Se firmó el albarán cuando llegó la mercancía."
-          },
-          {
-            "mot": "el lote",
-            "trad": "le lot",
-            "exemple": "Este lote se fabricó en octubre y se revisó dos veces."
-          },
-          {
-            "mot": "la retirada del mercado",
-            "trad": "le rappel / retrait du marché",
-            "exemple": "Se anunció la retirada del mercado de varios lotes defectuosos."
-          },
-          {
-            "mot": "despachar",
-            "trad": "expédier, traiter (une commande)",
-            "exemple": "Los pedidos se despachan en menos de 24 horas."
-          },
-          {
-            "mot": "la cadena de suministro",
-            "trad": "la chaîne d'approvisionnement",
-            "exemple": "La huelga del puerto afectó a toda la cadena de suministro."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "Se vende coches de segunda mano.",
-              "Se venden coches de segunda mano.",
-              "Se vendemos coches de segunda mano."
-            ],
-            "reponse": 1,
-            "explication": "Pasiva refleja : le verbe s'accorde avec « coches » (pluriel) → se venden."
-          },
-          {
-            "type": "trou",
-            "phrase": "El año pasado se ___ (firmar, prétérit) cuatro acuerdos con Chile.",
-            "reponse": [
-              "firmaron"
-            ],
-            "explication": "Sujet pluriel (cuatro acuerdos) → se firmaron."
-          },
-          {
-            "type": "qcm",
-            "question": "« On a embauché deux stagiaires. »",
-            "choix": [
-              "Se contrataron a dos becarios.",
-              "Se contrató a dos becarios.",
-              "Se contrató dos becarios a."
-            ],
-            "reponse": 1,
-            "explication": "Avec une personne introduite par « a », c'est le se impersonnel : verbe au singulier, se contrató a dos becarios."
-          },
-          {
-            "type": "trou",
-            "phrase": "Las facturas fueron ___ (pagar, participe) por el cliente en enero.",
-            "reponse": [
-              "pagadas"
-            ],
-            "explication": "Passive avec ser : le participe s'accorde avec « las facturas » (féminin pluriel) → pagadas."
-          },
-          {
-            "type": "ordre",
-            "fr": "Les produits sont fabriqués en Espagne",
-            "mots": [
-              "en",
-              "fabrican",
-              "Los",
-              "productos",
-              "se",
-              "España"
-            ],
-            "reponse": "Los productos se fabrican en España"
-          },
-          {
-            "type": "ordre",
-            "fr": "On a envoyé les échantillons la semaine dernière",
-            "mots": [
-              "semana",
-              "Se",
-              "las",
-              "muestras",
-              "enviaron",
-              "pasada",
-              "la"
-            ],
-            "reponse": "Se enviaron las muestras la semana pasada"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-18",
       "en": {
         "titre": "Négocier comme un pro : meet halfway, a win-win, the bottom line, a deal-breaker…",
@@ -1364,6 +1166,196 @@
               "que"
             ],
             "reponse": "Quiero que recoja el paquete mañana"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "en": {
+        "titre": "Verbe + -ing ou to + verbe ? « look forward to hearing », « agree to pay »",
+        "mots": [
+          {
+            "mot": "compliance",
+            "trad": "la conformité (aux règles)",
+            "exemple": "Compliance with the new EU rules takes time."
+          },
+          {
+            "mot": "traceability",
+            "trad": "la traçabilité",
+            "exemple": "Buyers now ask for full traceability of the cocoa."
+          },
+          {
+            "mot": "a loophole",
+            "trad": "une faille juridique",
+            "exemple": "The company found a loophole in the tax law."
+          },
+          {
+            "mot": "to postpone",
+            "trad": "reporter, remettre à plus tard",
+            "exemple": "They postponed signing the deal until January."
+          },
+          {
+            "mot": "raw materials",
+            "trad": "les matières premières",
+            "exemple": "The price of raw materials is rising again."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle formule est correcte à la fin d'un e-mail ?",
+            "choix": [
+              "I look forward to hear from you.",
+              "I look forward to hearing from you.",
+              "I look forward hearing from you."
+            ],
+            "reponse": 1,
+            "explication": "Dans look forward to, « to » est une préposition : le verbe qui suit prend -ing."
+          },
+          {
+            "type": "trou",
+            "phrase": "They agreed ___ (sign) the contract in January.",
+            "reponse": [
+              "to sign"
+            ],
+            "explication": "Agree est suivi de to + verbe."
+          },
+          {
+            "type": "trou",
+            "phrase": "We should avoid ___ (pay) in cash.",
+            "reponse": [
+              "paying"
+            ],
+            "explication": "Avoid est toujours suivi de -ing."
+          },
+          {
+            "type": "qcm",
+            "question": "« I stopped to call the client » veut dire…",
+            "choix": [
+              "J'ai arrêté d'appeler le client.",
+              "Je me suis arrêté pour appeler le client.",
+              "J'ai oublié d'appeler le client."
+            ],
+            "reponse": 1,
+            "explication": "Stop to + verbe = s'arrêter pour faire autre chose. « Arrêter d'appeler » = stop calling."
+          },
+          {
+            "type": "trou",
+            "phrase": "Thank you for ___ (send) the samples so quickly.",
+            "reponse": [
+              "sending"
+            ],
+            "explication": "Après une préposition comme for, le verbe prend -ing."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous envisageons d'ouvrir un bureau à Madrid",
+            "mots": [
+              "opening",
+              "are",
+              "in",
+              "We",
+              "office",
+              "considering",
+              "Madrid",
+              "an"
+            ],
+            "reponse": "We are considering opening an office in Madrid"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Pronombres dobles : « te lo envío », « se lo envío », « envíeselo »",
+        "mots": [
+          {
+            "mot": "la trazabilidad",
+            "trad": "la traçabilité",
+            "exemple": "El cliente exige la trazabilidad del café."
+          },
+          {
+            "mot": "el cumplimiento",
+            "trad": "le respect (d'une règle), la conformité",
+            "exemple": "El cumplimiento de la norma es obligatorio."
+          },
+          {
+            "mot": "adjuntar",
+            "trad": "joindre (à un e-mail)",
+            "exemple": "Le adjunto el catálogo en este correo."
+          },
+          {
+            "mot": "la materia prima",
+            "trad": "la matière première",
+            "exemple": "La materia prima se ha encarecido este año."
+          },
+          {
+            "mot": "aplazar",
+            "trad": "reporter, remettre à plus tard",
+            "exemple": "Han aplazado la reunión hasta enero."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Envío el contrato a la directora » → avec deux pronoms :",
+            "choix": [
+              "Le lo envío.",
+              "Se lo envío.",
+              "Lo se envío."
+            ],
+            "reponse": 1,
+            "explication": "Le devient se devant lo, et la personne passe avant la chose."
+          },
+          {
+            "type": "trou",
+            "phrase": "¿Las facturas? Ya ___ ___ he mandado a los clientes. (deux pronoms)",
+            "reponse": [
+              "se las"
+            ],
+            "explication": "Les → se devant las ; las reprend « las facturas »."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle forme est bien écrite ?",
+            "choix": [
+              "Envíemelo hoy.",
+              "Enviemelo hoy.",
+              "Me lo envíe hoy, por favor (ordre direct)."
+            ],
+            "reponse": 0,
+            "explication": "À l'impératif affirmatif, les pronoms sont collés à la fin, et la syllabe forte garde un tilde : envíemelo."
+          },
+          {
+            "type": "trou",
+            "phrase": "Quiero ___ (explicar + a usted + el problema) en persona.",
+            "reponse": [
+              "explicárselo"
+            ],
+            "explication": "Infinitif + se + lo, avec un tilde pour garder l'accent sur -car : explicárselo."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase dit « Ne le lui dites pas » ?",
+            "choix": [
+              "No dígaselo.",
+              "No se lo diga.",
+              "No le lo diga."
+            ],
+            "reponse": 1,
+            "explication": "À l'impératif négatif, les pronoms passent devant le verbe : no se lo diga."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous allons vous l'envoyer demain",
+            "mots": [
+              "a",
+              "mañana",
+              "vamos",
+              "lo",
+              "enviar",
+              "Se"
+            ],
+            "reponse": "Se lo vamos a enviar mañana"
           }
         ]
       }

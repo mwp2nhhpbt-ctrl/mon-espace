@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-23",
-  "synthese": "En France, les budgets 2027 sont définitivement adoptés, avec un déficit encore prévu à 5 % du PIB. En Espagne, le PP et Vox prennent la tête du Parlement ce mercredi, mais leur accord pour gouverner n'est pas encore conclu. Le commerce mondial résiste bien aux droits de douane : les marchandises changent surtout de route. Côté sécurité, le Pentagone affirme que la Chine a tiré un missile depuis l'espace, pendant que l'Allemagne achète 75 chars de plus et que des régions russes coupent les aides aux familles de soldats tués. Et en Espagne, le Gordo de Noël fait pleuvoir environ 808 millions d'euros sur la petite ville d'Aranda de Duero.",
+  "date": "2026-12-24",
+  "synthese": "Une trêve de Noël est prévue entre la Russie et l'Ukraine du 24 au 26 décembre, juste après de nouvelles frappes meurtrières et le premier tir de combat d'un missile balistique ukrainien. En Espagne, la droite préside désormais le Congrès et le roi lance ses consultations les 28 et 29 décembre, alors que le PP et Vox n'ont toujours pas d'accord de gouvernement. L'économie espagnole, elle, tient bon : +0,7 % cet été. Côté commerce, deux textes à suivre : la règle européenne contre la déforestation s'applique le 30 décembre, et une loi américaine veut limiter les ventes de machines à puces vers la Chine, ce qui vise surtout le néerlandais ASML. Enfin, en Argentine, six soignants sont condamnés pour la mort de Diego Maradona.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,219 +27,217 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "France : les budgets 2027 définitivement adoptés",
-      "resume": "Le gouvernement Lecornu a utilisé le 49.3 et survécu aux dernières motions de censure le 18 décembre. L'objectif est de ramener le déficit public à 5 % du PIB, avec le gel des APL et la fin de la réduction d'impôt pour frais de scolarité (183 € par étudiant) ; le Conseil constitutionnel doit encore se prononcer.",
+      "titre": "Déforestation : la règle européenne s'applique le 30 décembre",
+      "resume": "Cacao, café, bois, soja, bœuf, caoutchouc et huile de palme devront venir de terres non déboisées après 2020 pour être vendus dans l'UE. Les entreprises doivent pouvoir localiser les parcelles d'origine ; la plupart des petites ont jusqu'au 30 juin 2027. C'est un vrai changement pour les métiers de l'import-export.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
+      "url": "https://www.touteleurope.eu/environnement/deforestation-apres-deux-reports-le-reglement-europeen-entrera-en-application-le-30-decembre/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : Cayetana Álvarez de Toledo choisie pour présider le Congrès",
-      "resume": "Le chef du PP, Alberto Núñez Feijóo, a désigné cette députée connue pour ses positions tranchées ; elle doit être élue ce mercredi avec les voix de Vox. L'accord pour gouverner n'est toujours pas conclu, et Vox prévient qu'il pourrait ne pas l'être avant les consultations avec le roi.",
+      "titre": "Espagne : le roi lance ses consultations, sans accord PP-Vox",
+      "resume": "Cayetana Álvarez de Toledo (PP) a été élue présidente du Congrès avec les voix de Vox. Felipe VI recevra les partis les 28 et 29 décembre avant de proposer Alberto Núñez Feijóo comme candidat, mais Vox juge « très improbable » un accord de gouvernement d'ici là.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
+      "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : la « priorité nationale » suspendue dans la région de Valence",
-      "resume": "Le Tribunal constitutionnel examine le recours du gouvernement contre une loi régionale votée par le PP et Vox, ce qui suspend automatiquement les articles contestés. Elle limitait notamment l'accès au logement et aux aides sociales ; c'est un test pour les idées que Vox veut appliquer à tout le pays.",
+      "titre": "L'économie espagnole a grandi de 0,7 % cet été",
+      "resume": "C'est un peu mieux que la première estimation, grâce à la consommation des ménages et aux exportations. Sur un an, la hausse atteint 2,7 %, malgré la flambée des prix liée à la guerre en Iran.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/comunitat-valenciana/tribunal-consitucional-paraliza-prioridad-nacional-aprobada-pp-vox-comunitat-valenciana_1_13753655.html",
-      "bord": "gauche",
-      "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Fonds européens : l'Espagne proche de son dernier gros chèque",
-      "resume": "Bruxelles a validé en partie la dernière demande de l'Espagne au titre du plan de relance, soit 25,9 milliards d'euros avant réductions. Une partie sera perdue, car certaines réformes promises n'ont pas été faites, comme la hausse de la taxe sur le diesel.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/comision-europea-oficial-ultimo-pago-25-900-millones-euros-fondos-next-gen-espana_1_13753307.html",
+      "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Commerce maritime : les échanges augmentent malgré les tensions",
-      "resume": "Le commerce mondial de biens progresserait d'environ 7 % en 2026, malgré les droits de douane et les attaques de navires. Les taxes détournent les flux plus qu'elles ne les arrêtent : les produits passent par des pays comme le Vietnam ou le Mexique, et la Chine pèse 37 % des exportations par conteneur.",
+      "titre": "Puces : Washington veut bloquer les machines européennes vers la Chine",
+      "resume": "Le Congrès américain a voté le MATCH Act, qui attend la signature de Donald Trump. Les alliés auraient 150 jours, plus 90 au maximum, pour s'aligner ; sinon, les règles américaines s'appliqueraient aux machines contenant des composants américains, dont celles du néerlandais ASML. La Commission européenne regrette ce vote.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/21/le-commerce-maritime-est-en-train-dexploser/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/22/avec-le-match-act-les-etats-unis-sattaquent-au-principal-levier-de-puissance-technologique-de-leurope/"
     },
     {
       "rubrique": "geo",
-      "titre": "Russie : des régions coupent les aides aux familles de soldats tués",
-      "resume": "Plus d'un quart des régions russes réduisent les aides aux vétérans et à leurs proches, selon une analyse du Moscow Times. Leur budget pour ces aides baisserait d'environ 17 % en 2027 ; les versements de l'État fédéral, eux, ne changent pas.",
+      "titre": "Serbie : une présidentielle sous tension ce dimanche",
+      "resume": "Trois candidats s'affrontent le 27 décembre, dont Radomir Saičić, soutenu par le mouvement étudiant qui a gagné les législatives d'octobre. Le vote a lieu peu après l'explosion d'une usine d'armement (16 morts) ; les Américains accusent la Russie, mais les causes ne sont pas établies.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/serbie-une-presidentielle-sous-haute-tension-entre-crise-politique-et-soupcons-de-sabotage-apres-l-explosion-d-une-usine-d-armement/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Le pont de Crimée de plus en plus fragile",
+      "resume": "L'Ukraine l'a frappé dans la nuit du 19 au 20 décembre avec plus de 200 drones et missiles, la cinquième attaque en un peu plus d'un mois. La partie ferroviaire est abîmée ; si elle cédait, la Russie devrait ravitailler la Crimée surtout par une seule route, elle aussi visée.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/22/face-aux-difficultes-de-leconomie-russe-le-regime-de-poutine-coupe-les-indemnites-des-soldats-morts-au-front/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/22/le-pont-de-crimee-tiendra-t-il-jusquen-2027/"
     },
     {
       "rubrique": "geo",
-      "titre": "Le Groenland veut tirer profit de la présence militaire",
-      "resume": "Depuis l'accord de septembre avec Washington et Copenhague, l'île attend deux nouvelles bases américaines et espère des contrats pour ses entreprises. Le but est de moins dépendre des aides danoises, mais le manque de main-d'œuvre et de logements pourrait limiter les bénéfices.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Amérique latine : la réélection de Lula freine la vague de droite",
-      "resume": "Au Brésil, Lula a remporté le second tour le 25 octobre et entamera un quatrième mandat en janvier. Sa victoire interrompt une série de succès de la droite et de l'extrême droite, notamment en Colombie, au Pérou et au Honduras.",
-      "source": "IRIS",
-      "url": "https://www.iris-france.org/lannee-2026-en-amerique-latine-nouveau-cycle-economique-et-persistances-des-confrontations-politiques/"
+      "titre": "Énergie : la guerre en Iran va changer les échanges à partir de 2027",
+      "resume": "Selon Fatih Birol, chef de l'Agence internationale de l'énergie, les pays choisiront leurs fournisseurs selon la confiance, et plus seulement selon le prix. Il prévoit un retour vers l'énergie produite chez soi : nucléaire, renouvelables, mais aussi charbon.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/economia/aie-avisa-efectos-nuevo-mundo-energetico-guerra-iran-notaran-partir-2027_1_13755595.html",
+      "vo": "es"
     },
     {
       "rubrique": "defense",
-      "titre": "Espace : la Chine aurait tiré un missile depuis un satellite",
-      "resume": "Selon le Pentagone, un satellite chinois a effectué ce tir en octobre, une capacité que les États-Unis n'ont pas encore démontrée. Pékin n'a pas reconnu l'essai et se dit opposé aux armes dans l'espace ; Washington prépare un test similaire pour 2027.",
+      "titre": "L'Ukraine tire son premier missile balistique « maison »",
+      "resume": "Le FP-7, fabriqué par l'entreprise Fire Point, aurait touché un poste de commandement russe dans la région occupée de Kherson. Kiev dépend ainsi un peu moins des missiles américains, mais un expert de la RAND estime que cela ne change pas la guerre sans une production massive.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "L'Allemagne commande 75 chars Leopard 2 A8 de plus",
-      "resume": "Le total atteint 198 exemplaires, pour une nouvelle commande estimée à un peu moins de 2 milliards d'euros. Berlin veut agrandir sa flotte et remplacer les chars donnés à l'Ukraine ; la brigade allemande en Lituanie sera servie en premier.",
+      "titre": "SpaceX reconnaît avoir ralenti Starlink en Ukraine",
+      "resume": "L'entreprise d'Elon Musk dit avoir limité le service en octobre parce que des connexions servaient à piloter des drones, un usage non prévu par le contrat. Des responsables ukrainiens répondent que cela a gêné l'interception de drones russes : une armée peut donc dépendre d'une société privée.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "La Slovénie achète encore français pour son artillerie",
+      "resume": "Après 12 canons CAESAR commandés en 2025, elle signe avec Thales un contrat de près de 18 millions d'euros sur trois ans. Il comprend le système ATLAS, qui automatise les tirs, et des équipements pour les observateurs.",
+      "source": "FOB",
+      "url": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Mort de Maradona : six soignants condamnés",
+      "resume": "La justice argentine a prononcé des peines de 3 à 10 ans de prison, la plus lourde contre son médecin personnel, Leopoldo Luque. Les condamnés peuvent faire appel et ne sont pas incarcérés tout de suite.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester United pense à Ivan Toney pour se sauver",
-      "resume": "Dernier de Premier League, le club étudie l'arrivée en janvier de l'attaquant d'Al Ahli, auteur de 24 buts en 23 matchs cette saison. Rien n'est lancé : d'autres joueurs sont prioritaires et son salaire serait un gros obstacle.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
+      "titre": "Italie : la Lazio bat l'Inter et gagne la Supercoupe",
+      "resume": "Victoire 2-1 avec un doublé de Gustav Isaksen : c'est le premier trophée de Gennaro Gattuso avec le club. La Lazio est aussi en tête du championnat, avec cinq points d'avance sur l'Inter.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Mercato anglais : ce que préparent Arsenal et Chelsea",
-      "resume": "Le marché ouvre le 1er janvier et ferme le 1er février. Arsenal cherche du renfort sur le côté gauche de l'attaque, tandis que Chelsea vise surtout l'été, même si Xabi Alonso aimerait un défenseur central.",
+      "titre": "Manchester City : O'Reilly va prolonger malgré la menace",
+      "resume": "Nico O'Reilly a donné son accord oral jusqu'en 2031, alors que le club attend le résultat de son appel, prévu vers le 20 janvier. City a été jugé coupable d'avoir enfreint 114 règles financières, ce qu'il conteste, et risque un retrait de points.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Foot féminin : Sam Kerr revient à Chelsea",
-      "resume": "L'attaquante australienne de 33 ans quitte Gotham FC et signe pour trois ans et demi, quelques mois après son départ. Avec 116 buts, elle est la co-meilleure buteuse de l'histoire du club, actuel leader du championnat anglais.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+      "url": "https://www.skysports.com/football/news/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "50 Cent gracié pour ses condamnations de 1994",
-      "resume": "La gouverneure de New York, Kathy Hochul, a accordé sa clémence à 15 personnes, dont le rappeur, condamné à 19 ans dans des affaires de drogue. Il explique que ce casier compliquait encore ses voyages, ses affaires et ses actions caritatives.",
+      "titre": "Tragedy Khadafi, pilier du rap new-yorkais, est mort à 55 ans",
+      "resume": "Originaire de Queensbridge, il a fait partie du Juice Crew et a guidé les débuts de Capone-N-Noreaga. Havoc, de Mobb Deep, lui a rendu hommage ; la cause du décès n'est pas connue.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
+      "url": "https://www.xxlmag.com/tragedy-khadafi-dead-at-55/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Amaia remplit le Palau Sant Jordi de Barcelone",
-      "resume": "La chanteuse espagnole a terminé sa tournée le 20 décembre devant environ 15 000 personnes, avec Judeline et Alizzz en invités. Mondo Sonoro lui donne 9/10 et la place parmi les meilleures artistes du pays.",
+      "titre": "Elio Toffana : « gagner, ce n'est pas monter, c'est rester »",
+      "resume": "Le rappeur madrilène parle de son album « Gravitas », marqué par la maladie de sa grand-mère et sa fierté d'être issu d'un milieu ouvrier. Il reproche au rap de miser surtout sur les jeunes artistes, ce qui l'empêche de mûrir.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/criticas/conciertos-musica/amaia-concierto-barcelona-palau-sant-jordi/",
+      "url": "https://www.mondosonoro.com/entrevistas/elio-toffana-entrevista/",
       "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "geo",
+      "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Greenland hopes soldiers will bring business",
-      "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "titre": "Ukraine fires its first homemade ballistic missile",
+      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
       "texte": [
-        "For most of this year, Greenland was worried about losing control of its future. Now it is trying to make money from the soldiers who came to protect it. The island's leaders want the growing Danish and American military presence to become a new pillar of an economy that still depends on fishing and on grants from Denmark.",
-        "The change follows a security deal signed in September by the United States, Denmark and Greenland. It ended a crisis caused by President Trump's repeated threats to take over the territory. Washington may build two new bases, and it has promised to award contracts to local firms whenever possible. Denmark, for its part, has pledged $6 billion for Arctic defence.",
-        "Some companies are already feeling the benefits. Arctic Import, a supplier with about 40 employees on the island, says its deliveries to the military have doubled in a year. In early December, around 100 local businesses attended a meeting in Nuuk to learn how to become suppliers to the armed forces.",
-        "However, the island has only about 57,000 inhabitants, and turning soldiers into growth will not be easy. Workers are scarce, and so are housing and hotel rooms. In February, the Danish military even had to charter a ship to accommodate its extra troops. The head of Greenland's Economic Council warns that much of the work could go to foreign labour, which would limit the spillover for local people.",
-        "Prime Minister Jens-Frederik Nielsen believes that small firms should join forces to compete for larger contracts. Business leaders point to Guam, a Pacific island where the military and tourism drive the economy. The long-term goal is clear: Greenland wants to stand on its own feet, and perhaps one day become independent."
+        "Ukraine has used a ballistic missile of its own design in combat for the first time. President Volodymyr Zelenskyy made the announcement on Tuesday, only a day before the first of three holiday ceasefires was due to begin.",
+        "The weapon, called the FP-7, was built by Fire Point, a private company that has grown into the country's largest manufacturer of long-range drones. According to the firm, the missile struck a command post used by a Russian drone unit in the occupied part of the Kherson region. Zelenskyy shared a video of the strike but did not reveal the location.",
+        "The FP-7 is often described as a cheaper alternative to the American ATACMS. It can reportedly carry a 200-kilogram warhead over a distance of around 250 kilometres. For Kyiv, the main advantage is independence: a missile made at home does not require a green light from a foreign government. A larger model, the FP-9, is still under development and is expected to fly much further.",
+        "Experts nevertheless advise caution. Michael Bohnert, an engineer at the RAND research centre, says the strike proves that Ukrainian industry has real depth, and that it may force Russia to move some of its air defences. However, he does not consider it a game changer. To make a substantial difference, Ukraine would have to produce these missiles in very large numbers.",
+        "The timing was grim. Hours after the announcement, Russia launched an overnight assault across the country, and at least twenty people were reported killed. Fire Point's chief executive, Iryna Terekh, said her goal was modest: she simply wanted children to sleep and families to celebrate Christmas in peace. Whether the truce will hold remains to be seen, as Moscow says it will only stop firing if Kyiv does the same."
       ],
       "vocab": [
         {
-          "mot": "a grant",
-          "trad": "une subvention"
+          "mot": "homemade",
+          "trad": "fait maison, de fabrication nationale"
         },
         {
-          "mot": "to take over",
-          "trad": "prendre le contrôle de"
+          "mot": "a ceasefire",
+          "trad": "un cessez-le-feu"
         },
         {
-          "mot": "to award a contract",
-          "trad": "attribuer un contrat"
+          "mot": "a command post",
+          "trad": "un poste de commandement"
         },
         {
-          "mot": "to pledge",
-          "trad": "promettre, s'engager à verser"
+          "mot": "a warhead",
+          "trad": "une ogive, une charge explosive"
         },
         {
-          "mot": "scarce",
-          "trad": "rare, en quantité insuffisante"
+          "mot": "a green light",
+          "trad": "un feu vert, une autorisation"
         },
         {
-          "mot": "to charter a ship",
-          "trad": "affréter un navire"
+          "mot": "a game changer",
+          "trad": "un élément qui change la donne"
         },
         {
-          "mot": "the spillover",
-          "trad": "les retombées"
+          "mot": "grim",
+          "trad": "sombre, sinistre"
         },
         {
-          "mot": "to stand on one's own feet",
-          "trad": "se débrouiller seul, être autonome"
+          "mot": "to hold (a truce holds)",
+          "trad": "tenir (la trêve tient)"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "rap",
-      "source": "Rédigé d'après XXL",
-      "titre": "50 Cent wins a pardon, three decades later",
-      "url": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
+      "rubrique": "sport",
+      "source": "Rédigé d'après ESPN",
+      "titre": "Six health workers sentenced over Maradona's death",
+      "url": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
       "texte": [
-        "More than thirty years after his arrest, 50 Cent has finally cleared one of the oldest shadows over his career. On Tuesday, New York Governor Kathy Hochul granted clemency to fifteen people, and the rapper, whose real name is Curtis Jackson, was on the list.",
-        "The case dates back to 1994, long before the hit records and the television shows. Jackson, then a teenager, pleaded guilty to two drug offences and was sentenced to three to nine years in prison. Instead of serving the full term, he chose a strict military-style programme, known as a boot camp, where he reportedly spent six months.",
-        "According to the governor's office, the people selected had stayed out of trouble for a significant period, shown remorse and given something back to their communities. Hochul also says she wants to make the clemency process fairer and more transparent, a commitment she made when she took office.",
-        "In a message on Instagram, the artist thanked her and said that mistakes made decades ago do not define the man he is today. He explained that his criminal record was more than a bad memory. It still created barriers when he wanted to travel abroad, do business or carry out charity work. He insisted that he had not asked for special treatment, only for a fair review of his application.",
-        "The rapper says the decision will help him expand his foundation, G-Unity, which supports young people in underserved neighbourhoods. His story also raises a wider question. A conviction at nineteen can follow a person for life, closing doors to jobs and travel. Few people have the fame of 50 Cent, but many former offenders are hoping for the same second chance."
+        "Six years after the death of Diego Maradona, an Argentine court has decided that the people who were supposed to look after him failed in their duty. On Tuesday, six healthcare professionals were given prison sentences ranging from three to ten years.",
+        "The heaviest penalty went to Leopoldo Luque, a neurosurgeon who was also the star's personal doctor. He was sentenced to ten years. The psychiatrist Agustina Cosachov received nine years, while Nancy Forlini, who was in charge of home care at a private medical company, was given eight. None of them will go to prison straight away, and all six can still appeal to a higher court.",
+        "Maradona died of heart failure in November 2020, at the age of sixty. Two weeks earlier, he had undergone surgery to remove a blood clot near his brain. He was recovering in a rented house on the outskirts of Buenos Aires rather than in a hospital, and the quality of the care he received there was at the heart of the case.",
+        "Reaching a verdict took a long time. A first trial opened in 2025 but collapsed after a scandal involving one of the judges, so the whole process had to start again from scratch. The second trial lasted eight months. For the family, this meant going through the painful details of his final days twice.",
+        "In Argentina, Maradona is far more than a former footballer. As captain, he led the national team to victory at the 1986 World Cup, and murals of him can be seen all over the country. The ruling will not bring him back, and the appeals could drag on for years. Still, it offers an official answer to a question many fans have been asking since 2020: could he have been saved?"
       ],
       "vocab": [
         {
-          "mot": "to grant clemency",
-          "trad": "accorder la clémence, gracier"
+          "mot": "to fail in one's duty",
+          "trad": "manquer à son devoir"
         },
         {
-          "mot": "to plead guilty",
-          "trad": "plaider coupable"
+          "mot": "to look after",
+          "trad": "s'occuper de"
         },
         {
-          "mot": "an offence",
-          "trad": "une infraction, un délit"
+          "mot": "heart failure",
+          "trad": "une insuffisance cardiaque"
         },
         {
-          "mot": "remorse",
-          "trad": "le remords"
+          "mot": "to undergo surgery",
+          "trad": "subir une opération"
         },
         {
-          "mot": "a criminal record",
-          "trad": "un casier judiciaire"
+          "mot": "a blood clot",
+          "trad": "un caillot de sang"
         },
         {
-          "mot": "to carry out",
-          "trad": "mener, réaliser"
+          "mot": "on the outskirts of",
+          "trad": "à la périphérie de"
         },
         {
-          "mot": "underserved",
-          "trad": "défavorisé, mal desservi"
+          "mot": "from scratch",
+          "trad": "depuis zéro"
         },
         {
-          "mot": "a conviction",
-          "trad": "une condamnation (faux ami !)"
+          "mot": "a ruling",
+          "trad": "une décision de justice"
         }
       ]
     },
@@ -247,47 +245,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "El Gordo hace millonaria a la clase trabajadora de Aranda",
-      "url": "https://www.eldiario.es/castilla-y-leon/sociedad/11-076-gordo-navidad-200-series-aranda-808-millones_1_13753203.html",
+      "titre": "La economía española resiste, pero la factura de la luz preocupa",
+      "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
       "texte": [
-        "Aranda de Duero, en la provincia de Burgos, tardará mucho en olvidar el 22 de diciembre de 2026. Poco antes de las once y media de la mañana, los niños del colegio de San Ildefonso cantaron en el Teatro Real de Madrid el número 11.076, el Gordo de la Lotería de Navidad. Casi todas las series premiadas, 202 de 205, se habían vendido en esta localidad castellana.",
-        "Las cifras marean. Cada décimo está premiado con 400.000 euros, lo que supone unos 808 millones para los compradores de Aranda. Una parte importante corresponde al sindicato USO, que había repartido cerca de 1.450 décimos, sobre todo entre los trabajadores de la fábrica de Michelin. Es una vieja costumbre: cada año, los sindicatos de la planta eligen un número y lo ofrecen a sus afiliados.",
-        "Entre los afortunados está Sergio, un vecino que ya había ganado el segundo premio en 2012. Cuenta que por la calle solo se veían sonrisas. Su primer capricho será modesto: un buen chuletón para compartir con su hijo. Después piensa pagar algunos gastos pendientes y administrar el resto con cabeza.",
-        "Hacienda también celebra el sorteo. Los primeros 40.000 euros de cada décimo están exentos, pero el resto tributa al 20 %. Así, quien tenga un décimo del Gordo pagará 72.000 euros y se quedará con 328.000. Los premios de hasta 2.000 euros se cobran en cualquier administración de lotería; los mayores, en un banco autorizado.",
-        "Más allá del dinero, el sorteo sigue siendo un rito colectivo que marca el inicio de la Navidad en España. Muchos compran el número de la empresa por miedo a ser los únicos que se queden sin premio. Este año repartía 2.870 millones de euros, 98 más que en 2025. A la mayoría, como siempre, le quedará el consuelo de la salud."
+        "La economía española aguantó el verano mejor de lo previsto. Entre julio y septiembre, el producto interior bruto creció un 0,7 %, una décima más de lo que había calculado al principio el Instituto Nacional de Estadística. En comparación con el mismo periodo del año anterior, el avance fue del 2,7 %.",
+        "El principal motor fue el consumo de los hogares, apoyado en un mercado laboral que sigue fuerte. También ayudaron las exportaciones, que se comportaron mejor de lo esperado, y la inversión, sobre todo en la construcción. Según el Ministerio de Economía, aunque la actividad se estancara en el último trimestre, el país cerraría 2026 con un crecimiento del 2,5 %.",
+        "El dato llama la atención porque el contexto internacional no era favorable. La guerra en Irán y las restricciones en el estrecho de Ormuz encarecieron el petróleo y el gas. Sin embargo, la subida de los precios no llegó a frenar la economía.",
+        "Para las familias, las noticias de diciembre son contradictorias. Por un lado, llenar el depósito cuesta menos: la gasolina ha bajado un 7,6 % en un mes y se vende a unos 1,43 euros el litro, en parte gracias a una rebaja fiscal que termina a finales de enero. Por otro lado, la electricidad se ha disparado en el mercado mayorista, con una media de 186,5 euros por megavatio hora, cerca de un 140 % más que hace un año. La falta de viento y el gas caro explican esta subida.",
+        "El próximo Gobierno, que todavía no se ha formado, heredará, por tanto, una economía que crece, pero también una energía cara. Para las empresas exportadoras, la pregunta es clara: ¿podrán mantener sus precios si los costes de producción siguen aumentando?"
       ],
       "vocab": [
         {
-          "mot": "el décimo",
-          "trad": "le dixième (billet de loterie)"
+          "mot": "aguantar",
+          "trad": "tenir bon, résister"
         },
         {
-          "mot": "marear",
-          "trad": "donner le tournis"
+          "mot": "una décima",
+          "trad": "un dixième (de point)"
         },
         {
-          "mot": "el sindicato",
-          "trad": "le syndicat"
+          "mot": "los hogares",
+          "trad": "les ménages"
         },
         {
-          "mot": "el capricho",
-          "trad": "la petite folie, l'envie"
+          "mot": "estancarse",
+          "trad": "stagner"
         },
         {
-          "mot": "el chuletón",
-          "trad": "la côte de bœuf"
+          "mot": "encarecer",
+          "trad": "faire augmenter le prix de"
         },
         {
-          "mot": "Hacienda",
-          "trad": "le fisc, l'administration fiscale"
+          "mot": "llenar el depósito",
+          "trad": "faire le plein"
         },
         {
-          "mot": "tributar",
-          "trad": "être imposé, payer des impôts"
+          "mot": "dispararse",
+          "trad": "s'envoler, flamber"
         },
         {
-          "mot": "el consuelo",
-          "trad": "la consolation"
+          "mot": "el mercado mayorista",
+          "trad": "le marché de gros"
         }
       ]
     }
