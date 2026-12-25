@@ -1,205 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-18",
-      "en": {
-        "titre": "Négocier comme un pro : meet halfway, a win-win, the bottom line, a deal-breaker…",
-        "mots": [
-          {
-            "mot": "a free trade agreement",
-            "trad": "un accord de libre-échange",
-            "exemple": "The EU and India have signed a free trade agreement."
-          },
-          {
-            "mot": "duty-free",
-            "trad": "exempté de droits de douane",
-            "exemple": "Most European machinery will enter India duty-free."
-          },
-          {
-            "mot": "a quota",
-            "trad": "un quota, un contingent",
-            "exemple": "Car imports are limited by an annual quota of 250,000 vehicles."
-          },
-          {
-            "mot": "leverage",
-            "trad": "un levier, un moyen de pression",
-            "exemple": "A big order gives us more leverage in the negotiation."
-          },
-          {
-            "mot": "to ratify",
-            "trad": "ratifier",
-            "exemple": "The European Parliament still has to ratify the deal."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Que signifie « to meet someone halfway » ?",
-            "choix": [
-              "Rencontrer quelqu'un à mi-chemin d'un voyage",
-              "Faire un compromis, chacun fait un effort",
-              "Arriver en retard à une réunion"
-            ],
-            "reponse": 1,
-            "explication": "Au sens figuré, on fait chacun la moitié du chemin : on trouve un compromis."
-          },
-          {
-            "type": "trou",
-            "phrase": "The ___ ___ is that we cannot go below 12 euros per unit. (l'essentiel)",
-            "reponse": [
-              "bottom line"
-            ],
-            "explication": "« The bottom line » = l'essentiel, le point non négociable."
-          },
-          {
-            "type": "qcm",
-            "question": "Ton client dit : « The price is fine, but the delivery time is a deal-breaker. » Que veut-il dire ?",
-            "choix": [
-              "Le délai de livraison est parfait",
-              "Le délai de livraison peut faire échouer l'accord",
-              "Il veut casser le contrat tout de suite"
-            ],
-            "reponse": 1,
-            "explication": "A deal-breaker = un point bloquant qui peut faire capoter l'accord."
-          },
-          {
-            "type": "trou",
-            "phrase": "Before we sign, let's make sure we're on the same ___. (longueur d'onde)",
-            "reponse": [
-              "page"
-            ],
-            "explication": "« To be on the same page » = être d'accord sur les bases."
-          },
-          {
-            "type": "qcm",
-            "question": "« They cut corners on packaging » veut dire :",
-            "choix": [
-              "Ils ont bâclé l'emballage pour économiser",
-              "Ils ont découpé les coins des cartons",
-              "Ils ont amélioré l'emballage"
-            ],
-            "reponse": 0,
-            "explication": "To cut corners = rogner sur la qualité, bâcler."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous sommes prêts à faire un compromis sur le prix",
-            "mots": [
-              "meet",
-              "We",
-              "halfway",
-              "ready",
-              "you",
-              "are",
-              "to",
-              "on",
-              "price",
-              "the"
-            ],
-            "reponse": "We are ready to meet you halfway on the price"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Negociar en español : cerrar un trato, el tira y afloja, poner las cartas sobre la mesa…",
-        "mots": [
-          {
-            "mot": "el tratado de libre comercio",
-            "trad": "l'accord de libre-échange",
-            "exemple": "La UE y la India firmaron un tratado de libre comercio en Bruselas."
-          },
-          {
-            "mot": "el cupo",
-            "trad": "le quota, le contingent",
-            "exemple": "Las importaciones de coches tendrán un cupo anual."
-          },
-          {
-            "mot": "ratificar",
-            "trad": "ratifier",
-            "exemple": "El Parlamento Europeo todavía tiene que ratificar el acuerdo."
-          },
-          {
-            "mot": "la contraoferta",
-            "trad": "la contre-proposition",
-            "exemple": "El cliente rechazó el precio y nos hizo una contraoferta."
-          },
-          {
-            "mot": "la ventaja competitiva",
-            "trad": "l'avantage concurrentiel",
-            "exemple": "La calidad del producto es nuestra principal ventaja competitiva."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Que veut dire « regatear » ?",
-            "choix": [
-              "Regarder attentivement",
-              "Marchander",
-              "Regretter une décision"
-            ],
-            "reponse": 1,
-            "explication": "Regatear = marchander, discuter le prix. Faux ami avec « regarder » (mirar)."
-          },
-          {
-            "type": "trou",
-            "phrase": "Después de dos horas de reunión, por fin ___ el trato. (cerrar, passé simple, nosotros)",
-            "reponse": [
-              "cerramos"
-            ],
-            "explication": "Cerrar au pretérito indefinido, 1re personne du pluriel : cerramos."
-          },
-          {
-            "type": "qcm",
-            "question": "« Poner las cartas sobre la mesa » signifie :",
-            "choix": [
-              "Jouer aux cartes après la réunion",
-              "Jouer cartes sur table, être transparent",
-              "Signer le contrat"
-            ],
-            "reponse": 1,
-            "explication": "Comme en français : dire clairement sa position."
-          },
-          {
-            "type": "trou",
-            "phrase": "Con este acuerdo, las dos empresas salen ___. (gagnantes)",
-            "reponse": [
-              "ganando"
-            ],
-            "explication": "Salir ganando = sortir gagnant ; salir + gérondif."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est la plus polie pour proposer de partager les frais ?",
-            "choix": [
-              "Vamos a medias con el transporte.",
-              "¿Podríamos ir a medias con el transporte?",
-              "Tienes que ir a medias con el transporte."
-            ],
-            "reponse": 1,
-            "explication": "Le conditionnel (podríamos) adoucit la proposition, c'est le registre pro."
-          },
-          {
-            "type": "ordre",
-            "fr": "Après des semaines de bras de fer ils sont parvenus à un accord",
-            "mots": [
-              "semanas",
-              "a",
-              "de",
-              "llegaron",
-              "afloja",
-              "Tras",
-              "tira",
-              "un",
-              "y",
-              "acuerdo"
-            ],
-            "reponse": "Tras semanas de tira y afloja llegaron a un acuerdo"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-19",
       "en": {
         "titre": "Révision : conditionnels, voix passive, accent tonique et expressions de négociation",
@@ -1356,6 +1157,200 @@
               "Se"
             ],
             "reponse": "Se lo vamos a enviar mañana"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "en": {
+        "titre": "Téléphoner en anglais : put you through, hold on, get back to you…",
+        "mots": [
+          {
+            "mot": "a voicemail",
+            "trad": "un message vocal, une messagerie",
+            "exemple": "I left you a voicemail this morning."
+          },
+          {
+            "mot": "a takeover",
+            "trad": "un rachat, une prise de contrôle",
+            "exemple": "The government may block the takeover."
+          },
+          {
+            "mot": "a shareholder",
+            "trad": "un actionnaire",
+            "exemple": "The shareholders will vote on the offer in January."
+          },
+          {
+            "mot": "to go bankrupt",
+            "trad": "faire faillite",
+            "exemple": "The club almost went bankrupt last year."
+          },
+          {
+            "mot": "a switchboard",
+            "trad": "un standard téléphonique",
+            "exemple": "Please call the switchboard and ask for Ms Clark."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Comment te présenter au début d'un appel professionnel ?",
+            "choix": [
+              "Hello, I am Paul of Breizh Export.",
+              "Hello, this is Paul from Breizh Export.",
+              "Hello, here is Paul from Breizh Export."
+            ],
+            "reponse": 1,
+            "explication": "Au téléphone, on se présente avec this is, et on indique son entreprise avec from."
+          },
+          {
+            "type": "trou",
+            "phrase": "Hold on, please. I'll put you ___ to the sales department.",
+            "reponse": [
+              "through"
+            ],
+            "explication": "Put someone through = passer quelqu'un, transférer l'appel."
+          },
+          {
+            "type": "qcm",
+            "question": "On te dit : « You're breaking up. » Qu'est-ce qui se passe ?",
+            "choix": [
+              "La personne va raccrocher",
+              "La ligne coupe, on t'entend mal",
+              "La personne veut rompre le contrat"
+            ],
+            "reponse": 1,
+            "explication": "Au téléphone, « you're breaking up » veut dire que le son coupe. Dans un couple, « break up » veut dire rompre !"
+          },
+          {
+            "type": "trou",
+            "phrase": "I don't have the figures here, but I'll get ___ to you tomorrow.",
+            "reponse": [
+              "back"
+            ],
+            "explication": "Get back to someone = revenir vers quelqu'un avec une réponse."
+          },
+          {
+            "type": "qcm",
+            "question": "Tu n'as pas compris un prix. Quelle phrase est la plus professionnelle ?",
+            "choix": [
+              "What?",
+              "Repeat, please.",
+              "Sorry, I didn't catch that. Could you say it again?"
+            ],
+            "reponse": 2,
+            "explication": "On s'excuse, on dit ce qui n'a pas été saisi et on demande avec could."
+          },
+          {
+            "type": "ordre",
+            "fr": "Pourrais-je parler à la responsable des exportations",
+            "mots": [
+              "speak",
+              "the",
+              "Could",
+              "export",
+              "to",
+              "I",
+              "manager"
+            ],
+            "reponse": "Could I speak to the export manager"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Hablar de dinero : costar un ojo de la cara, salir a cuenta, estar en números rojos…",
+        "mots": [
+          {
+            "mot": "la ganga",
+            "trad": "la bonne affaire",
+            "exemple": "Este local en el centro es una ganga."
+          },
+          {
+            "mot": "la quiebra",
+            "trad": "la faillite",
+            "exemple": "La subida de los costes llevó a la empresa a la quiebra."
+          },
+          {
+            "mot": "la tregua comercial",
+            "trad": "la trêve commerciale",
+            "exemple": "China y Estados Unidos prolongan la tregua comercial."
+          },
+          {
+            "mot": "el fabricante",
+            "trad": "le fabricant, le constructeur",
+            "exemple": "El fabricante ofrece dos años de garantía."
+          },
+          {
+            "mot": "ahorrar",
+            "trad": "économiser, épargner",
+            "exemple": "Con este transportista ahorramos un diez por ciento."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Las tiendas hacen su agosto en diciembre » veut dire que…",
+            "choix": [
+              "les magasins ferment en décembre",
+              "les magasins gagnent beaucoup d'argent en décembre",
+              "les magasins préparent déjà l'été"
+            ],
+            "reponse": 1,
+            "explication": "Hacer su agosto = faire de très bonnes affaires, à n'importe quel moment de l'année."
+          },
+          {
+            "type": "trou",
+            "phrase": "El transporte aéreo es carísimo: cuesta un ojo de la ___.",
+            "reponse": [
+              "cara"
+            ],
+            "explication": "Costar un ojo de la cara = coûter les yeux de la tête."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase convient dans un e-mail formel à un client ?",
+            "choix": [
+              "Nuestros productos están tirados de precio.",
+              "Le ofrecemos un precio muy competitivo.",
+              "Esto es una ganga, aprovéchese."
+            ],
+            "reponse": 1,
+            "explication": "À l'écrit professionnel, on choisit une formule neutre : un precio muy competitivo."
+          },
+          {
+            "type": "trou",
+            "phrase": "Este año hay menos pedidos, así que tenemos que apretarnos el ___. (nous serrer la ceinture)",
+            "reponse": [
+              "cinturón"
+            ],
+            "explication": "Apretarse el cinturón = se serrer la ceinture. N'oublie pas le tilde : mot aigu terminé par -n."
+          },
+          {
+            "type": "qcm",
+            "question": "Ton collègue dit : « No nos sale a cuenta. » Que pense-t-il ?",
+            "choix": [
+              "Ce n'est pas rentable pour nous",
+              "Il manque une facture",
+              "Le compte bancaire est fermé"
+            ],
+            "reponse": 0,
+            "explication": "Salir a cuenta = être avantageux, valoir le coup financièrement."
+          },
+          {
+            "type": "ordre",
+            "fr": "L'entreprise est dans le rouge depuis trois ans",
+            "mots": [
+              "en",
+              "lleva",
+              "rojos",
+              "La",
+              "tres",
+              "empresa",
+              "números",
+              "años"
+            ],
+            "reponse": "La empresa lleva tres años en números rojos"
           }
         ]
       }

@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-24",
-  "synthese": "Une trêve de Noël est prévue entre la Russie et l'Ukraine du 24 au 26 décembre, juste après de nouvelles frappes meurtrières et le premier tir de combat d'un missile balistique ukrainien. En Espagne, la droite préside désormais le Congrès et le roi lance ses consultations les 28 et 29 décembre, alors que le PP et Vox n'ont toujours pas d'accord de gouvernement. L'économie espagnole, elle, tient bon : +0,7 % cet été. Côté commerce, deux textes à suivre : la règle européenne contre la déforestation s'applique le 30 décembre, et une loi américaine veut limiter les ventes de machines à puces vers la Chine, ce qui vise surtout le néerlandais ASML. Enfin, en Argentine, six soignants sont condamnés pour la mort de Diego Maradona.",
+  "date": "2026-12-25",
+  "synthese": "En Ukraine, la trêve de Noël s'achève ce soir, et Moscou accuse déjà Kiev de ne pas l'avoir respectée. En France, la présidentielle est avancée d'une semaine : on votera les 11 et 25 avril 2027. En Espagne, le roi a défendu les droits des migrants alors que le PP et Vox négocient un gouvernement. Côté commerce, les États-Unis et la Chine prolongent leur trêve jusqu'au 10 juillet, tandis que les constructeurs automobiles européens s'inquiètent de la percée des marques chinoises (+71,5 % en un an). À surveiller en 2027 : El Niño, qui pourrait faire monter les prix de l'alimentation.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,120 +27,121 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Déforestation : la règle européenne s'applique le 30 décembre",
-      "resume": "Cacao, café, bois, soja, bœuf, caoutchouc et huile de palme devront venir de terres non déboisées après 2020 pour être vendus dans l'UE. Les entreprises doivent pouvoir localiser les parcelles d'origine ; la plupart des petites ont jusqu'au 30 juin 2027. C'est un vrai changement pour les métiers de l'import-export.",
+      "titre": "Présidentielle 2027 : le vote avancé aux 11 et 25 avril",
+      "resume": "Le second tour devait tomber le 2 mai, au lendemain des manifestations du 1er Mai, ce qui inquiétait partis et syndicats. L'Élysée a donc avancé l'élection d'une semaine : il faudra être inscrit sur les listes électorales avant le 5 mars, et le vote aura lieu pendant les vacances de printemps.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/environnement/deforestation-apres-deux-reports-le-reglement-europeen-entrera-en-application-le-30-decembre/",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le roi lance ses consultations, sans accord PP-Vox",
-      "resume": "Cayetana Álvarez de Toledo (PP) a été élue présidente du Congrès avec les voix de Vox. Felipe VI recevra les partis les 28 et 29 décembre avant de proposer Alberto Núñez Feijóo comme candidat, mais Vox juge « très improbable » un accord de gouvernement d'ici là.",
+      "titre": "Espagne : le roi demande de protéger les droits des migrants",
+      "resume": "Dans son message de Noël, Felipe VI a défendu « la dignité des immigrés », un ton nouveau pour lui. Le moment compte : le PP et Vox négocient un gouvernement, et Vox veut expulser des millions de personnes.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+      "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "L'économie espagnole a grandi de 0,7 % cet été",
-      "resume": "C'est un peu mieux que la première estimation, grâce à la consommation des ménages et aux exportations. Sur un an, la hausse atteint 2,7 %, malgré la flambée des prix liée à la guerre en Iran.",
+      "titre": "Voitures chinoises : les constructeurs européens pressent l'UE d'agir",
+      "resume": "Les groupes chinois ont vendu 1,63 million de véhicules en Europe de janvier à novembre, soit 71,5 % de plus en un an. Les constructeurs réclament des règles sur le « fabriqué en Europe » et plus de souplesse sur les objectifs de CO₂, deux dossiers bloqués en 2026.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/automocion-insta-ue-cerrar-acuerdos-frenar-invasion-marcas-chinas_1_13754402.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Puces : Washington veut bloquer les machines européennes vers la Chine",
-      "resume": "Le Congrès américain a voté le MATCH Act, qui attend la signature de Donald Trump. Les alliés auraient 150 jours, plus 90 au maximum, pour s'aligner ; sinon, les règles américaines s'appliqueraient aux machines contenant des composants américains, dont celles du néerlandais ASML. La Commission européenne regrette ce vote.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/22/avec-le-match-act-les-etats-unis-sattaquent-au-principal-levier-de-puissance-technologique-de-leurope/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Serbie : une présidentielle sous tension ce dimanche",
-      "resume": "Trois candidats s'affrontent le 27 décembre, dont Radomir Saičić, soutenu par le mouvement étudiant qui a gagné les législatives d'octobre. Le vote a lieu peu après l'explosion d'une usine d'armement (16 morts) ; les Américains accusent la Russie, mais les causes ne sont pas établies.",
-      "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/serbie-une-presidentielle-sous-haute-tension-entre-crise-politique-et-soupcons-de-sabotage-apres-l-explosion-d-une-usine-d-armement/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Le pont de Crimée de plus en plus fragile",
-      "resume": "L'Ukraine l'a frappé dans la nuit du 19 au 20 décembre avec plus de 200 drones et missiles, la cinquième attaque en un peu plus d'un mois. La partie ferroviaire est abîmée ; si elle cédait, la Russie devrait ravitailler la Crimée surtout par une seule route, elle aussi visée.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/22/le-pont-de-crimee-tiendra-t-il-jusquen-2027/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Énergie : la guerre en Iran va changer les échanges à partir de 2027",
-      "resume": "Selon Fatih Birol, chef de l'Agence internationale de l'énergie, les pays choisiront leurs fournisseurs selon la confiance, et plus seulement selon le prix. Il prévoit un retour vers l'énergie produite chez soi : nucléaire, renouvelables, mais aussi charbon.",
+      "titre": "Ukraine : la trêve de Noël se termine ce soir",
+      "resume": "Cette pause de 48 heures, obtenue avec l'aide des États-Unis, s'achève à 22 h, heure de Paris. Moscou a accusé Kiev de 346 violations dès le premier jour ; deux autres trêves sont prévues, pour le Nouvel An et pour le Noël orthodoxe.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/aie-avisa-efectos-nuevo-mundo-energetico-guerra-iran-notaran-partir-2027_1_13755595.html",
+      "url": "https://www.eldiario.es/internacional/entra-vigor-primera-tres-treguas-navidenas-rusia-ucrania_1_13757337.html",
       "vo": "es"
     },
     {
+      "rubrique": "geo",
+      "titre": "Les Ukrainiens font plus confiance à l'Europe qu'à Trump pour négocier",
+      "resume": "Environ 70 % d'entre eux font confiance au duo formé par le président finlandais et le Premier ministre norvégien pour parler à Poutine, contre un quart pour les envoyés américains. Leur avis pèsera, car Zelensky a promis un référendum sur tout accord de paix.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/24/pour-negocier-avec-poutine-les-ukrainiens-font-confiance-a-leurope-pas-a-trump/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "États-Unis et Chine prolongent leur trêve commerciale",
+      "resume": "Elle devait finir en janvier et durera jusqu'au 10 juillet. Pour les entreprises qui importent ou exportent, cela éloigne pour six mois le risque d'une nouvelle guerre commerciale entre les deux pays.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "El Niño pourrait faire monter les prix alimentaires en 2027",
+      "resume": "Ce réchauffement du Pacifique provoque sécheresses et inondations, et peut ralentir le trafic du canal de Panama, passé de 36 à 22 navires par jour lors du dernier épisode. L'effet sur les prix serait le plus fort au second semestre 2027, alors que le transport maritime coûte déjà bien plus cher qu'il y a un an.",
+      "source": "IRIS",
+      "url": "https://www.iris-france.org/el-nino-un-catalyseur-de-la-polycrise-mondiale/"
+    },
+    {
       "rubrique": "defense",
-      "titre": "L'Ukraine tire son premier missile balistique « maison »",
-      "resume": "Le FP-7, fabriqué par l'entreprise Fire Point, aurait touché un poste de commandement russe dans la région occupée de Kherson. Kiev dépend ainsi un peu moins des missiles américains, mais un expert de la RAND estime que cela ne change pas la guerre sans une production massive.",
+      "titre": "L'Italie surveille de près les rachats de ses entreprises de défense",
+      "resume": "Elle a utilisé 12 fois en 2026 sa loi « Golden Power », qui permet de bloquer un rachat ou d'imposer des conditions, contre 7 fois en 2025. Prochain cas : l'offre du finlandais Iceye sur Avio, qui fabrique des lanceurs spatiaux et des moteurs de missiles.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "SpaceX reconnaît avoir ralenti Starlink en Ukraine",
-      "resume": "L'entreprise d'Elon Musk dit avoir limité le service en octobre parce que des connexions servaient à piloter des drones, un usage non prévu par le contrat. Des responsables ukrainiens répondent que cela a gêné l'interception de drones russes : une armée peut donc dépendre d'une société privée.",
+      "titre": "Le Japon va installer une base militaire à Iwo Jima",
+      "resume": "Cette île du Pacifique, connue pour la bataille de 1945, accueillera des avions de chasse et des drones de surveillance. Le but est de dissuader la Chine et de protéger l'est du pays.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "La Slovénie achète encore français pour son artillerie",
-      "resume": "Après 12 canons CAESAR commandés en 2025, elle signe avec Thales un contrat de près de 18 millions d'euros sur trois ans. Il comprend le système ATLAS, qui automatise les tirs, et des équipements pour les observateurs.",
+      "titre": "Qui formera les pilotes d'hélicoptère français ?",
+      "resume": "Depuis 2008, l'armée confie leur formation de base à une société privée, HeliDax, à Dax. Elle prépare un nouveau contrat de 10 ans pour former 80 à 100 pilotes par an, mais peu d'entreprises semblent capables de concurrencer HeliDax.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/"
+      "url": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/"
     },
     {
       "rubrique": "sport",
-      "titre": "Mort de Maradona : six soignants condamnés",
-      "resume": "La justice argentine a prononcé des peines de 3 à 10 ans de prison, la plus lourde contre son médecin personnel, Leopoldo Luque. Les condamnés peuvent faire appel et ne sont pas incarcérés tout de suite.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Italie : la Lazio bat l'Inter et gagne la Supercoupe",
-      "resume": "Victoire 2-1 avec un doublé de Gustav Isaksen : c'est le premier trophée de Gennaro Gattuso avec le club. La Lazio est aussi en tête du championnat, avec cinq points d'avance sur l'Inter.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Manchester City : O'Reilly va prolonger malgré la menace",
-      "resume": "Nico O'Reilly a donné son accord oral jusqu'en 2031, alors que le club attend le résultat de son appel, prévu vers le 20 janvier. City a été jugé coupable d'avoir enfreint 114 règles financières, ce qu'il conteste, et risque un retrait de points.",
+      "titre": "Manchester United : comment le club s'est retrouvé dernier",
+      "resume": "Avec Mauricio Pochettino, l'écart avec le premier non-relégable est passé de 3 à 13 points en huit matchs. Sky Sports y voit surtout le résultat de mauvaises décisions des dirigeants depuis trois ans ; prochain match dimanche contre Nottingham Forest.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+      "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Cristiano Ronaldo marque son 992e but et gagne un titre",
+      "resume": "Son penalty a aidé Al Nassr à battre Al Ahli 3-1 en finale de la Supercoupe d'Arabie saoudite. Il est à huit buts des 1 000 en matchs officiels.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "New York Cosmos, l'ancien club de Pelé, s'arrête",
+      "resume": "Les joueurs n'étaient plus payés depuis environ six semaines et la ligue a refusé de continuer sans garanties. C'est le septième club de cette organisation à renoncer à la saison 2027, ce qui montre la fragilité du foot américain hors MLS.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Tragedy Khadafi, pilier du rap new-yorkais, est mort à 55 ans",
-      "resume": "Originaire de Queensbridge, il a fait partie du Juice Crew et a guidé les débuts de Capone-N-Noreaga. Havoc, de Mobb Deep, lui a rendu hommage ; la cause du décès n'est pas connue.",
+      "titre": "Shyne gracié, 27 ans après la fusillade du Club New York",
+      "resume": "L'ancien rappeur du label de Diddy avait été condamné à dix ans de prison pour cette fusillade de 1999, qui a fait trois blessés. Expulsé vers le Belize après sa peine, il y est devenu un homme politique ; la gouverneure de New York a gracié 15 personnes, dont 50 Cent.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/tragedy-khadafi-dead-at-55/",
+      "url": "https://www.xxlmag.com/shyne-pardoned-1999-nightclub-shooting/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Elio Toffana : « gagner, ce n'est pas monter, c'est rester »",
-      "resume": "Le rappeur madrilène parle de son album « Gravitas », marqué par la maladie de sa grand-mère et sa fierté d'être issu d'un milieu ouvrier. Il reproche au rap de miser surtout sur les jeunes artistes, ce qui l'empêche de mûrir.",
+      "titre": "Barcelone : Razzmatazz ouvre ses coulisses pour ses 26 ans",
+      "resume": "Cette salle installée dans d'anciennes usines a accueilli les débuts d'Arctic Monkeys en Espagne, puis le trap et le rap dès 2017. Les organisateurs ont aussi parlé des difficultés des clubs : règles plus strictes, voisinage, nouvelles habitudes du public.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/entrevistas/elio-toffana-entrevista/",
+      "url": "https://www.mondosonoro.com/blog-musica/razzmatazz-26-aniversario/",
       "vo": "es"
     }
   ],
@@ -149,47 +150,47 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Ukraine fires its first homemade ballistic missile",
-      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "titre": "Italy keeps a closer eye on foreign buyers",
+      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
       "texte": [
-        "Ukraine has used a ballistic missile of its own design in combat for the first time. President Volodymyr Zelenskyy made the announcement on Tuesday, only a day before the first of three holiday ceasefires was due to begin.",
-        "The weapon, called the FP-7, was built by Fire Point, a private company that has grown into the country's largest manufacturer of long-range drones. According to the firm, the missile struck a command post used by a Russian drone unit in the occupied part of the Kherson region. Zelenskyy shared a video of the strike but did not reveal the location.",
-        "The FP-7 is often described as a cheaper alternative to the American ATACMS. It can reportedly carry a 200-kilogram warhead over a distance of around 250 kilometres. For Kyiv, the main advantage is independence: a missile made at home does not require a green light from a foreign government. A larger model, the FP-9, is still under development and is expected to fly much further.",
-        "Experts nevertheless advise caution. Michael Bohnert, an engineer at the RAND research centre, says the strike proves that Ukrainian industry has real depth, and that it may force Russia to move some of its air defences. However, he does not consider it a game changer. To make a substantial difference, Ukraine would have to produce these missiles in very large numbers.",
-        "The timing was grim. Hours after the announcement, Russia launched an overnight assault across the country, and at least twenty people were reported killed. Fire Point's chief executive, Iryna Terekh, said her goal was modest: she simply wanted children to sleep and families to celebrate Christmas in peace. Whether the truce will hold remains to be seen, as Moscow says it will only stop firing if Kyiv does the same."
+        "Italy is becoming more protective of its defence industry. According to a new report, the government used its so-called Golden Power law twelve times in the defence and aerospace sector in 2026, compared with seven times in each of the two previous years.",
+        "Introduced in 2012, the law allows Rome to block the takeover of a strategic company or to attach conditions to it. The aim is to protect jobs and to make sure that sensitive technology stays in Italian hands. Defence now accounts for a third of all the cases in which the law was applied, but it also covers energy, health, cars and semiconductors.",
+        "Why the sudden increase? Michele Carpagnano, who co-wrote the report, points to a wave of mergers and acquisitions. As military budgets rise across Europe, private equity funds are looking for bargains, and smaller suppliers have become attractive targets. The government reviewed 154 deals in the sector in 2025, up from 55 in 2023.",
+        "The next big test is already on the table. Iceye, a Finnish company, has made an offer for Avio, which builds satellite launchers and missile engines. The deal, reportedly worth around two billion euros, is under review. Meanwhile, the Italian giant Leonardo plans to raise its own stake in Avio to 29.9 per cent.",
+        "Prime Minister Giorgia Meloni says she supports European consolidation, but not the sale of strategic national firms. It is a difficult balance to strike. Leonardo's chief executive, Lorenzo Mariani, has admitted that the law protects companies but also limits the market. If every country defends its own champions, building truly European groups may prove harder than politicians suggest."
       ],
       "vocab": [
         {
-          "mot": "homemade",
-          "trad": "fait maison, de fabrication nationale"
+          "mot": "a takeover",
+          "trad": "un rachat, une prise de contrôle"
         },
         {
-          "mot": "a ceasefire",
-          "trad": "un cessez-le-feu"
+          "mot": "to attach conditions to",
+          "trad": "assortir de conditions"
         },
         {
-          "mot": "a command post",
-          "trad": "un poste de commandement"
+          "mot": "to account for",
+          "trad": "représenter (une part)"
         },
         {
-          "mot": "a warhead",
-          "trad": "une ogive, une charge explosive"
+          "mot": "mergers and acquisitions",
+          "trad": "les fusions-acquisitions"
         },
         {
-          "mot": "a green light",
-          "trad": "un feu vert, une autorisation"
+          "mot": "private equity funds",
+          "trad": "les fonds de capital-investissement"
         },
         {
-          "mot": "a game changer",
-          "trad": "un élément qui change la donne"
+          "mot": "a bargain",
+          "trad": "une bonne affaire"
         },
         {
-          "mot": "grim",
-          "trad": "sombre, sinistre"
+          "mot": "a stake",
+          "trad": "une participation (au capital)"
         },
         {
-          "mot": "to hold (a truce holds)",
-          "trad": "tenir (la trêve tient)"
+          "mot": "to strike a balance",
+          "trad": "trouver un équilibre"
         }
       ]
     },
@@ -197,47 +198,47 @@
       "langue": "en",
       "rubrique": "sport",
       "source": "Rédigé d'après ESPN",
-      "titre": "Six health workers sentenced over Maradona's death",
-      "url": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
+      "titre": "The New York Cosmos run out of money",
+      "url": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
       "texte": [
-        "Six years after the death of Diego Maradona, an Argentine court has decided that the people who were supposed to look after him failed in their duty. On Tuesday, six healthcare professionals were given prison sentences ranging from three to ten years.",
-        "The heaviest penalty went to Leopoldo Luque, a neurosurgeon who was also the star's personal doctor. He was sentenced to ten years. The psychiatrist Agustina Cosachov received nine years, while Nancy Forlini, who was in charge of home care at a private medical company, was given eight. None of them will go to prison straight away, and all six can still appeal to a higher court.",
-        "Maradona died of heart failure in November 2020, at the age of sixty. Two weeks earlier, he had undergone surgery to remove a blood clot near his brain. He was recovering in a rented house on the outskirts of Buenos Aires rather than in a hospital, and the quality of the care he received there was at the heart of the case.",
-        "Reaching a verdict took a long time. A first trial opened in 2025 but collapsed after a scandal involving one of the judges, so the whole process had to start again from scratch. The second trial lasted eight months. For the family, this meant going through the painful details of his final days twice.",
-        "In Argentina, Maradona is far more than a former footballer. As captain, he led the national team to victory at the 1986 World Cup, and murals of him can be seen all over the country. The ruling will not bring him back, and the appeals could drag on for years. Still, it offers an official answer to a question many fans have been asking since 2020: could he have been saved?"
+        "Few names in American football carry as much glamour as the New York Cosmos. In the 1970s, the club brought Pelé and Franz Beckenbauer to the United States and turned a minor sport into a show. Two days before Christmas, its latest version closed its doors.",
+        "The United Soccer League announced on Wednesday that the Cosmos would not take part in the 2027 season of League One, the third level of the professional game. According to ESPN, the players had not been paid for about six weeks, and the owners were still searching for new investors. With the new schedule about to be finalised, the league decided it could not wait any longer.",
+        "On the pitch, the comeback had been disappointing. The team finished sixteenth out of seventeen, and fewer than 1,500 fans attended an average home match. A famous brand, it turned out, was not enough to fill a stadium or balance the books.",
+        "The consequences are serious for the squad. Players who had a contract for 2027 must now find another employer and try to recover their unpaid wages. The timing could hardly be worse: the transfer market opened at the end of November, so many teams have already filled their places.",
+        "The Cosmos are not an isolated case. They are the seventh club in the USL system to pull out of next season or shut down completely. The league says it has tightened its financial rules for owners, and it still plans to launch a new top division in 2028, with promotion and relegation. Before that, it will have to convince investors, players and supporters that its clubs can pay their bills."
       ],
       "vocab": [
         {
-          "mot": "to fail in one's duty",
-          "trad": "manquer à son devoir"
+          "mot": "to run out of money",
+          "trad": "se retrouver à court d'argent"
         },
         {
-          "mot": "to look after",
-          "trad": "s'occuper de"
+          "mot": "to close its doors",
+          "trad": "fermer, cesser son activité"
         },
         {
-          "mot": "heart failure",
-          "trad": "une insuffisance cardiaque"
+          "mot": "a comeback",
+          "trad": "un retour"
         },
         {
-          "mot": "to undergo surgery",
-          "trad": "subir une opération"
+          "mot": "to balance the books",
+          "trad": "équilibrer les comptes"
         },
         {
-          "mot": "a blood clot",
-          "trad": "un caillot de sang"
+          "mot": "unpaid wages",
+          "trad": "des salaires impayés"
         },
         {
-          "mot": "on the outskirts of",
-          "trad": "à la périphérie de"
+          "mot": "to pull out of",
+          "trad": "se retirer de"
         },
         {
-          "mot": "from scratch",
-          "trad": "depuis zéro"
+          "mot": "to tighten the rules",
+          "trad": "durcir les règles"
         },
         {
-          "mot": "a ruling",
-          "trad": "une décision de justice"
+          "mot": "promotion and relegation",
+          "trad": "la montée et la descente"
         }
       ]
     },
@@ -245,47 +246,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "La economía española resiste, pero la factura de la luz preocupa",
-      "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+      "titre": "Las marcas chinas aceleran y Europa busca el freno",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/automocion-insta-ue-cerrar-acuerdos-frenar-invasion-marcas-chinas_1_13754402.html",
       "texte": [
-        "La economía española aguantó el verano mejor de lo previsto. Entre julio y septiembre, el producto interior bruto creció un 0,7 %, una décima más de lo que había calculado al principio el Instituto Nacional de Estadística. En comparación con el mismo periodo del año anterior, el avance fue del 2,7 %.",
-        "El principal motor fue el consumo de los hogares, apoyado en un mercado laboral que sigue fuerte. También ayudaron las exportaciones, que se comportaron mejor de lo esperado, y la inversión, sobre todo en la construcción. Según el Ministerio de Economía, aunque la actividad se estancara en el último trimestre, el país cerraría 2026 con un crecimiento del 2,5 %.",
-        "El dato llama la atención porque el contexto internacional no era favorable. La guerra en Irán y las restricciones en el estrecho de Ormuz encarecieron el petróleo y el gas. Sin embargo, la subida de los precios no llegó a frenar la economía.",
-        "Para las familias, las noticias de diciembre son contradictorias. Por un lado, llenar el depósito cuesta menos: la gasolina ha bajado un 7,6 % en un mes y se vende a unos 1,43 euros el litro, en parte gracias a una rebaja fiscal que termina a finales de enero. Por otro lado, la electricidad se ha disparado en el mercado mayorista, con una media de 186,5 euros por megavatio hora, cerca de un 140 % más que hace un año. La falta de viento y el gas caro explican esta subida.",
-        "El próximo Gobierno, que todavía no se ha formado, heredará, por tanto, una economía que crece, pero también una energía cara. Para las empresas exportadoras, la pregunta es clara: ¿podrán mantener sus precios si los costes de producción siguen aumentando?"
+        "La industria europea del automóvil termina el año con una petición urgente a los gobiernos de la Unión Europea: que se pongan de acuerdo cuanto antes. La patronal ACEA lamenta que en 2026 no se haya cerrado ninguno de los dos grandes expedientes del sector, el de los coches «hechos en Europa» y la revisión de los objetivos de emisiones de CO₂.",
+        "Las cifras explican la preocupación. Entre enero y noviembre, seis grupos de capital chino vendieron 1,63 millones de vehículos en el mercado europeo, un 71,5 % más que un año antes. BYD duplicó con creces sus ventas y Leapmotor, aliada de Stellantis, las multiplicó por más de cuatro. No todo son marcas nuevas: en el cálculo también entra Geely, propietaria de Volvo.",
+        "Bruselas ya ha empezado a reaccionar. Desde el 1 de diciembre existe un cupo para los híbridos importados de China, limitado a 191.780 unidades hasta mediados de junio de 2027. Sin embargo, las empresas se adelantaron: en los meses anteriores llenaron sus almacenes antes de que la medida entrara en vigor.",
+        "Los fabricantes piden, además, más flexibilidad en los plazos para reducir las emisiones. Calculan que, sin cambios, las multas podrían superar los 45.000 millones de euros entre 2028 y 2032. El debate no es sencillo, porque exigir más componentes locales protege el empleo, pero también puede encarecer los coches.",
+        "Mientras tanto, algunos grupos asiáticos ya producen o invierten dentro de Europa, lo que complica aún más la definición de un coche «europeo». Está mucho en juego: según ACEA, el sector da trabajo a unos 13,5 millones de personas. Un directivo citado por el diario es tajante: sin medidas acertadas, la industria podría desaparecer en cinco años."
       ],
       "vocab": [
         {
-          "mot": "aguantar",
-          "trad": "tenir bon, résister"
+          "mot": "cuanto antes",
+          "trad": "au plus vite"
         },
         {
-          "mot": "una décima",
-          "trad": "un dixième (de point)"
+          "mot": "la patronal",
+          "trad": "l'organisation patronale"
         },
         {
-          "mot": "los hogares",
-          "trad": "les ménages"
+          "mot": "un expediente",
+          "trad": "un dossier"
         },
         {
-          "mot": "estancarse",
-          "trad": "stagner"
+          "mot": "con creces",
+          "trad": "largement"
         },
         {
-          "mot": "encarecer",
-          "trad": "faire augmenter le prix de"
+          "mot": "el cupo",
+          "trad": "le quota"
         },
         {
-          "mot": "llenar el depósito",
-          "trad": "faire le plein"
+          "mot": "adelantarse",
+          "trad": "prendre les devants"
         },
         {
-          "mot": "dispararse",
-          "trad": "s'envoler, flamber"
+          "mot": "estar en juego",
+          "trad": "être en jeu"
         },
         {
-          "mot": "el mercado mayorista",
-          "trad": "le marché de gros"
+          "mot": "tajante",
+          "trad": "catégorique"
         }
       ]
     }
