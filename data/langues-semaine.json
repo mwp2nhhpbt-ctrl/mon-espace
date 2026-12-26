@@ -1,201 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-19",
-      "en": {
-        "titre": "Révision : conditionnels, voix passive, accent tonique et expressions de négociation",
-        "mots": [
-          {
-            "mot": "a tender",
-            "trad": "un appel d'offres",
-            "exemple": "Our company is going to respond to a public tender in Denmark."
-          },
-          {
-            "mot": "a subcontractor",
-            "trad": "un sous-traitant",
-            "exemple": "General Motors will act as a subcontractor for Raytheon."
-          },
-          {
-            "mot": "a shortfall",
-            "trad": "un manque, un déficit",
-            "exemple": "We have a shortfall of 200 units, so the delivery will be late."
-          },
-          {
-            "mot": "to scale up",
-            "trad": "augmenter (la production), passer à l'échelle",
-            "exemple": "The factory needs to scale up production to meet demand."
-          },
-          {
-            "mot": "a forecast",
-            "trad": "une prévision",
-            "exemple": "Our sales forecast for 2027 is very optimistic."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "If they ___ the price, we would order 1,000 units.",
-            "choix": [
-              "lower",
-              "lowered",
-              "will lower"
-            ],
-            "reponse": 1,
-            "explication": "Second conditional (hypothèse) : if + prétérit (lowered), puis would dans l'autre partie."
-          },
-          {
-            "type": "trou",
-            "phrase": "The goods ___ (ship) from Le Havre last Monday.",
-            "reponse": [
-              "were shipped"
-            ],
-            "explication": "Voix passive au prétérit : were + participe passé (shipped), car « goods » est pluriel."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans « Our exports to India are growing », où tombe l'accent de « exports » ?",
-            "choix": [
-              "EX-ports, sur la 1re syllabe",
-              "ex-PORTS, sur la 2e syllabe",
-              "Les deux syllabes sont accentuées pareil"
-            ],
-            "reponse": 0,
-            "explication": "« Exports » est un nom ici : l'accent va sur la 1re syllabe. Le verbe « to export » se dit ex-PORT."
-          },
-          {
-            "type": "qcm",
-            "question": "Une facture qui n'a pas été payée à la date prévue est…",
-            "choix": [
-              "overdue",
-              "overhead",
-              "outsourced"
-            ],
-            "reponse": 0,
-            "explication": "Overdue = en retard (de paiement). Overheads = frais généraux, to outsource = sous-traiter."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous pouvons faire un pas vers vous sur le prix",
-            "mots": [
-              "halfway",
-              "We",
-              "the",
-              "you",
-              "on",
-              "can",
-              "price",
-              "meet"
-            ],
-            "reponse": "We can meet you halfway on the price"
-          },
-          {
-            "type": "trou",
-            "phrase": "If you ___ (pay) by wire transfer, we will ship the order tomorrow.",
-            "reponse": [
-              "pay"
-            ],
-            "explication": "First conditional (offre réelle) : if + présent simple (pay), puis will. Pas de « will » après if !"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Repaso : si + imperfecto de subjuntivo, pasiva refleja, tildes y expresiones para negociar",
-        "mots": [
-          {
-            "mot": "la licitación",
-            "trad": "l'appel d'offres",
-            "exemple": "La empresa se presentó a una licitación pública en Andalucía."
-          },
-          {
-            "mot": "el subcontratista",
-            "trad": "le sous-traitant",
-            "exemple": "El subcontratista no entregó las piezas a tiempo."
-          },
-          {
-            "mot": "las previsiones",
-            "trad": "les prévisions",
-            "exemple": "Las previsiones de ventas para 2027 son muy optimistas."
-          },
-          {
-            "mot": "el donativo",
-            "trad": "le don (d'argent)",
-            "exemple": "La policía investiga varios donativos al partido."
-          },
-          {
-            "mot": "la sede",
-            "trad": "le siège (social)",
-            "exemple": "La sede de la empresa está en Barcelona."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Si ___ más tiempo, visitaríamos la feria de Madrid.",
-            "choix": [
-              "tenemos",
-              "tuviéramos",
-              "tendríamos"
-            ],
-            "reponse": 1,
-            "explication": "Hypothèse : si + imperfecto de subjuntivo (tuviéramos), puis conditionnel (visitaríamos). Jamais de conditionnel après si."
-          },
-          {
-            "type": "trou",
-            "phrase": "En esta tienda ___ (vender) productos bretones.",
-            "reponse": [
-              "se venden"
-            ],
-            "explication": "Pasiva refleja : se + verbe accordé avec « productos » (pluriel) → se venden."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle orthographe est correcte ?",
-            "choix": [
-              "almacen",
-              "almacén",
-              "álmacen"
-            ],
-            "reponse": 1,
-            "explication": "Almacén est aguda (accent sur la dernière syllabe) et finit par -n : elle prend une tilde."
-          },
-          {
-            "type": "qcm",
-            "question": "« El anticipo » signifie :",
-            "choix": [
-              "l'acompte",
-              "l'anticipation",
-              "le retard"
-            ],
-            "reponse": 0,
-            "explication": "El anticipo = l'acompte, la somme payée d'avance. Le retard de paiement = el impago / el retraso en el pago."
-          },
-          {
-            "type": "ordre",
-            "fr": "Il faut jouer cartes sur table",
-            "mots": [
-              "mesa",
-              "Hay",
-              "las",
-              "sobre",
-              "poner",
-              "cartas",
-              "que",
-              "la"
-            ],
-            "reponse": "Hay que poner las cartas sobre la mesa"
-          },
-          {
-            "type": "trou",
-            "phrase": "Ayer ___ (firmar) el contrato con el distribuidor. (pasiva refleja, pretérito)",
-            "reponse": [
-              "se firmó"
-            ],
-            "explication": "Pasiva refleja au passé simple : se + firmó (3e personne du singulier, accordé avec « el contrato »). Attention à la tilde sur le ó final !"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-20",
       "en": {
         "titre": "Révision légère : raconter un gros contrat avec la voix passive, « if » et les mots du paiement",
@@ -1351,6 +1156,202 @@
               "años"
             ],
             "reponse": "La empresa lleva tres años en números rojos"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "en": {
+        "titre": "Révision : present perfect, candidature, chiffres, -ing / to et téléphone",
+        "mots": [
+          {
+            "mot": "an outage",
+            "trad": "une panne, une coupure (courant, réseau)",
+            "exemple": "A power outage stopped production for two hours."
+          },
+          {
+            "mot": "to retire",
+            "trad": "prendre sa retraite",
+            "exemple": "Our sales manager will retire next summer."
+          },
+          {
+            "mot": "a household",
+            "trad": "un ménage, un foyer",
+            "exemple": "Chinese households are saving more and buying less."
+          },
+          {
+            "mot": "to turn down",
+            "trad": "refuser, décliner",
+            "exemple": "The supplier turned down our offer."
+          },
+          {
+            "mot": "loss-making",
+            "trad": "déficitaire",
+            "exemple": "The group will sell its loss-making factories."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correcte ?",
+            "choix": [
+              "We have received your order yesterday.",
+              "We received your order yesterday.",
+              "We have receive your order yesterday."
+            ],
+            "reponse": 1,
+            "explication": "Yesterday est une date terminée : on utilise le prétérit, received."
+          },
+          {
+            "type": "trou",
+            "phrase": "She has worked here ___ 2024. (depuis)",
+            "reponse": [
+              "since"
+            ],
+            "explication": "Since + point de départ (2024, Monday) ; for + durée (two years)."
+          },
+          {
+            "type": "trou",
+            "phrase": "We are considering ___ (hire) an intern in April.",
+            "reponse": [
+              "hiring"
+            ],
+            "explication": "Consider est toujours suivi de -ing : considering hiring."
+          },
+          {
+            "type": "qcm",
+            "question": "Sur un devis britannique, tu lis « €1.250 per unit ». L'unité coûte…",
+            "choix": [
+              "mille deux cent cinquante euros",
+              "cent vingt-cinq euros",
+              "un euro vingt-cinq"
+            ],
+            "reponse": 2,
+            "explication": "En anglais, le point indique les décimales : 1.250 = un euro vingt-cinq. Mille deux cent cinquante s'écrit 1,250."
+          },
+          {
+            "type": "qcm",
+            "question": "L'assistante te dit : « Hold on, I'll put you through. » Que fais-tu ?",
+            "choix": [
+              "Tu restes en ligne, elle te passe quelqu'un",
+              "Tu raccroches, elle te rappellera",
+              "Tu répètes ton nom, elle n'a pas compris"
+            ],
+            "reponse": 0,
+            "explication": "Hold on = ne quittez pas ; put someone through = transférer l'appel."
+          },
+          {
+            "type": "ordre",
+            "fr": "Merci de m'avoir rappelé si vite",
+            "mots": [
+              "calling",
+              "so",
+              "Thank",
+              "back",
+              "for",
+              "quickly",
+              "you",
+              "me"
+            ],
+            "reponse": "Thank you for calling me back so quickly"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso : he firmado o firmé, la candidatura, pagué, se lo envío y hablar de dinero",
+        "mots": [
+          {
+            "mot": "jubilarse",
+            "trad": "prendre sa retraite",
+            "exemple": "Mi jefa se jubila en junio."
+          },
+          {
+            "mot": "el apagón",
+            "trad": "la coupure de courant, la panne",
+            "exemple": "El apagón paralizó la fábrica durante dos horas."
+          },
+          {
+            "mot": "cotizar",
+            "trad": "cotiser ; être coté (en Bourse)",
+            "exemple": "La empresa cotiza en la Bolsa de Madrid."
+          },
+          {
+            "mot": "rechazar",
+            "trad": "refuser, rejeter",
+            "exemple": "El cliente rechazó nuestra oferta."
+          },
+          {
+            "mot": "deficitario",
+            "trad": "déficitaire",
+            "exemple": "El grupo cerrará sus fábricas deficitarias."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "Ayer ___ (buscar, indefinido, yo) otro proveedor en internet.",
+            "reponse": [
+              "busqué"
+            ],
+            "explication": "Ayer demande l'indefinido, et c devient qu devant é pour garder le son [k] : busqué."
+          },
+          {
+            "type": "qcm",
+            "question": "« J'ai envoyé la facture à la cliente » (ce matin, en Espagne) se dit…",
+            "choix": [
+              "Le la he enviado.",
+              "La se he enviado.",
+              "Se la he enviado."
+            ],
+            "reponse": 2,
+            "explication": "Le devient se devant la, et le pronom indirect passe toujours en premier : se la he enviado."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correcte en espagnol d'Espagne ?",
+            "choix": [
+              "La semana pasada hemos firmado el contrato.",
+              "La semana pasada firmamos el contrato.",
+              "La semana pasada habemos firmado el contrato."
+            ],
+            "reponse": 1,
+            "explication": "La semana pasada est une période terminée : indefinido, firmamos."
+          },
+          {
+            "type": "trou",
+            "phrase": "El contrato está listo. ___ (enviar, imperativo, usted + a ella + el contrato) hoy mismo.",
+            "reponse": [
+              "Envíeselo",
+              "envíeselo"
+            ],
+            "explication": "Impératif envíe + se + lo : les pronoms se collent et le tilde reste, envíeselo."
+          },
+          {
+            "type": "qcm",
+            "question": "« Este pedido no nos sale a cuenta » veut dire que la commande…",
+            "choix": [
+              "n'est pas rentable pour nous",
+              "n'a pas été payée",
+              "n'apparaît pas sur la facture"
+            ],
+            "reponse": 0,
+            "explication": "Salir a cuenta = valoir le coup financièrement."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je voudrais intégrer votre équipe en avril",
+            "mots": [
+              "equipo",
+              "Me",
+              "a",
+              "abril",
+              "gustaría",
+              "su",
+              "en",
+              "incorporarme"
+            ],
+            "reponse": "Me gustaría incorporarme a su equipo en abril"
           }
         ]
       }

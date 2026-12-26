@@ -1,284 +1,286 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "en": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Téléphoner en anglais : put you through, hold on, get back to you…",
+      "type": "Révision des points de la semaine",
+      "titre": "Révision : present perfect, candidature, chiffres, -ing / to et téléphone",
       "explication": [
-        "Au téléphone, tu ne vois pas la personne et tu n'as pas le temps de chercher tes mots. La bonne nouvelle, c'est qu'un appel professionnel suit toujours le **même scénario**. Si tu connais une dizaine de phrases toutes faites, tu as déjà la moitié de la conversation.",
-        "**Commencer** : on dit « Hello, **this is** Paul from… », et pas « I am Paul ». Pour demander quelqu'un : « **Could I speak to** Ms Clark, please? ». Si on te demande ton nom, tu entendras « **May I ask who's calling?** ».",
-        "**Les verbes du téléphone** : « **hold on** » = patienter ; « **put someone through** » = passer quelqu'un, transférer l'appel ; « **call back** » = rappeler ; « **get back to someone** » = revenir vers quelqu'un avec une réponse ; « **hang up** » = raccrocher. Attention à l'ordre des mots : « I'll put **you** through », jamais « I'll put through you ».",
-        "**Quand tu ne comprends pas**, ne fais pas semblant : tous les professionnels font répéter. Dis « **Sorry, I didn't catch that** » (je n'ai pas saisi), « **Could you speak up?** » (parler plus fort), « **You're breaking up** » (ça coupe) ou « **Could you spell that for me?** » (épeler). Évite « What? » et « Repeat, please », trop secs."
+        "Aujourd'hui, pas de nouvelle règle : on rassemble les **cinq points de la semaine**. Lis ce résumé, puis fais les exercices sans regarder. Ceux que tu rates sont ceux à revoir avant l'évaluation de demain.",
+        "**Present perfect ou prétérit** : une date passée et terminée (yesterday, last week, in 2025) demande le **prétérit** : « We signed last Monday ». Un résultat qui compte maintenant, ou already, yet, since, for, demande le **present perfect** : « We have already signed ». **Verbe + -ing ou to** : on dit « avoid **paying** », « consider **opening** », mais « agree **to pay** ». Après une préposition, toujours -ing : « thank you for **sending** », « look forward to **hearing** ».",
+        "**Candidature** : « apply **for** an internship », « be in charge **of** », « available **from** April ». **Chiffres** : « thir**TEEN** » est accentué à la fin, « **THIR**ty » au début ; la virgule sépare les milliers (1,250) et le point les décimales (1.25) ; « three **hundred** units » ne prend pas de -s.",
+        "**Téléphone** : « **this is** Hugo from… » pour se présenter, « **hold on** » pour faire patienter, « **put you through** » pour passer quelqu'un, « **get back to you** » pour promettre une réponse et « **I didn't catch that** » pour faire répéter."
       ],
       "exemples": [
         {
-          "vo": "Hold on, please. I'll put you through to our sales manager.",
-          "fr": "Ne quittez pas, je vous passe notre responsable des ventes."
+          "vo": "I have already sent my cover letter, but they haven't replied yet.",
+          "fr": "J'ai déjà envoyé ma lettre de motivation, mais ils n'ont pas encore répondu."
         },
         {
-          "vo": "Sorry, I didn't catch your name. Could you spell it for me?",
-          "fr": "Désolé, je n'ai pas saisi votre nom. Pouvez-vous me l'épeler ?"
+          "vo": "We shipped thirteen boxes last Tuesday, not thirty.",
+          "fr": "Nous avons expédié treize cartons mardi dernier, pas trente."
         },
         {
-          "vo": "I'll check with my team and get back to you by Monday.",
-          "fr": "Je vois avec mon équipe et je reviens vers vous d'ici lundi."
+          "vo": "They agreed to postpone the payment, so we avoided losing the client.",
+          "fr": "Ils ont accepté de reporter le paiement, nous avons donc évité de perdre le client."
         },
         {
-          "vo": "She's in a meeting. Would you like to leave a message?",
-          "fr": "Elle est en réunion. Voulez-vous laisser un message ?"
+          "vo": "Hello, this is Emma from Breizh Export. I'm calling about the internship I applied for.",
+          "fr": "Bonjour, ici Emma de Breizh Export. J'appelle au sujet du stage pour lequel j'ai postulé."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Comment te présenter au début d'un appel professionnel ?",
+          "question": "Quelle phrase est correcte ?",
           "choix": [
-            "Hello, I am Paul of Breizh Export.",
-            "Hello, this is Paul from Breizh Export.",
-            "Hello, here is Paul from Breizh Export."
+            "We have received your order yesterday.",
+            "We received your order yesterday.",
+            "We have receive your order yesterday."
           ],
           "reponse": 1,
-          "explication": "Au téléphone, on se présente avec this is, et on indique son entreprise avec from."
+          "explication": "Yesterday est une date terminée : on utilise le prétérit, received."
         },
         {
           "type": "trou",
-          "phrase": "Hold on, please. I'll put you ___ to the sales department.",
+          "phrase": "She has worked here ___ 2024. (depuis)",
           "reponse": [
-            "through"
+            "since"
           ],
-          "explication": "Put someone through = passer quelqu'un, transférer l'appel."
-        },
-        {
-          "type": "qcm",
-          "question": "On te dit : « You're breaking up. » Qu'est-ce qui se passe ?",
-          "choix": [
-            "La personne va raccrocher",
-            "La ligne coupe, on t'entend mal",
-            "La personne veut rompre le contrat"
-          ],
-          "reponse": 1,
-          "explication": "Au téléphone, « you're breaking up » veut dire que le son coupe. Dans un couple, « break up » veut dire rompre !"
+          "explication": "Since + point de départ (2024, Monday) ; for + durée (two years)."
         },
         {
           "type": "trou",
-          "phrase": "I don't have the figures here, but I'll get ___ to you tomorrow.",
+          "phrase": "We are considering ___ (hire) an intern in April.",
           "reponse": [
-            "back"
+            "hiring"
           ],
-          "explication": "Get back to someone = revenir vers quelqu'un avec une réponse."
+          "explication": "Consider est toujours suivi de -ing : considering hiring."
         },
         {
           "type": "qcm",
-          "question": "Tu n'as pas compris un prix. Quelle phrase est la plus professionnelle ?",
+          "question": "Sur un devis britannique, tu lis « €1.250 per unit ». L'unité coûte…",
           "choix": [
-            "What?",
-            "Repeat, please.",
-            "Sorry, I didn't catch that. Could you say it again?"
+            "mille deux cent cinquante euros",
+            "cent vingt-cinq euros",
+            "un euro vingt-cinq"
           ],
           "reponse": 2,
-          "explication": "On s'excuse, on dit ce qui n'a pas été saisi et on demande avec could."
+          "explication": "En anglais, le point indique les décimales : 1.250 = un euro vingt-cinq. Mille deux cent cinquante s'écrit 1,250."
+        },
+        {
+          "type": "qcm",
+          "question": "L'assistante te dit : « Hold on, I'll put you through. » Que fais-tu ?",
+          "choix": [
+            "Tu restes en ligne, elle te passe quelqu'un",
+            "Tu raccroches, elle te rappellera",
+            "Tu répètes ton nom, elle n'a pas compris"
+          ],
+          "reponse": 0,
+          "explication": "Hold on = ne quittez pas ; put someone through = transférer l'appel."
         },
         {
           "type": "ordre",
-          "fr": "Pourrais-je parler à la responsable des exportations",
+          "fr": "Merci de m'avoir rappelé si vite",
           "mots": [
-            "speak",
-            "the",
-            "Could",
-            "export",
-            "to",
-            "I",
-            "manager"
+            "calling",
+            "so",
+            "Thank",
+            "back",
+            "for",
+            "quickly",
+            "you",
+            "me"
           ],
-          "reponse": "Could I speak to the export manager"
+          "reponse": "Thank you for calling me back so quickly"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a voicemail",
-        "trad": "un message vocal, une messagerie",
-        "exemple": "I left you a voicemail this morning."
+        "mot": "an outage",
+        "trad": "une panne, une coupure (courant, réseau)",
+        "exemple": "A power outage stopped production for two hours."
       },
       {
-        "mot": "a takeover",
-        "trad": "un rachat, une prise de contrôle",
-        "exemple": "The government may block the takeover."
+        "mot": "to retire",
+        "trad": "prendre sa retraite",
+        "exemple": "Our sales manager will retire next summer."
       },
       {
-        "mot": "a shareholder",
-        "trad": "un actionnaire",
-        "exemple": "The shareholders will vote on the offer in January."
+        "mot": "a household",
+        "trad": "un ménage, un foyer",
+        "exemple": "Chinese households are saving more and buying less."
       },
       {
-        "mot": "to go bankrupt",
-        "trad": "faire faillite",
-        "exemple": "The club almost went bankrupt last year."
+        "mot": "to turn down",
+        "trad": "refuser, décliner",
+        "exemple": "The supplier turned down our offer."
       },
       {
-        "mot": "a switchboard",
-        "trad": "un standard téléphonique",
-        "exemple": "Please call the switchboard and ask for Ms Clark."
+        "mot": "loss-making",
+        "trad": "déficitaire",
+        "exemple": "The group will sell its loss-making factories."
       }
     ],
     "oral": {
       "repeter": [
-        "Could I speak to the export manager, please?",
-        "Sorry, I didn't catch that.",
-        "I'll get back to you by Monday."
+        "I have already sent my application.",
+        "Could you confirm thirteen, not thirty?",
+        "Thank you for calling me back."
       ],
-      "question": "You call a British supplier because your order has not arrived, but the manager is in a meeting. What do you say to the assistant, from hello to goodbye?",
-      "aide": "Parle 45 secondes en jouant tout l'appel : te présenter (« Hello, this is… from… »), demander la personne, expliquer le problème en une phrase, laisser un message avec ton numéro, puis conclure par « Thank you for your help. Goodbye. ». Dis le numéro chiffre par chiffre, lentement."
+      "question": "You applied for an internship two weeks ago and you haven't received an answer. You call the company. What do you say about your application, your experience and your availability?",
+      "aide": "Parle une minute en quatre temps : te présenter (« Hello, this is… »), rappeler ta candidature au prétérit (« I applied for… two weeks ago »), parler de ton expérience au present perfect (« I have worked… »), puis donner ta disponibilité (« I'm available from… »). Enregistre-toi deux fois : la deuxième sera déjà plus fluide."
     },
     "ecrit": {
-      "sujet": "Tu as appelé une cliente anglaise, mais elle n'était pas là. Écris-lui un e-mail en anglais (80 à 100 mots) : dis que tu as essayé de l'appeler, explique pourquoi en une ou deux phrases et propose deux moments pour vous parler au téléphone.",
+      "sujet": "Tu as postulé à un stage dans une entreprise irlandaise il y a deux semaines et tu n'as pas de réponse. Écris un e-mail de relance en anglais (80 à 100 mots) : rappelle ta candidature, donne une raison de te choisir et propose un appel.",
       "mots_imposes": [
-        "voicemail",
-        "call back",
-        "available"
+        "applied for",
+        "available from",
+        "look forward to"
       ],
-      "conseils": "Structure : Dear Ms…, / I tried to call you this morning and left you a voicemail. / I would like to discuss… / I am available on Monday at… or on Tuesday at… / Could you please call back or reply to this e-mail? / Kind regards. Les jours prennent toujours une majuscule en anglais : Monday, Tuesday."
+      "conseils": "Structure : Dear Ms…, / Two weeks ago, I applied for… / I have not heard back yet, so I would like to… / I have worked… / I am available from… to… / Would you have time for a short call? / I look forward to hearing from you. / Kind regards. Vérifie chaque verbe : date précise = prétérit, sinon present perfect."
     }
   },
   "es": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Hablar de dinero : costar un ojo de la cara, salir a cuenta, estar en números rojos…",
+      "type": "Révision des points de la semaine",
+      "titre": "Repaso : he firmado o firmé, la candidatura, pagué, se lo envío y hablar de dinero",
       "explication": [
-        "Prix, budget, pertes : l'argent est au centre de toute conversation commerciale, et l'espagnol a beaucoup d'**expressions imagées** pour en parler. À ton niveau, le but est de les utiliser au bon moment et dans le bon registre.",
-        "**Cher ou pas cher** : « **costar un ojo de la cara** » = coûter les yeux de la tête (un seul œil en espagnol !) ; « **estar tirado de precio** » = être donné, très bon marché ; « **ser una ganga** » = être une bonne affaire ; « **salir a cuenta** » = valoir le coup financièrement : « Nos **sale a cuenta** importar por barco ».",
-        "**La santé d'une entreprise** : « **estar en números rojos** » = être dans le rouge ; « **llegar a fin de mes** » = joindre les deux bouts ; « **apretarse el cinturón** » = se serrer la ceinture ; « **tirar la casa por la ventana** » = dépenser sans compter, très utile à Noël ; « **hacer su agosto** » = faire de très bonnes affaires, même en décembre !",
-        "**Le registre** : « tirado de precio » et « un ojo de la cara » sont familiers, à garder pour l'oral. Dans un e-mail, préfère « **a un precio muy competitivo** » et « **un coste muy elevado** ». « Salir a cuenta » et « estar en números rojos » passent partout. Piège : « **el dinero** » est toujours au singulier, « les sous » ne se traduit pas mot à mot."
+        "On réunit les **cinq points de la semaine**. À ton niveau, l'objectif n'est plus de connaître la règle, mais de l'appliquer **sans réfléchir**, y compris quand plusieurs difficultés tombent dans la même phrase.",
+        "**Pretérito perfecto ou indefinido** (norme d'Espagne) : « esta semana **he enviado** », « todavía no **ha contestado** », mais « ayer **envié** », « en 2025 **vendió** ». En Amérique latine, l'indefinido est beaucoup plus fréquent, même avec « hoy ». **Orthographe** : le son ne change pas, la lettre si : « pa**gu**é », « bus**qu**é », « empe**c**é », « reco**j**o ».",
+        "**Pronoms doubles** : l'ordre est toujours **indirect + direct**, et « le / les » devient **se** devant lo, la, los, las : « **se lo** envío ». Collés à l'infinitif, au gérondif ou à l'impératif affirmatif, ils demandent souvent un tilde : « env**í**eselo », « explic**á**rselo ».",
+        "**Candidature** : « incorporarme **a** su equipo », « encargarse **de** », « le **adjunto** mi currículum », et « unas **prácticas** » toujours au pluriel pour un stage. **Argent** : « **salir a cuenta** » et « **estar en números rojos** » passent partout ; « costar un ojo de la cara » reste à l'oral."
       ],
       "exemples": [
         {
-          "vo": "Enviar la mercancía por avión nos costaría un ojo de la cara.",
-          "fr": "Envoyer la marchandise par avion nous coûterait les yeux de la tête."
+          "vo": "Ayer pagué la factura y hoy se la he enviado al cliente.",
+          "fr": "Hier j'ai payé la facture et aujourd'hui je l'ai envoyée au client."
         },
         {
-          "vo": "Si pedimos mil unidades, nos sale a cuenta.",
-          "fr": "Si nous commandons mille unités, ça vaut le coup."
+          "vo": "Todavía no he recibido el contrato; ¿me lo puede reenviar?",
+          "fr": "Je n'ai pas encore reçu le contrat ; pouvez-vous me le renvoyer ?"
         },
         {
-          "vo": "La empresa lleva dos años en números rojos.",
-          "fr": "L'entreprise est dans le rouge depuis deux ans."
+          "vo": "El verano pasado me encargué de los pedidos en una tienda.",
+          "fr": "L'été dernier, je me suis occupé des commandes dans un magasin."
         },
         {
-          "vo": "Las jugueterías hacen su agosto en Navidad.",
-          "fr": "Les magasins de jouets font de très bonnes affaires à Noël."
+          "vo": "Si no nos sale a cuenta, dígaselo al proveedor.",
+          "fr": "Si ce n'est pas rentable pour nous, dites-le au fournisseur."
         }
       ],
       "exercices": [
         {
+          "type": "trou",
+          "phrase": "Ayer ___ (buscar, indefinido, yo) otro proveedor en internet.",
+          "reponse": [
+            "busqué"
+          ],
+          "explication": "Ayer demande l'indefinido, et c devient qu devant é pour garder le son [k] : busqué."
+        },
+        {
           "type": "qcm",
-          "question": "« Las tiendas hacen su agosto en diciembre » veut dire que…",
+          "question": "« J'ai envoyé la facture à la cliente » (ce matin, en Espagne) se dit…",
           "choix": [
-            "les magasins ferment en décembre",
-            "les magasins gagnent beaucoup d'argent en décembre",
-            "les magasins préparent déjà l'été"
+            "Le la he enviado.",
+            "La se he enviado.",
+            "Se la he enviado."
+          ],
+          "reponse": 2,
+          "explication": "Le devient se devant la, et le pronom indirect passe toujours en premier : se la he enviado."
+        },
+        {
+          "type": "qcm",
+          "question": "Quelle phrase est correcte en espagnol d'Espagne ?",
+          "choix": [
+            "La semana pasada hemos firmado el contrato.",
+            "La semana pasada firmamos el contrato.",
+            "La semana pasada habemos firmado el contrato."
           ],
           "reponse": 1,
-          "explication": "Hacer su agosto = faire de très bonnes affaires, à n'importe quel moment de l'année."
+          "explication": "La semana pasada est une période terminée : indefinido, firmamos."
         },
         {
           "type": "trou",
-          "phrase": "El transporte aéreo es carísimo: cuesta un ojo de la ___.",
+          "phrase": "El contrato está listo. ___ (enviar, imperativo, usted + a ella + el contrato) hoy mismo.",
           "reponse": [
-            "cara"
+            "Envíeselo",
+            "envíeselo"
           ],
-          "explication": "Costar un ojo de la cara = coûter les yeux de la tête."
+          "explication": "Impératif envíe + se + lo : les pronoms se collent et le tilde reste, envíeselo."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase convient dans un e-mail formel à un client ?",
+          "question": "« Este pedido no nos sale a cuenta » veut dire que la commande…",
           "choix": [
-            "Nuestros productos están tirados de precio.",
-            "Le ofrecemos un precio muy competitivo.",
-            "Esto es una ganga, aprovéchese."
-          ],
-          "reponse": 1,
-          "explication": "À l'écrit professionnel, on choisit une formule neutre : un precio muy competitivo."
-        },
-        {
-          "type": "trou",
-          "phrase": "Este año hay menos pedidos, así que tenemos que apretarnos el ___. (nous serrer la ceinture)",
-          "reponse": [
-            "cinturón"
-          ],
-          "explication": "Apretarse el cinturón = se serrer la ceinture. N'oublie pas le tilde : mot aigu terminé par -n."
-        },
-        {
-          "type": "qcm",
-          "question": "Ton collègue dit : « No nos sale a cuenta. » Que pense-t-il ?",
-          "choix": [
-            "Ce n'est pas rentable pour nous",
-            "Il manque une facture",
-            "Le compte bancaire est fermé"
+            "n'est pas rentable pour nous",
+            "n'a pas été payée",
+            "n'apparaît pas sur la facture"
           ],
           "reponse": 0,
-          "explication": "Salir a cuenta = être avantageux, valoir le coup financièrement."
+          "explication": "Salir a cuenta = valoir le coup financièrement."
         },
         {
           "type": "ordre",
-          "fr": "L'entreprise est dans le rouge depuis trois ans",
+          "fr": "Je voudrais intégrer votre équipe en avril",
           "mots": [
+            "equipo",
+            "Me",
+            "a",
+            "abril",
+            "gustaría",
+            "su",
             "en",
-            "lleva",
-            "rojos",
-            "La",
-            "tres",
-            "empresa",
-            "números",
-            "años"
+            "incorporarme"
           ],
-          "reponse": "La empresa lleva tres años en números rojos"
+          "reponse": "Me gustaría incorporarme a su equipo en abril"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la ganga",
-        "trad": "la bonne affaire",
-        "exemple": "Este local en el centro es una ganga."
+        "mot": "jubilarse",
+        "trad": "prendre sa retraite",
+        "exemple": "Mi jefa se jubila en junio."
       },
       {
-        "mot": "la quiebra",
-        "trad": "la faillite",
-        "exemple": "La subida de los costes llevó a la empresa a la quiebra."
+        "mot": "el apagón",
+        "trad": "la coupure de courant, la panne",
+        "exemple": "El apagón paralizó la fábrica durante dos horas."
       },
       {
-        "mot": "la tregua comercial",
-        "trad": "la trêve commerciale",
-        "exemple": "China y Estados Unidos prolongan la tregua comercial."
+        "mot": "cotizar",
+        "trad": "cotiser ; être coté (en Bourse)",
+        "exemple": "La empresa cotiza en la Bolsa de Madrid."
       },
       {
-        "mot": "el fabricante",
-        "trad": "le fabricant, le constructeur",
-        "exemple": "El fabricante ofrece dos años de garantía."
+        "mot": "rechazar",
+        "trad": "refuser, rejeter",
+        "exemple": "El cliente rechazó nuestra oferta."
       },
       {
-        "mot": "ahorrar",
-        "trad": "économiser, épargner",
-        "exemple": "Con este transportista ahorramos un diez por ciento."
+        "mot": "deficitario",
+        "trad": "déficitaire",
+        "exemple": "El grupo cerrará sus fábricas deficitarias."
       }
     ],
     "oral": {
       "repeter": [
-        "Nos cuesta un ojo de la cara.",
-        "Así no nos sale a cuenta.",
-        "Tenemos que apretarnos el cinturón."
+        "Se lo envío ahora mismo.",
+        "Ayer pagué la factura.",
+        "Todavía no me han contestado."
       ],
-      "question": "Tu empresa gasta demasiado en transporte. ¿Qué le propones a tu jefe para ahorrar dinero sin perder clientes?",
-      "aide": "Parle une minute en trois temps : le problème (« El transporte nos cuesta un ojo de la cara »), deux solutions (« Nos saldría más a cuenta… porque… »), puis ta recommandation (« Yo que usted, … » + conditionnel). Place au moins deux expressions de la leçon."
+      "question": "Cuenta tu semana como si hablaras con tu tutor de prácticas: ¿qué has hecho, qué problema tuviste y cómo lo solucionaste?",
+      "aide": "Parle une minute en mélangeant les deux temps : le bilan au perfecto (« Esta semana he preparado… »), puis le problème daté à l'indefinido (« El martes llamé…, pero el cliente rechazó… »). Place au moins deux fois un double pronom : « se lo expliqué », « se la mandé »."
     },
     "ecrit": {
-      "sujet": "Ton entreprise veut changer de transporteur pour dépenser moins. Écris un e-mail en espagnol à ta responsable (80 à 100 mots) : explique le problème, compare deux offres avec des chiffres et dis laquelle tu recommandes.",
+      "sujet": "Tu es en stage dans une entreprise de Bilbao. Écris un e-mail à ta responsable (80 à 100 mots) pour faire le bilan de ta semaine : ce que tu as fait, un problème avec un client et la solution que tu proposes.",
       "mots_imposes": [
-        "sale a cuenta",
-        "ahorrar",
-        "números rojos"
+        "esta semana",
+        "se lo",
+        "sale a cuenta"
       ],
-      "conseils": "Structure : Estimada…: / Como sabe, el transporte representa… / He comparado dos ofertas: la primera…, mientras que la segunda… / La segunda nos sale a cuenta porque nos permite ahorrar… / Así evitamos cerrar el año en números rojos. / Quedo a la espera de su respuesta. / Un cordial saludo. C'est un écrit formel : garde « un ojo de la cara » pour l'oral et choisis « un coste muy elevado »."
+      "conseils": "Structure : Estimada…: / Le resumo lo que he hecho esta semana… / El miércoles, un cliente rechazó… porque… / Ya se lo expliqué por teléfono y… / Creo que nos sale a cuenta ofrecerle… / Quedo a su disposición. / Un cordial saludo. Relis-toi en cherchant une seule chose à la fois : d'abord les temps, puis les pronoms, puis les tildes."
     }
   }
 }

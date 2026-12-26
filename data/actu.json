@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-25",
-  "synthese": "En Ukraine, la trêve de Noël s'achève ce soir, et Moscou accuse déjà Kiev de ne pas l'avoir respectée. En France, la présidentielle est avancée d'une semaine : on votera les 11 et 25 avril 2027. En Espagne, le roi a défendu les droits des migrants alors que le PP et Vox négocient un gouvernement. Côté commerce, les États-Unis et la Chine prolongent leur trêve jusqu'au 10 juillet, tandis que les constructeurs automobiles européens s'inquiètent de la percée des marques chinoises (+71,5 % en un an). À surveiller en 2027 : El Niño, qui pourrait faire monter les prix de l'alimentation.",
+  "date": "2026-12-26",
+  "synthese": "La trêve de Noël est finie en Ukraine : des missiles russes ont touché Kyiv une heure plus tard, et Moscou a refusé de prolonger la pause. La Finlande pense que l'objet abattu mercredi dans son ciel était un missile de croisière russe, ce qui inquiète l'UE et l'OTAN. Côté économie, Nissan bondit en Bourse grâce à de possibles alliances avec Honda et Toyota, et la réforme des retraites en Chine pousse les familles à épargner plutôt qu'à consommer. Le Brésil et les Pays-Bas durcissent le ton face aux géants du numérique. Ce soir, place au Boxing Day en Premier League.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,170 +27,172 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Présidentielle 2027 : le vote avancé aux 11 et 25 avril",
-      "resume": "Le second tour devait tomber le 2 mai, au lendemain des manifestations du 1er Mai, ce qui inquiétait partis et syndicats. L'Élysée a donc avancé l'élection d'une semaine : il faudra être inscrit sur les listes électorales avant le 5 mars, et le vote aura lieu pendant les vacances de printemps.",
+      "titre": "Le président français, l'un des plus puissants d'Europe",
+      "resume": "À quatre mois de la présidentielle, Toute l'Europe compare : dans 22 pays de l'UE sur 27, c'est le Premier ministre qui gouverne vraiment. Seuls le Portugal et la Roumanie ont un système proche du nôtre, mais sans majorité à l'Assemblée, le président français doit lui aussi chercher des compromis.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-quels-sont-les-pouvoirs-du-president-francais-par-rapport-aux-autres-dirigeants-europeens/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le roi demande de protéger les droits des migrants",
-      "resume": "Dans son message de Noël, Felipe VI a défendu « la dignité des immigrés », un ton nouveau pour lui. Le moment compte : le PP et Vox négocient un gouvernement, et Vox veut expulser des millions de personnes.",
+      "titre": "Nissan bondit en Bourse : Honda et Toyota s'y intéressent",
+      "resume": "L'action a gagné 12,7 % jeudi à Tokyo après des informations de presse sur de possibles alliances, que les trois groupes n'ont pas confirmées. Nissan est en pleine restructuration et perd de l'argent, tandis que les marques chinoises poussent les constructeurs japonais à s'unir.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
+      "url": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Voitures chinoises : les constructeurs européens pressent l'UE d'agir",
-      "resume": "Les groupes chinois ont vendu 1,63 million de véhicules en Europe de janvier à novembre, soit 71,5 % de plus en un an. Les constructeurs réclament des règles sur le « fabriqué en Europe » et plus de souplesse sur les objectifs de CO₂, deux dossiers bloqués en 2026.",
+      "titre": "Chine : la retraite à 63 ans inquiète la classe moyenne",
+      "resume": "L'âge de départ des hommes passe peu à peu de 60 à 63 ans d'ici 2040, car il n'y a plus que 2,62 actifs par pension. Par peur de l'avenir, les familles épargnent au lieu de consommer, ce qui complique le pari de Pékin sur la consommation.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/motor/sector_y_mercado/automocion-insta-ue-cerrar-acuerdos-frenar-invasion-marcas-chinas_1_13754402.html",
+      "url": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
+      "bord": "gauche",
+      "vo": "es"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+      "resume": "Un tribunal d'Amsterdam juge que ces lunettes Ray-Ban permettent de filmer les gens sans qu'ils le sachent. Meta risque 100 000 € d'amende par jour ; c'est un signal pour toutes les entreprises qui vendent des objets connectés en Europe.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : la trêve de Noël se termine ce soir",
-      "resume": "Cette pause de 48 heures, obtenue avec l'aide des États-Unis, s'achève à 22 h, heure de Paris. Moscou a accusé Kiev de 346 violations dès le premier jour ; deux autres trêves sont prévues, pour le Nouvel An et pour le Noël orthodoxe.",
+      "titre": "Kyiv visée par des missiles une heure après la fin de la trêve",
+      "resume": "La pause de Noël s'est terminée vendredi à 22 h, heure de Paris, et la Russie a refusé de la prolonger. Une infrastructure a été touchée, sans bilan connu au moment de l'article ; deux autres trêves de 48 heures restent prévues, à partir du 30 décembre et du 5 janvier.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Finlande : l'objet abattu était sans doute un missile russe",
+      "resume": "On parlait d'abord d'un drone : il s'agit « très probablement » d'un missile de croisière Kh-101 armé, abattu mercredi. C'est la première fois que l'aviation finlandaise détruit un objet entré dans son ciel, mais le président Stubb ne pense pas que Moscou visait le pays.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/entra-vigor-primera-tres-treguas-navidenas-rusia-ucrania_1_13757337.html",
+      "url": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Les Ukrainiens font plus confiance à l'Europe qu'à Trump pour négocier",
-      "resume": "Environ 70 % d'entre eux font confiance au duo formé par le président finlandais et le Premier ministre norvégien pour parler à Poutine, contre un quart pour les envoyés américains. Leur avis pèsera, car Zelensky a promis un référendum sur tout accord de paix.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/24/pour-negocier-avec-poutine-les-ukrainiens-font-confiance-a-leurope-pas-a-trump/"
+      "titre": "2027, l'année des guerres sans fin ?",
+      "resume": "Iran, Gaza, Ukraine : selon cette analyse de Reuters, les cessez-le-feu remplacent la paix sans régler les conflits. Les experts attendent surtout des accords provisoires, avec un enjeu majeur pour le commerce : la circulation des navires dans le détroit d'Ormuz.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "États-Unis et Chine prolongent leur trêve commerciale",
-      "resume": "Elle devait finir en janvier et durera jusqu'au 10 juillet. Pour les entreprises qui importent ou exportent, cela éloigne pour six mois le risque d'une nouvelle guerre commerciale entre les deux pays.",
+      "titre": "Le Brésil s'attaque aux géants du numérique",
+      "resume": "Le Congrès a voté deux textes : l'un permet d'interdire aux plateformes de favoriser leurs propres produits, l'autre taxe 5 % de leurs revenus dans le pays. Lula, réélu en octobre, veut réduire la dépendance du Brésil envers les entreprises américaines.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html",
+      "url": "https://www.eldiario.es/tecnologia/brasil-lanza-ofensiva-grandes-tecnologicas-control-impuesto-ingresos_1_13756581.html",
       "vo": "es"
     },
     {
-      "rubrique": "geo",
-      "titre": "El Niño pourrait faire monter les prix alimentaires en 2027",
-      "resume": "Ce réchauffement du Pacifique provoque sécheresses et inondations, et peut ralentir le trafic du canal de Panama, passé de 36 à 22 navires par jour lors du dernier épisode. L'effet sur les prix serait le plus fort au second semestre 2027, alors que le transport maritime coûte déjà bien plus cher qu'il y a un an.",
-      "source": "IRIS",
-      "url": "https://www.iris-france.org/el-nino-un-catalyseur-de-la-polycrise-mondiale/"
-    },
-    {
       "rubrique": "defense",
-      "titre": "L'Italie surveille de près les rachats de ses entreprises de défense",
-      "resume": "Elle a utilisé 12 fois en 2026 sa loi « Golden Power », qui permet de bloquer un rachat ou d'imposer des conditions, contre 7 fois en 2025. Prochain cas : l'offre du finlandais Iceye sur Avio, qui fabrique des lanceurs spatiaux et des moteurs de missiles.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Le Japon va installer une base militaire à Iwo Jima",
-      "resume": "Cette île du Pacifique, connue pour la bataille de 1945, accueillera des avions de chasse et des drones de surveillance. Le but est de dissuader la Chine et de protéger l'est du pays.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Qui formera les pilotes d'hélicoptère français ?",
-      "resume": "Depuis 2008, l'armée confie leur formation de base à une société privée, HeliDax, à Dax. Elle prépare un nouveau contrat de 10 ans pour former 80 à 100 pilotes par an, mais peu d'entreprises semblent capables de concurrencer HeliDax.",
+      "titre": "L'armée française veut transformer bus et trains en ambulances",
+      "resume": "Un kit de 100 kg maximum permettrait d'installer des brancards dans n'importe quel véhicule de transport. L'objectif est de 200 kits d'ici 2030, pour pouvoir évacuer beaucoup de blessés en cas de guerre de grande ampleur.",
       "source": "FOB",
-      "url": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/"
+      "url": "https://forcesoperations.com/le-plan-du-ssa-pour-transformer-trains-et-bus-en-ambulances-improvisees/"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Cyber : le Pentagone passe à l'offensive",
+      "resume": "Sa nouvelle stratégie, la première depuis 2023, veut utiliser le piratage informatique au même titre que les armes classiques. Washington cite l'Iran, où des cyberattaques ont aveuglé la défense aérienne avant les frappes ; la priorité affichée reste de dissuader la Chine.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/",
+      "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester United : comment le club s'est retrouvé dernier",
-      "resume": "Avec Mauricio Pochettino, l'écart avec le premier non-relégable est passé de 3 à 13 points en huit matchs. Sky Sports y voit surtout le résultat de mauvaises décisions des dirigeants depuis trois ans ; prochain match dimanche contre Nottingham Forest.",
+      "titre": "Premier League : le programme du Boxing Day",
+      "resume": "Au menu ce samedi, heure de Paris : Aston Villa-Leeds à 13 h 30, Hull-Liverpool à 18 h 30 et Newcastle-Manchester City à 21 h. Dimanche, Manchester United, dernier, reçoit Nottingham Forest à 17 h 30, avant le déplacement du leader Arsenal à Crystal Palace à 20 h.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+      "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Cristiano Ronaldo marque son 992e but et gagne un titre",
-      "resume": "Son penalty a aidé Al Nassr à battre Al Ahli 3-1 en finale de la Supercoupe d'Arabie saoudite. Il est à huit buts des 1 000 en matchs officiels.",
+      "titre": "Real Madrid : Mourinho progresse, mais Barcelone est loin devant",
+      "resume": "Après 18 matchs, le Real a 43 points, un seul de plus qu'avec Xabi Alonso à la même période, et huit de retard sur le Barça. En Ligue des champions, en revanche, c'est parfait : six victoires sur six et la qualification déjà assurée.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
+      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "New York Cosmos, l'ancien club de Pelé, s'arrête",
-      "resume": "Les joueurs n'étaient plus payés depuis environ six semaines et la ligue a refusé de continuer sans garanties. C'est le septième club de cette organisation à renoncer à la saison 2027, ce qui montre la fragilité du foot américain hors MLS.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
+      "titre": "Boxe : Jake Paul mis K.-O. par le Français Cédric Doumbè",
+      "resume": "L'ancien champion du monde de kickboxing a arrêté le youtubeur américain au 6e round à Dubaï. C'est la deuxième défaite de suite pour Paul, qui a pourtant annoncé sur le ring un combat contre KSI en 2027.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/boxing/news/12040/13627335/jake-paul-knocked-out-by-cedric-doumbe-before-revealing-fight-with-ksi-in-chaotic-announcement",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Shyne gracié, 27 ans après la fusillade du Club New York",
-      "resume": "L'ancien rappeur du label de Diddy avait été condamné à dix ans de prison pour cette fusillade de 1999, qui a fait trois blessés. Expulsé vers le Belize après sa peine, il y est devenu un homme politique ; la gouverneure de New York a gracié 15 personnes, dont 50 Cent.",
+      "titre": "Meek Mill sort un morceau contre DJ Akademiks",
+      "resume": "« AK47 » est sorti le jour de Noël et vise le célèbre commentateur du rap américain. Leur dispute, ancienne, a repris en septembre, quand Meek Mill l'a accusé de détruire la culture hip-hop.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/shyne-pardoned-1999-nightclub-shooting/",
+      "url": "https://www.xxlmag.com/meek-mill-dj-akademiks-diss-track-ak-47/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Barcelone : Razzmatazz ouvre ses coulisses pour ses 26 ans",
-      "resume": "Cette salle installée dans d'anciennes usines a accueilli les débuts d'Arctic Monkeys en Espagne, puis le trap et le rap dès 2017. Les organisateurs ont aussi parlé des difficultés des clubs : règles plus strictes, voisinage, nouvelles habitudes du public.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/blog-musica/razzmatazz-26-aniversario/",
-      "vo": "es"
+      "titre": "Les 25 morceaux de rap à retenir du second semestre",
+      "resume": "L'Abcdr du Son sélectionne 25 titres anglophones, de Megan Thee Stallion à Skepta en passant par Westside Gunn et Project Pat. Une bonne porte d'entrée pour découvrir de jeunes noms comme La Reezy ou Molly Santana, et pour travailler ton oreille en anglais.",
+      "source": "Abcdr du Son",
+      "url": "https://www.abcdrduson.com/articles/nos-25-morceaux-du-second-semestre-2026/"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "Italy keeps a closer eye on foreign buyers",
-      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+      "rubrique": "geo",
+      "source": "Rédigé d'après Al Jazeera",
+      "titre": "The truce ends, and the missiles return",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
       "texte": [
-        "Italy is becoming more protective of its defence industry. According to a new report, the government used its so-called Golden Power law twelve times in the defence and aerospace sector in 2026, compared with seven times in each of the two previous years.",
-        "Introduced in 2012, the law allows Rome to block the takeover of a strategic company or to attach conditions to it. The aim is to protect jobs and to make sure that sensitive technology stays in Italian hands. Defence now accounts for a third of all the cases in which the law was applied, but it also covers energy, health, cars and semiconductors.",
-        "Why the sudden increase? Michele Carpagnano, who co-wrote the report, points to a wave of mergers and acquisitions. As military budgets rise across Europe, private equity funds are looking for bargains, and smaller suppliers have become attractive targets. The government reviewed 154 deals in the sector in 2025, up from 55 in 2023.",
-        "The next big test is already on the table. Iceye, a Finnish company, has made an offer for Avio, which builds satellite launchers and missile engines. The deal, reportedly worth around two billion euros, is under review. Meanwhile, the Italian giant Leonardo plans to raise its own stake in Avio to 29.9 per cent.",
-        "Prime Minister Giorgia Meloni says she supports European consolidation, but not the sale of strategic national firms. It is a difficult balance to strike. Leonardo's chief executive, Lorenzo Mariani, has admitted that the law protects companies but also limits the market. If every country defends its own champions, building truly European groups may prove harder than politicians suggest."
+        "For two days, large-scale attacks on Ukrainian cities almost stopped. The quiet did not last. About an hour after a 48-hour Christmas ceasefire expired on Friday night, Russian missiles struck Kyiv, according to the city's mayor, Vitali Klitschko.",
+        "Writing on Telegram shortly after midnight, he warned residents of explosions and said that an infrastructure facility had been hit. Local media reported power and water outages in parts of the capital. In the first hours, there was no reliable information about casualties or damage.",
+        "The truce, brokered by the United States, had started late on Wednesday. It was the first of three short pauses planned for the holiday season. Major strikes became much rarer, but the fighting never fully stopped along the front line, and each side blamed the other. Ukraine said two people had been killed in the Donetsk region, while Russia claimed that Kyiv had breached the agreement more than 3,000 times.",
+        "Ukraine had asked for the pause to be extended until 8 January, but Moscow turned the idea down. The Kremlin said that President Vladimir Putin had not received any concrete proposals. European leaders, for their part, had described the truce as a unique opportunity to move towards a lasting peace.",
+        "Two more ceasefires are still on the calendar, for New Year and for Orthodox Christmas. They are due to begin on 30 December and 5 January. Whether they will change anything is another matter. Talks led by Washington have made little headway, and Russia, which occupies about a fifth of Ukraine, continues to demand major concessions. Many Ukrainians expected little from the Christmas break. After Friday night, they have one more reason to be sceptical."
       ],
       "vocab": [
         {
-          "mot": "a takeover",
-          "trad": "un rachat, une prise de contrôle"
+          "mot": "a ceasefire",
+          "trad": "un cessez-le-feu"
         },
         {
-          "mot": "to attach conditions to",
-          "trad": "assortir de conditions"
+          "mot": "to expire",
+          "trad": "expirer, prendre fin"
         },
         {
-          "mot": "to account for",
-          "trad": "représenter (une part)"
+          "mot": "a power outage",
+          "trad": "une coupure de courant"
         },
         {
-          "mot": "mergers and acquisitions",
-          "trad": "les fusions-acquisitions"
+          "mot": "casualties",
+          "trad": "les victimes (morts et blessés)"
         },
         {
-          "mot": "private equity funds",
-          "trad": "les fonds de capital-investissement"
+          "mot": "to broker (a deal)",
+          "trad": "négocier (un accord) comme intermédiaire"
         },
         {
-          "mot": "a bargain",
-          "trad": "une bonne affaire"
+          "mot": "to breach an agreement",
+          "trad": "violer un accord"
         },
         {
-          "mot": "a stake",
-          "trad": "une participation (au capital)"
+          "mot": "to turn down",
+          "trad": "refuser, rejeter"
         },
         {
-          "mot": "to strike a balance",
-          "trad": "trouver un équilibre"
+          "mot": "to make headway",
+          "trad": "avancer, progresser"
         }
       ]
     },
@@ -198,47 +200,47 @@
       "langue": "en",
       "rubrique": "sport",
       "source": "Rédigé d'après ESPN",
-      "titre": "The New York Cosmos run out of money",
-      "url": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
+      "titre": "Mourinho's Madrid: better, but not good enough?",
+      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
       "texte": [
-        "Few names in American football carry as much glamour as the New York Cosmos. In the 1970s, the club brought Pelé and Franz Beckenbauer to the United States and turned a minor sport into a show. Two days before Christmas, its latest version closed its doors.",
-        "The United Soccer League announced on Wednesday that the Cosmos would not take part in the 2027 season of League One, the third level of the professional game. According to ESPN, the players had not been paid for about six weeks, and the owners were still searching for new investors. With the new schedule about to be finalised, the league decided it could not wait any longer.",
-        "On the pitch, the comeback had been disappointing. The team finished sixteenth out of seventeen, and fewer than 1,500 fans attended an average home match. A famous brand, it turned out, was not enough to fill a stadium or balance the books.",
-        "The consequences are serious for the squad. Players who had a contract for 2027 must now find another employer and try to recover their unpaid wages. The timing could hardly be worse: the transfer market opened at the end of November, so many teams have already filled their places.",
-        "The Cosmos are not an isolated case. They are the seventh club in the USL system to pull out of next season or shut down completely. The league says it has tightened its financial rules for owners, and it still plans to launch a new top division in 2028, with promotion and relegation. Before that, it will have to convince investors, players and supporters that its clubs can pay their bills."
+        "When Real Madrid brought José Mourinho back last summer, the decision divided opinion. Six months later, the numbers tell a mixed story: the team has improved, yet the league title already looks out of reach.",
+        "After 18 matches in La Liga, Madrid are second with 43 points. That is just one more than they had at the same stage last season under Xabi Alonso. The attack is sharper, with 47 goals instead of 36, and the defence is slightly more solid. The trouble is that Barcelona have been almost perfect. They have dropped points only once, in October's Clásico, and now enjoy an eight-point lead.",
+        "Madrid's own mistakes have been costly. They lost to Real Betis and Atlético Madrid in September, and then slipped up against Alavés and Athletic Club, two games in which they had players sent off. Mourinho, true to form, pointed the finger at the referees before clarifying his remarks.",
+        "There are good reasons for optimism, however. In the Champions League, Madrid have won all six of their matches and have already booked their place in the knockout phase. Several players have also taken a step forward. Dean Huijsen wins far more of his tackles, Arda Güler has been involved in 13 goals, and Jude Bellingham, who credits his manager for the team's progress, has six goals and six assists.",
+        "So was the gamble worth it? It depends on how you measure success. According to ESPN, winning the league is now highly unlikely, but the Champions League, the Copa del Rey and the Spanish Super Cup are all still up for grabs. At a club where second place is seen as failure, Mourinho will be judged on trophies, not on progress."
       ],
       "vocab": [
         {
-          "mot": "to run out of money",
-          "trad": "se retrouver à court d'argent"
+          "mot": "out of reach",
+          "trad": "hors de portée"
         },
         {
-          "mot": "to close its doors",
-          "trad": "fermer, cesser son activité"
+          "mot": "at the same stage",
+          "trad": "au même moment, au même stade"
         },
         {
-          "mot": "a comeback",
-          "trad": "un retour"
+          "mot": "to drop points",
+          "trad": "perdre des points"
         },
         {
-          "mot": "to balance the books",
-          "trad": "équilibrer les comptes"
+          "mot": "to slip up",
+          "trad": "faire un faux pas"
         },
         {
-          "mot": "unpaid wages",
-          "trad": "des salaires impayés"
+          "mot": "true to form",
+          "trad": "fidèle à ses habitudes"
         },
         {
-          "mot": "to pull out of",
-          "trad": "se retirer de"
+          "mot": "to point the finger at",
+          "trad": "montrer du doigt, accuser"
         },
         {
-          "mot": "to tighten the rules",
-          "trad": "durcir les règles"
+          "mot": "a gamble",
+          "trad": "un pari risqué"
         },
         {
-          "mot": "promotion and relegation",
-          "trad": "la montée et la descente"
+          "mot": "up for grabs",
+          "trad": "à prendre, encore en jeu"
         }
       ]
     },
@@ -246,47 +248,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Las marcas chinas aceleran y Europa busca el freno",
-      "url": "https://www.eldiario.es/motor/sector_y_mercado/automocion-insta-ue-cerrar-acuerdos-frenar-invasion-marcas-chinas_1_13754402.html",
+      "titre": "China trabajará más años, y la clase media se inquieta",
+      "url": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
       "texte": [
-        "La industria europea del automóvil termina el año con una petición urgente a los gobiernos de la Unión Europea: que se pongan de acuerdo cuanto antes. La patronal ACEA lamenta que en 2026 no se haya cerrado ninguno de los dos grandes expedientes del sector, el de los coches «hechos en Europa» y la revisión de los objetivos de emisiones de CO₂.",
-        "Las cifras explican la preocupación. Entre enero y noviembre, seis grupos de capital chino vendieron 1,63 millones de vehículos en el mercado europeo, un 71,5 % más que un año antes. BYD duplicó con creces sus ventas y Leapmotor, aliada de Stellantis, las multiplicó por más de cuatro. No todo son marcas nuevas: en el cálculo también entra Geely, propietaria de Volvo.",
-        "Bruselas ya ha empezado a reaccionar. Desde el 1 de diciembre existe un cupo para los híbridos importados de China, limitado a 191.780 unidades hasta mediados de junio de 2027. Sin embargo, las empresas se adelantaron: en los meses anteriores llenaron sus almacenes antes de que la medida entrara en vigor.",
-        "Los fabricantes piden, además, más flexibilidad en los plazos para reducir las emisiones. Calculan que, sin cambios, las multas podrían superar los 45.000 millones de euros entre 2028 y 2032. El debate no es sencillo, porque exigir más componentes locales protege el empleo, pero también puede encarecer los coches.",
-        "Mientras tanto, algunos grupos asiáticos ya producen o invierten dentro de Europa, lo que complica aún más la definición de un coche «europeo». Está mucho en juego: según ACEA, el sector da trabajo a unos 13,5 millones de personas. Un directivo citado por el diario es tajante: sin medidas acertadas, la industria podría desaparecer en cinco años."
+        "Jubilarse a los 60 años pronto será cosa del pasado para los hombres chinos. La reforma aprobada en septiembre de 2024 y en vigor desde 2025 retrasa poco a poco la edad de retiro hasta los 63 años. En el caso de las mujeres, pasará de 55 a 58 años para las empleadas administrativas y de 50 a 55 para las obreras. El calendario se extiende hasta 2040.",
+        "Pekín quiere evitar que el sistema quiebre. El país tiene más de 320 millones de habitantes mayores de 60 años y, tras décadas de política del hijo único, faltan jóvenes. Hoy cada pensión se sostiene con unos 2,62 trabajadores; a mediados de siglo podría quedar apenas uno.",
+        "La medida ha disparado la ansiedad de la clase media. Según una encuesta citada por el diario, cuatro de cada cinco personas creen que su pensión no alcanzará el nivel que desean. Además, la crisis inmobiliaria ha debilitado el que era su gran colchón: la vivienda en propiedad.",
+        "A ello se suma la llamada «maldición de los 35», es decir, la dificultad para encontrar empleo a partir de esa edad. Muchos temen perder el trabajo mucho antes de haber cotizado los años necesarios, que a partir de 2030 subirán gradualmente de 15 a 20. Las diferencias también pesan: un funcionario cobra de media unos 630 euros al mes, mientras que la pensión básica rural ronda los 23.",
+        "El problema va más allá de lo social. Ante la incertidumbre, las familias ahorran para la vejez y los gastos médicos en vez de consumir, justo cuando el Gobierno pretende que el gasto de los hogares sea el motor de la economía. Para las empresas extranjeras que venden en China, no es una buena noticia: un consumidor preocupado es un consumidor que compra menos."
       ],
       "vocab": [
         {
-          "mot": "cuanto antes",
-          "trad": "au plus vite"
+          "mot": "jubilarse",
+          "trad": "prendre sa retraite"
         },
         {
-          "mot": "la patronal",
-          "trad": "l'organisation patronale"
+          "mot": "quebrar",
+          "trad": "faire faillite, s'effondrer"
         },
         {
-          "mot": "un expediente",
-          "trad": "un dossier"
+          "mot": "disparar",
+          "trad": "faire exploser, faire bondir"
         },
         {
-          "mot": "con creces",
-          "trad": "largement"
+          "mot": "el colchón",
+          "trad": "le matelas ; ici, la sécurité financière"
         },
         {
-          "mot": "el cupo",
-          "trad": "le quota"
+          "mot": "cotizar",
+          "trad": "cotiser"
         },
         {
-          "mot": "adelantarse",
-          "trad": "prendre les devants"
+          "mot": "un funcionario",
+          "trad": "un fonctionnaire"
         },
         {
-          "mot": "estar en juego",
-          "trad": "être en jeu"
+          "mot": "rondar",
+          "trad": "avoisiner, tourner autour de"
         },
         {
-          "mot": "tajante",
-          "trad": "catégorique"
+          "mot": "la vejez",
+          "trad": "la vieillesse"
         }
       ]
     }
