@@ -1,195 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-20",
-      "en": {
-        "titre": "Révision légère : raconter un gros contrat avec la voix passive, « if » et les mots du paiement",
-        "mots": [
-          {
-            "mot": "a bottleneck",
-            "trad": "un goulot d'étranglement",
-            "exemple": "The lack of TNT is a major bottleneck for ammunition production."
-          },
-          {
-            "mot": "to outsource",
-            "trad": "externaliser, sous-traiter",
-            "exemple": "Many companies outsource their logistics to save money."
-          },
-          {
-            "mot": "a joint venture",
-            "trad": "une coentreprise",
-            "exemple": "The two firms created a joint venture to build ships."
-          },
-          {
-            "mot": "a lease",
-            "trad": "un bail, un contrat de location",
-            "exemple": "Our office lease ends in June, so we need to negotiate."
-          },
-          {
-            "mot": "a safety stock",
-            "trad": "un stock de sécurité",
-            "exemple": "We keep a safety stock to avoid running out of goods."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "A new TNT plant ___ (build) in Sweden right now.",
-            "reponse": [
-              "is being built"
-            ],
-            "explication": "Passive au présent continu : is being + participe passé (built), car l'action est en cours."
-          },
-          {
-            "type": "qcm",
-            "question": "If GM ___ more workers, it would produce parts faster.",
-            "choix": [
-              "hires",
-              "hired",
-              "will hire"
-            ],
-            "reponse": 1,
-            "explication": "Hypothèse (second conditional) : if + prétérit (hired), puis would."
-          },
-          {
-            "type": "qcm",
-            "question": "Dans « Sales will increase next year », où tombe l'accent de « increase » ?",
-            "choix": [
-              "IN-crease, sur la 1re syllabe",
-              "in-CREASE, sur la 2e syllabe"
-            ],
-            "reponse": 1,
-            "explication": "Ici « increase » est un verbe (will increase) : accent sur la 2e syllabe. Le nom se dit an IN-crease."
-          },
-          {
-            "type": "trou",
-            "phrase": "If the customer ___ (pay) the down payment today, we will ship on Monday.",
-            "reponse": [
-              "pays"
-            ],
-            "explication": "First conditional : if + présent (pays, avec -s à la 3e personne), puis will."
-          },
-          {
-            "type": "qcm",
-            "question": "« A subcontractor » est :",
-            "choix": [
-              "un fournisseur de matières premières",
-              "une entreprise qui réalise une partie du travail pour une autre",
-              "un client important"
-            ],
-            "reponse": 1,
-            "explication": "A subcontractor = un sous-traitant, comme GM qui fabrique des pièces pour Raytheon."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le contrat a été signé la semaine dernière",
-            "mots": [
-              "week",
-              "was",
-              "The",
-              "last",
-              "contract",
-              "signed"
-            ],
-            "reponse": "The contract was signed last week"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Repaso ligero : contar un contrato con la pasiva refleja, el si hipotético y las tildes",
-        "mots": [
-          {
-            "mot": "el cuello de botella",
-            "trad": "le goulot d'étranglement",
-            "exemple": "La falta de TNT es un cuello de botella para la industria."
-          },
-          {
-            "mot": "externalizar",
-            "trad": "externaliser",
-            "exemple": "Muchas empresas externalizan la logística para ahorrar costes."
-          },
-          {
-            "mot": "la empresa conjunta",
-            "trad": "la coentreprise",
-            "exemple": "Las dos compañías crearon una empresa conjunta en México."
-          },
-          {
-            "mot": "el arrendamiento",
-            "trad": "la location, le bail",
-            "exemple": "El contrato de arrendamiento del almacén vence en junio."
-          },
-          {
-            "mot": "el plazo de entrega",
-            "trad": "le délai de livraison",
-            "exemple": "El cliente exige un plazo de entrega de dos semanas."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "La semana pasada ___ (firmar) dos contratos importantes. (pasiva refleja, pretérito)",
-            "reponse": [
-              "se firmaron"
-            ],
-            "explication": "Pasiva refleja au pluriel : se + firmaron, accordé avec « dos contratos »."
-          },
-          {
-            "type": "qcm",
-            "question": "Si la empresa ___ más trabajadores, produciría más rápido.",
-            "choix": [
-              "contrata",
-              "contratara",
-              "contrataría"
-            ],
-            "reponse": 1,
-            "explication": "Hypothèse : si + imperfecto de subjuntivo (contratara), puis conditionnel (produciría)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle orthographe est correcte ?",
-            "choix": [
-              "economico",
-              "económico",
-              "economicó"
-            ],
-            "reponse": 1,
-            "explication": "Económico est esdrújula (accent sur l'antépénultième syllabe) : la tilde est obligatoire."
-          },
-          {
-            "type": "trou",
-            "phrase": "Si el cliente paga el anticipo hoy, ___ (enviar, nosotros) la mercancía el lunes.",
-            "reponse": [
-              "enviaremos"
-            ],
-            "explication": "Condition réaliste : si + présent (paga), puis futur (enviaremos)."
-          },
-          {
-            "type": "qcm",
-            "question": "« La licitación » signifie :",
-            "choix": [
-              "la licence",
-              "l'appel d'offres",
-              "la liquidation"
-            ],
-            "reponse": 1,
-            "explication": "La licitación = l'appel d'offres. Attention au faux ami : la licence = la licencia."
-          },
-          {
-            "type": "ordre",
-            "fr": "Le contrat a été signé hier",
-            "mots": [
-              "contrato",
-              "ayer",
-              "Se",
-              "el",
-              "firmó"
-            ],
-            "reponse": "Se firmó el contrato ayer"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-21",
       "en": {
         "titre": "Present perfect ou prétérit : « has signed » ou « signed » ?",
@@ -1352,6 +1163,199 @@
               "incorporarme"
             ],
             "reponse": "Me gustaría incorporarme a su equipo en abril"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "en": {
+        "titre": "Révision légère : expliquer un retard de livraison à un client",
+        "mots": [
+          {
+            "mot": "a complaint",
+            "trad": "une réclamation, une plainte",
+            "exemple": "We received a complaint about a late delivery."
+          },
+          {
+            "mot": "an apology",
+            "trad": "des excuses",
+            "exemple": "Please accept our apologies for the delay."
+          },
+          {
+            "mot": "to reroute",
+            "trad": "détourner, faire changer d'itinéraire",
+            "exemple": "The company rerouted its ships to avoid the strait."
+          },
+          {
+            "mot": "freight",
+            "trad": "le fret, le transport de marchandises",
+            "exemple": "Freight costs have doubled since the summer."
+          },
+          {
+            "mot": "a carrier",
+            "trad": "un transporteur",
+            "exemple": "The carrier has not confirmed the new arrival date."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "The ship ___ (leave) the port last Friday.",
+            "reponse": [
+              "left"
+            ],
+            "explication": "Last Friday est une date terminée : prétérit. Leave est irrégulier : left."
+          },
+          {
+            "type": "qcm",
+            "question": "« We ___ your complaint, and we are working on it. »",
+            "choix": [
+              "have already received",
+              "have already receive",
+              "are already received"
+            ],
+            "reponse": 0,
+            "explication": "Résultat présent + already : present perfect, have + participe passé (received)."
+          },
+          {
+            "type": "trou",
+            "phrase": "We apologise for ___ (keep) you waiting.",
+            "reponse": [
+              "keeping"
+            ],
+            "explication": "Après une préposition (for), le verbe prend -ing : for keeping."
+          },
+          {
+            "type": "qcm",
+            "question": "Tu lis « Freight: €2,050 ». Combien coûte le transport ?",
+            "choix": [
+              "deux euros et cinq centimes",
+              "deux mille cinquante euros",
+              "deux cent cinq euros"
+            ],
+            "reponse": 1,
+            "explication": "La virgule anglaise sépare les milliers : 2,050 = two thousand and fifty."
+          },
+          {
+            "type": "qcm",
+            "question": "Un client te pose une question dont tu n'as pas la réponse. Que dis-tu ?",
+            "choix": [
+              "I'll put you up this afternoon.",
+              "I'll hold you on this afternoon.",
+              "I'll get back to you this afternoon."
+            ],
+            "reponse": 2,
+            "explication": "Get back to someone = recontacter quelqu'un avec une réponse."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous avons accepté de rembourser le client",
+            "mots": [
+              "refund",
+              "We",
+              "the",
+              "to",
+              "customer",
+              "agreed"
+            ],
+            "reponse": "We agreed to refund the customer"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso ligero : atender la reclamación de un cliente",
+        "mots": [
+          {
+            "mot": "la reclamación",
+            "trad": "la réclamation",
+            "exemple": "Hemos recibido una reclamación por un retraso."
+          },
+          {
+            "mot": "las molestias",
+            "trad": "le désagrément, la gêne occasionnée",
+            "exemple": "Lamentamos las molestias causadas por el retraso."
+          },
+          {
+            "mot": "desviar",
+            "trad": "détourner, dévier",
+            "exemple": "La naviera desvió el buque hacia otro puerto."
+          },
+          {
+            "mot": "el flete",
+            "trad": "le fret, le coût du transport",
+            "exemple": "El precio del flete se ha duplicado este año."
+          },
+          {
+            "mot": "el transportista",
+            "trad": "le transporteur",
+            "exemple": "El transportista no ha confirmado la fecha de llegada."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "Ayer ___ (llegar, indefinido, yo) tarde a la reunión con el cliente.",
+            "reponse": [
+              "llegué"
+            ],
+            "explication": "G devient gu devant é pour garder le même son : llegué."
+          },
+          {
+            "type": "qcm",
+            "question": "« Le remboursement ? Nous le faisons aujourd'hui à la cliente. » → ¿El reembolso? ___ hoy mismo.",
+            "choix": [
+              "Le lo hacemos",
+              "Lo se hacemos",
+              "Se lo hacemos"
+            ],
+            "reponse": 2,
+            "explication": "Le devient se devant lo, et le pronom indirect passe en premier : se lo hacemos."
+          },
+          {
+            "type": "qcm",
+            "question": "El martes pasado ___ el flete. (Espagne)",
+            "choix": [
+              "hemos pagado",
+              "pagamos",
+              "habíamos pagando"
+            ],
+            "reponse": 1,
+            "explication": "El martes pasado est une date terminée : indefinido, pagamos."
+          },
+          {
+            "type": "trou",
+            "phrase": "Falta hacer el reembolso a la clienta. ___ (hacer, imperativo, usted + a ella + el reembolso) hoy, por favor.",
+            "reponse": [
+              "Hágaselo",
+              "hágaselo"
+            ],
+            "explication": "Impératif haga + se + lo : le mot devient sobreesdrújula, donc tilde obligatoire, hágaselo."
+          },
+          {
+            "type": "qcm",
+            "question": "« Desviar el buque no nos sale a cuenta » veut dire que…",
+            "choix": [
+              "détourner le navire n'est pas rentable pour nous",
+              "le navire a été détourné sans nous prévenir",
+              "le détour n'apparaît pas sur la facture"
+            ],
+            "reponse": 0,
+            "explication": "Desviar = détourner ; salir a cuenta = valoir le coup financièrement."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous allons vous le rembourser cette semaine",
+            "mots": [
+              "semana",
+              "Se",
+              "a",
+              "esta",
+              "lo",
+              "reembolsar",
+              "vamos"
+            ],
+            "reponse": "Se lo vamos a reembolsar esta semana"
           }
         ]
       }

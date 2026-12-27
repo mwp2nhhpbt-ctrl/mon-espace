@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-26",
-  "synthese": "La trêve de Noël est finie en Ukraine : des missiles russes ont touché Kyiv une heure plus tard, et Moscou a refusé de prolonger la pause. La Finlande pense que l'objet abattu mercredi dans son ciel était un missile de croisière russe, ce qui inquiète l'UE et l'OTAN. Côté économie, Nissan bondit en Bourse grâce à de possibles alliances avec Honda et Toyota, et la réforme des retraites en Chine pousse les familles à épargner plutôt qu'à consommer. Le Brésil et les Pays-Bas durcissent le ton face aux géants du numérique. Ce soir, place au Boxing Day en Premier League.",
+  "date": "2026-12-27",
+  "synthese": "La trêve de Noël est bien terminée en Ukraine : les frappes russes ont fait au moins trois morts et privé de chauffage des milliers d'immeubles à Kyiv. Les tensions montent aussi à Cuba, où un navire militaire américain a été vu près des côtes, et dans le détroit d'Ormuz, où l'Iran parle de pétroliers en feu, ce que Washington conteste. En Afrique, le Soudan accuse l'Éthiopie de lui déclarer la guerre. Côté économie, l'Espagne impose dès lundi aux grandes entreprises de répondre vite à leurs clients, et par un humain. En Premier League, Manchester City a gagné ; à Arsenal de répondre ce soir.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,220 +27,220 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Le président français, l'un des plus puissants d'Europe",
-      "resume": "À quatre mois de la présidentielle, Toute l'Europe compare : dans 22 pays de l'UE sur 27, c'est le Premier ministre qui gouverne vraiment. Seuls le Portugal et la Roumanie ont un système proche du nôtre, mais sans majorité à l'Assemblée, le président français doit lui aussi chercher des compromis.",
+      "titre": "Espagne : fini le démarchage masqué, place aux vraies réponses",
+      "resume": "À partir de lundi 28 décembre, les grandes entreprises devront répondre à 95 % des demandes de contact avec un humain en trois minutes en moyenne. Un robot seul ne suffira plus : c'est une règle à connaître pour toute entreprise qui vend en Espagne.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
+      "bord": "gauche",
+      "vo": "es"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "2027, une grande année d'élections en Europe",
+      "resume": "Après la présidentielle française des 11 et 25 avril, l'Italie et la Pologne voteront à l'automne, et l'Allemagne change de président le 30 janvier. Le résultat de ces votes pèsera sur les décisions de l'UE, de l'économie à l'aide à l'Ukraine.",
       "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-quels-sont-les-pouvoirs-du-president-francais-par-rapport-aux-autres-dirigeants-europeens/",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/quelles-sont-les-elections-a-surveiller-dans-l-union-europeenne-en-2027/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Nissan bondit en Bourse : Honda et Toyota s'y intéressent",
-      "resume": "L'action a gagné 12,7 % jeudi à Tokyo après des informations de presse sur de possibles alliances, que les trois groupes n'ont pas confirmées. Nissan est en pleine restructuration et perd de l'argent, tandis que les marques chinoises poussent les constructeurs japonais à s'unir.",
+      "titre": "Espagne : une vague de cyberattaques déborde l'État",
+      "resume": "Depuis fin novembre, des pirates ont visé la compagnie de trains Renfe, les aéroports et le système de paiement Redsys, où les données d'environ 500 000 cartes ont été volées. Aucun service vital n'a été paralysé, mais le pays n'a toujours pas appliqué la loi européenne sur la cybersécurité.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
-      "bord": "gauche",
-      "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Chine : la retraite à 63 ans inquiète la classe moyenne",
-      "resume": "L'âge de départ des hommes passe peu à peu de 60 à 63 ans d'ici 2040, car il n'y a plus que 2,62 actifs par pension. Par peur de l'avenir, les familles épargnent au lieu de consommer, ce qui complique le pari de Pékin sur la consommation.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
-      "bord": "gauche",
-      "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
-      "resume": "Un tribunal d'Amsterdam juge que ces lunettes Ray-Ban permettent de filmer les gens sans qu'ils le sachent. Meta risque 100 000 € d'amende par jour ; c'est un signal pour toutes les entreprises qui vendent des objets connectés en Europe.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+      "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Kyiv visée par des missiles une heure après la fin de la trêve",
-      "resume": "La pause de Noël s'est terminée vendredi à 22 h, heure de Paris, et la Russie a refusé de la prolonger. Une infrastructure a été touchée, sans bilan connu au moment de l'article ; deux autres trêves de 48 heures restent prévues, à partir du 30 décembre et du 5 janvier.",
+      "titre": "Ukraine : au moins trois morts après la reprise des frappes",
+      "resume": "La Russie a tiré 11 missiles balistiques et des dizaines de drones dès la fin de la trêve de Noël, et au moins 3 000 immeubles de Kyiv se retrouvent sans chauffage. Zelensky craint une attaque massive juste avant le Nouvel An, alors qu'une deuxième trêve est prévue.",
+      "source": "Malay Mail (AFP)",
+      "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Cuba se prépare à une attaque américaine",
+      "resume": "Le président Díaz-Canel promet « ni reddition ni surprises », tandis qu'un navire militaire américain a été filmé à 12 km des côtes. Trump dit qu'il décidera dans les prochaines semaines ; des élus des deux partis s'opposent à une intervention.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Détroit d'Ormuz : l'Iran parle de cinq pétroliers en feu",
+      "resume": "Téhéran affirme que ces navires ont heurté des mines, mais Washington l'accuse de mentir et rien n'est confirmé de source indépendante. L'enjeu est mondial : une grande partie du pétrole passe par ce détroit, et chaque incident peut faire monter les prix.",
+      "source": "The Star (Xinhua)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Le Soudan accuse l'Éthiopie de lui déclarer la guerre",
+      "resume": "Khartoum affirme que les paramilitaires des FSR l'ont attaqué depuis le territoire éthiopien, ce qu'Addis-Abeba dément. Le Conseil de sécurité de l'ONU se réunit lundi : la crainte est de voir une guerre civile, qui a déjà déplacé près de 14 millions de personnes, devenir régionale.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
       "vo": "en"
     },
     {
-      "rubrique": "geo",
-      "titre": "Finlande : l'objet abattu était sans doute un missile russe",
-      "resume": "On parlait d'abord d'un drone : il s'agit « très probablement » d'un missile de croisière Kh-101 armé, abattu mercredi. C'est la première fois que l'aviation finlandaise détruit un objet entré dans son ciel, mais le président Stubb ne pense pas que Moscou visait le pays.",
+      "rubrique": "defense",
+      "titre": "La Pologne intercepte un avion espion russe",
+      "resume": "Deux chasseurs polonais ont intercepté samedi un Il-20 au-dessus de la mer Baltique, sans plan de vol ni signal de position. Il est resté dans l'espace international, mais Varsovie y voit une provocation de plus, destinée selon la presse polonaise à tester les réactions de l'OTAN.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
+      "url": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
       "vo": "es"
     },
     {
-      "rubrique": "geo",
-      "titre": "2027, l'année des guerres sans fin ?",
-      "resume": "Iran, Gaza, Ukraine : selon cette analyse de Reuters, les cessez-le-feu remplacent la paix sans régler les conflits. Les experts attendent surtout des accords provisoires, avec un enjeu majeur pour le commerce : la circulation des navires dans le détroit d'Ormuz.",
+      "rubrique": "defense",
+      "titre": "Drones : le Pentagone publie son mode d'emploi",
+      "resume": "Selon ce guide inspiré de la guerre en Ukraine, aucune arme ne suffit seule : il faut combiner plusieurs défenses et viser les drones avant leur décollage. Les lasers sont présentés comme un pilier de demain, car ils promettent une défense moins chère.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
       "vo": "en"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Le Brésil s'attaque aux géants du numérique",
-      "resume": "Le Congrès a voté deux textes : l'un permet d'interdire aux plateformes de favoriser leurs propres produits, l'autre taxe 5 % de leurs revenus dans le pays. Lula, réélu en octobre, veut réduire la dépendance du Brésil envers les entreprises américaines.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/tecnologia/brasil-lanza-ofensiva-grandes-tecnologicas-control-impuesto-ingresos_1_13756581.html",
-      "vo": "es"
     },
     {
       "rubrique": "defense",
-      "titre": "L'armée française veut transformer bus et trains en ambulances",
-      "resume": "Un kit de 100 kg maximum permettrait d'installer des brancards dans n'importe quel véhicule de transport. L'objectif est de 200 kits d'ici 2030, pour pouvoir évacuer beaucoup de blessés en cas de guerre de grande ampleur.",
-      "source": "FOB",
-      "url": "https://forcesoperations.com/le-plan-du-ssa-pour-transformer-trains-et-bus-en-ambulances-improvisees/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Cyber : le Pentagone passe à l'offensive",
-      "resume": "Sa nouvelle stratégie, la première depuis 2023, veut utiliser le piratage informatique au même titre que les armes classiques. Washington cite l'Iran, où des cyberattaques ont aveuglé la défense aérienne avant les frappes ; la priorité affichée reste de dissuader la Chine.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/",
-      "vo": "en"
+      "titre": "« Pour gagner la guerre de demain, il faut tout changer »",
+      "resume": "Le fondateur de Harmattan AI, une entreprise française de drones, pense que l'Europe a les compétences mais ne décide pas assez vite. Il conseille de ne plus acheter de blindés pour le front ; à lire en gardant en tête qu'il vend lui-même des drones.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
     },
     {
       "rubrique": "sport",
-      "titre": "Premier League : le programme du Boxing Day",
-      "resume": "Au menu ce samedi, heure de Paris : Aston Villa-Leeds à 13 h 30, Hull-Liverpool à 18 h 30 et Newcastle-Manchester City à 21 h. Dimanche, Manchester United, dernier, reçoit Nottingham Forest à 17 h 30, avant le déplacement du leader Arsenal à Crystal Palace à 20 h.",
+      "titre": "Manchester City gagne à Newcastle et met la pression sur Arsenal",
+      "resume": "City s'impose 2-1 grâce à un but de Doku deux minutes après l'égalisation, causée par une erreur du gardien Donnarumma. Arsenal, leader, répond ce dimanche à 20 h à Crystal Palace, après Manchester United-Nottingham Forest à 17 h 30.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+      "url": "https://www.skysports.com/football/news/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Real Madrid : Mourinho progresse, mais Barcelone est loin devant",
-      "resume": "Après 18 matchs, le Real a 43 points, un seul de plus qu'avec Xabi Alonso à la même période, et huit de retard sur le Barça. En Ligue des champions, en revanche, c'est parfait : six victoires sur six et la qualification déjà assurée.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Boxe : Jake Paul mis K.-O. par le Français Cédric Doumbè",
-      "resume": "L'ancien champion du monde de kickboxing a arrêté le youtubeur américain au 6e round à Dubaï. C'est la deuxième défaite de suite pour Paul, qui a pourtant annoncé sur le ring un combat contre KSI en 2027.",
+      "titre": "Hull-Liverpool (1-1) : la règle de la minute fait polémique",
+      "resume": "Touché, Joe Gomez a dû sortir une minute alors qu'il n'avait pas demandé de soins, et Hull a égalisé 47 secondes plus tard. L'entraîneur Andoni Iraola accuse l'arbitre, et l'ancien défenseur Jamie Carragher juge la règle « ridicule ».",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/boxing/news/12040/13627335/jake-paul-knocked-out-by-cedric-doumbe-before-revealing-fight-with-ksi-in-chaotic-announcement",
+      "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "NBA : LeBron James affronte son fils Bronny",
+      "resume": "Lors du match entre les Philadelphia 76ers et les Los Angeles Lakers, ils sont devenus le premier duo père-fils à s'affronter en NBA. Les images sont à voir dans le résumé vidéo de Sky Sports.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/watch/video/13627451/philadelphia-76ers-los-angeles-lakers-nba-highlights",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Meek Mill sort un morceau contre DJ Akademiks",
-      "resume": "« AK47 » est sorti le jour de Noël et vise le célèbre commentateur du rap américain. Leur dispute, ancienne, a repris en septembre, quand Meek Mill l'a accusé de détruire la culture hip-hop.",
+      "titre": "YNW Melly restera en prison jusqu'à son procès",
+      "resume": "Le juge a refusé de libérer le rappeur pour les fêtes et maintient son nouveau procès au 6 janvier. Accusé d'un double meurtre commis en 2018, il est détenu depuis 2019 ; en 2023, le premier jury n'avait pas réussi à se mettre d'accord.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/meek-mill-dj-akademiks-diss-track-ak-47/",
+      "url": "https://www.xxlmag.com/ynw-melly-attorney-blasts-prosecutors-double-murder-retrial/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Les 25 morceaux de rap à retenir du second semestre",
-      "resume": "L'Abcdr du Son sélectionne 25 titres anglophones, de Megan Thee Stallion à Skepta en passant par Westside Gunn et Project Pat. Une bonne porte d'entrée pour découvrir de jeunes noms comme La Reezy ou Molly Santana, et pour travailler ton oreille en anglais.",
-      "source": "Abcdr du Son",
-      "url": "https://www.abcdrduson.com/articles/nos-25-morceaux-du-second-semestre-2026/"
+      "titre": "Titana remet la musique traditionnelle valencienne au goût du jour",
+      "resume": "Avec l'album « Llum », la chanteuse Noelia Llorens mêle chants anciens et sujets actuels, comme la place des femmes. Elle décrit la tradition comme « un langage global », où chaque région apporte son style.",
+      "source": "Mondo Sonoro",
+      "url": "https://www.mondosonoro.com/entrevistas/titana/",
+      "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
       "rubrique": "geo",
-      "source": "Rédigé d'après Al Jazeera",
-      "titre": "The truce ends, and the missiles return",
-      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+      "source": "Rédigé d'après Defense News (Reuters)",
+      "titre": "A warship on the horizon: Cuba fears the worst",
+      "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
       "texte": [
-        "For two days, large-scale attacks on Ukrainian cities almost stopped. The quiet did not last. About an hour after a 48-hour Christmas ceasefire expired on Friday night, Russian missiles struck Kyiv, according to the city's mayor, Vitali Klitschko.",
-        "Writing on Telegram shortly after midnight, he warned residents of explosions and said that an infrastructure facility had been hit. Local media reported power and water outages in parts of the capital. In the first hours, there was no reliable information about casualties or damage.",
-        "The truce, brokered by the United States, had started late on Wednesday. It was the first of three short pauses planned for the holiday season. Major strikes became much rarer, but the fighting never fully stopped along the front line, and each side blamed the other. Ukraine said two people had been killed in the Donetsk region, while Russia claimed that Kyiv had breached the agreement more than 3,000 times.",
-        "Ukraine had asked for the pause to be extended until 8 January, but Moscow turned the idea down. The Kremlin said that President Vladimir Putin had not received any concrete proposals. European leaders, for their part, had described the truce as a unique opportunity to move towards a lasting peace.",
-        "Two more ceasefires are still on the calendar, for New Year and for Orthodox Christmas. They are due to begin on 30 December and 5 January. Whether they will change anything is another matter. Talks led by Washington have made little headway, and Russia, which occupies about a fifth of Ukraine, continues to demand major concessions. Many Ukrainians expected little from the Christmas break. After Friday night, they have one more reason to be sceptical."
+        "Passengers on the MS Volendam were expecting a quiet Christmas cruise. Instead, on 24 December, their captain interrupted his midday announcement to point out an unusual sight: an American warship sailing off the coast of Cuba.",
+        "The vessel was the USS Hershel \"Woody\" Williams, a kind of floating base used to support military operations. A passenger filmed it about 12 kilometres from Playa Covarrubias, a long way from Havana, and his video quickly spread on social media. Reuters confirmed that the footage was genuine by comparing the ship with older pictures and by checking tracking data. Travellers also noticed helicopters on board.",
+        "Why was the ship there? The US command in charge of the region did not immediately answer Reuters' questions. American forces have recently carried out exercises in the Caribbean, including near their naval base at Guantanamo Bay, so the sighting does not prove that an attack is about to happen.",
+        "Still, it comes at a tense moment. Relations have worsened for months, ever since Washington cut off fuel supplies to the island. The shortage has deepened Cuba's economic crisis and hit tourism, one of its main sources of foreign currency. The Trump administration has repeatedly hinted at an invasion, without explaining in public how it would run the country afterwards.",
+        "Havana, for its part, has stepped up its military preparations and vowed to defend its socialist system. For foreign companies, the uncertainty is a problem in itself. Even if no shot is ever fired, few investors are willing to sign long-term contracts, ship goods or insure a cargo when nobody knows what the next few weeks will bring."
       ],
       "vocab": [
         {
-          "mot": "a ceasefire",
-          "trad": "un cessez-le-feu"
+          "mot": "a warship",
+          "trad": "un navire de guerre"
         },
         {
-          "mot": "to expire",
-          "trad": "expirer, prendre fin"
+          "mot": "footage",
+          "trad": "des images filmées, une vidéo"
         },
         {
-          "mot": "a power outage",
-          "trad": "une coupure de courant"
+          "mot": "genuine",
+          "trad": "authentique"
         },
         {
-          "mot": "casualties",
-          "trad": "les victimes (morts et blessés)"
+          "mot": "a sighting",
+          "trad": "une observation, le fait d'apercevoir"
         },
         {
-          "mot": "to broker (a deal)",
-          "trad": "négocier (un accord) comme intermédiaire"
+          "mot": "to worsen",
+          "trad": "empirer, se dégrader"
         },
         {
-          "mot": "to breach an agreement",
-          "trad": "violer un accord"
+          "mot": "to hint at",
+          "trad": "laisser entendre, faire allusion à"
         },
         {
-          "mot": "to turn down",
-          "trad": "refuser, rejeter"
+          "mot": "to step up",
+          "trad": "intensifier, renforcer"
         },
         {
-          "mot": "to make headway",
-          "trad": "avancer, progresser"
+          "mot": "to vow to",
+          "trad": "jurer de, promettre de"
         }
       ]
     },
     {
       "langue": "en",
       "rubrique": "sport",
-      "source": "Rédigé d'après ESPN",
-      "titre": "Mourinho's Madrid: better, but not good enough?",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Forty-seven seconds that cost Liverpool a win",
+      "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
       "texte": [
-        "When Real Madrid brought José Mourinho back last summer, the decision divided opinion. Six months later, the numbers tell a mixed story: the team has improved, yet the league title already looks out of reach.",
-        "After 18 matches in La Liga, Madrid are second with 43 points. That is just one more than they had at the same stage last season under Xabi Alonso. The attack is sharper, with 47 goals instead of 36, and the defence is slightly more solid. The trouble is that Barcelona have been almost perfect. They have dropped points only once, in October's Clásico, and now enjoy an eight-point lead.",
-        "Madrid's own mistakes have been costly. They lost to Real Betis and Atlético Madrid in September, and then slipped up against Alavés and Athletic Club, two games in which they had players sent off. Mourinho, true to form, pointed the finger at the referees before clarifying his remarks.",
-        "There are good reasons for optimism, however. In the Champions League, Madrid have won all six of their matches and have already booked their place in the knockout phase. Several players have also taken a step forward. Dean Huijsen wins far more of his tackles, Arda Güler has been involved in 13 goals, and Jude Bellingham, who credits his manager for the team's progress, has six goals and six assists.",
-        "So was the gamble worth it? It depends on how you measure success. According to ESPN, winning the league is now highly unlikely, but the Champions League, the Copa del Rey and the Spanish Super Cup are all still up for grabs. At a club where second place is seen as failure, Mourinho will be judged on trophies, not on progress."
+        "Liverpool left Hull with a point on Boxing Day, but all the talk afterwards was about a rule rather than the football. The match finished 1-1, and the visitors felt that the referee had handed their opponents the equaliser.",
+        "The trouble began when defender Joe Gomez was caught by Hull's Ilyas Ansah inside his own penalty area. Referee Darren England did not give a free kick at first. He only stopped the game once Gomez was already back on his feet, and then told him to leave the pitch for one minute, as the rules on injured players require.",
+        "Liverpool were therefore down to ten men, and they paid for it. Just 47 seconds later, John Egan scored for Hull while Gomez was still waiting on the touchline.",
+        "Manager Andoni Iraola was furious. In his view, the referee had made several mistakes in a row during the same incident. Gomez was just as frustrated and pointed out that he had never asked for treatment in the first place. In the television studio, former Liverpool defender Jamie Carragher called the rule \"absolutely ridiculous\". His colleague Jamie Redknapp was more balanced: he understood the anger, but also felt that the team should have defended better during that minute.",
+        "The rule has a clear purpose. It is meant to discourage players from staying down in order to waste time. The question is whether it is fair when the player has been fouled and wants to carry on. In a league where a single goal can be worth millions of pounds, clubs will want an answer soon. Until then, defenders may think twice before staying on the ground."
       ],
       "vocab": [
         {
-          "mot": "out of reach",
-          "trad": "hors de portée"
+          "mot": "the equaliser",
+          "trad": "le but égalisateur"
         },
         {
-          "mot": "at the same stage",
-          "trad": "au même moment, au même stade"
+          "mot": "a free kick",
+          "trad": "un coup franc"
         },
         {
-          "mot": "to drop points",
-          "trad": "perdre des points"
+          "mot": "to be down to ten men",
+          "trad": "être réduit à dix"
         },
         {
-          "mot": "to slip up",
-          "trad": "faire un faux pas"
+          "mot": "the touchline",
+          "trad": "la ligne de touche"
         },
         {
-          "mot": "true to form",
-          "trad": "fidèle à ses habitudes"
+          "mot": "in a row",
+          "trad": "d'affilée, de suite"
         },
         {
-          "mot": "to point the finger at",
-          "trad": "montrer du doigt, accuser"
+          "mot": "in the first place",
+          "trad": "au départ, à l'origine"
         },
         {
-          "mot": "a gamble",
-          "trad": "un pari risqué"
+          "mot": "to waste time",
+          "trad": "jouer la montre, gagner du temps"
         },
         {
-          "mot": "up for grabs",
-          "trad": "à prendre, encore en jeu"
+          "mot": "to think twice",
+          "trad": "y réfléchir à deux fois"
         }
       ]
     },
@@ -248,47 +248,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "China trabajará más años, y la clase media se inquieta",
-      "url": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
+      "titre": "Tres minutos para contestar: las empresas, contra el reloj",
+      "url": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
       "texte": [
-        "Jubilarse a los 60 años pronto será cosa del pasado para los hombres chinos. La reforma aprobada en septiembre de 2024 y en vigor desde 2025 retrasa poco a poco la edad de retiro hasta los 63 años. En el caso de las mujeres, pasará de 55 a 58 años para las empleadas administrativas y de 50 a 55 para las obreras. El calendario se extiende hasta 2040.",
-        "Pekín quiere evitar que el sistema quiebre. El país tiene más de 320 millones de habitantes mayores de 60 años y, tras décadas de política del hijo único, faltan jóvenes. Hoy cada pensión se sostiene con unos 2,62 trabajadores; a mediados de siglo podría quedar apenas uno.",
-        "La medida ha disparado la ansiedad de la clase media. Según una encuesta citada por el diario, cuatro de cada cinco personas creen que su pensión no alcanzará el nivel que desean. Además, la crisis inmobiliaria ha debilitado el que era su gran colchón: la vivienda en propiedad.",
-        "A ello se suma la llamada «maldición de los 35», es decir, la dificultad para encontrar empleo a partir de esa edad. Muchos temen perder el trabajo mucho antes de haber cotizado los años necesarios, que a partir de 2030 subirán gradualmente de 15 a 20. Las diferencias también pesan: un funcionario cobra de media unos 630 euros al mes, mientras que la pensión básica rural ronda los 23.",
-        "El problema va más allá de lo social. Ante la incertidumbre, las familias ahorran para la vejez y los gastos médicos en vez de consumir, justo cuando el Gobierno pretende que el gasto de los hogares sea el motor de la economía. Para las empresas extranjeras que venden en China, no es una buena noticia: un consumidor preocupado es un consumidor que compra menos."
+        "¿Cuántas veces ha esperado media hora al teléfono para acabar hablando con una máquina? En España, esa escena debería ser cada vez menos frecuente. Este lunes, 28 de diciembre, vence el plazo de doce meses que la ley de atención al cliente concedió a las grandes empresas para adaptarse.",
+        "La norma pone cifras a la paciencia del consumidor. De media, el 95 % de las solicitudes de atención personalizada tendrá que recibir respuesta en menos de tres minutos. Si no es posible, la compañía deberá devolver la llamada ese mismo día laborable. Los robots no desaparecen, pero ya no bastan: quien lo pida podrá hablar con una persona.",
+        "También cambian los plazos para resolver las quejas. Las reclamaciones generales deberán contestarse en un máximo de quince días hábiles; los cobros indebidos, en cinco. Si se interrumpe un servicio, la empresa dispondrá de dos horas para dar explicaciones.",
+        "Otro frente es el de las llamadas comerciales no deseadas. Ahora deben realizarse con el prefijo 400, de modo que el usuario sepa quién llama antes de descolgar, y las operadoras pueden bloquear las que no cumplan. Además, se acaban las renovaciones por sorpresa: habrá que avisar al cliente al menos quince días antes de que termine el contrato.",
+        "Incumplir puede salir caro. Las multas empiezan en 150 euros y, en los casos muy graves, alcanzan el millón. Para las empresas, el reto es doble: contratar y formar a más personal sin disparar los costes. Sin embargo, también es una oportunidad. En un mercado donde los precios se parecen mucho, atender bien puede marcar la diferencia, sobre todo para las firmas extranjeras que quieren ganarse la confianza del público español."
       ],
       "vocab": [
         {
-          "mot": "jubilarse",
-          "trad": "prendre sa retraite"
+          "mot": "vencer un plazo",
+          "trad": "arriver à échéance (un délai)"
         },
         {
-          "mot": "quebrar",
-          "trad": "faire faillite, s'effondrer"
+          "mot": "una solicitud",
+          "trad": "une demande"
         },
         {
-          "mot": "disparar",
-          "trad": "faire exploser, faire bondir"
+          "mot": "devolver la llamada",
+          "trad": "rappeler"
         },
         {
-          "mot": "el colchón",
-          "trad": "le matelas ; ici, la sécurité financière"
+          "mot": "bastar",
+          "trad": "suffire"
         },
         {
-          "mot": "cotizar",
-          "trad": "cotiser"
+          "mot": "un cobro indebido",
+          "trad": "une somme facturée à tort"
         },
         {
-          "mot": "un funcionario",
-          "trad": "un fonctionnaire"
+          "mot": "descolgar",
+          "trad": "décrocher"
         },
         {
-          "mot": "rondar",
-          "trad": "avoisiner, tourner autour de"
+          "mot": "incumplir",
+          "trad": "ne pas respecter (une règle)"
         },
         {
-          "mot": "la vejez",
-          "trad": "la vieillesse"
+          "mot": "el reto",
+          "trad": "le défi"
         }
       ]
     }

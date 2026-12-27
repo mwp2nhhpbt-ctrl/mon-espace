@@ -1,286 +1,283 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "en": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Révision : present perfect, candidature, chiffres, -ing / to et téléphone",
+      "type": "Révision légère",
+      "titre": "Révision légère : expliquer un retard de livraison à un client",
       "explication": [
-        "Aujourd'hui, pas de nouvelle règle : on rassemble les **cinq points de la semaine**. Lis ce résumé, puis fais les exercices sans regarder. Ceux que tu rates sont ceux à revoir avant l'évaluation de demain.",
-        "**Present perfect ou prétérit** : une date passée et terminée (yesterday, last week, in 2025) demande le **prétérit** : « We signed last Monday ». Un résultat qui compte maintenant, ou already, yet, since, for, demande le **present perfect** : « We have already signed ». **Verbe + -ing ou to** : on dit « avoid **paying** », « consider **opening** », mais « agree **to pay** ». Après une préposition, toujours -ing : « thank you for **sending** », « look forward to **hearing** ».",
-        "**Candidature** : « apply **for** an internship », « be in charge **of** », « available **from** April ». **Chiffres** : « thir**TEEN** » est accentué à la fin, « **THIR**ty » au début ; la virgule sépare les milliers (1,250) et le point les décimales (1.25) ; « three **hundred** units » ne prend pas de -s.",
-        "**Téléphone** : « **this is** Hugo from… » pour se présenter, « **hold on** » pour faire patienter, « **put you through** » pour passer quelqu'un, « **get back to you** » pour promettre une réponse et « **I didn't catch that** » pour faire répéter."
+        "Dimanche = révision légère, sans nouvelle règle. On reprend les points de la semaine dans **une seule situation** : un navire a du retard et tu dois l'expliquer à un client. Fais les exercices tranquillement, puis lance **l'évaluation de la semaine** dans l'appli.",
+        "**Raconter puis faire le point** : ce qui est daté va au **prétérit** (« The ship **left** on Friday »), le résultat actuel au **present perfect** (« It **has not arrived** yet »). C'est l'enchaînement le plus utile au téléphone : d'abord les faits, puis où on en est.",
+        "**S'excuser et proposer** : après une préposition, toujours -ing (« sorry **for keeping** you waiting ») ; après agree, offer ou promise, toujours to (« we **offered to pay** the freight »). Pour les montants, la virgule sépare les milliers : « €2,050 » se dit « two thousand **and** fifty euros ».",
+        "**Rester maître de l'appel** : si tu n'as pas la réponse, ne cherche pas à improviser. Dis « **Could you hold on**, please? » ou « **I'll get back to you** this afternoon ». C'est professionnel, et cela te laisse le temps de préparer ta phrase."
       ],
       "exemples": [
         {
-          "vo": "I have already sent my cover letter, but they haven't replied yet.",
-          "fr": "J'ai déjà envoyé ma lettre de motivation, mais ils n'ont pas encore répondu."
+          "vo": "The ship left Shanghai last Friday, but it has not arrived yet.",
+          "fr": "Le navire a quitté Shanghai vendredi dernier, mais il n'est pas encore arrivé."
         },
         {
-          "vo": "We shipped thirteen boxes last Tuesday, not thirty.",
-          "fr": "Nous avons expédié treize cartons mardi dernier, pas trente."
+          "vo": "We are sorry for keeping you waiting.",
+          "fr": "Nous sommes désolés de vous faire attendre."
         },
         {
-          "vo": "They agreed to postpone the payment, so we avoided losing the client.",
-          "fr": "Ils ont accepté de reporter le paiement, nous avons donc évité de perdre le client."
+          "vo": "We have agreed to refund the freight costs.",
+          "fr": "Nous avons accepté de rembourser les frais de transport."
         },
         {
-          "vo": "Hello, this is Emma from Breizh Export. I'm calling about the internship I applied for.",
-          "fr": "Bonjour, ici Emma de Breizh Export. J'appelle au sujet du stage pour lequel j'ai postulé."
+          "vo": "I'll check with the carrier and get back to you by 4 p.m.",
+          "fr": "Je vérifie avec le transporteur et je vous rappelle avant 16 h."
         }
       ],
       "exercices": [
         {
-          "type": "qcm",
-          "question": "Quelle phrase est correcte ?",
-          "choix": [
-            "We have received your order yesterday.",
-            "We received your order yesterday.",
-            "We have receive your order yesterday."
-          ],
-          "reponse": 1,
-          "explication": "Yesterday est une date terminée : on utilise le prétérit, received."
-        },
-        {
           "type": "trou",
-          "phrase": "She has worked here ___ 2024. (depuis)",
+          "phrase": "The ship ___ (leave) the port last Friday.",
           "reponse": [
-            "since"
+            "left"
           ],
-          "explication": "Since + point de départ (2024, Monday) ; for + durée (two years)."
-        },
-        {
-          "type": "trou",
-          "phrase": "We are considering ___ (hire) an intern in April.",
-          "reponse": [
-            "hiring"
-          ],
-          "explication": "Consider est toujours suivi de -ing : considering hiring."
+          "explication": "Last Friday est une date terminée : prétérit. Leave est irrégulier : left."
         },
         {
           "type": "qcm",
-          "question": "Sur un devis britannique, tu lis « €1.250 per unit ». L'unité coûte…",
+          "question": "« We ___ your complaint, and we are working on it. »",
           "choix": [
-            "mille deux cent cinquante euros",
-            "cent vingt-cinq euros",
-            "un euro vingt-cinq"
-          ],
-          "reponse": 2,
-          "explication": "En anglais, le point indique les décimales : 1.250 = un euro vingt-cinq. Mille deux cent cinquante s'écrit 1,250."
-        },
-        {
-          "type": "qcm",
-          "question": "L'assistante te dit : « Hold on, I'll put you through. » Que fais-tu ?",
-          "choix": [
-            "Tu restes en ligne, elle te passe quelqu'un",
-            "Tu raccroches, elle te rappellera",
-            "Tu répètes ton nom, elle n'a pas compris"
+            "have already received",
+            "have already receive",
+            "are already received"
           ],
           "reponse": 0,
-          "explication": "Hold on = ne quittez pas ; put someone through = transférer l'appel."
+          "explication": "Résultat présent + already : present perfect, have + participe passé (received)."
+        },
+        {
+          "type": "trou",
+          "phrase": "We apologise for ___ (keep) you waiting.",
+          "reponse": [
+            "keeping"
+          ],
+          "explication": "Après une préposition (for), le verbe prend -ing : for keeping."
+        },
+        {
+          "type": "qcm",
+          "question": "Tu lis « Freight: €2,050 ». Combien coûte le transport ?",
+          "choix": [
+            "deux euros et cinq centimes",
+            "deux mille cinquante euros",
+            "deux cent cinq euros"
+          ],
+          "reponse": 1,
+          "explication": "La virgule anglaise sépare les milliers : 2,050 = two thousand and fifty."
+        },
+        {
+          "type": "qcm",
+          "question": "Un client te pose une question dont tu n'as pas la réponse. Que dis-tu ?",
+          "choix": [
+            "I'll put you up this afternoon.",
+            "I'll hold you on this afternoon.",
+            "I'll get back to you this afternoon."
+          ],
+          "reponse": 2,
+          "explication": "Get back to someone = recontacter quelqu'un avec une réponse."
         },
         {
           "type": "ordre",
-          "fr": "Merci de m'avoir rappelé si vite",
+          "fr": "Nous avons accepté de rembourser le client",
           "mots": [
-            "calling",
-            "so",
-            "Thank",
-            "back",
-            "for",
-            "quickly",
-            "you",
-            "me"
+            "refund",
+            "We",
+            "the",
+            "to",
+            "customer",
+            "agreed"
           ],
-          "reponse": "Thank you for calling me back so quickly"
+          "reponse": "We agreed to refund the customer"
         }
       ]
     },
     "mots": [
       {
-        "mot": "an outage",
-        "trad": "une panne, une coupure (courant, réseau)",
-        "exemple": "A power outage stopped production for two hours."
+        "mot": "a complaint",
+        "trad": "une réclamation, une plainte",
+        "exemple": "We received a complaint about a late delivery."
       },
       {
-        "mot": "to retire",
-        "trad": "prendre sa retraite",
-        "exemple": "Our sales manager will retire next summer."
+        "mot": "an apology",
+        "trad": "des excuses",
+        "exemple": "Please accept our apologies for the delay."
       },
       {
-        "mot": "a household",
-        "trad": "un ménage, un foyer",
-        "exemple": "Chinese households are saving more and buying less."
+        "mot": "to reroute",
+        "trad": "détourner, faire changer d'itinéraire",
+        "exemple": "The company rerouted its ships to avoid the strait."
       },
       {
-        "mot": "to turn down",
-        "trad": "refuser, décliner",
-        "exemple": "The supplier turned down our offer."
+        "mot": "freight",
+        "trad": "le fret, le transport de marchandises",
+        "exemple": "Freight costs have doubled since the summer."
       },
       {
-        "mot": "loss-making",
-        "trad": "déficitaire",
-        "exemple": "The group will sell its loss-making factories."
+        "mot": "a carrier",
+        "trad": "un transporteur",
+        "exemple": "The carrier has not confirmed the new arrival date."
       }
     ],
     "oral": {
       "repeter": [
-        "I have already sent my application.",
-        "Could you confirm thirteen, not thirty?",
-        "Thank you for calling me back."
+        "The ship left on Friday, but it hasn't arrived yet.",
+        "I'm sorry for keeping you waiting.",
+        "I'll get back to you this afternoon."
       ],
-      "question": "You applied for an internship two weeks ago and you haven't received an answer. You call the company. What do you say about your application, your experience and your availability?",
-      "aide": "Parle une minute en quatre temps : te présenter (« Hello, this is… »), rappeler ta candidature au prétérit (« I applied for… two weeks ago »), parler de ton expérience au present perfect (« I have worked… »), puis donner ta disponibilité (« I'm available from… »). Enregistre-toi deux fois : la deuxième sera déjà plus fluide."
+      "question": "A customer calls you: their order is ten days late. What happened, what have you already done, and what can you offer?",
+      "aide": "Parle 45 secondes en trois temps : les faits au prétérit (« The ship left… »), le point au present perfect (« We have already contacted… »), puis ta proposition (« We can offer to… »). Parle lentement et fais une vraie pause entre chaque partie : à l'oral, le calme compte plus que la vitesse."
     },
     "ecrit": {
-      "sujet": "Tu as postulé à un stage dans une entreprise irlandaise il y a deux semaines et tu n'as pas de réponse. Écris un e-mail de relance en anglais (80 à 100 mots) : rappelle ta candidature, donne une raison de te choisir et propose un appel.",
+      "sujet": "Tu es en stage dans une entreprise d'import-export. Une cliente de Dublin se plaint : sa commande a dix jours de retard. Réponds-lui par e-mail en anglais (80 à 100 mots) : excuse-toi, explique la cause et propose une solution.",
       "mots_imposes": [
-        "applied for",
-        "available from",
-        "look forward to"
+        "sorry for",
+        "have already",
+        "refund"
       ],
-      "conseils": "Structure : Dear Ms…, / Two weeks ago, I applied for… / I have not heard back yet, so I would like to… / I have worked… / I am available from… to… / Would you have time for a short call? / I look forward to hearing from you. / Kind regards. Vérifie chaque verbe : date précise = prétérit, sinon present perfect."
+      "conseils": "Structure : Dear Ms…, / Thank you for your message. We are sorry for… / The ship left… but… / We have already contacted the carrier… / We can offer a refund of… / I will get back to you by… / Kind regards. Relis-toi en vérifiant un seul point : chaque for est-il suivi d'un nom ou d'un verbe en -ing ?"
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision des points de la semaine",
-      "titre": "Repaso : he firmado o firmé, la candidatura, pagué, se lo envío y hablar de dinero",
+      "type": "Révision légère",
+      "titre": "Repaso ligero : atender la reclamación de un cliente",
       "explication": [
-        "On réunit les **cinq points de la semaine**. À ton niveau, l'objectif n'est plus de connaître la règle, mais de l'appliquer **sans réfléchir**, y compris quand plusieurs difficultés tombent dans la même phrase.",
-        "**Pretérito perfecto ou indefinido** (norme d'Espagne) : « esta semana **he enviado** », « todavía no **ha contestado** », mais « ayer **envié** », « en 2025 **vendió** ». En Amérique latine, l'indefinido est beaucoup plus fréquent, même avec « hoy ». **Orthographe** : le son ne change pas, la lettre si : « pa**gu**é », « bus**qu**é », « empe**c**é », « reco**j**o ».",
-        "**Pronoms doubles** : l'ordre est toujours **indirect + direct**, et « le / les » devient **se** devant lo, la, los, las : « **se lo** envío ». Collés à l'infinitif, au gérondif ou à l'impératif affirmatif, ils demandent souvent un tilde : « env**í**eselo », « explic**á**rselo ».",
-        "**Candidature** : « incorporarme **a** su equipo », « encargarse **de** », « le **adjunto** mi currículum », et « unas **prácticas** » toujours au pluriel pour un stage. **Argent** : « **salir a cuenta** » et « **estar en números rojos** » passent partout ; « costar un ojo de la cara » reste à l'oral."
+        "Dimanche = révision légère, sans nouvelle règle. On réunit les points de la semaine dans **une situation concrète** : répondre à un client mécontent, au moment où l'Espagne impose aux grandes entreprises de répondre plus vite. Termine par **l'évaluation de la semaine** dans l'appli.",
+        "**Les temps** : le fait daté à l'**indefinido** (« el pedido **salió** el martes »), le bilan au **perfecto** (« todavía no **ha llegado** »). Surveille l'orthographe à la première personne : « lle**gu**é », « bus**qu**é », « empe**c**é ».",
+        "**Les pronoms** : dans une réponse à un client, « se lo » revient sans arrêt, car « le » devient **se** devant lo ou la : « **se lo** reembolsamos », « ya **se la** he enviado ». À l'impératif, tout se colle et le tilde apparaît : « h**á**gaselo », « env**í**eselo ».",
+        "**Le registre** : à l'écrit, préfère « **lamentamos** las molestias » à « lo siento mucho », et « **le rogamos que** nos envíe la factura » (avec subjonctif) à « envíenos la factura ». C'est ce genre de détail qui distingue un très bon niveau d'un niveau professionnel."
       ],
       "exemples": [
         {
-          "vo": "Ayer pagué la factura y hoy se la he enviado al cliente.",
-          "fr": "Hier j'ai payé la facture et aujourd'hui je l'ai envoyée au client."
+          "vo": "El pedido salió el martes, pero todavía no ha llegado.",
+          "fr": "La commande est partie mardi, mais elle n'est pas encore arrivée."
         },
         {
-          "vo": "Todavía no he recibido el contrato; ¿me lo puede reenviar?",
-          "fr": "Je n'ai pas encore reçu le contrat ; pouvez-vous me le renvoyer ?"
+          "vo": "Lamentamos las molestias y le devolvemos el importe.",
+          "fr": "Nous regrettons ce désagrément et nous vous remboursons le montant."
         },
         {
-          "vo": "El verano pasado me encargué de los pedidos en una tienda.",
-          "fr": "L'été dernier, je me suis occupé des commandes dans un magasin."
+          "vo": "Ya le he preparado la factura; se la mando ahora mismo.",
+          "fr": "Je vous ai déjà préparé la facture ; je vous l'envoie tout de suite."
         },
         {
-          "vo": "Si no nos sale a cuenta, dígaselo al proveedor.",
-          "fr": "Si ce n'est pas rentable pour nous, dites-le au fournisseur."
+          "vo": "Le rogamos que nos envíe una foto del producto.",
+          "fr": "Nous vous prions de nous envoyer une photo du produit."
         }
       ],
       "exercices": [
         {
           "type": "trou",
-          "phrase": "Ayer ___ (buscar, indefinido, yo) otro proveedor en internet.",
+          "phrase": "Ayer ___ (llegar, indefinido, yo) tarde a la reunión con el cliente.",
           "reponse": [
-            "busqué"
+            "llegué"
           ],
-          "explication": "Ayer demande l'indefinido, et c devient qu devant é pour garder le son [k] : busqué."
+          "explication": "G devient gu devant é pour garder le même son : llegué."
         },
         {
           "type": "qcm",
-          "question": "« J'ai envoyé la facture à la cliente » (ce matin, en Espagne) se dit…",
+          "question": "« Le remboursement ? Nous le faisons aujourd'hui à la cliente. » → ¿El reembolso? ___ hoy mismo.",
           "choix": [
-            "Le la he enviado.",
-            "La se he enviado.",
-            "Se la he enviado."
+            "Le lo hacemos",
+            "Lo se hacemos",
+            "Se lo hacemos"
           ],
           "reponse": 2,
-          "explication": "Le devient se devant la, et le pronom indirect passe toujours en premier : se la he enviado."
+          "explication": "Le devient se devant lo, et le pronom indirect passe en premier : se lo hacemos."
         },
         {
           "type": "qcm",
-          "question": "Quelle phrase est correcte en espagnol d'Espagne ?",
+          "question": "El martes pasado ___ el flete. (Espagne)",
           "choix": [
-            "La semana pasada hemos firmado el contrato.",
-            "La semana pasada firmamos el contrato.",
-            "La semana pasada habemos firmado el contrato."
+            "hemos pagado",
+            "pagamos",
+            "habíamos pagando"
           ],
           "reponse": 1,
-          "explication": "La semana pasada est une période terminée : indefinido, firmamos."
+          "explication": "El martes pasado est une date terminée : indefinido, pagamos."
         },
         {
           "type": "trou",
-          "phrase": "El contrato está listo. ___ (enviar, imperativo, usted + a ella + el contrato) hoy mismo.",
+          "phrase": "Falta hacer el reembolso a la clienta. ___ (hacer, imperativo, usted + a ella + el reembolso) hoy, por favor.",
           "reponse": [
-            "Envíeselo",
-            "envíeselo"
+            "Hágaselo",
+            "hágaselo"
           ],
-          "explication": "Impératif envíe + se + lo : les pronoms se collent et le tilde reste, envíeselo."
+          "explication": "Impératif haga + se + lo : le mot devient sobreesdrújula, donc tilde obligatoire, hágaselo."
         },
         {
           "type": "qcm",
-          "question": "« Este pedido no nos sale a cuenta » veut dire que la commande…",
+          "question": "« Desviar el buque no nos sale a cuenta » veut dire que…",
           "choix": [
-            "n'est pas rentable pour nous",
-            "n'a pas été payée",
-            "n'apparaît pas sur la facture"
+            "détourner le navire n'est pas rentable pour nous",
+            "le navire a été détourné sans nous prévenir",
+            "le détour n'apparaît pas sur la facture"
           ],
           "reponse": 0,
-          "explication": "Salir a cuenta = valoir le coup financièrement."
+          "explication": "Desviar = détourner ; salir a cuenta = valoir le coup financièrement."
         },
         {
           "type": "ordre",
-          "fr": "Je voudrais intégrer votre équipe en avril",
+          "fr": "Nous allons vous le rembourser cette semaine",
           "mots": [
-            "equipo",
-            "Me",
+            "semana",
+            "Se",
             "a",
-            "abril",
-            "gustaría",
-            "su",
-            "en",
-            "incorporarme"
+            "esta",
+            "lo",
+            "reembolsar",
+            "vamos"
           ],
-          "reponse": "Me gustaría incorporarme a su equipo en abril"
+          "reponse": "Se lo vamos a reembolsar esta semana"
         }
       ]
     },
     "mots": [
       {
-        "mot": "jubilarse",
-        "trad": "prendre sa retraite",
-        "exemple": "Mi jefa se jubila en junio."
+        "mot": "la reclamación",
+        "trad": "la réclamation",
+        "exemple": "Hemos recibido una reclamación por un retraso."
       },
       {
-        "mot": "el apagón",
-        "trad": "la coupure de courant, la panne",
-        "exemple": "El apagón paralizó la fábrica durante dos horas."
+        "mot": "las molestias",
+        "trad": "le désagrément, la gêne occasionnée",
+        "exemple": "Lamentamos las molestias causadas por el retraso."
       },
       {
-        "mot": "cotizar",
-        "trad": "cotiser ; être coté (en Bourse)",
-        "exemple": "La empresa cotiza en la Bolsa de Madrid."
+        "mot": "desviar",
+        "trad": "détourner, dévier",
+        "exemple": "La naviera desvió el buque hacia otro puerto."
       },
       {
-        "mot": "rechazar",
-        "trad": "refuser, rejeter",
-        "exemple": "El cliente rechazó nuestra oferta."
+        "mot": "el flete",
+        "trad": "le fret, le coût du transport",
+        "exemple": "El precio del flete se ha duplicado este año."
       },
       {
-        "mot": "deficitario",
-        "trad": "déficitaire",
-        "exemple": "El grupo cerrará sus fábricas deficitarias."
+        "mot": "el transportista",
+        "trad": "le transporteur",
+        "exemple": "El transportista no ha confirmado la fecha de llegada."
       }
     ],
     "oral": {
       "repeter": [
-        "Se lo envío ahora mismo.",
-        "Ayer pagué la factura.",
-        "Todavía no me han contestado."
+        "Lamentamos mucho las molestias.",
+        "Se lo reembolsamos esta semana.",
+        "El pedido salió el martes, pero no ha llegado."
       ],
-      "question": "Cuenta tu semana como si hablaras con tu tutor de prácticas: ¿qué has hecho, qué problema tuviste y cómo lo solucionaste?",
-      "aide": "Parle une minute en mélangeant les deux temps : le bilan au perfecto (« Esta semana he preparado… »), puis le problème daté à l'indefinido (« El martes llamé…, pero el cliente rechazó… »). Place au moins deux fois un double pronom : « se lo expliqué », « se la mandé »."
+      "question": "Un cliente de Valencia le llama enfadado porque su pedido lleva diez días de retraso. ¿Qué le explica y qué solución le propone?",
+      "aide": "Parle une minute sans notes : excuse-toi (« Lamentamos… »), raconte à l'indefinido (« El buque salió… »), fais le point au perfecto (« Todavía no hemos recibido… »), puis propose avec un double pronom (« Se lo reembolsamos… »). Défi : reste au usted du début à la fin."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise de Bilbao. Écris un e-mail à ta responsable (80 à 100 mots) pour faire le bilan de ta semaine : ce que tu as fait, un problème avec un client et la solution que tu proposes.",
+      "sujet": "Tu es en stage au service clients d'une entreprise française qui vend en Espagne. Un client de Séville a reçu un produit abîmé. Réponds à sa réclamation par e-mail en espagnol (80 à 100 mots) : excuses, explication, solution et délai.",
       "mots_imposes": [
-        "esta semana",
+        "lamentamos",
         "se lo",
-        "sale a cuenta"
+        "reembolso"
       ],
-      "conseils": "Structure : Estimada…: / Le resumo lo que he hecho esta semana… / El miércoles, un cliente rechazó… porque… / Ya se lo expliqué por teléfono y… / Creo que nos sale a cuenta ofrecerle… / Quedo a su disposición. / Un cordial saludo. Relis-toi en cherchant une seule chose à la fois : d'abord les temps, puis les pronoms, puis les tildes."
+      "conseils": "Structure : Estimado señor…: / Hemos recibido su reclamación y lamentamos… / Según el transportista, el paquete se dañó… / Le ofrecemos el reembolso o… / Si prefiere un producto nuevo, se lo enviamos… / Le rogamos que nos confirme… / Un cordial saludo. Vérifie que tu n'as mélangé nulle part tú et usted."
     }
   }
 }
