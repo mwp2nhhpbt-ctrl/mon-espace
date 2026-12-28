@@ -1,199 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-21",
-      "en": {
-        "titre": "Present perfect ou prétérit : « has signed » ou « signed » ?",
-        "mots": [
-          {
-            "mot": "a fine",
-            "trad": "une amende",
-            "exemple": "The company had to pay a heavy fine for breaking the rules."
-          },
-          {
-            "mot": "to break ground",
-            "trad": "lancer les travaux d'un chantier",
-            "exemple": "The firm broke ground on its new warehouse in March."
-          },
-          {
-            "mot": "a deadline",
-            "trad": "une date limite, une échéance",
-            "exemple": "The deadline for the tender is January 15."
-          },
-          {
-            "mot": "a merger",
-            "trad": "une fusion (d'entreprises)",
-            "exemple": "The merger created the largest shipping group in Europe."
-          },
-          {
-            "mot": "headcount",
-            "trad": "les effectifs, le nombre d'employés",
-            "exemple": "The new plant will increase our headcount by 350 people."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "We ___ the contract last Monday.",
-            "choix": [
-              "have signed",
-              "signed",
-              "have sign"
-            ],
-            "reponse": 1,
-            "explication": "« Last Monday » est un moment précis et terminé : prétérit (signed)."
-          },
-          {
-            "type": "trou",
-            "phrase": "I ___ (already / send) the invoice, you should receive it soon.",
-            "reponse": [
-              "have already sent",
-              "'ve already sent",
-              "already sent"
-            ],
-            "explication": "« Already » + résultat aujourd'hui : present perfect (have already sent). « Already sent » est accepté en anglais américain."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment traduire « Je travaille ici depuis deux ans » ?",
-            "choix": [
-              "I work here since two years.",
-              "I have worked here for two years.",
-              "I worked here for two years."
-            ],
-            "reponse": 1,
-            "explication": "Action commencée dans le passé et qui continue : present perfect + for (durée). « Since » s'emploie avec un point de départ (since 2024)."
-          },
-          {
-            "type": "trou",
-            "phrase": "The Bucks ___ (pay) a $15 million fine two days ago.",
-            "reponse": [
-              "paid"
-            ],
-            "explication": "« Two days ago » = moment précis : prétérit. Pay est irrégulier : pay, paid, paid."
-          },
-          {
-            "type": "qcm",
-            "question": "___ you ever ___ to a trade fair?",
-            "choix": [
-              "Did / go",
-              "Have / been",
-              "Have / went"
-            ],
-            "reponse": 1,
-            "explication": "« Ever » (au cours de ta vie, sans date) : present perfect. Pour une expérience, on dit souvent « have been to »."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous n'avons pas encore reçu le paiement",
-            "mots": [
-              "received",
-              "the",
-              "We",
-              "yet",
-              "haven't",
-              "payment"
-            ],
-            "reponse": "We haven't received the payment yet"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Pretérito perfecto ou indefinido : « he firmado » ou « firmé » ?",
-        "mots": [
-          {
-            "mot": "la multa",
-            "trad": "l'amende",
-            "exemple": "La empresa tuvo que pagar una multa de quince millones."
-          },
-          {
-            "mot": "la plantilla",
-            "trad": "le personnel, les effectifs",
-            "exemple": "La nueva fábrica ampliará la plantilla con 350 empleados."
-          },
-          {
-            "mot": "la fusión",
-            "trad": "la fusion (d'entreprises)",
-            "exemple": "La fusión de los dos bancos creó el mayor grupo del país."
-          },
-          {
-            "mot": "el accionista",
-            "trad": "l'actionnaire",
-            "exemple": "Los accionistas aprobaron el plan de expansión."
-          },
-          {
-            "mot": "la puesta en marcha",
-            "trad": "le lancement, la mise en service",
-            "exemple": "La puesta en marcha de la planta está prevista para 2027."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "La semana pasada ___ el contrato con el proveedor.",
-            "choix": [
-              "hemos firmado",
-              "firmamos",
-              "firmábamos"
-            ],
-            "reponse": 1,
-            "explication": "« La semana pasada » est une période terminée : indefinido (firmamos)."
-          },
-          {
-            "type": "trou",
-            "phrase": "Esta mañana ___ (enviar, yo) la factura al cliente.",
-            "reponse": [
-              "he enviado"
-            ],
-            "explication": "« Esta mañana » appartient à aujourd'hui, période non terminée : pretérito perfecto (he enviado)."
-          },
-          {
-            "type": "qcm",
-            "question": "Quel participe passé est correct ?",
-            "choix": [
-              "He hacido el informe.",
-              "He hecho el informe.",
-              "He hizo el informe."
-            ],
-            "reponse": 1,
-            "explication": "Hacer a un participe irrégulier : hecho. Hizo est l'indefinido (él hizo)."
-          },
-          {
-            "type": "trou",
-            "phrase": "En 2025 la empresa ___ (vender) más de un millón de unidades.",
-            "reponse": [
-              "vendió"
-            ],
-            "explication": "Année terminée : indefinido, 3e personne (vendió, avec tilde)."
-          },
-          {
-            "type": "qcm",
-            "question": "¿___ alguna vez en una feria comercial?",
-            "choix": [
-              "Estuviste",
-              "Has estado",
-              "Estabas"
-            ],
-            "reponse": 1,
-            "explication": "« Alguna vez » (expérience, sans date) appelle le pretérito perfecto en Espagne : has estado."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous n'avons pas encore reçu la commande",
-            "mots": [
-              "pedido",
-              "no",
-              "Todavía",
-              "recibido",
-              "el",
-              "hemos"
-            ],
-            "reponse": "Todavía no hemos recibido el pedido"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-22",
       "en": {
         "titre": "Décrocher un stage en anglais : apply for, a cover letter, available from…",
@@ -1356,6 +1163,204 @@
               "vamos"
             ],
             "reponse": "Se lo vamos a reembolsar esta semana"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "en": {
+        "titre": "Parler du futur : will, going to ou « I'm meeting » ?",
+        "mots": [
+          {
+            "mot": "a milestone",
+            "trad": "une étape importante, un jalon",
+            "exemple": "Signing our first export contract was a real milestone."
+          },
+          {
+            "mot": "a retailer",
+            "trad": "un détaillant, une enseigne",
+            "exemple": "Retailers order their Christmas stock in the summer."
+          },
+          {
+            "mot": "to launch",
+            "trad": "lancer (un produit, une campagne)",
+            "exemple": "We're going to launch the new range in March."
+          },
+          {
+            "mot": "a pay rise",
+            "trad": "une augmentation de salaire",
+            "exemple": "She's going to ask for a pay rise in January."
+          },
+          {
+            "mot": "upcoming",
+            "trad": "à venir, prochain",
+            "exemple": "Please find attached the agenda for the upcoming meeting."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Un collègue porte trois cartons. Tu proposes ton aide sur le moment :",
+            "choix": [
+              "I'm helping you.",
+              "I'll help you.",
+              "I'm going to help you tomorrow."
+            ],
+            "reponse": 1,
+            "explication": "Décision prise à l'instant, proposition : will (I'll help you)."
+          },
+          {
+            "type": "trou",
+            "phrase": "I'll call you when the shipment ___ (arrive).",
+            "reponse": [
+              "arrives"
+            ],
+            "explication": "Après when, on met le présent, même si le sens est futur : when the shipment arrives."
+          },
+          {
+            "type": "qcm",
+            "question": "« ___ the supplier at 3 p.m. on Thursday. It's in my diary. »",
+            "choix": [
+              "I'm meeting",
+              "I meet usually",
+              "I'll have meet"
+            ],
+            "reponse": 0,
+            "explication": "Rendez-vous fixé avec une heure : présent continu, I'm meeting."
+          },
+          {
+            "type": "trou",
+            "phrase": "We have already decided: we are ___ (go) to hire two interns.",
+            "reponse": [
+              "going"
+            ],
+            "explication": "Intention déjà décidée : be going to + verbe."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correcte ?",
+            "choix": [
+              "As soon as I will have the figures, I'll email you.",
+              "As soon as I'll have the figures, I email you.",
+              "As soon as I have the figures, I'll email you."
+            ],
+            "reponse": 2,
+            "explication": "Pas de will après as soon as : présent dans cette partie, will dans l'autre."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous allons ouvrir un nouveau magasin en mai",
+            "mots": [
+              "open",
+              "going",
+              "We",
+              "May",
+              "a",
+              "are",
+              "new",
+              "in",
+              "to",
+              "store"
+            ],
+            "reponse": "We are going to open a new store in May"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Perífrasis verbales : acabar de, volver a, llevar + gerundio, dejar de…",
+        "mots": [
+          {
+            "mot": "el hito",
+            "trad": "l'étape importante, le jalon",
+            "exemple": "La apertura de la tienda de Lisboa fue un hito para la marca."
+          },
+          {
+            "mot": "el minorista",
+            "trad": "le détaillant",
+            "exemple": "Los minoristas hacen sus pedidos de Navidad en verano."
+          },
+          {
+            "mot": "lanzar al mercado",
+            "trad": "lancer sur le marché",
+            "exemple": "Están a punto de lanzar al mercado una nueva gama."
+          },
+          {
+            "mot": "el aumento de sueldo",
+            "trad": "l'augmentation de salaire",
+            "exemple": "Acaba de pedir un aumento de sueldo."
+          },
+          {
+            "mot": "la jornada laboral",
+            "trad": "la journée (le temps) de travail",
+            "exemple": "La empresa quiere reducir la jornada laboral."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Je viens d'envoyer le devis. » →",
+            "choix": [
+              "Vengo de enviar el presupuesto.",
+              "Acabo de enviar el presupuesto.",
+              "Acabé enviando el presupuesto."
+            ],
+            "reponse": 1,
+            "explication": "Venir de + infinitif = acabar de. « Acabar enviando » veut dire « finir par envoyer »."
+          },
+          {
+            "type": "trou",
+            "phrase": "La empresa sigue ___ (vender) decoraciones todo el año.",
+            "reponse": [
+              "vendiendo"
+            ],
+            "explication": "Seguir se construit avec le gérondif : sigue vendiendo."
+          },
+          {
+            "type": "qcm",
+            "question": "« Llevamos un mes sin recibir pedidos » veut dire…",
+            "choix": [
+              "Nous avons reçu les commandes en un mois.",
+              "Nous recevrons les commandes dans un mois.",
+              "Nous n'avons pas reçu de commandes depuis un mois."
+            ],
+            "reponse": 2,
+            "explication": "Llevar + durée + sin + infinitif : forme négative de llevar + gerundio."
+          },
+          {
+            "type": "trou",
+            "phrase": "___ (llevar, yo, presente) dos años estudiando comercio internacional.",
+            "reponse": [
+              "Llevo",
+              "llevo"
+            ],
+            "explication": "Llevar + durée + gérondif = faire quelque chose depuis : llevo dos años estudiando."
+          },
+          {
+            "type": "qcm",
+            "question": "Ton chef te dit : « No dejes de llamar al cliente. » Que dois-tu faire ?",
+            "choix": [
+              "Surtout penser à appeler le client.",
+              "Arrêter d'appeler le client.",
+              "Laisser le client appeler."
+            ],
+            "reponse": 0,
+            "explication": "« No dejar de » + infinitif = ne pas manquer de, donc : appelle-le sans faute."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le fournisseur a de nouveau augmenté les prix",
+            "mots": [
+              "subir",
+              "El",
+              "vuelto",
+              "precios",
+              "ha",
+              "los",
+              "proveedor",
+              "a"
+            ],
+            "reponse": "El proveedor ha vuelto a subir los precios"
           }
         ]
       }

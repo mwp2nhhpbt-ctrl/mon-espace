@@ -1,283 +1,288 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "en": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Révision légère : expliquer un retard de livraison à un client",
+      "type": "Grammaire",
+      "titre": "Parler du futur : will, going to ou « I'm meeting » ?",
       "explication": [
-        "Dimanche = révision légère, sans nouvelle règle. On reprend les points de la semaine dans **une seule situation** : un navire a du retard et tu dois l'expliquer à un client. Fais les exercices tranquillement, puis lance **l'évaluation de la semaine** dans l'appli.",
-        "**Raconter puis faire le point** : ce qui est daté va au **prétérit** (« The ship **left** on Friday »), le résultat actuel au **present perfect** (« It **has not arrived** yet »). C'est l'enchaînement le plus utile au téléphone : d'abord les faits, puis où on en est.",
-        "**S'excuser et proposer** : après une préposition, toujours -ing (« sorry **for keeping** you waiting ») ; après agree, offer ou promise, toujours to (« we **offered to pay** the freight »). Pour les montants, la virgule sépare les milliers : « €2,050 » se dit « two thousand **and** fifty euros ».",
-        "**Rester maître de l'appel** : si tu n'as pas la réponse, ne cherche pas à improviser. Dis « **Could you hold on**, please? » ou « **I'll get back to you** this afternoon ». C'est professionnel, et cela te laisse le temps de préparer ta phrase."
+        "En français, « je vais appeler » et « j'appellerai » se remplacent souvent. En anglais, le choix dit **à quel moment tu as pris ta décision**. **Will** sert à décider sur le moment, à proposer ou à promettre : « The phone's ringing. **I'll get** it. »",
+        "**Be going to** + verbe exprime une **intention déjà décidée** : « We**'re going to open** an office in Madrid. » On l'emploie aussi quand un indice visible annonce la suite : « Look at the traffic, we**'re going to be** late. »",
+        "Le **présent continu** sert aux **rendez-vous fixés** avec quelqu'un, souvent avec une date ou une heure : « I**'m meeting** the supplier on Tuesday. » Pour un horaire officiel (train, salon, avion), on utilise le présent simple : « The train **leaves** at 8:15. »",
+        "**Le piège des francophones** : après **when, as soon as, until** ou **if**, pas de will dans la partie qui donne la condition ou le moment. « Quand il arrivera, je t'appellerai » = « **When he arrives**, I'll call you », jamais « when he will arrive »."
       ],
       "exemples": [
         {
-          "vo": "The ship left Shanghai last Friday, but it has not arrived yet.",
-          "fr": "Le navire a quitté Shanghai vendredi dernier, mais il n'est pas encore arrivé."
+          "vo": "I'll send you the file right now.",
+          "fr": "Je t'envoie le fichier tout de suite."
         },
         {
-          "vo": "We are sorry for keeping you waiting.",
-          "fr": "Nous sommes désolés de vous faire attendre."
+          "vo": "We're going to launch the product in March.",
+          "fr": "Nous allons lancer le produit en mars."
         },
         {
-          "vo": "We have agreed to refund the freight costs.",
-          "fr": "Nous avons accepté de rembourser les frais de transport."
+          "vo": "I'm meeting a client at ten tomorrow.",
+          "fr": "Je vois un client demain à dix heures."
         },
         {
-          "vo": "I'll check with the carrier and get back to you by 4 p.m.",
-          "fr": "Je vérifie avec le transporteur et je vous rappelle avant 16 h."
+          "vo": "I'll call you as soon as the goods arrive.",
+          "fr": "Je vous appellerai dès que la marchandise arrivera."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "The ship ___ (leave) the port last Friday.",
-          "reponse": [
-            "left"
-          ],
-          "explication": "Last Friday est une date terminée : prétérit. Leave est irrégulier : left."
-        },
-        {
           "type": "qcm",
-          "question": "« We ___ your complaint, and we are working on it. »",
+          "question": "Un collègue porte trois cartons. Tu proposes ton aide sur le moment :",
           "choix": [
-            "have already received",
-            "have already receive",
-            "are already received"
-          ],
-          "reponse": 0,
-          "explication": "Résultat présent + already : present perfect, have + participe passé (received)."
-        },
-        {
-          "type": "trou",
-          "phrase": "We apologise for ___ (keep) you waiting.",
-          "reponse": [
-            "keeping"
-          ],
-          "explication": "Après une préposition (for), le verbe prend -ing : for keeping."
-        },
-        {
-          "type": "qcm",
-          "question": "Tu lis « Freight: €2,050 ». Combien coûte le transport ?",
-          "choix": [
-            "deux euros et cinq centimes",
-            "deux mille cinquante euros",
-            "deux cent cinq euros"
+            "I'm helping you.",
+            "I'll help you.",
+            "I'm going to help you tomorrow."
           ],
           "reponse": 1,
-          "explication": "La virgule anglaise sépare les milliers : 2,050 = two thousand and fifty."
+          "explication": "Décision prise à l'instant, proposition : will (I'll help you)."
+        },
+        {
+          "type": "trou",
+          "phrase": "I'll call you when the shipment ___ (arrive).",
+          "reponse": [
+            "arrives"
+          ],
+          "explication": "Après when, on met le présent, même si le sens est futur : when the shipment arrives."
         },
         {
           "type": "qcm",
-          "question": "Un client te pose une question dont tu n'as pas la réponse. Que dis-tu ?",
+          "question": "« ___ the supplier at 3 p.m. on Thursday. It's in my diary. »",
           "choix": [
-            "I'll put you up this afternoon.",
-            "I'll hold you on this afternoon.",
-            "I'll get back to you this afternoon."
+            "I'm meeting",
+            "I meet usually",
+            "I'll have meet"
+          ],
+          "reponse": 0,
+          "explication": "Rendez-vous fixé avec une heure : présent continu, I'm meeting."
+        },
+        {
+          "type": "trou",
+          "phrase": "We have already decided: we are ___ (go) to hire two interns.",
+          "reponse": [
+            "going"
+          ],
+          "explication": "Intention déjà décidée : be going to + verbe."
+        },
+        {
+          "type": "qcm",
+          "question": "Quelle phrase est correcte ?",
+          "choix": [
+            "As soon as I will have the figures, I'll email you.",
+            "As soon as I'll have the figures, I email you.",
+            "As soon as I have the figures, I'll email you."
           ],
           "reponse": 2,
-          "explication": "Get back to someone = recontacter quelqu'un avec une réponse."
+          "explication": "Pas de will après as soon as : présent dans cette partie, will dans l'autre."
         },
         {
           "type": "ordre",
-          "fr": "Nous avons accepté de rembourser le client",
+          "fr": "Nous allons ouvrir un nouveau magasin en mai",
           "mots": [
-            "refund",
+            "open",
+            "going",
             "We",
-            "the",
+            "May",
+            "a",
+            "are",
+            "new",
+            "in",
             "to",
-            "customer",
-            "agreed"
+            "store"
           ],
-          "reponse": "We agreed to refund the customer"
+          "reponse": "We are going to open a new store in May"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a complaint",
-        "trad": "une réclamation, une plainte",
-        "exemple": "We received a complaint about a late delivery."
+        "mot": "a milestone",
+        "trad": "une étape importante, un jalon",
+        "exemple": "Signing our first export contract was a real milestone."
       },
       {
-        "mot": "an apology",
-        "trad": "des excuses",
-        "exemple": "Please accept our apologies for the delay."
+        "mot": "a retailer",
+        "trad": "un détaillant, une enseigne",
+        "exemple": "Retailers order their Christmas stock in the summer."
       },
       {
-        "mot": "to reroute",
-        "trad": "détourner, faire changer d'itinéraire",
-        "exemple": "The company rerouted its ships to avoid the strait."
+        "mot": "to launch",
+        "trad": "lancer (un produit, une campagne)",
+        "exemple": "We're going to launch the new range in March."
       },
       {
-        "mot": "freight",
-        "trad": "le fret, le transport de marchandises",
-        "exemple": "Freight costs have doubled since the summer."
+        "mot": "a pay rise",
+        "trad": "une augmentation de salaire",
+        "exemple": "She's going to ask for a pay rise in January."
       },
       {
-        "mot": "a carrier",
-        "trad": "un transporteur",
-        "exemple": "The carrier has not confirmed the new arrival date."
+        "mot": "upcoming",
+        "trad": "à venir, prochain",
+        "exemple": "Please find attached the agenda for the upcoming meeting."
       }
     ],
     "oral": {
       "repeter": [
-        "The ship left on Friday, but it hasn't arrived yet.",
-        "I'm sorry for keeping you waiting.",
-        "I'll get back to you this afternoon."
+        "I'll send it to you right now.",
+        "We're going to launch it in March.",
+        "I'm meeting a client tomorrow at ten."
       ],
-      "question": "A customer calls you: their order is ten days late. What happened, what have you already done, and what can you offer?",
-      "aide": "Parle 45 secondes en trois temps : les faits au prétérit (« The ship left… »), le point au present perfect (« We have already contacted… »), puis ta proposition (« We can offer to… »). Parle lentement et fais une vraie pause entre chaque partie : à l'oral, le calme compte plus que la vitesse."
+      "question": "The new year starts on Friday. What are you going to change in 2027, what is already planned, and what will you do as soon as you find an internship?",
+      "aide": "Parle 45 secondes et utilise les trois formes : une intention (« I'm going to… »), un rendez-vous fixé (« I'm meeting… », « I'm starting… »), puis une promesse (« As soon as I find…, I'll… »). Dis « gonna » seulement si ça vient tout seul : « going to » bien articulé convient partout."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise d'import-export. Une cliente de Dublin se plaint : sa commande a dix jours de retard. Réponds-lui par e-mail en anglais (80 à 100 mots) : excuse-toi, explique la cause et propose une solution.",
+      "sujet": "Tu es en stage dans une entreprise qui lance un produit en mars. Écris un e-mail en anglais (80 à 100 mots) à un détaillant britannique : présente ce que l'entreprise a prévu, propose un rendez-vous et promets d'envoyer un échantillon.",
       "mots_imposes": [
-        "sorry for",
-        "have already",
-        "refund"
+        "going to",
+        "as soon as",
+        "launch"
       ],
-      "conseils": "Structure : Dear Ms…, / Thank you for your message. We are sorry for… / The ship left… but… / We have already contacted the carrier… / We can offer a refund of… / I will get back to you by… / Kind regards. Relis-toi en vérifiant un seul point : chaque for est-il suivi d'un nom ou d'un verbe en -ing ?"
+      "conseils": "Structure : Dear Ms…, / We are going to launch… in March. / I am meeting our design team on… / As soon as the samples are ready, I will send you… / Would you be available for a call on… ? / Kind regards. Vérifie un seul point en te relisant : aucun will juste après when, if ou as soon as."
     }
   },
   "es": {
     "lecon": {
-      "type": "Révision légère",
-      "titre": "Repaso ligero : atender la reclamación de un cliente",
+      "type": "Grammaire",
+      "titre": "Perífrasis verbales : acabar de, volver a, llevar + gerundio, dejar de…",
       "explication": [
-        "Dimanche = révision légère, sans nouvelle règle. On réunit les points de la semaine dans **une situation concrète** : répondre à un client mécontent, au moment où l'Espagne impose aux grandes entreprises de répondre plus vite. Termine par **l'évaluation de la semaine** dans l'appli.",
-        "**Les temps** : le fait daté à l'**indefinido** (« el pedido **salió** el martes »), le bilan au **perfecto** (« todavía no **ha llegado** »). Surveille l'orthographe à la première personne : « lle**gu**é », « bus**qu**é », « empe**c**é ».",
-        "**Les pronoms** : dans une réponse à un client, « se lo » revient sans arrêt, car « le » devient **se** devant lo ou la : « **se lo** reembolsamos », « ya **se la** he enviado ». À l'impératif, tout se colle et le tilde apparaît : « h**á**gaselo », « env**í**eselo ».",
-        "**Le registre** : à l'écrit, préfère « **lamentamos** las molestias » à « lo siento mucho », et « **le rogamos que** nos envíe la factura » (avec subjonctif) à « envíenos la factura ». C'est ce genre de détail qui distingue un très bon niveau d'un niveau professionnel."
+        "Une **périphrase verbale** associe deux verbes pour préciser **où en est l'action** : elle commence, continue, recommence ou s'arrête. Les hispanophones les utilisent sans arrêt ; un francophone, même très bon, préfère souvent un adverbe. C'est un des moyens les plus rapides de paraître plus naturel.",
+        "**Avec l'infinitif** : « **acabar de** » (venir de), « **volver a** » (refaire quelque chose), « **dejar de** » (arrêter de), « **ponerse a** » (se mettre à), « **estar a punto de** » (être sur le point de). « El pedido **acaba de llegar** » vaut mieux que « ha llegado ahora ».",
+        "**Avec le gérondif** : « **seguir** + gerundio » (continuer à) et « **llevar** + durée + gerundio » (faire quelque chose depuis). « **Llevo dos años estudiando** comercio » = j'étudie le commerce depuis deux ans. À la forme négative : « **llevo un mes sin recibir** noticias ».",
+        "**Pièges** : on dit « **sigo trabajando** », jamais « sigo a trabajar ». « **Acabar de** » s'emploie au présent ou à l'imparfait (« acababa de salir ») ; à l'indefinido, le sens change : « **acabé de leer** el informe » = j'ai fini de lire le rapport. Enfin, « **no dejes de** llamarme » veut dire « ne manque pas de m'appeler »."
       ],
       "exemples": [
         {
-          "vo": "El pedido salió el martes, pero todavía no ha llegado.",
-          "fr": "La commande est partie mardi, mais elle n'est pas encore arrivée."
+          "vo": "Acabamos de firmar el contrato.",
+          "fr": "Nous venons de signer le contrat."
         },
         {
-          "vo": "Lamentamos las molestias y le devolvemos el importe.",
-          "fr": "Nous regrettons ce désagrément et nous vous remboursons le montant."
+          "vo": "Llevo tres meses buscando prácticas.",
+          "fr": "Je cherche un stage depuis trois mois."
         },
         {
-          "vo": "Ya le he preparado la factura; se la mando ahora mismo.",
-          "fr": "Je vous ai déjà préparé la facture ; je vous l'envoie tout de suite."
+          "vo": "El cliente ha vuelto a cambiar el pedido.",
+          "fr": "Le client a encore modifié la commande."
         },
         {
-          "vo": "Le rogamos que nos envíe una foto del producto.",
-          "fr": "Nous vous prions de nous envoyer une photo du produit."
+          "vo": "Seguimos esperando la respuesta del proveedor.",
+          "fr": "Nous attendons toujours la réponse du fournisseur."
         }
       ],
       "exercices": [
         {
-          "type": "trou",
-          "phrase": "Ayer ___ (llegar, indefinido, yo) tarde a la reunión con el cliente.",
-          "reponse": [
-            "llegué"
-          ],
-          "explication": "G devient gu devant é pour garder le même son : llegué."
-        },
-        {
           "type": "qcm",
-          "question": "« Le remboursement ? Nous le faisons aujourd'hui à la cliente. » → ¿El reembolso? ___ hoy mismo.",
+          "question": "« Je viens d'envoyer le devis. » →",
           "choix": [
-            "Le lo hacemos",
-            "Lo se hacemos",
-            "Se lo hacemos"
-          ],
-          "reponse": 2,
-          "explication": "Le devient se devant lo, et le pronom indirect passe en premier : se lo hacemos."
-        },
-        {
-          "type": "qcm",
-          "question": "El martes pasado ___ el flete. (Espagne)",
-          "choix": [
-            "hemos pagado",
-            "pagamos",
-            "habíamos pagando"
+            "Vengo de enviar el presupuesto.",
+            "Acabo de enviar el presupuesto.",
+            "Acabé enviando el presupuesto."
           ],
           "reponse": 1,
-          "explication": "El martes pasado est une date terminée : indefinido, pagamos."
+          "explication": "Venir de + infinitif = acabar de. « Acabar enviando » veut dire « finir par envoyer »."
         },
         {
           "type": "trou",
-          "phrase": "Falta hacer el reembolso a la clienta. ___ (hacer, imperativo, usted + a ella + el reembolso) hoy, por favor.",
+          "phrase": "La empresa sigue ___ (vender) decoraciones todo el año.",
           "reponse": [
-            "Hágaselo",
-            "hágaselo"
+            "vendiendo"
           ],
-          "explication": "Impératif haga + se + lo : le mot devient sobreesdrújula, donc tilde obligatoire, hágaselo."
+          "explication": "Seguir se construit avec le gérondif : sigue vendiendo."
         },
         {
           "type": "qcm",
-          "question": "« Desviar el buque no nos sale a cuenta » veut dire que…",
+          "question": "« Llevamos un mes sin recibir pedidos » veut dire…",
           "choix": [
-            "détourner le navire n'est pas rentable pour nous",
-            "le navire a été détourné sans nous prévenir",
-            "le détour n'apparaît pas sur la facture"
+            "Nous avons reçu les commandes en un mois.",
+            "Nous recevrons les commandes dans un mois.",
+            "Nous n'avons pas reçu de commandes depuis un mois."
+          ],
+          "reponse": 2,
+          "explication": "Llevar + durée + sin + infinitif : forme négative de llevar + gerundio."
+        },
+        {
+          "type": "trou",
+          "phrase": "___ (llevar, yo, presente) dos años estudiando comercio internacional.",
+          "reponse": [
+            "Llevo",
+            "llevo"
+          ],
+          "explication": "Llevar + durée + gérondif = faire quelque chose depuis : llevo dos años estudiando."
+        },
+        {
+          "type": "qcm",
+          "question": "Ton chef te dit : « No dejes de llamar al cliente. » Que dois-tu faire ?",
+          "choix": [
+            "Surtout penser à appeler le client.",
+            "Arrêter d'appeler le client.",
+            "Laisser le client appeler."
           ],
           "reponse": 0,
-          "explication": "Desviar = détourner ; salir a cuenta = valoir le coup financièrement."
+          "explication": "« No dejar de » + infinitif = ne pas manquer de, donc : appelle-le sans faute."
         },
         {
           "type": "ordre",
-          "fr": "Nous allons vous le rembourser cette semaine",
+          "fr": "Le fournisseur a de nouveau augmenté les prix",
           "mots": [
-            "semana",
-            "Se",
-            "a",
-            "esta",
-            "lo",
-            "reembolsar",
-            "vamos"
+            "subir",
+            "El",
+            "vuelto",
+            "precios",
+            "ha",
+            "los",
+            "proveedor",
+            "a"
           ],
-          "reponse": "Se lo vamos a reembolsar esta semana"
+          "reponse": "El proveedor ha vuelto a subir los precios"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la reclamación",
-        "trad": "la réclamation",
-        "exemple": "Hemos recibido una reclamación por un retraso."
+        "mot": "el hito",
+        "trad": "l'étape importante, le jalon",
+        "exemple": "La apertura de la tienda de Lisboa fue un hito para la marca."
       },
       {
-        "mot": "las molestias",
-        "trad": "le désagrément, la gêne occasionnée",
-        "exemple": "Lamentamos las molestias causadas por el retraso."
+        "mot": "el minorista",
+        "trad": "le détaillant",
+        "exemple": "Los minoristas hacen sus pedidos de Navidad en verano."
       },
       {
-        "mot": "desviar",
-        "trad": "détourner, dévier",
-        "exemple": "La naviera desvió el buque hacia otro puerto."
+        "mot": "lanzar al mercado",
+        "trad": "lancer sur le marché",
+        "exemple": "Están a punto de lanzar al mercado una nueva gama."
       },
       {
-        "mot": "el flete",
-        "trad": "le fret, le coût du transport",
-        "exemple": "El precio del flete se ha duplicado este año."
+        "mot": "el aumento de sueldo",
+        "trad": "l'augmentation de salaire",
+        "exemple": "Acaba de pedir un aumento de sueldo."
       },
       {
-        "mot": "el transportista",
-        "trad": "le transporteur",
-        "exemple": "El transportista no ha confirmado la fecha de llegada."
+        "mot": "la jornada laboral",
+        "trad": "la journée (le temps) de travail",
+        "exemple": "La empresa quiere reducir la jornada laboral."
       }
     ],
     "oral": {
       "repeter": [
-        "Lamentamos mucho las molestias.",
-        "Se lo reembolsamos esta semana.",
-        "El pedido salió el martes, pero no ha llegado."
+        "Acabamos de firmar el contrato.",
+        "Llevo dos años estudiando comercio.",
+        "El proveedor ha vuelto a subir los precios."
       ],
-      "question": "Un cliente de Valencia le llama enfadado porque su pedido lleva diez días de retraso. ¿Qué le explica y qué solución le propone?",
-      "aide": "Parle une minute sans notes : excuse-toi (« Lamentamos… »), raconte à l'indefinido (« El buque salió… »), fais le point au perfecto (« Todavía no hemos recibido… »), puis propose avec un double pronom (« Se lo reembolsamos… »). Défi : reste au usted du début à la fin."
+      "question": "Haga balance de 2026: ¿qué lleva tiempo haciendo, qué ha dejado de hacer y qué está a punto de empezar?",
+      "aide": "Parle une minute et place au moins quatre périphrases : llevar + gerundio, seguir + gerundio, dejar de, estar a punto de. Défi : n'utilise ni « desde hace », ni « otra vez », ni « todavía ». Remplace-les à chaque fois par une périphrase."
     },
     "ecrit": {
-      "sujet": "Tu es en stage au service clients d'une entreprise française qui vend en Espagne. Un client de Séville a reçu un produit abîmé. Réponds à sa réclamation par e-mail en espagnol (80 à 100 mots) : excuses, explication, solution et délai.",
+      "sujet": "Tu es en stage chez un importateur de décorations de fête. Écris en espagnol un message professionnel (80 à 100 mots) à ton équipe pour faire le point de fin d'année : ce qui vient d'arriver, ce qui continue, ce qui s'arrête et ce qui va commencer.",
       "mots_imposes": [
-        "lamentamos",
-        "se lo",
-        "reembolso"
+        "acabamos de",
+        "seguimos",
+        "a punto de"
       ],
-      "conseils": "Structure : Estimado señor…: / Hemos recibido su reclamación y lamentamos… / Según el transportista, el paquete se dañó… / Le ofrecemos el reembolso o… / Si prefiere un producto nuevo, se lo enviamos… / Le rogamos que nos confirme… / Un cordial saludo. Vérifie que tu n'as mélangé nulle part tú et usted."
+      "conseils": "Structure : Hola a todos: / Acabamos de recibir… / Seguimos negociando con… / Hemos dejado de trabajar con… / Estamos a punto de lanzar… / No dejéis de enviarme… / Un saludo. Vérifie chaque construction : infinitif après « de » et « a », gérondif après « seguir » et « llevar »."
     }
   }
 }

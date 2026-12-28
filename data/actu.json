@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-27",
-  "synthese": "La trêve de Noël est bien terminée en Ukraine : les frappes russes ont fait au moins trois morts et privé de chauffage des milliers d'immeubles à Kyiv. Les tensions montent aussi à Cuba, où un navire militaire américain a été vu près des côtes, et dans le détroit d'Ormuz, où l'Iran parle de pétroliers en feu, ce que Washington conteste. En Afrique, le Soudan accuse l'Éthiopie de lui déclarer la guerre. Côté économie, l'Espagne impose dès lundi aux grandes entreprises de répondre vite à leurs clients, et par un humain. En Premier League, Manchester City a gagné ; à Arsenal de répondre ce soir.",
+  "date": "2026-12-28",
+  "synthese": "En Serbie, le candidat du mouvement étudiant, un professeur de chimie, est élu président avec près de 85 % des voix : la page Vucic se tourne. Donald Trump parle de « libérer » Cuba, mais rien n'est décidé et des élus américains s'y opposent. À l'ONU, une réunion d'urgence doit traiter aujourd'hui des tensions entre le Soudan et l'Éthiopie. En Espagne, le roi consulte les partis et Alberto Núñez Feijóo se rapproche du pouvoir. Au Cameroun, au moins 21 personnes sont mortes dans une bousculade avant un concert du rappeur français Tiakola.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,123 +27,122 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Espagne : fini le démarchage masqué, place aux vraies réponses",
-      "resume": "À partir de lundi 28 décembre, les grandes entreprises devront répondre à 95 % des demandes de contact avec un humain en trois minutes en moyenne. Un robot seul ne suffira plus : c'est une règle à connaître pour toute entreprise qui vend en Espagne.",
+      "titre": "Espagne : le roi reçoit les partis, Feijóo proche du pouvoir",
+      "resume": "Felipe VI consulte les partis lundi et mardi avant de proposer un chef de gouvernement. Alberto Núñez Feijóo (PP, droite) est le seul candidat et Vox (extrême droite) promet de voter pour lui ; cinq partis régionaux ou indépendantistes ne viendront pas.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
+      "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "2027, une grande année d'élections en Europe",
-      "resume": "Après la présidentielle française des 11 et 25 avril, l'Italie et la Pologne voteront à l'automne, et l'Allemagne change de président le 30 janvier. Le résultat de ces votes pèsera sur les décisions de l'UE, de l'économie à l'aide à l'Ukraine.",
-      "source": "Toute l'Europe",
-      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/quelles-sont-les-elections-a-surveiller-dans-l-union-europeenne-en-2027/",
+      "titre": "Espagne : la retraite passe à 67 ans le 1er janvier",
+      "resume": "C'est la dernière étape d'une réforme votée en 2011 ; ceux qui ont cotisé au moins 38 ans et 6 mois pourront toujours partir à 65 ans. Les pensions augmentent de 3,5 %, comme l'inflation, et davantage pour les plus petites.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html",
+      "bord": "gauche",
+      "vo": "es"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Noël et Nouvel An, « made in China »",
+      "resume": "En 2025, la Chine a fourni 91 % des décorations de Noël importées par l'UE, 79 % des jouets et 97 % des feux d'artifice. Tout se joue des mois à l'avance : les modèles sont choisis dès janvier et les bateaux partent en été, un bon exemple de chaîne logistique.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/26/noel-est-fabrique-a-yiwu-et-a-shenzhen/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : une vague de cyberattaques déborde l'État",
-      "resume": "Depuis fin novembre, des pirates ont visé la compagnie de trains Renfe, les aéroports et le système de paiement Redsys, où les données d'environ 500 000 cartes ont été volées. Aucun service vital n'a été paralysé, mais le pays n'a toujours pas appliqué la loi européenne sur la cybersécurité.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
-      "bord": "gauche",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Ukraine : au moins trois morts après la reprise des frappes",
-      "resume": "La Russie a tiré 11 missiles balistiques et des dizaines de drones dès la fin de la trêve de Noël, et au moins 3 000 immeubles de Kyiv se retrouvent sans chauffage. Zelensky craint une attaque massive juste avant le Nouvel An, alors qu'une deuxième trêve est prévue.",
-      "source": "Malay Mail (AFP)",
-      "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
-      "vo": "en"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Cuba se prépare à une attaque américaine",
-      "resume": "Le président Díaz-Canel promet « ni reddition ni surprises », tandis qu'un navire militaire américain a été filmé à 12 km des côtes. Trump dit qu'il décidera dans les prochaines semaines ; des élus des deux partis s'opposent à une intervention.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Détroit d'Ormuz : l'Iran parle de cinq pétroliers en feu",
-      "resume": "Téhéran affirme que ces navires ont heurté des mines, mais Washington l'accuse de mentir et rien n'est confirmé de source indépendante. L'enjeu est mondial : une grande partie du pétrole passe par ce détroit, et chaque incident peut faire monter les prix.",
-      "source": "The Star (Xinhua)",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day",
-      "vo": "en"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Le Soudan accuse l'Éthiopie de lui déclarer la guerre",
-      "resume": "Khartoum affirme que les paramilitaires des FSR l'ont attaqué depuis le territoire éthiopien, ce qu'Addis-Abeba dément. Le Conseil de sécurité de l'ONU se réunit lundi : la crainte est de voir une guerre civile, qui a déjà déplacé près de 14 millions de personnes, devenir régionale.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "La Pologne intercepte un avion espion russe",
-      "resume": "Deux chasseurs polonais ont intercepté samedi un Il-20 au-dessus de la mer Baltique, sans plan de vol ni signal de position. Il est resté dans l'espace international, mais Varsovie y voit une provocation de plus, destinée selon la presse polonaise à tester les réactions de l'OTAN.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
-      "vo": "es"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "Drones : le Pentagone publie son mode d'emploi",
-      "resume": "Selon ce guide inspiré de la guerre en Ukraine, aucune arme ne suffit seule : il faut combiner plusieurs défenses et viser les drones avant leur décollage. Les lasers sont présentés comme un pilier de demain, car ils promettent une défense moins chère.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "« Pour gagner la guerre de demain, il faut tout changer »",
-      "resume": "Le fondateur de Harmattan AI, une entreprise française de drones, pense que l'Europe a les compétences mais ne décide pas assez vite. Il conseille de ne plus acheter de blindés pour le front ; à lire en gardant en tête qu'il vend lui-même des drones.",
+      "titre": "Russie : une salade de fête pour mesurer l'inflation",
+      "resume": "La salade Olivier, plat du Nouvel An, coûte environ 50 % de plus qu'il y a cinq ans, et un Russe sur cinq dit réduire nettement ses dépenses de fête. Pour l'auteure, c'est le signe que l'économie de guerre pèse sur la vie quotidienne.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/23/pour-gagner-la-guerre-de-demain-il-faut-tout-changer/"
+      "url": "https://legrandcontinent.eu/fr/2026/12/27/linflation-olivier-ce-que-le-prix-dune-salade-revele-de-leconomie-de-guerre-russe/",
+      "bord": "centre"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Serbie : le candidat des étudiants élu président",
+      "resume": "Radomir Saicic, professeur de chimie de 65 ans et novice en politique, obtient près de 85 % des voix selon des résultats presque complets. Cela confirme la fin de 14 ans de domination d'Aleksandar Vucic, mais seul un électeur sur trois a voté et le parti de Vucic n'avait pas de candidat.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Trump dit pouvoir « libérer » Cuba",
+      "resume": "Il accuse La Havane de fabriquer des missiles et des drones, et une vingtaine d'avions ravitailleurs ont été déployés en Floride. Rien n'est décidé officiellement : des dizaines d'élus américains, dont des républicains, s'opposent à une opération.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html",
+      "vo": "es"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Soudan-Éthiopie : l'ONU se réunit en urgence aujourd'hui",
+      "resume": "Le Soudan accuse son voisin de violer son espace aérien et a fermé un poste-frontière après deux attaques des paramilitaires des FSR. L'Éthiopie dément et accuse à son tour l'armée soudanaise d'armer des rebelles ; l'UE et l'Égypte appellent à la retenue.",
+      "source": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322825",
+      "vo": "en"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Pourquoi la Finlande n'a pas appelé l'OTAN à l'aide",
+      "resume": "Après avoir abattu un missile sans doute russe le 23 décembre, Helsinki n'a pas invoqué l'article 5, qui prévoit la défense collective. Un historien y voit la peur d'un refus américain : seuls 2 % des Finlandais sont certains que Washington les défendrait.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/26/pourquoi-la-finlande-na-t-elle-pas-invoque-larticle-5-apres-lintrusion-dun-missile-russe/"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "L'Ukraine frappe la Russie avec ses seuls missiles",
+      "resume": "Kyiv dit avoir visé une usine de composants pour les missiles Iskander et Kinjal, près de Briansk, sans utiliser d'arme étrangère : ce serait une première. L'enjeu est de moins dépendre des alliés, mais l'attaque et les dégâts ne sont pas confirmés de source indépendante.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "L'armée de l'air américaine, mal préparée face à l'Iran",
+      "resume": "Selon un rapport révélé par le New York Times, elle a utilisé deux fois plus de munitions que prévu en moins de six semaines. Il faudrait 5 à 10 ans pour refaire les stocks nécessaires à un éventuel conflit avec la Chine.",
+      "source": "elDiario.es",
+      "url": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html",
+      "vo": "es"
     },
     {
       "rubrique": "sport",
-      "titre": "Manchester City gagne à Newcastle et met la pression sur Arsenal",
-      "resume": "City s'impose 2-1 grâce à un but de Doku deux minutes après l'égalisation, causée par une erreur du gardien Donnarumma. Arsenal, leader, répond ce dimanche à 20 h à Crystal Palace, après Manchester United-Nottingham Forest à 17 h 30.",
+      "titre": "Arsenal freiné à Crystal Palace (1-1)",
+      "resume": "Havertz ouvre le score à la 71e minute, mais Disasi égalise de la tête neuf minutes plus tard. Arsenal reste premier avec quatre points d'avance sur Manchester City, et n'a plus terminé un match sans encaisser de but depuis octobre.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Hull-Liverpool (1-1) : la règle de la minute fait polémique",
-      "resume": "Touché, Joe Gomez a dû sortir une minute alors qu'il n'avait pas demandé de soins, et Hull a égalisé 47 secondes plus tard. L'entraîneur Andoni Iraola accuse l'arbitre, et l'ancien défenseur Jamie Carragher juge la règle « ridicule ».",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "titre": "Rashford marque et Manchester United respire",
+      "resume": "United bat Nottingham Forest 2-0, avec le premier but de Marcus Rashford pour le club depuis plus de deux ans. Dernier à Noël, une première depuis 1936, le club compte maintenant 14 points.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "NBA : LeBron James affronte son fils Bronny",
-      "resume": "Lors du match entre les Philadelphia 76ers et les Los Angeles Lakers, ils sont devenus le premier duo père-fils à s'affronter en NBA. Les images sont à voir dans le résumé vidéo de Sky Sports.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/watch/video/13627451/philadelphia-76ers-los-angeles-lakers-nba-highlights",
+      "titre": "Chelsea gagne grâce au triplé de João Pedro",
+      "resume": "De retour dans l'équipe de départ, l'attaquant brésilien marque les trois buts de la victoire 3-1 à Coventry, puis sort blessé. L'entraîneur Xabi Alonso demande à Wesley Fofana de s'excuser pour l'erreur qui a coûté un but.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "YNW Melly restera en prison jusqu'à son procès",
-      "resume": "Le juge a refusé de libérer le rappeur pour les fêtes et maintient son nouveau procès au 6 janvier. Accusé d'un double meurtre commis en 2018, il est détenu depuis 2019 ; en 2023, le premier jury n'avait pas réussi à se mettre d'accord.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/ynw-melly-attorney-blasts-prosecutors-double-murder-retrial/",
-      "vo": "en"
+      "titre": "Drame avant un concert de Tiakola au Cameroun",
+      "resume": "Au moins 21 personnes sont mortes et 31 ont été blessées dans une bousculade à l'entrée d'un stade de Yaoundé ; ce bilan est provisoire. Des témoins parlent de milliers de personnes devant des portes trop étroites, ce qui pose la question de la sécurité des grands concerts.",
+      "source": "Zonebourse (Reuters)",
+      "url": "https://ch.zonebourse.com/actualite-bourse/cameroun-au-moins-21-morts-apres-une-bousculade-en-marge-du-concert-du-rappeur-francais-tiakola-ce7959dbdc8bfe21"
     },
     {
       "rubrique": "rap",
-      "titre": "Titana remet la musique traditionnelle valencienne au goût du jour",
-      "resume": "Avec l'album « Llum », la chanteuse Noelia Llorens mêle chants anciens et sujets actuels, comme la place des femmes. Elle décrit la tradition comme « un langage global », où chaque région apporte son style.",
+      "titre": "Mucho : de l'électro pour danser et pour protester",
+      "resume": "Après deux ans de travail, l'Espagnol Martí Perarnau sort « ¿puede Martí bajar a jugar? ». Il y parle de solitude, critique les nationalismes et compare à un esclavage moderne le fait de travailler juste pour payer son logement.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/entrevistas/titana/",
+      "url": "https://www.mondosonoro.com/entrevistas/mucho-entrevista-marti/",
       "vo": "es"
     }
   ],
@@ -151,144 +150,147 @@
     {
       "langue": "en",
       "rubrique": "geo",
-      "source": "Rédigé d'après Defense News (Reuters)",
-      "titre": "A warship on the horizon: Cuba fears the worst",
-      "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "source": "Rédigé d'après Sudan Tribune",
+      "titre": "Sudan and Ethiopia take their quarrel to the UN",
+      "url": "https://sudantribune.com/article/322825",
       "texte": [
-        "Passengers on the MS Volendam were expecting a quiet Christmas cruise. Instead, on 24 December, their captain interrupted his midday announcement to point out an unusual sight: an American warship sailing off the coast of Cuba.",
-        "The vessel was the USS Hershel \"Woody\" Williams, a kind of floating base used to support military operations. A passenger filmed it about 12 kilometres from Playa Covarrubias, a long way from Havana, and his video quickly spread on social media. Reuters confirmed that the footage was genuine by comparing the ship with older pictures and by checking tracking data. Travellers also noticed helicopters on board.",
-        "Why was the ship there? The US command in charge of the region did not immediately answer Reuters' questions. American forces have recently carried out exercises in the Caribbean, including near their naval base at Guantanamo Bay, so the sighting does not prove that an attack is about to happen.",
-        "Still, it comes at a tense moment. Relations have worsened for months, ever since Washington cut off fuel supplies to the island. The shortage has deepened Cuba's economic crisis and hit tourism, one of its main sources of foreign currency. The Trump administration has repeatedly hinted at an invasion, without explaining in public how it would run the country afterwards.",
-        "Havana, for its part, has stepped up its military preparations and vowed to defend its socialist system. For foreign companies, the uncertainty is a problem in itself. Even if no shot is ever fired, few investors are willing to sign long-term contracts, ship goods or insure a cargo when nobody knows what the next few weeks will bring."
+        "The United Nations Security Council is due to hold an emergency meeting this Monday on the growing violence along the border between Sudan and Ethiopia. Both governments have written to the council, and each blames the other.",
+        "Sudan, which asked for the meeting, makes serious claims. In a letter dated 24 December, its ambassador accused Ethiopia of repeatedly sending drones over villages in the border state of Gedaref. He also described a military build-up of about eighty vehicles near the town of Metema, and said that Sudan reserved the right to defend itself.",
+        "The situation became even more tense over Christmas. The Sudanese army says it pushed back two attacks near the Gallabat border crossing on 25 and 26 December. According to Khartoum, they were carried out by the Rapid Support Forces, the paramilitary group it is fighting in the country's civil war. The authorities have since closed the crossing until further notice.",
+        "Ethiopia tells a very different story. In its own letter, it rejected the accusations as an attempt to shift the blame for Sudan's internal conflict. It claims that the Sudanese army is funding and arming rebels who operate against Ethiopia, and that Ethiopian farmers have been forced off their land.",
+        "Other countries are calling for calm. Egypt and the European Union have urged both sides to show restraint, while Sudan wants the African Union to send an independent mission to establish the facts.",
+        "The closure also matters beyond politics. When a border crossing shuts, lorries stop, goods are held up and local traders lose their income. The council is unlikely to settle the dispute in a single day, but diplomats will be hoping to prevent a civil war from turning into a regional one."
       ],
       "vocab": [
         {
-          "mot": "a warship",
-          "trad": "un navire de guerre"
+          "mot": "a quarrel",
+          "trad": "une dispute, une querelle"
         },
         {
-          "mot": "footage",
-          "trad": "des images filmées, une vidéo"
+          "mot": "to blame",
+          "trad": "accuser, rejeter la faute sur"
         },
         {
-          "mot": "genuine",
-          "trad": "authentique"
+          "mot": "a build-up",
+          "trad": "un renforcement, une accumulation (de troupes)"
         },
         {
-          "mot": "a sighting",
-          "trad": "une observation, le fait d'apercevoir"
+          "mot": "to push back",
+          "trad": "repousser"
         },
         {
-          "mot": "to worsen",
-          "trad": "empirer, se dégrader"
+          "mot": "until further notice",
+          "trad": "jusqu'à nouvel ordre"
         },
         {
-          "mot": "to hint at",
-          "trad": "laisser entendre, faire allusion à"
+          "mot": "to shift the blame",
+          "trad": "rejeter la responsabilité sur quelqu'un d'autre"
         },
         {
-          "mot": "to step up",
-          "trad": "intensifier, renforcer"
+          "mot": "to show restraint",
+          "trad": "faire preuve de retenue"
         },
         {
-          "mot": "to vow to",
-          "trad": "jurer de, promettre de"
+          "mot": "to be held up",
+          "trad": "être retardé, bloqué"
         }
       ]
     },
     {
       "langue": "en",
       "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Forty-seven seconds that cost Liverpool a win",
-      "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "source": "Rédigé d'après ESPN",
+      "titre": "Green, gold and angry: a win does not silence Old Trafford",
+      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
       "texte": [
-        "Liverpool left Hull with a point on Boxing Day, but all the talk afterwards was about a rule rather than the football. The match finished 1-1, and the visitors felt that the referee had handed their opponents the equaliser.",
-        "The trouble began when defender Joe Gomez was caught by Hull's Ilyas Ansah inside his own penalty area. Referee Darren England did not give a free kick at first. He only stopped the game once Gomez was already back on his feet, and then told him to leave the pitch for one minute, as the rules on injured players require.",
-        "Liverpool were therefore down to ten men, and they paid for it. Just 47 seconds later, John Egan scored for Hull while Gomez was still waiting on the touchline.",
-        "Manager Andoni Iraola was furious. In his view, the referee had made several mistakes in a row during the same incident. Gomez was just as frustrated and pointed out that he had never asked for treatment in the first place. In the television studio, former Liverpool defender Jamie Carragher called the rule \"absolutely ridiculous\". His colleague Jamie Redknapp was more balanced: he understood the anger, but also felt that the team should have defended better during that minute.",
-        "The rule has a clear purpose. It is meant to discourage players from staying down in order to waste time. The question is whether it is fair when the player has been fouled and wants to carry on. In a league where a single goal can be worth millions of pounds, clubs will want an answer soon. Until then, defenders may think twice before staying on the ground."
+        "Manchester United finally had something to celebrate on Sunday. They beat Nottingham Forest 2-0, and Marcus Rashford scored his first goal for the club in more than two years. Yet the most striking image of the day came before kick-off, when thousands of supporters turned the stands green and gold.",
+        "Those were the club's original colours, and they have become a symbol of protest against its owners, the Glazer family and Sir Jim Ratcliffe. The event was organised by a campaign that brings together five supporters' groups. Fans held up scarves and placards, and one of them filmed security staff taking away green and gold balloons. The club declined to comment.",
+        "The anger has been building all season. United were bottom of the Premier League at Christmas, which had not happened since 1936. Earlier in December, supporters blocked the team bus as it left the training ground, and the match against Coventry started 95 minutes late.",
+        "The protesters are not only complaining about results. They want the club to put its plans for a new stadium on hold until fans, the local council and other partners have been properly consulted. They are also asking for a clear comparison between renovating Old Trafford and building a new ground.",
+        "On the pitch, there are at least a few signs of hope. Youri Tielemans opened the scoring just after half-time, and the team kept its first clean sheet of the league season. The win took United up to 14 points.",
+        "Still, one good afternoon will not solve everything. For the owners, the lesson is one that any business should know: loyal customers are patient, but they expect to be heard before the big decisions are made."
       ],
       "vocab": [
         {
-          "mot": "the equaliser",
-          "trad": "le but égalisateur"
+          "mot": "kick-off",
+          "trad": "le coup d'envoi"
         },
         {
-          "mot": "a free kick",
-          "trad": "un coup franc"
+          "mot": "the stands",
+          "trad": "les tribunes"
         },
         {
-          "mot": "to be down to ten men",
-          "trad": "être réduit à dix"
+          "mot": "a placard",
+          "trad": "une pancarte"
         },
         {
-          "mot": "the touchline",
-          "trad": "la ligne de touche"
+          "mot": "to decline to comment",
+          "trad": "refuser de faire un commentaire"
         },
         {
-          "mot": "in a row",
-          "trad": "d'affilée, de suite"
+          "mot": "to put on hold",
+          "trad": "suspendre, mettre en attente"
         },
         {
-          "mot": "in the first place",
-          "trad": "au départ, à l'origine"
+          "mot": "a ground",
+          "trad": "un stade, un terrain"
         },
         {
-          "mot": "to waste time",
-          "trad": "jouer la montre, gagner du temps"
+          "mot": "to keep a clean sheet",
+          "trad": "ne pas encaisser de but"
         },
         {
-          "mot": "to think twice",
-          "trad": "y réfléchir à deux fois"
+          "mot": "to be heard",
+          "trad": "être écouté, entendu"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "politique",
-      "source": "Rédigé d'après elDiario.es",
-      "titre": "Tres minutos para contestar: las empresas, contra el reloj",
-      "url": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
+      "rubrique": "geo",
+      "source": "Rédigé d'après elDiario.es et Euronews",
+      "titre": "Serbia: de las aulas a la presidencia",
+      "url": "https://www.eldiario.es/internacional/candidato-estudiantes-arrasa-presidenciales-serbia-proyecciones_1_13760943.html",
       "texte": [
-        "¿Cuántas veces ha esperado media hora al teléfono para acabar hablando con una máquina? En España, esa escena debería ser cada vez menos frecuente. Este lunes, 28 de diciembre, vence el plazo de doce meses que la ley de atención al cliente concedió a las grandes empresas para adaptarse.",
-        "La norma pone cifras a la paciencia del consumidor. De media, el 95 % de las solicitudes de atención personalizada tendrá que recibir respuesta en menos de tres minutos. Si no es posible, la compañía deberá devolver la llamada ese mismo día laborable. Los robots no desaparecen, pero ya no bastan: quien lo pida podrá hablar con una persona.",
-        "También cambian los plazos para resolver las quejas. Las reclamaciones generales deberán contestarse en un máximo de quince días hábiles; los cobros indebidos, en cinco. Si se interrumpe un servicio, la empresa dispondrá de dos horas para dar explicaciones.",
-        "Otro frente es el de las llamadas comerciales no deseadas. Ahora deben realizarse con el prefijo 400, de modo que el usuario sepa quién llama antes de descolgar, y las operadoras pueden bloquear las que no cumplan. Además, se acaban las renovaciones por sorpresa: habrá que avisar al cliente al menos quince días antes de que termine el contrato.",
-        "Incumplir puede salir caro. Las multas empiezan en 150 euros y, en los casos muy graves, alcanzan el millón. Para las empresas, el reto es doble: contratar y formar a más personal sin disparar los costes. Sin embargo, también es una oportunidad. En un mercado donde los precios se parecen mucho, atender bien puede marcar la diferencia, sobre todo para las firmas extranjeras que quieren ganarse la confianza del público español."
+        "Hace apenas unos meses, Radomir Saicic era conocido sobre todo entre los químicos. Desde este domingo, este profesor de 65 años, sin experiencia política previa, es el presidente electo de Serbia. Con casi todas las mesas escrutadas, el candidato de la Lista de Estudiantes roza el 85 % de los votos, por lo que no hará falta una segunda vuelta.",
+        "Sus rivales quedaron muy lejos. Ivica Dacic, ministro del Interior saliente y dirigente socialista, no llegó al 9 %, mientras que el empresario Bogoljub Karic se quedó en torno al 4 %. «Gracias a todos por hacer posible esta victoria», declaró Saicic, que prometió prestar la misma atención a quienes lo votaron y a quienes no.",
+        "El resultado confirma un cambio profundo. En octubre, el movimiento estudiantil ya había ganado las elecciones legislativas y puso fin a catorce años de dominio de Aleksandar Vucic, quien había dimitido como presidente para intentar, sin éxito, convertirse en primer ministro.",
+        "Sin embargo, la victoria tiene matices. La participación se quedó en torno al 33 %, menos de la mitad que en octubre. Influyeron las fiestas navideñas, un desenlace que todos daban por hecho y la ausencia del partido de Vucic, que no presentó a ningún candidato.",
+        "Además, la campaña estuvo marcada por la tragedia. El 12 de diciembre, la explosión de una fábrica de armamento en Baric dejó al menos veinte muertos y cientos de personas sin hogar. Las causas siguen sin aclararse: varios medios occidentales apuntan a un sabotaje ruso, algo que Moscú niega.",
+        "Ahora empieza lo más difícil. El nuevo Gobierno no tomará posesión antes de mediados de enero y tendrá que demostrar que sabe gobernar tan bien como protestar. Los inversores y los socios europeos, atentos a la estabilidad del país, seguirán de cerca sus primeros pasos."
       ],
       "vocab": [
         {
-          "mot": "vencer un plazo",
-          "trad": "arriver à échéance (un délai)"
+          "mot": "escrutar",
+          "trad": "dépouiller (les votes)"
         },
         {
-          "mot": "una solicitud",
-          "trad": "une demande"
+          "mot": "rozar",
+          "trad": "frôler, approcher"
         },
         {
-          "mot": "devolver la llamada",
-          "trad": "rappeler"
+          "mot": "la segunda vuelta",
+          "trad": "le second tour"
         },
         {
-          "mot": "bastar",
-          "trad": "suffire"
+          "mot": "saliente",
+          "trad": "sortant"
         },
         {
-          "mot": "un cobro indebido",
-          "trad": "une somme facturée à tort"
+          "mot": "dimitir",
+          "trad": "démissionner"
         },
         {
-          "mot": "descolgar",
-          "trad": "décrocher"
+          "mot": "el matiz",
+          "trad": "la nuance"
         },
         {
-          "mot": "incumplir",
-          "trad": "ne pas respecter (une règle)"
+          "mot": "dar por hecho",
+          "trad": "tenir pour acquis"
         },
         {
-          "mot": "el reto",
-          "trad": "le défi"
+          "mot": "tomar posesión",
+          "trad": "prendre ses fonctions"
         }
       ]
     }
