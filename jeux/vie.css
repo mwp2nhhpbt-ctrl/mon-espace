@@ -1,0 +1,29 @@
+/* Quelle vie ! : tapis de jeu vert, cartes crème */
+.vic{width:40px;height:40px;flex:none;display:block}
+.vie .top{min-height:48px}.perdu{color:#fff;background:#a01818!important;text-decoration:none!important}
+.vca{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%}.vca>div{display:grid;gap:1px;flex:1}.vca small{font-weight:700;opacity:.75}.vca b{font:400 21px/1.1 "Lilita One","Arial Black",sans-serif}.vca span{font-weight:600;font-size:16px;line-height:1.3}
+.vca em{font-style:normal;font-weight:800;font-size:15px;color:#a01818}.vca u{text-decoration:none;font-weight:800;font-size:14px;background:var(--yel);border-radius:6px;padding:1px 8px;justify-self:start;margin-top:3px}.vca i{font-weight:600;margin-top:6px}
+.vb{width:100%;background:var(--pap);border-radius:16px;padding:12px 14px;font:inherit}.vb.non .vic{opacity:.45}.vb.non{background:#e6e6cf}.vco small{color:#a01818;opacity:1}.vb.seul{padding:20px 18px}.vb.seul .vic{width:56px;height:56px}.vb.seul b{font-size:27px}.vb.seul span{font-size:18px}
+.vie #app>div:not([class]),.att{display:flex;flex-direction:column;gap:12px;flex:1}.att{opacity:.55;pointer-events:none}.vou{text-align:center;font-weight:800}
+.vres{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:16px;border-block:2px solid #2b102033;padding:8px 0}.vres .mal{color:#a01818;font-weight:800}
+.vder{background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px}
+.vci{display:grid;gap:8px}.vci button{display:flex;align-items:center;gap:12px;text-align:left;padding:8px 14px}.vci svg{width:52px;height:52px;flex:none}.vci span{display:grid}.vci b{font-size:19px;overflow-wrap:anywhere}
+#code{font-size:30px;text-align:center;letter-spacing:.12em;text-transform:uppercase}
+.vqp{grid-template-columns:minmax(220px,1fr) 1fr;align-items:center}.vqp>div{display:grid;gap:12px}.vqp .big{font-size:34px;letter-spacing:.06em;white-space:nowrap}.qr{width:100%;border-radius:12px;display:block}.vst{text-align:center;font-weight:800;font-size:19px}
+@media(max-width:520px){.vqp{grid-template-columns:1fr}}
+/* Plateau */
+.vpl #app{max-width:none;padding:10px 20px 18px;gap:10px}
+.vtab{display:grid;gap:16px;align-items:start}.vvs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.vtab aside{display:grid;gap:10px;align-content:start}.vtab h3{margin:4px 0 0;font:400 20px/1 "Lilita One","Arial Black",sans-serif}
+.vtour{background:var(--ink);color:#fff;border-radius:18px;padding:14px 18px;display:grid;gap:4px}.vtour h1{font-size:34px;overflow-wrap:anywhere}
+.vvit{display:grid;gap:8px}.vvit .vca{background:var(--pap);border-radius:14px;padding:9px 12px}.vvit .vca b{font-size:18px}.vvit .vca span{font-size:14px}.vvit .vca small{font-size:13px}
+.vjr{list-style:none;padding:0;font-size:15px}.vjr li{padding:5px 0;margin:0;border-bottom:1.500px solid #2b102026;line-height:1.3}.vjr li:first-child{font-weight:800}
+.vv{background:var(--pap);border-radius:18px;padding:8px 12px;border:4px solid transparent}.vv.on{border-color:var(--ink)}
+.vv header{display:flex;align-items:center;gap:10px}.vv header div{width:44px;flex:none}.vv header svg{display:block}.vv header h2{flex:1;font-size:23px;overflow-wrap:anywhere}.vv strong{font:400 38px/1 "Lilita One","Arial Black",sans-serif;color:#14804a}
+.vv ul{list-style:none;padding:0;margin-top:6px}.vv li{display:flex;align-items:center;gap:9px;margin:0;padding:1px 0;font-size:16px;line-height:1.2;min-height:31px}.vv li .vic{width:27px;height:27px}.vv li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vv li small{font-size:14px;opacity:.8}.vv li b{font-variant-numeric:tabular-nums}.vma{display:flex;gap:6px;margin-top:6px}.vma .vic{width:27px;height:27px;opacity:.3}
+.vbg{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.vbg span{background:var(--yel);border-radius:7px;padding:1px 8px;font-size:14px;font-weight:800}
+.vfin{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));max-width:1100px;width:100%;margin:auto}.vfin p{margin-top:8px}.vbas{display:grid;gap:10px;max-width:460px;width:100%;margin:auto}
+@media(min-width:900px){.vtab{grid-template-columns:minmax(0,1fr) 300px}.vvs{grid-template-columns:repeat(3,minmax(0,1fr))}.vvs.n2,.vvs.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1250px){.vtab{grid-template-columns:minmax(0,1fr) 340px}}
+.vann{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:9;padding:20px}.vann>div{background:var(--pap);color:var(--ink);border-radius:28px;padding:30px 38px;max-width:680px;display:grid;justify-items:center;gap:14px;text-align:center;box-shadow:0 0 0 100vmax #2b102099}.vann.co>div{background:var(--ink);color:#fff}.vann .vic{width:88px;height:88px}.vann b{font:400 34px/1.15 "Lilita One","Arial Black",sans-serif;text-wrap:balance}.vann span{font-size:19px}.vann em{font-style:normal;font-weight:800;font-size:19px;color:var(--yel)}
+@media(prefers-reduced-motion:no-preference){.vann>div{animation:vpop .28s ease-out}.touche{animation:vsec .5s .2s}@keyframes vpop{from{transform:scale(.8);opacity:0}}@keyframes vsec{25%{transform:translateX(-9px)}50%{transform:translateX(9px)}75%{transform:translateX(-5px)}}}

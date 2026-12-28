@@ -1,6 +1,5 @@
 /* Socle commun : état, navigation, joueurs, chrono. Chaque jeu ajoute ses écrans à V et ses actions à A. */
 const $=document.getElementById('app'),KEY='soiree1';
-const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const rnd=n=>Math.floor(Math.random()*n),pick=a=>a[rnd(a.length)];
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 /* Rien ne revient avant que toute la liste soit passée */
@@ -27,12 +26,6 @@ const timer=(end,sec,done)=>{clearInterval(tick);const v=S.v;let last=0;const f=
 const clock=()=>'<div class="clock" id="clk" role="timer"></div><div class="bar"><i id="bar"></i></div>';
 const canSay='speechSynthesis' in window;
 const sayBtn=()=>canSay?'<button class="txt" data-a="say">Lire à voix haute</button>':'';
-
-/* Personnages */
-const SK=['#f6c9a0','#8d5534','#e5a678','#5e3823','#ffd9b8'],TOP=['#1f6feb','#14804a','#ffc42e','#f58ab0','#7fd1e8','#ff8a3d'],HR=['#2b1020','#7a3b12','#d98c1f','#4a2a20','#b03a1e'];
-const face=(i,spy)=>{const s=SK[i%5],h=HR[(i*3+1)%5];return `<g><path d="M14 100c0-24 14-32 36-32s36 8 36 32z" fill="${spy?'#b98a52':TOP[i%6]}"/>${spy?'<path d="M36 69l14 18 14-18 8 5-22 26-22-26z" fill="#8f6536"/>':''}<path d="M42 60h16v14q-8 7-16 0z" fill="${s}"/><circle cx="50" cy="44" r="23" fill="${s}"/>${spy?`<path d="M27 32q2-22 23-20 21-2 23 20z" fill="#3b1a2c"/><path d="M16 33q34-9 68 0-4 6-34 5-30 1-34-5z" fill="#2b1020"/><path d="M31 42h16v7q-8 7-16 0zM53 42h16v7q-8 7-16 0zM46 43h8v3h-8z" fill="#111"/><path d="M44 58q6 2 12-2" stroke="#2b1020" stroke-width="2.5" fill="none" stroke-linecap="round"/>`:
-`${[`<path d="M26 44q-4-28 24-27 28-1 24 27-6-14-24-14t-24 14z" fill="${h}"/>`,`<path d="M24 62q-6-46 26-45 32-1 26 45-7-6-6-24-14 0-22-8-6 8-18 9 1 17-6 23z" fill="${h}"/>`,`<circle cx="33" cy="25" r="10" fill="${h}"/><circle cx="50" cy="19" r="12" fill="${h}"/><circle cx="67" cy="25" r="10" fill="${h}"/>`,`<path d="M29 32q3-15 21-15t21 15q-21-7-42 0z" fill="${h}"/><circle cx="50" cy="13" r="8" fill="${h}"/>`][i%4]}<circle cx="42" cy="45" r="3" fill="#2b1020"/><circle cx="58" cy="45" r="3" fill="#2b1020"/><path d="M42 54q8 8 16 0" stroke="#2b1020" stroke-width="2.5" fill="none" stroke-linecap="round"/>`}</g>`};
-const ava=(i,spy)=>`<svg viewBox="0 0 100 100" aria-hidden="true">${face(i,spy)}</svg>`;
 
 /* Morceaux d'écran */
 const nm=()=>S.names.map(s=>s.trim()).filter(Boolean);
