@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Essai de la liaison</title><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:600 18px/1.5 system-ui,sans-serif;background:#8fd07a;color:#2b1020;padding:20px;max-width:620px;margin:auto}</style></head><body>
+<h1>Essai de la liaison</h1><p>Cette page envoie 10 messages par chaque relais, aller et retour.</p><div id="r">Essai en cours…</div>
+<script>/* Un relais à la fois : lien() lit LIEN_URLS, que l'on remplace ici */
+const TOUS=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'];window.LIEN_URLS=[...TOUS];</script>
+<script src="lien.js"></script>
+<script>
+const r=document.getElementById('r'),dit=t=>{const p=document.createElement('p');p.textContent=t;r.append(p)};
+const essai=async u=>{LIEN_URLS.splice(0,9,u);const c=liencode(),att={},T=[];let a,b;const t0=performance.now();
+ const pa=lien(c,'ordi',o=>{T.push(performance.now()-att[o.n])},()=>{}),pb=lien(c,'tel',o=>b.envoie({n:o.n}),()=>{});a=await pa;b=await pb;
+ while((!a.n||!b.n)&&performance.now()-t0<8000)await new Promise(f=>setTimeout(f,50));if(!a.n||!b.n){dit(u+' : pas de connexion');return a.ferme(),b.ferme()}
+ const tc=Math.round(performance.now()-t0);for(let n=0;n<10;n++){att[n]=performance.now();a.envoie({n,x:'é'.repeat(1500)});await new Promise(f=>setTimeout(f,150))}
+ await new Promise(f=>setTimeout(f,1200));T.sort((x,y)=>x-y);dit(`${u} : relié en ${tc} ms, ${T.length} sur 10 reçus, aller-retour ${Math.round(T[T.length>>1])} ms`);a.ferme();b.ferme()};
+(async()=>{r.textContent='';for(const u of TOUS)await essai(u);dit('Terminé')})();
+</script></body></html>

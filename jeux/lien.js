@@ -1,7 +1,7 @@
 /* Liaison entre l'ordi et le téléphone, sans compte ni serveur à nous.
    Les messages passent par des relais MQTT publics, chiffrés avec une clé tirée du code affiché sur l'ordi :
    les relais ne voient ni prénoms ni cartes. On parle à tous les relais en même temps, il suffit qu'un seul marche. */
-const LIEN_URLS=window.LIEN_URLS||['wss://mqtt.eclipseprojects.io:443/mqtt','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'];
+const LIEN_URLS=window.LIEN_URLS||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'];
 const LIEN_AB='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const liencode=()=>[...crypto.getRandomValues(new Uint8Array(32))].filter(x=>x<248).slice(0,8).map(x=>LIEN_AB[x%31]).join('');
 const lienpropre=s=>String(s).toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,8);
