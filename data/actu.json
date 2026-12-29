@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-28",
-  "synthese": "En Serbie, le candidat du mouvement étudiant, un professeur de chimie, est élu président avec près de 85 % des voix : la page Vucic se tourne. Donald Trump parle de « libérer » Cuba, mais rien n'est décidé et des élus américains s'y opposent. À l'ONU, une réunion d'urgence doit traiter aujourd'hui des tensions entre le Soudan et l'Éthiopie. En Espagne, le roi consulte les partis et Alberto Núñez Feijóo se rapproche du pouvoir. Au Cameroun, au moins 21 personnes sont mortes dans une bousculade avant un concert du rappeur français Tiakola.",
+  "date": "2026-12-29",
+  "synthese": "Les États-Unis ont bombardé un chantier naval à La Havane dans la nuit de dimanche à lundi. Cuba rompt ses relations avec Washington, et le Conseil de sécurité de l'ONU se réunit aujourd'hui en urgence. En Ukraine, Kyiv craint une nouvelle attaque massive de missiles avant la trêve du Nouvel An. En Espagne, le roi doit désigner aujourd'hui Alberto Núñez Feijóo comme candidat au poste de chef du gouvernement. En France, le paracétamol fabriqué en Isère arrivera en pharmacie en juillet 2027.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,270 +27,270 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Espagne : le roi reçoit les partis, Feijóo proche du pouvoir",
-      "resume": "Felipe VI consulte les partis lundi et mardi avant de proposer un chef de gouvernement. Alberto Núñez Feijóo (PP, droite) est le seul candidat et Vox (extrême droite) promet de voter pour lui ; cinq partis régionaux ou indépendantistes ne viendront pas.",
+      "titre": "Le paracétamol « made in France » arrive en juillet 2027",
+      "resume": "L'usine Seqens de Roussillon (Isère) relance une production arrêtée en 2008 ; les fabricants du Doliprane et de l'Efferalgan s'engagent à lui acheter pendant cinq ans. L'État relève de 6 centimes par boîte le prix versé aux laboratoires, sans hausse pour le patient : le but est de moins dépendre de la Chine et de l'Inde.",
+      "source": "ESSOR Isère",
+      "url": "https://mesinfos.fr/38150-roussillon/paracetamol-quelle-date-de-lancement-pour-la-production-du-principe-actif-en-isere-346080.html",
+      "bord": "centre"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Présidentielle : ce que propose David Lisnard",
+      "resume": "Le maire de Cannes, candidat de droite, veut un mandat de sept ans, plus de référendums, un arrêt immédiat des nouvelles normes et des quotas d'immigration. Ce sont ses déclarations dans un entretien, pas des mesures chiffrées ; un agrégateur de sondages le donnait troisième au 17 décembre.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "bord": "centre"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Espagne : Feijóo doit être désigné candidat aujourd'hui",
+      "resume": "Le roi termine ses consultations et doit proposer le chef du PP (droite) pour diriger le gouvernement. Avec les 133 députés du PP et les 52 de Vox (extrême droite), il aurait la majorité, mais l'accord entre les deux partis n'est pas signé et aucune date de vote n'est fixée.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
+      "url": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : la retraite passe à 67 ans le 1er janvier",
-      "resume": "C'est la dernière étape d'une réforme votée en 2011 ; ceux qui ont cotisé au moins 38 ans et 6 mois pourront toujours partir à 65 ans. Les pensions augmentent de 3,5 %, comme l'inflation, et davantage pour les plus petites.",
+      "titre": "Des entreprises espagnoles quittent Cuba",
+      "resume": "Après Meliá, qui gérait plus de trente hôtels, Barceló et Iberostar sont partis, et Iberia ne vole plus vers l'île. Les ventes espagnoles à Cuba ont chuté de près de 40 % en dix mois : un exemple concret du risque politique dans le commerce international.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html",
+      "url": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
       "bord": "gauche",
       "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Noël et Nouvel An, « made in China »",
-      "resume": "En 2025, la Chine a fourni 91 % des décorations de Noël importées par l'UE, 79 % des jouets et 97 % des feux d'artifice. Tout se joue des mois à l'avance : les modèles sont choisis dès janvier et les bateaux partent en été, un bon exemple de chaîne logistique.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/26/noel-est-fabrique-a-yiwu-et-a-shenzhen/",
-      "bord": "centre"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Russie : une salade de fête pour mesurer l'inflation",
-      "resume": "La salade Olivier, plat du Nouvel An, coûte environ 50 % de plus qu'il y a cinq ans, et un Russe sur cinq dit réduire nettement ses dépenses de fête. Pour l'auteure, c'est le signe que l'économie de guerre pèse sur la vie quotidienne.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/27/linflation-olivier-ce-que-le-prix-dune-salade-revele-de-leconomie-de-guerre-russe/",
-      "bord": "centre"
     },
     {
       "rubrique": "geo",
-      "titre": "Serbie : le candidat des étudiants élu président",
-      "resume": "Radomir Saicic, professeur de chimie de 65 ans et novice en politique, obtient près de 85 % des voix selon des résultats presque complets. Cela confirme la fin de 14 ans de domination d'Aleksandar Vucic, mais seul un électeur sur trois a voté et le parti de Vucic n'avait pas de candidat.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+      "titre": "Les États-Unis bombardent Cuba",
+      "resume": "La frappe a touché un chantier naval de La Havane, où Washington dit que Cuba développait des drones ; Cuba dément et parle d'un blessé. La Havane rompt ses relations diplomatiques, l'ONU et la France dénoncent une violation du droit international, et Trump parle d'une « première phase ».",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/amp/world-news/cuba-warns-of-war-world-leaders-condemn-us-strikes-all-you-need-to-know-126122900140_1.html",
       "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "Trump dit pouvoir « libérer » Cuba",
-      "resume": "Il accuse La Havane de fabriquer des missiles et des drones, et une vingtaine d'avions ravitailleurs ont été déployés en Floride. Rien n'est décidé officiellement : des dizaines d'élus américains, dont des républicains, s'opposent à une opération.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html",
-      "vo": "es"
+      "titre": "Ukraine : Kyiv craint une attaque massive avant la trêve",
+      "resume": "Des frappes russes ont tué quatre personnes et coupé le courant dans une partie de la capitale. L'Ukraine s'attend à une attaque d'environ 70 missiles avant la pause de 48 heures prévue au Nouvel An ; celle de Noël avait déjà été violée, selon les deux camps.",
+      "source": "Pittsburgh Post-Gazette (AP)",
+      "url": "https://www.post-gazette.com/nation-world/russia-ukraine-latest-dec-28-2026-YEY6YTFC6OS22657DNFPW7DMEM/",
+      "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "Soudan-Éthiopie : l'ONU se réunit en urgence aujourd'hui",
-      "resume": "Le Soudan accuse son voisin de violer son espace aérien et a fermé un poste-frontière après deux attaques des paramilitaires des FSR. L'Éthiopie dément et accuse à son tour l'armée soudanaise d'armer des rebelles ; l'UE et l'Égypte appellent à la retenue.",
+      "titre": "Haïti : l'armée du Salvador face aux gangs",
+      "resume": "Depuis fin octobre, 2 500 soldats envoyés par le président Bukele combattent les gangs, qui tenaient près de 90 % de la capitale. La police annonce plus de 300 morts et 2 700 arrestations ; l'auteur s'inquiète pour l'État de droit et rappelle que la pauvreté reste la cause profonde.",
+      "source": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/27/de-quoi-bukele-libere-t-il-haiti/"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "Soudan-Éthiopie : l'ONU se réunit à huis clos",
+      "resume": "La réunion d'urgence de lundi devait être publique, mais elle a été fermée au dernier moment, sans explication. Le Soudan proteste : il accuse l'Éthiopie d'aider les attaques contre lui, ce qu'Addis-Abeba dément.",
       "source": "Sudan Tribune",
-      "url": "https://sudantribune.com/article/322825",
-      "vo": "en"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Pourquoi la Finlande n'a pas appelé l'OTAN à l'aide",
-      "resume": "Après avoir abattu un missile sans doute russe le 23 décembre, Helsinki n'a pas invoqué l'article 5, qui prévoit la défense collective. Un historien y voit la peur d'un refus américain : seuls 2 % des Finlandais sont certains que Washington les défendrait.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/26/pourquoi-la-finlande-na-t-elle-pas-invoque-larticle-5-apres-lintrusion-dun-missile-russe/"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "L'Ukraine frappe la Russie avec ses seuls missiles",
-      "resume": "Kyiv dit avoir visé une usine de composants pour les missiles Iskander et Kinjal, près de Briansk, sans utiliser d'arme étrangère : ce serait une première. L'enjeu est de moins dépendre des alliés, mais l'attaque et les dégâts ne sont pas confirmés de source indépendante.",
-      "source": "The Defense Post",
-      "url": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/",
+      "url": "https://sudantribune.com/article/322883",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "L'armée de l'air américaine, mal préparée face à l'Iran",
-      "resume": "Selon un rapport révélé par le New York Times, elle a utilisé deux fois plus de munitions que prévu en moins de six semaines. Il faudrait 5 à 10 ans pour refaire les stocks nécessaires à un éventuel conflit avec la Chine.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/internacional/informe-revela-fuerza-aerea-eeuu-no-preparada-iran-new-york-times_1_13760800.html",
-      "vo": "es"
+      "titre": "Comment les F-35 ont frappé La Havane",
+      "resume": "Quatre F-35A ont largué des bombes de petite taille sur un site du port, sans tir de riposte selon le Pentagone. Des élus démocrates et quelques républicains contestent l'opération : aucune preuve publique d'une menace imminente n'a été montrée, et les chefs démocrates disent que le Congrès n'a pas été consulté.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "À Paris, des étudiants inventent la défense de demain",
+      "resume": "En novembre, environ 185 personnes ont passé un week-end à créer des outils militaires, comme un réseau de micros qui repère les drones. Ces concours servent aussi à recruter : 58 % des jeunes Européens interrogés trouvent ce secteur attirant, mais peu savent comment y entrer.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
+      "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Arsenal freiné à Crystal Palace (1-1)",
-      "resume": "Havertz ouvre le score à la 71e minute, mais Disasi égalise de la tête neuf minutes plus tard. Arsenal reste premier avec quatre points d'avance sur Manchester City, et n'a plus terminé un match sans encaisser de but depuis octobre.",
+      "titre": "Premier League : les affiches de ce soir",
+      "resume": "Tottenham reçoit Brighton et Hull reçoit Leeds à 20 h 30, puis Everton affronte Manchester City à 21 h 15 (heure de Paris). City veut se rapprocher d'Arsenal ; Everton n'a plus gagné en championnat depuis le 6 novembre et son entraîneur David Moyes est sous pression.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+      "url": "https://www.skysports.com/football/news/12040/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Rashford marque et Manchester United respire",
-      "resume": "United bat Nottingham Forest 2-0, avec le premier but de Marcus Rashford pour le club depuis plus de deux ans. Dernier à Noël, une première depuis 1936, le club compte maintenant 14 points.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+      "titre": "Real Madrid : Courtois ne pense pas à la retraite",
+      "resume": "Le gardien belge a récemment prolongé son contrat d'un an et se voit encore jouer « trois ou quatre ans ». Côté transferts, le prêt du jeune Thiago Pitarch à Racing serait proche, mais rien n'est encore signé.",
+      "source": "World Soccer Talk",
+      "url": "https://worldsoccertalk.com/news/real-madrid-news-and-rumors-today-december-28-2026/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Chelsea gagne grâce au triplé de João Pedro",
-      "resume": "De retour dans l'équipe de départ, l'attaquant brésilien marque les trois buts de la victoire 3-1 à Coventry, puis sort blessé. L'entraîneur Xabi Alonso demande à Wesley Fofana de s'excuser pour l'erreur qui a coûté un but.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
+      "titre": "Fléchettes : Beau Greaves entre dans l'histoire",
+      "resume": "À 22 ans, l'Anglaise devient la première femme à atteindre le quatrième tour du championnat du monde, après une victoire 4-2 contre Jack Drayton. Hommes et femmes jouent dans le même tournoi ; elle affrontera Rob Cross, ancien champion du monde.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Drame avant un concert de Tiakola au Cameroun",
-      "resume": "Au moins 21 personnes sont mortes et 31 ont été blessées dans une bousculade à l'entrée d'un stade de Yaoundé ; ce bilan est provisoire. Des témoins parlent de milliers de personnes devant des portes trop étroites, ce qui pose la question de la sécurité des grands concerts.",
-      "source": "Zonebourse (Reuters)",
-      "url": "https://ch.zonebourse.com/actualite-bourse/cameroun-au-moins-21-morts-apres-une-bousculade-en-marge-du-concert-du-rappeur-francais-tiakola-ce7959dbdc8bfe21"
+      "titre": "Frank Ocean sort sa première chanson depuis 2020",
+      "resume": "Il a publié sur Instagram un morceau de Noël de près de six minutes, sans titre, avec l'actrice Taylor Russell. La chanson n'est pas sur Spotify ni Apple Music, et rien ne dit qu'un album va suivre, dix ans après « Blonde ».",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/frank-ocean-new-song-taylor-russell/",
+      "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Mucho : de l'électro pour danser et pour protester",
-      "resume": "Après deux ans de travail, l'Espagnol Martí Perarnau sort « ¿puede Martí bajar a jugar? ». Il y parle de solitude, critique les nationalismes et compare à un esclavage moderne le fait de travailler juste pour payer son logement.",
-      "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/entrevistas/mucho-entrevista-marti/",
-      "vo": "es"
+      "titre": "Gazo et Freeze Corleone sortent « CODE NOIR »",
+      "resume": "Cet album commun est la grosse sortie française de la semaine. Côté américain, la sélection retient The Alchemist, MIKE et Benny the Butcher.",
+      "source": "The Backpackerz",
+      "url": "https://www.thebackpackerz.com/mike-the-alchemist-skuna-x-thahomey-les-sorties-rap-de-la-semaine/"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "geo",
-      "source": "Rédigé d'après Sudan Tribune",
-      "titre": "Sudan and Ethiopia take their quarrel to the UN",
-      "url": "https://sudantribune.com/article/322825",
+      "rubrique": "defense",
+      "source": "Rédigé d'après Breaking Defense et Business Standard",
+      "titre": "US jets strike Havana, and Washington argues about why",
+      "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
       "texte": [
-        "The United Nations Security Council is due to hold an emergency meeting this Monday on the growing violence along the border between Sudan and Ethiopia. Both governments have written to the council, and each blames the other.",
-        "Sudan, which asked for the meeting, makes serious claims. In a letter dated 24 December, its ambassador accused Ethiopia of repeatedly sending drones over villages in the border state of Gedaref. He also described a military build-up of about eighty vehicles near the town of Metema, and said that Sudan reserved the right to defend itself.",
-        "The situation became even more tense over Christmas. The Sudanese army says it pushed back two attacks near the Gallabat border crossing on 25 and 26 December. According to Khartoum, they were carried out by the Rapid Support Forces, the paramilitary group it is fighting in the country's civil war. The authorities have since closed the crossing until further notice.",
-        "Ethiopia tells a very different story. In its own letter, it rejected the accusations as an attempt to shift the blame for Sudan's internal conflict. It claims that the Sudanese army is funding and arming rebels who operate against Ethiopia, and that Ethiopian farmers have been forced off their land.",
-        "Other countries are calling for calm. Egypt and the European Union have urged both sides to show restraint, while Sudan wants the African Union to send an independent mission to establish the facts.",
-        "The closure also matters beyond politics. When a border crossing shuts, lorries stop, goods are held up and local traders lose their income. The council is unlikely to settle the dispute in a single day, but diplomats will be hoping to prevent a civil war from turning into a regional one."
+        "In the early hours of Monday, four American F-35 fighter jets dropped guided bombs on a shipyard in the port of Havana. According to the Pentagon, the site was part of a Cuban programme to build unmanned weapons. The Cuban authorities reported a brief fire and one person injured.",
+        "President Donald Trump called the operation a success and described it as a first phase. He claimed that Cuba had drones, missiles and torpedoes that could threaten the United States. However, he acknowledged that Havana had never said it was planning an attack, and no evidence has been made public.",
+        "Cuba firmly denies the accusations. President Miguel Díaz-Canel said his country had no offensive weapons, and that it would not negotiate under pressure. The government has ordered American diplomats to leave and is cutting its remaining ties with Washington.",
+        "The strike has also caused a political row at home. Leading Democrats say Congress was not consulted, while the White House insists that lawmakers were told. A few Republicans are uneasy too: one of them said there was no imminent threat, and another refused to give the president a blank cheque.",
+        "Abroad, the UN Secretary-General said the attack broke international law. China, Brazil and France condemned it, and the European Union called for restraint. Argentina's president, on the other hand, welcomed the move.",
+        "For companies, the consequences are already visible. Several airlines have suspended flights or changed their routes across the Caribbean. The UN Security Council is due to meet today, but the United States can veto any resolution. What happens next will depend mainly on two questions: whether Cuba retaliates, and whether Washington really intends to go further."
       ],
       "vocab": [
         {
-          "mot": "a quarrel",
-          "trad": "une dispute, une querelle"
+          "mot": "a shipyard",
+          "trad": "un chantier naval"
         },
         {
-          "mot": "to blame",
-          "trad": "accuser, rejeter la faute sur"
+          "mot": "unmanned",
+          "trad": "sans pilote, sans équipage"
         },
         {
-          "mot": "a build-up",
-          "trad": "un renforcement, une accumulation (de troupes)"
+          "mot": "to acknowledge",
+          "trad": "reconnaître, admettre"
         },
         {
-          "mot": "to push back",
-          "trad": "repousser"
+          "mot": "a row",
+          "trad": "une dispute, une polémique (se prononce comme « now »)"
         },
         {
-          "mot": "until further notice",
-          "trad": "jusqu'à nouvel ordre"
+          "mot": "lawmakers",
+          "trad": "les parlementaires, les élus"
         },
         {
-          "mot": "to shift the blame",
-          "trad": "rejeter la responsabilité sur quelqu'un d'autre"
+          "mot": "uneasy",
+          "trad": "mal à l'aise, inquiet"
         },
         {
-          "mot": "to show restraint",
-          "trad": "faire preuve de retenue"
+          "mot": "a blank cheque",
+          "trad": "un chèque en blanc, carte blanche"
         },
         {
-          "mot": "to be held up",
-          "trad": "être retardé, bloqué"
+          "mot": "to retaliate",
+          "trad": "riposter"
         }
       ]
     },
     {
       "langue": "en",
       "rubrique": "sport",
-      "source": "Rédigé d'après ESPN",
-      "titre": "Green, gold and angry: a win does not silence Old Trafford",
-      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
+      "source": "Rédigé d'après Sky Sports",
+      "titre": "Beau Greaves, the player rewriting the record books",
+      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
       "texte": [
-        "Manchester United finally had something to celebrate on Sunday. They beat Nottingham Forest 2-0, and Marcus Rashford scored his first goal for the club in more than two years. Yet the most striking image of the day came before kick-off, when thousands of supporters turned the stands green and gold.",
-        "Those were the club's original colours, and they have become a symbol of protest against its owners, the Glazer family and Sir Jim Ratcliffe. The event was organised by a campaign that brings together five supporters' groups. Fans held up scarves and placards, and one of them filmed security staff taking away green and gold balloons. The club declined to comment.",
-        "The anger has been building all season. United were bottom of the Premier League at Christmas, which had not happened since 1936. Earlier in December, supporters blocked the team bus as it left the training ground, and the match against Coventry started 95 minutes late.",
-        "The protesters are not only complaining about results. They want the club to put its plans for a new stadium on hold until fans, the local council and other partners have been properly consulted. They are also asking for a clear comparison between renovating Old Trafford and building a new ground.",
-        "On the pitch, there are at least a few signs of hope. Youri Tielemans opened the scoring just after half-time, and the team kept its first clean sheet of the league season. The win took United up to 14 points.",
-        "Still, one good afternoon will not solve everything. For the owners, the lesson is one that any business should know: loyal customers are patient, but they expect to be heard before the big decisions are made."
+        "No woman had ever reached the fourth round of the World Darts Championship. On Sunday evening, in front of a noisy crowd at Alexandra Palace in London, Beau Greaves changed that. The 22-year-old beat Jack Drayton by four sets to two and described the experience as mind-blowing.",
+        "It was far from easy. Greaves lost the second set in spite of a brilliant finish, and soon found herself 2-1 down. Many players would have panicked. Instead, she raised her game, levelled the match and won six of the last seven legs. Her average of almost 99 points per visit would worry any opponent.",
+        "Darts is unusual because men and women can compete in the same tournament. Until now, the best performance by a woman had come from Fallon Sherrock, who reached the third round in the 2020 edition. Greaves had already knocked out James Wade and Gabriel Clemens on her way to matching that record. Now she has broken it.",
+        "The victory did not come out of nowhere. Earlier this year, she became the first woman to win a ranking title on the professional circuit, as well as the first to hit a perfect nine-dart leg on its main tour.",
+        "Her next opponent will be Rob Cross, a former world champion. If she gets past him, she could meet Luke Littler, the defending champion, in the quarter-finals. Littler has already said that he would love to play that match.",
+        "Whatever happens next, sponsors and broadcasters will be paying attention. A new star can bring a new audience to a sport, and Greaves insists that she still has plenty to prove."
       ],
       "vocab": [
         {
-          "mot": "kick-off",
-          "trad": "le coup d'envoi"
+          "mot": "mind-blowing",
+          "trad": "hallucinant, époustouflant"
         },
         {
-          "mot": "the stands",
-          "trad": "les tribunes"
+          "mot": "to be 2-1 down",
+          "trad": "être mené 2 à 1"
         },
         {
-          "mot": "a placard",
-          "trad": "une pancarte"
+          "mot": "to raise one's game",
+          "trad": "élever son niveau de jeu"
         },
         {
-          "mot": "to decline to comment",
-          "trad": "refuser de faire un commentaire"
+          "mot": "to level the match",
+          "trad": "égaliser"
         },
         {
-          "mot": "to put on hold",
-          "trad": "suspendre, mettre en attente"
+          "mot": "to knock out",
+          "trad": "éliminer"
         },
         {
-          "mot": "a ground",
-          "trad": "un stade, un terrain"
+          "mot": "out of nowhere",
+          "trad": "de nulle part, par surprise"
         },
         {
-          "mot": "to keep a clean sheet",
-          "trad": "ne pas encaisser de but"
+          "mot": "the defending champion",
+          "trad": "le tenant du titre"
         },
         {
-          "mot": "to be heard",
-          "trad": "être écouté, entendu"
+          "mot": "a broadcaster",
+          "trad": "une chaîne, un diffuseur"
         }
       ]
     },
     {
       "langue": "es",
-      "rubrique": "geo",
-      "source": "Rédigé d'après elDiario.es et Euronews",
-      "titre": "Serbia: de las aulas a la presidencia",
-      "url": "https://www.eldiario.es/internacional/candidato-estudiantes-arrasa-presidenciales-serbia-proyecciones_1_13760943.html",
+      "rubrique": "politique",
+      "source": "Rédigé d'après elDiario.es",
+      "titre": "Las empresas españolas se alejan de Cuba",
+      "url": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
       "texte": [
-        "Hace apenas unos meses, Radomir Saicic era conocido sobre todo entre los químicos. Desde este domingo, este profesor de 65 años, sin experiencia política previa, es el presidente electo de Serbia. Con casi todas las mesas escrutadas, el candidato de la Lista de Estudiantes roza el 85 % de los votos, por lo que no hará falta una segunda vuelta.",
-        "Sus rivales quedaron muy lejos. Ivica Dacic, ministro del Interior saliente y dirigente socialista, no llegó al 9 %, mientras que el empresario Bogoljub Karic se quedó en torno al 4 %. «Gracias a todos por hacer posible esta victoria», declaró Saicic, que prometió prestar la misma atención a quienes lo votaron y a quienes no.",
-        "El resultado confirma un cambio profundo. En octubre, el movimiento estudiantil ya había ganado las elecciones legislativas y puso fin a catorce años de dominio de Aleksandar Vucic, quien había dimitido como presidente para intentar, sin éxito, convertirse en primer ministro.",
-        "Sin embargo, la victoria tiene matices. La participación se quedó en torno al 33 %, menos de la mitad que en octubre. Influyeron las fiestas navideñas, un desenlace que todos daban por hecho y la ausencia del partido de Vucic, que no presentó a ningún candidato.",
-        "Además, la campaña estuvo marcada por la tragedia. El 12 de diciembre, la explosión de una fábrica de armamento en Baric dejó al menos veinte muertos y cientos de personas sin hogar. Las causas siguen sin aclararse: varios medios occidentales apuntan a un sabotaje ruso, algo que Moscú niega.",
-        "Ahora empieza lo más difícil. El nuevo Gobierno no tomará posesión antes de mediados de enero y tendrá que demostrar que sabe gobernar tan bien como protestar. Los inversores y los socios europeos, atentos a la estabilidad del país, seguirán de cerca sus primeros pasos."
+        "El ataque de Estados Unidos contra La Habana llega cuando muchas empresas españolas ya habían hecho las maletas. Durante décadas, España fue uno de los socios más fieles de la isla, sobre todo en el turismo. Hoy, su inversión neta es prácticamente nula.",
+        "El caso más simbólico es el de Meliá. La cadena hotelera anunció en junio su salida tras más de treinta años en el país, donde gestionaba más de una treintena de hoteles. Alegó dificultades operativas, legales y financieras. Barceló e Iberostar siguieron el mismo camino, e Iberia suspendió sus vuelos a finales de agosto, al menos hasta mediados de 2027.",
+        "Detrás de este repliegue hay varias causas. Por un lado, Washington ha endurecido el embargo y amenaza con sanciones a quienes hagan negocios con la isla. Por otro, la falta de combustible provoca apagones y ahuyenta a los viajeros: entre enero y noviembre llegaron unos 537.000 turistas, un 67 % menos que el año anterior.",
+        "Las consecuencias se notan también en el comercio. En los diez primeros meses del año, las exportaciones españolas a Cuba cayeron casi un 40 %, hasta los 354 millones de euros. Además, unas 150 empresas reclaman cerca de 255 millones por facturas impagadas.",
+        "No todos se han marchado. Air Europa mantiene la ruta entre Madrid y La Habana, aunque canceló los vuelos del lunes y del martes por motivos de seguridad. El Banco Sabadell conserva una pequeña oficina, pero asegura que su exposición es muy limitada.",
+        "El caso cubano deja una lección clara para cualquier exportador: antes de entrar en un mercado, no basta con estudiar a los clientes. También hay que medir el riesgo político y asegurarse de poder cobrar."
       ],
       "vocab": [
         {
-          "mot": "escrutar",
-          "trad": "dépouiller (les votes)"
+          "mot": "hacer las maletas",
+          "trad": "faire ses valises"
         },
         {
-          "mot": "rozar",
-          "trad": "frôler, approcher"
+          "mot": "alegar",
+          "trad": "invoquer, avancer comme raison"
         },
         {
-          "mot": "la segunda vuelta",
-          "trad": "le second tour"
+          "mot": "el repliegue",
+          "trad": "le repli, le retrait"
         },
         {
-          "mot": "saliente",
-          "trad": "sortant"
+          "mot": "endurecer",
+          "trad": "durcir"
         },
         {
-          "mot": "dimitir",
-          "trad": "démissionner"
+          "mot": "ahuyentar",
+          "trad": "faire fuir"
         },
         {
-          "mot": "el matiz",
-          "trad": "la nuance"
+          "mot": "el apagón",
+          "trad": "la coupure de courant"
         },
         {
-          "mot": "dar por hecho",
-          "trad": "tenir pour acquis"
+          "mot": "una factura impagada",
+          "trad": "une facture impayée"
         },
         {
-          "mot": "tomar posesión",
-          "trad": "prendre ses fonctions"
+          "mot": "no basta con",
+          "trad": "il ne suffit pas de"
         }
       ]
     }

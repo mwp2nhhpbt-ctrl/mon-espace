@@ -1,288 +1,286 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Parler du futur : will, going to ou « I'm meeting » ?",
+      "type": "Vocabulaire thématique",
+      "titre": "Expédier et passer la douane : shipment, customs, bill of lading, FOB ou CIF ?",
       "explication": [
-        "En français, « je vais appeler » et « j'appellerai » se remplacent souvent. En anglais, le choix dit **à quel moment tu as pris ta décision**. **Will** sert à décider sur le moment, à proposer ou à promettre : « The phone's ringing. **I'll get** it. »",
-        "**Be going to** + verbe exprime une **intention déjà décidée** : « We**'re going to open** an office in Madrid. » On l'emploie aussi quand un indice visible annonce la suite : « Look at the traffic, we**'re going to be** late. »",
-        "Le **présent continu** sert aux **rendez-vous fixés** avec quelqu'un, souvent avec une date ou une heure : « I**'m meeting** the supplier on Tuesday. » Pour un horaire officiel (train, salon, avion), on utilise le présent simple : « The train **leaves** at 8:15. »",
-        "**Le piège des francophones** : après **when, as soon as, until** ou **if**, pas de will dans la partie qui donne la condition ou le moment. « Quand il arrivera, je t'appellerai » = « **When he arrives**, I'll call you », jamais « when he will arrive »."
+        "Pour vendre à l'étranger, il faut savoir raconter le trajet d'une marchandise. **The goods** (toujours au pluriel : « the goods **are** ready ») quittent **the warehouse** (l'entrepôt), sont **loaded** (chargées) sur un camion ou un bateau, **clear customs** (passent la douane), puis sont **delivered** (livrées) au client.",
+        "**Les documents** : **the bill of lading** (le connaissement, qui prouve que la marchandise est à bord du bateau), **the packing list** (la liste de colisage), **the commercial invoice** (la facture commerciale) et **the delivery note** (le bon de livraison).",
+        "**Les Incoterms** sont des règles internationales qui disent qui paie le transport et qui supporte le risque. **FOB** (Free On Board) : le vendeur livre à bord du bateau, puis l'acheteur paie le transport maritime. **CIF** (Cost, Insurance and Freight) : le vendeur paie le transport et l'assurance jusqu'au port d'arrivée. Attention, même en CIF, **le risque passe à l'acheteur dès que la marchandise est à bord**, au port de départ.",
+        "**Les pièges** : « la douane » se dit **customs**, avec un s (« a custom » est une coutume). Une expédition de marchandises est **a shipment**, pas « an expedition ». Et un magasin est **a shop** ou **a store** : « a warehouse » est un entrepôt."
       ],
       "exemples": [
         {
-          "vo": "I'll send you the file right now.",
-          "fr": "Je t'envoie le fichier tout de suite."
+          "vo": "The goods cleared customs this morning.",
+          "fr": "La marchandise a passé la douane ce matin."
         },
         {
-          "vo": "We're going to launch the product in March.",
-          "fr": "Nous allons lancer le produit en mars."
+          "vo": "The shipment is due to leave Le Havre on Friday.",
+          "fr": "L'expédition doit quitter Le Havre vendredi."
         },
         {
-          "vo": "I'm meeting a client at ten tomorrow.",
-          "fr": "Je vois un client demain à dix heures."
+          "vo": "Who pays the customs duties, you or us?",
+          "fr": "Qui paie les droits de douane, vous ou nous ?"
         },
         {
-          "vo": "I'll call you as soon as the goods arrive.",
-          "fr": "Je vous appellerai dès que la marchandise arrivera."
+          "vo": "Our prices are quoted FOB Le Havre.",
+          "fr": "Nos prix s'entendent FOB Le Havre."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Un collègue porte trois cartons. Tu proposes ton aide sur le moment :",
+          "question": "Dans un contrat FOB, qui paie le transport maritime ?",
           "choix": [
-            "I'm helping you.",
-            "I'll help you.",
-            "I'm going to help you tomorrow."
+            "Le vendeur",
+            "L'acheteur",
+            "La douane"
           ],
           "reponse": 1,
-          "explication": "Décision prise à l'instant, proposition : will (I'll help you)."
+          "explication": "FOB : le vendeur livre à bord du bateau, puis l'acheteur paie le transport maritime."
         },
         {
           "type": "trou",
-          "phrase": "I'll call you when the shipment ___ (arrive).",
+          "phrase": "The goods have been stuck in ___ (douane) for three days.",
           "reponse": [
-            "arrives"
+            "customs"
           ],
-          "explication": "Après when, on met le présent, même si le sens est futur : when the shipment arrives."
+          "explication": "La douane = customs, toujours avec un s."
         },
         {
           "type": "qcm",
-          "question": "« ___ the supplier at 3 p.m. on Thursday. It's in my diary. »",
+          "question": "« L'expédition est arrivée hier. » →",
           "choix": [
-            "I'm meeting",
-            "I meet usually",
-            "I'll have meet"
-          ],
-          "reponse": 0,
-          "explication": "Rendez-vous fixé avec une heure : présent continu, I'm meeting."
-        },
-        {
-          "type": "trou",
-          "phrase": "We have already decided: we are ___ (go) to hire two interns.",
-          "reponse": [
-            "going"
-          ],
-          "explication": "Intention déjà décidée : be going to + verbe."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle phrase est correcte ?",
-          "choix": [
-            "As soon as I will have the figures, I'll email you.",
-            "As soon as I'll have the figures, I email you.",
-            "As soon as I have the figures, I'll email you."
+            "The expedition arrived yesterday.",
+            "The shipping note arrived yesterday.",
+            "The shipment arrived yesterday."
           ],
           "reponse": 2,
-          "explication": "Pas de will après as soon as : présent dans cette partie, will dans l'autre."
+          "explication": "Une expédition de marchandises = a shipment. « An expedition » est un voyage d'exploration."
+        },
+        {
+          "type": "trou",
+          "phrase": "The goods ___ (be, présent) ready to be loaded.",
+          "reponse": [
+            "are"
+          ],
+          "explication": "« Goods » est toujours pluriel : the goods are."
+        },
+        {
+          "type": "qcm",
+          "question": "Quel document prouve que la marchandise est à bord du bateau ?",
+          "choix": [
+            "The bill of lading",
+            "The delivery note",
+            "The packing list"
+          ],
+          "reponse": 0,
+          "explication": "The bill of lading (le connaissement) est le document clé du transport maritime."
         },
         {
           "type": "ordre",
-          "fr": "Nous allons ouvrir un nouveau magasin en mai",
+          "fr": "La marchandise passera la douane demain matin",
           "mots": [
-            "open",
-            "going",
-            "We",
-            "May",
-            "a",
-            "are",
-            "new",
-            "in",
-            "to",
-            "store"
+            "customs",
+            "tomorrow",
+            "The",
+            "clear",
+            "goods",
+            "morning",
+            "will"
           ],
-          "reponse": "We are going to open a new store in May"
+          "reponse": "The goods will clear customs tomorrow morning"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a milestone",
-        "trad": "une étape importante, un jalon",
-        "exemple": "Signing our first export contract was a real milestone."
+        "mot": "a bill of lading",
+        "trad": "un connaissement (transport maritime)",
+        "exemple": "Please send us a copy of the bill of lading."
       },
       {
-        "mot": "a retailer",
-        "trad": "un détaillant, une enseigne",
-        "exemple": "Retailers order their Christmas stock in the summer."
+        "mot": "to clear customs",
+        "trad": "passer la douane, être dédouané",
+        "exemple": "The parcel cleared customs in two hours."
       },
       {
-        "mot": "to launch",
-        "trad": "lancer (un produit, une campagne)",
-        "exemple": "We're going to launch the new range in March."
+        "mot": "customs duties",
+        "trad": "les droits de douane",
+        "exemple": "Customs duties can make a product much more expensive."
       },
       {
-        "mot": "a pay rise",
-        "trad": "une augmentation de salaire",
-        "exemple": "She's going to ask for a pay rise in January."
+        "mot": "a warehouse",
+        "trad": "un entrepôt",
+        "exemple": "The goods are stored in a warehouse near the port."
       },
       {
-        "mot": "upcoming",
-        "trad": "à venir, prochain",
-        "exemple": "Please find attached the agenda for the upcoming meeting."
+        "mot": "a delivery note",
+        "trad": "un bon de livraison",
+        "exemple": "Please sign the delivery note when the goods arrive."
       }
     ],
     "oral": {
       "repeter": [
-        "I'll send it to you right now.",
-        "We're going to launch it in March.",
-        "I'm meeting a client tomorrow at ten."
+        "The goods are ready to be loaded.",
+        "The shipment cleared customs this morning.",
+        "Who pays the customs duties?"
       ],
-      "question": "The new year starts on Friday. What are you going to change in 2027, what is already planned, and what will you do as soon as you find an internship?",
-      "aide": "Parle 45 secondes et utilise les trois formes : une intention (« I'm going to… »), un rendez-vous fixé (« I'm meeting… », « I'm starting… »), puis une promesse (« As soon as I find…, I'll… »). Dis « gonna » seulement si ça vient tout seul : « going to » bien articulé convient partout."
+      "question": "A British client has ordered 500 bottles of cider from your company in Brittany. Explain step by step how the goods will travel from your warehouse to London.",
+      "aide": "Parle 45 secondes et suis le trajet : « First, the goods leave… Then they are loaded… After that, they clear customs… Finally, they are delivered… ». Prononce « warehouse » comme « wère-haouse » et fais bien entendre le s final de « goods » et « customs ». Une phrase courte par étape suffit."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise qui lance un produit en mars. Écris un e-mail en anglais (80 à 100 mots) à un détaillant britannique : présente ce que l'entreprise a prévu, propose un rendez-vous et promets d'envoyer un échantillon.",
+      "sujet": "Tu es en stage au service export d'une entreprise bretonne. Écris un e-mail en anglais (80 à 100 mots) à un client britannique : la commande est partie, tu expliques où elle se trouve, quels documents tu joins et quand elle sera livrée.",
       "mots_imposes": [
-        "going to",
-        "as soon as",
-        "launch"
+        "shipment",
+        "customs",
+        "bill of lading"
       ],
-      "conseils": "Structure : Dear Ms…, / We are going to launch… in March. / I am meeting our design team on… / As soon as the samples are ready, I will send you… / Would you be available for a call on… ? / Kind regards. Vérifie un seul point en te relisant : aucun will juste après when, if ou as soon as."
+      "conseils": "Structure : Dear Mr… / I am pleased to inform you that your shipment left our warehouse on… / It is now going through customs and should be delivered by… / Please find attached the bill of lading and… / Could you please sign the delivery note when… ? / Kind regards. Relis-toi : « the goods are », jamais « the goods is »."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Perífrasis verbales : acabar de, volver a, llevar + gerundio, dejar de…",
+      "type": "Vocabulaire thématique",
+      "titre": "Enviar mercancía y pasar la aduana : el almacén, el arancel, el albarán…",
       "explication": [
-        "Une **périphrase verbale** associe deux verbes pour préciser **où en est l'action** : elle commence, continue, recommence ou s'arrête. Les hispanophones les utilisent sans arrêt ; un francophone, même très bon, préfère souvent un adverbe. C'est un des moyens les plus rapides de paraître plus naturel.",
-        "**Avec l'infinitif** : « **acabar de** » (venir de), « **volver a** » (refaire quelque chose), « **dejar de** » (arrêter de), « **ponerse a** » (se mettre à), « **estar a punto de** » (être sur le point de). « El pedido **acaba de llegar** » vaut mieux que « ha llegado ahora ».",
-        "**Avec le gérondif** : « **seguir** + gerundio » (continuer à) et « **llevar** + durée + gerundio » (faire quelque chose depuis). « **Llevo dos años estudiando** comercio » = j'étudie le commerce depuis deux ans. À la forme négative : « **llevo un mes sin recibir** noticias ».",
-        "**Pièges** : on dit « **sigo trabajando** », jamais « sigo a trabajar ». « **Acabar de** » s'emploie au présent ou à l'imparfait (« acababa de salir ») ; à l'indefinido, le sens change : « **acabé de leer** el informe » = j'ai fini de lire le rapport. Enfin, « **no dejes de** llamarme » veut dire « ne manque pas de m'appeler »."
+        "Tu connais déjà bien l'espagnol courant ; ici, on vise le vocabulaire exact d'un service export. **La mercancía** sort de **el almacén** (l'entrepôt), on la **carga** (charge) dans **un contenedor**, elle passe **el despacho de aduanas** (le dédouanement), puis on l'**entrega** (livre) au client.",
+        "**Les documents** : **el conocimiento de embarque** (le connaissement), **la lista de contenido** ou **packing list** (la liste de colisage), **la factura comercial** et **el albarán** (le bon de livraison). Ce dernier mot vient de l'arabe et n'a rien de transparent : il faut l'apprendre. En Amérique latine, on dit plutôt **la nota de entrega** ou **la remisión**, selon le pays.",
+        "**L'argent à la frontière** : **el arancel** est le droit de douane, à ne pas confondre avec **el impuesto** (l'impôt, la taxe en général). On dit « **subir los aranceles** » et « **un producto libre de aranceles** ». Pour les Incoterms, on garde les sigles anglais : « **el precio es FOB Valencia** ».",
+        "**Pièges** : **el almacén** n'est pas le magasin (**la tienda**), sauf dans « **los grandes almacenes** » (les grands magasins). « Livrer » se dit **entregar**, car **librar** signifie autre chose. Enfin, **la entrega** est la livraison et **el envío**, l'expédition : « **el envío** salió el lunes, **la entrega** será el jueves »."
       ],
       "exemples": [
         {
-          "vo": "Acabamos de firmar el contrato.",
-          "fr": "Nous venons de signer le contrat."
+          "vo": "La mercancía está retenida en la aduana.",
+          "fr": "La marchandise est bloquée à la douane."
         },
         {
-          "vo": "Llevo tres meses buscando prácticas.",
-          "fr": "Je cherche un stage depuis trois mois."
+          "vo": "El envío salió ayer del almacén de Zaragoza.",
+          "fr": "L'expédition est partie hier de l'entrepôt de Saragosse."
         },
         {
-          "vo": "El cliente ha vuelto a cambiar el pedido.",
-          "fr": "Le client a encore modifié la commande."
+          "vo": "¿Quién paga los aranceles, ustedes o nosotros?",
+          "fr": "Qui paie les droits de douane, vous ou nous ?"
         },
         {
-          "vo": "Seguimos esperando la respuesta del proveedor.",
-          "fr": "Nous attendons toujours la réponse du fournisseur."
+          "vo": "Firme el albarán al recibir el pedido, por favor.",
+          "fr": "Signez le bon de livraison à la réception de la commande, s'il vous plaît."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Je viens d'envoyer le devis. » →",
+          "question": "« Nous vous livrerons la commande jeudi. » →",
           "choix": [
-            "Vengo de enviar el presupuesto.",
-            "Acabo de enviar el presupuesto.",
-            "Acabé enviando el presupuesto."
+            "Le libraremos el pedido el jueves.",
+            "Le entregaremos el pedido el jueves.",
+            "Le enviaremos el albarán el jueves."
           ],
           "reponse": 1,
-          "explication": "Venir de + infinitif = acabar de. « Acabar enviando » veut dire « finir par envoyer »."
+          "explication": "Livrer = entregar. « Librar » a d'autres sens, comme libérer ou délivrer."
         },
         {
           "type": "trou",
-          "phrase": "La empresa sigue ___ (vender) decoraciones todo el año.",
+          "phrase": "El transportista necesita que firmemos el ___ (bon de livraison).",
           "reponse": [
-            "vendiendo"
+            "albarán"
           ],
-          "explication": "Seguir se construit avec le gérondif : sigue vendiendo."
+          "explication": "El albarán = le bon de livraison (la nota de entrega dans plusieurs pays d'Amérique latine)."
         },
         {
           "type": "qcm",
-          "question": "« Llevamos un mes sin recibir pedidos » veut dire…",
+          "question": "« La UE sube los aranceles a los coches chinos » veut dire que l'UE augmente…",
           "choix": [
-            "Nous avons reçu les commandes en un mois.",
-            "Nous recevrons les commandes dans un mois.",
-            "Nous n'avons pas reçu de commandes depuis un mois."
-          ],
-          "reponse": 2,
-          "explication": "Llevar + durée + sin + infinitif : forme négative de llevar + gerundio."
-        },
-        {
-          "type": "trou",
-          "phrase": "___ (llevar, yo, presente) dos años estudiando comercio internacional.",
-          "reponse": [
-            "Llevo",
-            "llevo"
-          ],
-          "explication": "Llevar + durée + gérondif = faire quelque chose depuis : llevo dos años estudiando."
-        },
-        {
-          "type": "qcm",
-          "question": "Ton chef te dit : « No dejes de llamar al cliente. » Que dois-tu faire ?",
-          "choix": [
-            "Surtout penser à appeler le client.",
-            "Arrêter d'appeler le client.",
-            "Laisser le client appeler."
+            "les droits de douane.",
+            "les prix de vente.",
+            "l'impôt sur les sociétés."
           ],
           "reponse": 0,
-          "explication": "« No dejar de » + infinitif = ne pas manquer de, donc : appelle-le sans faute."
+          "explication": "El arancel = le droit de douane, appliqué aux produits importés."
+        },
+        {
+          "type": "trou",
+          "phrase": "La mercancía sigue retenida en la ___ (douane).",
+          "reponse": [
+            "aduana"
+          ],
+          "explication": "La aduana = la douane. Le dédouanement = el despacho de aduanas."
+        },
+        {
+          "type": "qcm",
+          "question": "Dans quelle phrase « almacén » ou « almacenes » désigne-t-il un lieu où les particuliers font leurs achats ?",
+          "choix": [
+            "El almacén está junto al puerto.",
+            "Alquilamos un almacén de dos mil metros.",
+            "Compró el abrigo en unos grandes almacenes."
+          ],
+          "reponse": 2,
+          "explication": "« Los grandes almacenes » = le grand magasin. Dans les autres phrases, c'est un entrepôt."
         },
         {
           "type": "ordre",
-          "fr": "Le fournisseur a de nouveau augmenté les prix",
+          "fr": "L'expédition est partie de l'entrepôt avec deux jours de retard",
           "mots": [
-            "subir",
+            "retraso",
+            "del",
             "El",
-            "vuelto",
-            "precios",
-            "ha",
-            "los",
-            "proveedor",
-            "a"
+            "dos",
+            "salió",
+            "con",
+            "de",
+            "envío",
+            "almacén",
+            "días"
           ],
-          "reponse": "El proveedor ha vuelto a subir los precios"
+          "reponse": "El envío salió del almacén con dos días de retraso"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el hito",
-        "trad": "l'étape importante, le jalon",
-        "exemple": "La apertura de la tienda de Lisboa fue un hito para la marca."
+        "mot": "el conocimiento de embarque",
+        "trad": "le connaissement (transport maritime)",
+        "exemple": "Sin el conocimiento de embarque no podemos retirar la mercancía."
       },
       {
-        "mot": "el minorista",
-        "trad": "le détaillant",
-        "exemple": "Los minoristas hacen sus pedidos de Navidad en verano."
+        "mot": "el arancel",
+        "trad": "le droit de douane",
+        "exemple": "El nuevo arancel encarece el producto un diez por ciento."
       },
       {
-        "mot": "lanzar al mercado",
-        "trad": "lancer sur le marché",
-        "exemple": "Están a punto de lanzar al mercado una nueva gama."
+        "mot": "el despacho de aduanas",
+        "trad": "le dédouanement",
+        "exemple": "El despacho de aduanas tardó menos de un día."
       },
       {
-        "mot": "el aumento de sueldo",
-        "trad": "l'augmentation de salaire",
-        "exemple": "Acaba de pedir un aumento de sueldo."
+        "mot": "el almacén",
+        "trad": "l'entrepôt",
+        "exemple": "Guardamos las existencias en un almacén de las afueras."
       },
       {
-        "mot": "la jornada laboral",
-        "trad": "la journée (le temps) de travail",
-        "exemple": "La empresa quiere reducir la jornada laboral."
+        "mot": "el albarán",
+        "trad": "le bon de livraison",
+        "exemple": "Compruebe que el albarán coincide con el pedido."
       }
     ],
     "oral": {
       "repeter": [
-        "Acabamos de firmar el contrato.",
-        "Llevo dos años estudiando comercio.",
-        "El proveedor ha vuelto a subir los precios."
+        "La mercancía ya ha pasado la aduana.",
+        "El envío salió ayer del almacén.",
+        "Por favor, firme el albarán."
       ],
-      "question": "Haga balance de 2026: ¿qué lleva tiempo haciendo, qué ha dejado de hacer y qué está a punto de empezar?",
-      "aide": "Parle une minute et place au moins quatre périphrases : llevar + gerundio, seguir + gerundio, dejar de, estar a punto de. Défi : n'utilise ni « desde hace », ni « otra vez », ni « todavía ». Remplace-les à chaque fois par une périphrase."
+      "question": "Un cliente mexicano le llama: su pedido lleva cinco días parado en la aduana. Explíquele qué ocurre, qué documento falta y qué va a hacer usted.",
+      "aide": "Parle une minute, au registre formel (usted), en trois temps : le constat (« la mercancía está retenida… »), la cause (« falta el conocimiento de embarque… »), la solution (« hoy mismo le envío… »). Défi : place « despacho de aduanas », « arancel » et « entrega » sans lire tes notes."
     },
     "ecrit": {
-      "sujet": "Tu es en stage chez un importateur de décorations de fête. Écris en espagnol un message professionnel (80 à 100 mots) à ton équipe pour faire le point de fin d'année : ce qui vient d'arriver, ce qui continue, ce qui s'arrête et ce qui va commencer.",
+      "sujet": "Tu es en stage chez un exportateur français de produits alimentaires. Écris en espagnol un e-mail (80 à 100 mots) à ton transporteur à Valence : un envoi est bloqué à la douane. Demande la raison, propose d'envoyer le document manquant et demande une nouvelle date de livraison.",
       "mots_imposes": [
-        "acabamos de",
-        "seguimos",
-        "a punto de"
+        "aduana",
+        "conocimiento de embarque",
+        "entrega"
       ],
-      "conseils": "Structure : Hola a todos: / Acabamos de recibir… / Seguimos negociando con… / Hemos dejado de trabajar con… / Estamos a punto de lanzar… / No dejéis de enviarme… / Un saludo. Vérifie chaque construction : infinitif après « de » et « a », gérondif après « seguir » et « llevar »."
+      "conseils": "Structure : Estimado señor… : / Le escribo en relación con el envío n.º… / Según nuestros datos, la mercancía está retenida en la aduana desde… / ¿Podría indicarnos el motivo? / Le adjunto el conocimiento de embarque… / Le agradecería que nos confirmara la nueva fecha de entrega. / Un cordial saludo. Après « le agradecería que », pense au subjonctif imparfait."
     }
   }
 }

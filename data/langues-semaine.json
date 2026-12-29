@@ -1,206 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-22",
-      "en": {
-        "titre": "Décrocher un stage en anglais : apply for, a cover letter, available from…",
-        "mots": [
-          {
-            "mot": "a cover letter",
-            "trad": "une lettre de motivation",
-            "exemple": "Keep your cover letter short: one page is enough."
-          },
-          {
-            "mot": "a hiring manager",
-            "trad": "un responsable du recrutement",
-            "exemple": "The hiring manager will call you back next week."
-          },
-          {
-            "mot": "an asset",
-            "trad": "un atout",
-            "exemple": "Speaking Spanish is a real asset in international trade."
-          },
-          {
-            "mot": "a track record",
-            "trad": "des résultats passés, un bilan qui fait ses preuves",
-            "exemple": "She has a strong track record in sales."
-          },
-          {
-            "mot": "to be willing to",
-            "trad": "être prêt à, être disposé à",
-            "exemple": "I'm willing to travel and learn on the job."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "I would like to apply ___ the internship advertised on your website.",
-            "choix": [
-              "to",
-              "for",
-              "at"
-            ],
-            "reponse": 1,
-            "explication": "On postule à un poste ou à un stage : apply for. « Apply to » s'emploie avec l'entreprise (apply to a company)."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment dire « Je fais un stage dans une entreprise d'export » ?",
-            "choix": [
-              "I'm doing a stage in an export company.",
-              "I'm doing an internship at an export company.",
-              "I'm doing a formation at an export company."
-            ],
-            "reponse": 1,
-            "explication": "Un stage = an internship. « A stage » est une scène ou une étape."
-          },
-          {
-            "type": "trou",
-            "phrase": "I'm available ___ April for three months.",
-            "reponse": [
-              "from",
-              "starting",
-              "starting from",
-              "as of"
-            ],
-            "explication": "« À partir de » + date : available from April."
-          },
-          {
-            "type": "qcm",
-            "question": "« Actually, I'm working in Rennes » veut dire…",
-            "choix": [
-              "Actuellement, je travaille à Rennes.",
-              "En fait, je travaille à Rennes.",
-              "Activement, je travaille à Rennes."
-            ],
-            "reponse": 1,
-            "explication": "Faux ami : actually = en fait. Pour « actuellement », dis currently."
-          },
-          {
-            "type": "trou",
-            "phrase": "Last summer, I was in charge ___ customer orders.",
-            "reponse": [
-              "of"
-            ],
-            "explication": "« Être chargé de » = to be in charge of."
-          },
-          {
-            "type": "ordre",
-            "fr": "J'ai joint ma lettre de motivation à cet e-mail",
-            "mots": [
-              "attached",
-              "this",
-              "I",
-              "letter",
-              "email",
-              "my",
-              "have",
-              "to",
-              "cover"
-            ],
-            "reponse": "I have attached my cover letter to this email"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Conseguir unas prácticas : la candidatura, el puesto, incorporarse…",
-        "mots": [
-          {
-            "mot": "la carta de presentación",
-            "trad": "la lettre de motivation",
-            "exemple": "Adapte la carta de presentación a cada empresa."
-          },
-          {
-            "mot": "la candidatura",
-            "trad": "la candidature",
-            "exemple": "Hemos recibido su candidatura y la estamos estudiando."
-          },
-          {
-            "mot": "incorporarse",
-            "trad": "rejoindre (une entreprise), prendre son poste",
-            "exemple": "La nueva becaria se incorporará el lunes."
-          },
-          {
-            "mot": "desempeñar",
-            "trad": "exercer, occuper (une fonction)",
-            "exemple": "Desempeñó el cargo de directora comercial durante diez años."
-          },
-          {
-            "mot": "la disponibilidad",
-            "trad": "la disponibilité",
-            "exemple": "Indique su disponibilidad en el correo."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment dire « Je cherche un stage » ?",
-            "choix": [
-              "Busco un estadio.",
-              "Busco unas prácticas.",
-              "Busco una formación."
-            ],
-            "reponse": 1,
-            "explication": "Un stage = unas prácticas (au pluriel). « Un estadio » est un stade."
-          },
-          {
-            "type": "trou",
-            "phrase": "Me gustaría incorporarme ___ su equipo en abril.",
-            "reponse": [
-              "a"
-            ],
-            "explication": "On dit incorporarse a : incorporarse a un equipo, a una empresa."
-          },
-          {
-            "type": "qcm",
-            "question": "En Espagne, quelle phrase est la plus soignée dans un e-mail ?",
-            "choix": [
-              "Quiero aplicar al puesto.",
-              "Deseo solicitar el puesto.",
-              "Quiero postular por la carga."
-            ],
-            "reponse": 1,
-            "explication": "« Solicitar un puesto » est la formule soignée. « Aplicar a » est un calque de l'anglais, et « la carga » est un chargement."
-          },
-          {
-            "type": "trou",
-            "phrase": "En la tienda me ___ (encargarse, imperfecto, yo) de los pedidos.",
-            "reponse": [
-              "encargaba"
-            ],
-            "explication": "Une tâche habituelle dans le passé s'exprime à l'imparfait : me encargaba de."
-          },
-          {
-            "type": "qcm",
-            "question": "« La empresa todavía no ha contestado » veut dire…",
-            "choix": [
-              "L'entreprise n'a pas encore contesté.",
-              "L'entreprise n'a pas encore répondu.",
-              "L'entreprise n'a pas encore confirmé."
-            ],
-            "reponse": 1,
-            "explication": "Faux ami : contestar = répondre. « Contester » se dit impugnar ou cuestionar."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je vous joins ma lettre de motivation et mon CV",
-            "mots": [
-              "carta",
-              "currículum",
-              "Le",
-              "presentación",
-              "mi",
-              "y",
-              "adjunto",
-              "de",
-              "mi"
-            ],
-            "reponse": "Le adjunto mi carta de presentación y mi currículum"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-23",
       "en": {
         "titre": "Dire les chiffres sans se tromper : thirteen ou thirty, 1,250 ou 1.25 ?",
@@ -1361,6 +1161,202 @@
               "a"
             ],
             "reponse": "El proveedor ha vuelto a subir los precios"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "en": {
+        "titre": "Expédier et passer la douane : shipment, customs, bill of lading, FOB ou CIF ?",
+        "mots": [
+          {
+            "mot": "a bill of lading",
+            "trad": "un connaissement (transport maritime)",
+            "exemple": "Please send us a copy of the bill of lading."
+          },
+          {
+            "mot": "to clear customs",
+            "trad": "passer la douane, être dédouané",
+            "exemple": "The parcel cleared customs in two hours."
+          },
+          {
+            "mot": "customs duties",
+            "trad": "les droits de douane",
+            "exemple": "Customs duties can make a product much more expensive."
+          },
+          {
+            "mot": "a warehouse",
+            "trad": "un entrepôt",
+            "exemple": "The goods are stored in a warehouse near the port."
+          },
+          {
+            "mot": "a delivery note",
+            "trad": "un bon de livraison",
+            "exemple": "Please sign the delivery note when the goods arrive."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Dans un contrat FOB, qui paie le transport maritime ?",
+            "choix": [
+              "Le vendeur",
+              "L'acheteur",
+              "La douane"
+            ],
+            "reponse": 1,
+            "explication": "FOB : le vendeur livre à bord du bateau, puis l'acheteur paie le transport maritime."
+          },
+          {
+            "type": "trou",
+            "phrase": "The goods have been stuck in ___ (douane) for three days.",
+            "reponse": [
+              "customs"
+            ],
+            "explication": "La douane = customs, toujours avec un s."
+          },
+          {
+            "type": "qcm",
+            "question": "« L'expédition est arrivée hier. » →",
+            "choix": [
+              "The expedition arrived yesterday.",
+              "The shipping note arrived yesterday.",
+              "The shipment arrived yesterday."
+            ],
+            "reponse": 2,
+            "explication": "Une expédition de marchandises = a shipment. « An expedition » est un voyage d'exploration."
+          },
+          {
+            "type": "trou",
+            "phrase": "The goods ___ (be, présent) ready to be loaded.",
+            "reponse": [
+              "are"
+            ],
+            "explication": "« Goods » est toujours pluriel : the goods are."
+          },
+          {
+            "type": "qcm",
+            "question": "Quel document prouve que la marchandise est à bord du bateau ?",
+            "choix": [
+              "The bill of lading",
+              "The delivery note",
+              "The packing list"
+            ],
+            "reponse": 0,
+            "explication": "The bill of lading (le connaissement) est le document clé du transport maritime."
+          },
+          {
+            "type": "ordre",
+            "fr": "La marchandise passera la douane demain matin",
+            "mots": [
+              "customs",
+              "tomorrow",
+              "The",
+              "clear",
+              "goods",
+              "morning",
+              "will"
+            ],
+            "reponse": "The goods will clear customs tomorrow morning"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Enviar mercancía y pasar la aduana : el almacén, el arancel, el albarán…",
+        "mots": [
+          {
+            "mot": "el conocimiento de embarque",
+            "trad": "le connaissement (transport maritime)",
+            "exemple": "Sin el conocimiento de embarque no podemos retirar la mercancía."
+          },
+          {
+            "mot": "el arancel",
+            "trad": "le droit de douane",
+            "exemple": "El nuevo arancel encarece el producto un diez por ciento."
+          },
+          {
+            "mot": "el despacho de aduanas",
+            "trad": "le dédouanement",
+            "exemple": "El despacho de aduanas tardó menos de un día."
+          },
+          {
+            "mot": "el almacén",
+            "trad": "l'entrepôt",
+            "exemple": "Guardamos las existencias en un almacén de las afueras."
+          },
+          {
+            "mot": "el albarán",
+            "trad": "le bon de livraison",
+            "exemple": "Compruebe que el albarán coincide con el pedido."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Nous vous livrerons la commande jeudi. » →",
+            "choix": [
+              "Le libraremos el pedido el jueves.",
+              "Le entregaremos el pedido el jueves.",
+              "Le enviaremos el albarán el jueves."
+            ],
+            "reponse": 1,
+            "explication": "Livrer = entregar. « Librar » a d'autres sens, comme libérer ou délivrer."
+          },
+          {
+            "type": "trou",
+            "phrase": "El transportista necesita que firmemos el ___ (bon de livraison).",
+            "reponse": [
+              "albarán"
+            ],
+            "explication": "El albarán = le bon de livraison (la nota de entrega dans plusieurs pays d'Amérique latine)."
+          },
+          {
+            "type": "qcm",
+            "question": "« La UE sube los aranceles a los coches chinos » veut dire que l'UE augmente…",
+            "choix": [
+              "les droits de douane.",
+              "les prix de vente.",
+              "l'impôt sur les sociétés."
+            ],
+            "reponse": 0,
+            "explication": "El arancel = le droit de douane, appliqué aux produits importés."
+          },
+          {
+            "type": "trou",
+            "phrase": "La mercancía sigue retenida en la ___ (douane).",
+            "reponse": [
+              "aduana"
+            ],
+            "explication": "La aduana = la douane. Le dédouanement = el despacho de aduanas."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quelle phrase « almacén » ou « almacenes » désigne-t-il un lieu où les particuliers font leurs achats ?",
+            "choix": [
+              "El almacén está junto al puerto.",
+              "Alquilamos un almacén de dos mil metros.",
+              "Compró el abrigo en unos grandes almacenes."
+            ],
+            "reponse": 2,
+            "explication": "« Los grandes almacenes » = le grand magasin. Dans les autres phrases, c'est un entrepôt."
+          },
+          {
+            "type": "ordre",
+            "fr": "L'expédition est partie de l'entrepôt avec deux jours de retard",
+            "mots": [
+              "retraso",
+              "del",
+              "El",
+              "dos",
+              "salió",
+              "con",
+              "de",
+              "envío",
+              "almacén",
+              "días"
+            ],
+            "reponse": "El envío salió del almacén con dos días de retraso"
           }
         ]
       }
