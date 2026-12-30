@@ -1,200 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-23",
-      "en": {
-        "titre": "Dire les chiffres sans se tromper : thirteen ou thirty, 1,250 ou 1.25 ?",
-        "mots": [
-          {
-            "mot": "a surcharge",
-            "trad": "un supplément, une majoration",
-            "exemple": "There is a surcharge of fifteen percent for express delivery."
-          },
-          {
-            "mot": "VAT",
-            "trad": "la TVA (value added tax)",
-            "exemple": "All our prices are shown without VAT."
-          },
-          {
-            "mot": "to double-check",
-            "trad": "revérifier",
-            "exemple": "Please double-check the figures before you send the quote."
-          },
-          {
-            "mot": "a typo",
-            "trad": "une faute de frappe",
-            "exemple": "There was a typo in the price: it should be 13, not 30."
-          },
-          {
-            "mot": "to round up",
-            "trad": "arrondir au chiffre supérieur",
-            "exemple": "Let's round up the total to two thousand euros."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Ton client accentue la fin du mot : « fifTEEN boxes ». Combien de cartons veut-il ?",
-            "choix": [
-              "50",
-              "15",
-              "5"
-            ],
-            "reponse": 1,
-            "explication": "Accent sur la fin = -teen, donc 15. Pour 50, on dit FIFty, avec l'accent au début."
-          },
-          {
-            "type": "qcm",
-            "question": "Comment lit-on « €2.5 million » ?",
-            "choix": [
-              "two comma five millions euros",
-              "two point five million euros",
-              "two point five millions of euros"
-            ],
-            "reponse": 1,
-            "explication": "Le point décimal se dit « point », et million ne prend pas de -s après un nombre."
-          },
-          {
-            "type": "trou",
-            "phrase": "The invoice is for ___ (40, en lettres) dollars.",
-            "reponse": [
-              "forty"
-            ],
-            "explication": "Forty s'écrit sans u, contrairement à four et fourteen."
-          },
-          {
-            "type": "qcm",
-            "question": "Sur un devis américain, tu lis « 3,500 units ». Cela veut dire…",
-            "choix": [
-              "3 unités et demie",
-              "3 500 unités",
-              "35 000 unités"
-            ],
-            "reponse": 1,
-            "explication": "En anglais, la virgule sépare les milliers : three thousand five hundred units."
-          },
-          {
-            "type": "trou",
-            "phrase": "We shipped three ___ (100, en lettres) units last week.",
-            "reponse": [
-              "hundred"
-            ],
-            "explication": "Après un nombre précis, hundred reste invariable : three hundred."
-          },
-          {
-            "type": "ordre",
-            "fr": "Pouvez-vous confirmer que le prix est de treize euros",
-            "mots": [
-              "price",
-              "Can",
-              "thirteen",
-              "you",
-              "the",
-              "is",
-              "confirm",
-              "euros",
-              "that"
-            ],
-            "reponse": "Can you confirm that the price is thirteen euros"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Mismo sonido, otra letra : pagar → pagué, recoger → recojo, buscar → busqué",
-        "mots": [
-          {
-            "mot": "el recargo",
-            "trad": "le supplément, la majoration",
-            "exemple": "La entrega urgente lleva un recargo del quince por ciento."
-          },
-          {
-            "mot": "el IVA",
-            "trad": "la TVA",
-            "exemple": "Los precios del catálogo no incluyen el IVA."
-          },
-          {
-            "mot": "el importe",
-            "trad": "le montant",
-            "exemple": "Compruebe el importe antes de firmar."
-          },
-          {
-            "mot": "la errata",
-            "trad": "la faute de frappe, la coquille",
-            "exemple": "Hay una errata en el precio: son 13 euros, no 30."
-          },
-          {
-            "mot": "redondear",
-            "trad": "arrondir",
-            "exemple": "Podemos redondear el total a dos mil euros."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment écrit-on « j'ai payé » au passé simple ?",
-            "choix": [
-              "pagé",
-              "pagué",
-              "pagüé"
-            ],
-            "reponse": 1,
-            "explication": "Il faut un u muet pour garder le son g devant e : pagué. « Pagé » se lirait avec une jota."
-          },
-          {
-            "type": "trou",
-            "phrase": "Ayer ___ (empezar, indefinido, yo) las prácticas en Sevilla.",
-            "reponse": [
-              "empecé"
-            ],
-            "explication": "Devant e, le z devient c : empecé, avec une tilde sur la dernière syllabe."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est bien orthographiée ?",
-            "choix": [
-              "Exigo una respuesta hoy.",
-              "Exijo una respuesta hoy.",
-              "Exiguo una respuesta hoy."
-            ],
-            "reponse": 1,
-            "explication": "Verbes en -gir : g devient j devant o. Exigir → exijo."
-          },
-          {
-            "type": "trou",
-            "phrase": "Espero que el cliente ___ (pagar, subjuntivo) antes del viernes.",
-            "reponse": [
-              "pague"
-            ],
-            "explication": "Espero que + subjonctif, et g devient gu devant e : pague, sans tilde."
-          },
-          {
-            "type": "qcm",
-            "question": "« Buscar » au passé simple : quelle série est correcte ?",
-            "choix": [
-              "busqué, buscaste, buscó",
-              "busqué, busquaste, busquó",
-              "buscé, buscaste, buscó"
-            ],
-            "reponse": 0,
-            "explication": "Seul « yo » change, car c'est la seule terminaison en e."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je veux que vous récupériez le colis demain",
-            "mots": [
-              "paquete",
-              "Quiero",
-              "mañana",
-              "recoja",
-              "el",
-              "que"
-            ],
-            "reponse": "Quiero que recoja el paquete mañana"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-24",
       "en": {
         "titre": "Verbe + -ing ou to + verbe ? « look forward to hearing », « agree to pay »",
@@ -1357,6 +1163,196 @@
               "días"
             ],
             "reponse": "El envío salió del almacén con dos días de retraso"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "en": {
+        "titre": "Les lettres muettes : receipt, debt, foreign, Wednesday…",
+        "mots": [
+          {
+            "mot": "a campaign",
+            "trad": "une campagne (publicité, élection)",
+            "exemple": "The advertising campaign starts on Wednesday."
+          },
+          {
+            "mot": "to resign",
+            "trad": "démissionner",
+            "exemple": "The export manager resigned after half a year."
+          },
+          {
+            "mot": "a subsidiary",
+            "trad": "une filiale",
+            "exemple": "Seat is a subsidiary of the Volkswagen group."
+          },
+          {
+            "mot": "a wage freeze",
+            "trad": "un gel des salaires",
+            "exemple": "The company announced a two-year wage freeze."
+          },
+          {
+            "mot": "a trade union",
+            "trad": "un syndicat",
+            "exemple": "The trade union rejected the offer."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle lettre est muette dans « receipt » ?",
+            "choix": [
+              "Le c",
+              "Le p",
+              "Le t"
+            ],
+            "reponse": 1,
+            "explication": "On dit « ri-siite » : le p ne s'entend jamais."
+          },
+          {
+            "type": "trou",
+            "phrase": "The meeting will last ___ (article : a ou an ?) hour.",
+            "reponse": [
+              "an"
+            ],
+            "explication": "Le h de hour est muet : le mot commence par un son voyelle, donc an."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quel mot le g se prononce-t-il ?",
+            "choix": [
+              "sign",
+              "foreign",
+              "signature"
+            ],
+            "reponse": 2,
+            "explication": "Sign et foreign ont un g muet, mais il réapparaît dans signature."
+          },
+          {
+            "type": "qcm",
+            "question": "Quel mot rime avec « bet » ?",
+            "choix": [
+              "debt",
+              "doubt",
+              "climb"
+            ],
+            "reponse": 0,
+            "explication": "Debt se dit « dette », sans b. Doubt rime avec out, et climb avec time."
+          },
+          {
+            "type": "trou",
+            "phrase": "Our next meeting is on ___ (mercredi).",
+            "reponse": [
+              "Wednesday"
+            ],
+            "explication": "On l'écrit Wed-nes-day, avec une majuscule, mais on dit « wènz-dèï »."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous devrions écouter nos clients étrangers",
+            "mots": [
+              "to",
+              "foreign",
+              "We",
+              "listen",
+              "our",
+              "should",
+              "customers"
+            ],
+            "reponse": "We should listen to our foreign customers"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Suenan igual, se escriben distinto : haber / a ver, hecho / echo, tuvo / tubo",
+        "mots": [
+          {
+            "mot": "la filial",
+            "trad": "la filiale",
+            "exemple": "La filial española ha hecho un gran año."
+          },
+          {
+            "mot": "el convenio colectivo",
+            "trad": "la convention collective",
+            "exemple": "El convenio colectivo vence el 31 de diciembre."
+          },
+          {
+            "mot": "la congelación salarial",
+            "trad": "le gel des salaires",
+            "exemple": "Los trabajadores rechazan la congelación salarial."
+          },
+          {
+            "mot": "el sindicato",
+            "trad": "le syndicat",
+            "exemple": "El sindicato tuvo una reunión con la dirección."
+          },
+          {
+            "mot": "dimitir",
+            "trad": "démissionner",
+            "exemple": "El director financiero ha dimitido esta mañana."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est bien écrite ?",
+            "choix": [
+              "Va a ver una huelga el lunes en la fábrica, según el sindicato.",
+              "Va a haber una huelga el lunes en la fábrica, según el sindicato.",
+              "Va haber una huelga el lunes en la fábrica, según el sindicato."
+            ],
+            "reponse": 1,
+            "explication": "« Il va y avoir » = va a haber : ir + a + le verbe haber."
+          },
+          {
+            "type": "trou",
+            "phrase": "Hemos ___ (hacer, participio) todo lo posible.",
+            "reponse": [
+              "hecho"
+            ],
+            "explication": "Le participe de hacer prend un h : hecho. « Echo » vient de echar."
+          },
+          {
+            "type": "trou",
+            "phrase": "___ (Voyons, deux mots) si nos confirman la fecha.",
+            "reponse": [
+              "A ver"
+            ],
+            "explication": "On peut le remplacer par « veamos » : c'est donc a ver, en deux mots."
+          },
+          {
+            "type": "qcm",
+            "question": "« La filial ___ pérdidas el año pasado. »",
+            "choix": [
+              "tubo",
+              "tuvo",
+              "tubó"
+            ],
+            "reponse": 1,
+            "explication": "Tuvo, de tener, s'écrit avec v. Un tubo est un tube."
+          },
+          {
+            "type": "trou",
+            "phrase": "El director todavía no ___ (haber, présent) llegado.",
+            "reponse": [
+              "ha"
+            ],
+            "explication": "Devant un participe (llegado), c'est l'auxiliaire haber : ha, avec h."
+          },
+          {
+            "type": "ordre",
+            "fr": "Il doit y avoir une erreur sur la facture",
+            "mots": [
+              "un",
+              "factura",
+              "haber",
+              "en",
+              "Debe",
+              "la",
+              "error"
+            ],
+            "reponse": "Debe haber un error en la factura"
           }
         ]
       }

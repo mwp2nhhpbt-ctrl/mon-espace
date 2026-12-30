@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-29",
-  "synthese": "Les États-Unis ont bombardé un chantier naval à La Havane dans la nuit de dimanche à lundi. Cuba rompt ses relations avec Washington, et le Conseil de sécurité de l'ONU se réunit aujourd'hui en urgence. En Ukraine, Kyiv craint une nouvelle attaque massive de missiles avant la trêve du Nouvel An. En Espagne, le roi doit désigner aujourd'hui Alberto Núñez Feijóo comme candidat au poste de chef du gouvernement. En France, le paracétamol fabriqué en Isère arrivera en pharmacie en juillet 2027.",
+  "date": "2026-12-30",
+  "synthese": "Kyiv a été visée par des missiles russes cette nuit, quelques heures avant une trêve de 48 heures qui doit commencer ce soir à 22 h 01, heure de Paris. À l'ONU, la réunion d'urgence sur Cuba s'est terminée sans vote : même le Royaume-Uni et la France contestent la frappe américaine. En Espagne, le vote pour faire d'Alberto Núñez Feijóo le chef du gouvernement est fixé aux 12 et 13 janvier. En France, le budget 2027 obligera environ 173 000 étudiants à choisir entre leurs APL et l'avantage fiscal de leurs parents. Côté foot, Manchester City cale à Everton (0-0) et reste à trois points d'Arsenal.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,221 +27,222 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Le paracétamol « made in France » arrive en juillet 2027",
-      "resume": "L'usine Seqens de Roussillon (Isère) relance une production arrêtée en 2008 ; les fabricants du Doliprane et de l'Efferalgan s'engagent à lui acheter pendant cinq ans. L'État relève de 6 centimes par boîte le prix versé aux laboratoires, sans hausse pour le patient : le but est de moins dépendre de la Chine et de l'Inde.",
-      "source": "ESSOR Isère",
-      "url": "https://mesinfos.fr/38150-roussillon/paracetamol-quelle-date-de-lancement-pour-la-production-du-principe-actif-en-isere-346080.html",
+      "titre": "APL étudiantes : 173 000 jeunes devront choisir",
+      "resume": "À la rentrée 2027, dans les foyers à partir de 30 000 € de revenu par part, il faudra garder soit les APL, soit l'avantage fiscal des parents. Le choix se fera dès la déclaration de revenus du printemps ; le montant des APL est aussi gelé pour tous en 2027.",
+      "source": "Magnum La Radio",
+      "url": "https://www.magnumlaradio.com/budget-2027-a-la-rentree-prochaine-173-000-etudiants-devront-choisir-entre-apl-et-rattachement-fiscal",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Présidentielle : ce que propose David Lisnard",
-      "resume": "Le maire de Cannes, candidat de droite, veut un mandat de sept ans, plus de référendums, un arrêt immédiat des nouvelles normes et des quotas d'immigration. Ce sont ses déclarations dans un entretien, pas des mesures chiffrées ; un agrégateur de sondages le donnait troisième au 17 décembre.",
+      "titre": "Présidentielle : Le Pen favorite, mais moins qu'en novembre",
+      "resume": "Un modèle basé sur les sondages lui donne 63 % de chances de gagner, contre 80 % à la mi-novembre. Son score reste stable : c'est la montée de David Lisnard (droite) qui change la donne. Attention, c'est une probabilité à un instant donné, pas une prévision.",
       "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/apres-cinq-semaines-de-baisse-les-chances-de-victoire-de-marine-le-pen-remontent-legerement/",
       "bord": "centre"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : Feijóo doit être désigné candidat aujourd'hui",
-      "resume": "Le roi termine ses consultations et doit proposer le chef du PP (droite) pour diriger le gouvernement. Avec les 133 députés du PP et les 52 de Vox (extrême droite), il aurait la majorité, mais l'accord entre les deux partis n'est pas signé et aucune date de vote n'est fixée.",
+      "titre": "Espagne : le vote sur Feijóo aura lieu les 12 et 13 janvier",
+      "resume": "Vox (extrême droite) promet de voter pour le chef du PP (droite) « en toutes circonstances », même sans accord signé. Feijóo veut être en place avant le sommet européen du 21 janvier, qui doit fixer le budget de l'UE pour sept ans.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
+      "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "Des entreprises espagnoles quittent Cuba",
-      "resume": "Après Meliá, qui gérait plus de trente hôtels, Barceló et Iberostar sont partis, et Iberia ne vole plus vers l'île. Les ventes espagnoles à Cuba ont chuté de près de 40 % en dix mois : un exemple concret du risque politique dans le commerce international.",
+      "titre": "Seat : production record, mais salaires en suspens",
+      "resume": "L'usine de Martorell, près de Barcelone, vise 530 000 voitures en 2027, un record. Pourtant, la crise de Volkswagen, sa maison mère, bloque la négociation du nouvel accord salarial, alors que l'actuel expire demain.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/volkswagen-bloquea-convenio-colectivo-seat-pese-record-produccion_1_13763787.html",
       "bord": "gauche",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Les États-Unis bombardent Cuba",
-      "resume": "La frappe a touché un chantier naval de La Havane, où Washington dit que Cuba développait des drones ; Cuba dément et parle d'un blessé. La Havane rompt ses relations diplomatiques, l'ONU et la France dénoncent une violation du droit international, et Trump parle d'une « première phase ».",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/amp/world-news/cuba-warns-of-war-world-leaders-condemn-us-strikes-all-you-need-to-know-126122900140_1.html",
+      "titre": "Cuba : l'ONU se réunit, mais ne décide rien",
+      "resume": "Le Conseil de sécurité s'est séparé sans vote, car les États-Unis peuvent tout bloquer avec leur veto. Washington parle de légitime défense ; Londres dit n'avoir vu aucune preuve qui justifie la frappe, et Paris dénonce une violation du droit international.",
+      "source": "Latin Times",
+      "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643",
       "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : Kyiv craint une attaque massive avant la trêve",
-      "resume": "Des frappes russes ont tué quatre personnes et coupé le courant dans une partie de la capitale. L'Ukraine s'attend à une attaque d'environ 70 missiles avant la pause de 48 heures prévue au Nouvel An ; celle de Noël avait déjà été violée, selon les deux camps.",
-      "source": "Pittsburgh Post-Gazette (AP)",
-      "url": "https://www.post-gazette.com/nation-world/russia-ukraine-latest-dec-28-2026-YEY6YTFC6OS22657DNFPW7DMEM/",
+      "titre": "Ukraine : Kyiv visée quelques heures avant la trêve",
+      "resume": "Au moins quatre explosions ont été entendues dans la nuit et des impacts signalés à deux endroits ; aucun bilan fiable n'était disponible tôt ce matin. La pause de 48 heures commence ce soir, et 700 prisonniers de chaque camp doivent être échangés, sans progrès vers une paix durable.",
+      "source": "Arab News (AFP)",
+      "url": "https://www.arabnews.pk/world/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-3011446",
       "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "Haïti : l'armée du Salvador face aux gangs",
-      "resume": "Depuis fin octobre, 2 500 soldats envoyés par le président Bukele combattent les gangs, qui tenaient près de 90 % de la capitale. La police annonce plus de 300 morts et 2 700 arrestations ; l'auteur s'inquiète pour l'État de droit et rappelle que la pauvreté reste la cause profonde.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/27/de-quoi-bukele-libere-t-il-haiti/"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "Soudan-Éthiopie : l'ONU se réunit à huis clos",
-      "resume": "La réunion d'urgence de lundi devait être publique, mais elle a été fermée au dernier moment, sans explication. Le Soudan proteste : il accuse l'Éthiopie d'aider les attaques contre lui, ce qu'Addis-Abeba dément.",
-      "source": "Sudan Tribune",
-      "url": "https://sudantribune.com/article/322883",
-      "vo": "en"
+      "titre": "La Corée du Nord aurait volé 6,5 milliards d'euros en cryptomonnaies",
+      "resume": "C'est l'estimation des services secrets sud-coréens pour 2026, un record, dû surtout au piratage de la plateforme Binance en octobre. Selon Séoul et Washington, cet argent aide le régime à contourner les sanctions ; Pyongyang juge l'accusation absurde.",
+      "source": "elDiario.es (EFE)",
+      "url": "https://www.eldiario.es/tecnologia/corea-norte-bate-record-6-500-millones-euros-robados-criptomonedas-2026-seul_1_13763886.html",
+      "vo": "es"
     },
     {
       "rubrique": "defense",
-      "titre": "Comment les F-35 ont frappé La Havane",
-      "resume": "Quatre F-35A ont largué des bombes de petite taille sur un site du port, sans tir de riposte selon le Pentagone. Des élus démocrates et quelques républicains contestent l'opération : aucune preuve publique d'une menace imminente n'a été montrée, et les chefs démocrates disent que le Congrès n'a pas été consulté.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "À Paris, des étudiants inventent la défense de demain",
-      "resume": "En novembre, environ 185 personnes ont passé un week-end à créer des outils militaires, comme un réseau de micros qui repère les drones. Ces concours servent aussi à recruter : 58 % des jeunes Européens interrogés trouvent ce secteur attirant, mais peu savent comment y entrer.",
+      "titre": "Le Bangladesh achète des avions de chasse chinois",
+      "resume": "Dhaka a signé pour des J-10CE, alors qu'il avait envisagé l'Eurofighter européen ; la presse locale parle de 20 appareils pour 2,3 milliards de dollars. L'Inde aura donc des chasseurs chinois modernes chez deux de ses voisins, le Pakistan et le Bangladesh.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Les drones cubains étaient-ils vraiment dangereux ?",
+      "resume": "Les experts sont divisés : certains y voient de vieux appareils du commerce, faciles à brouiller ; le patron d'Anduril, un fabricant d'armes américain, pense qu'ils pouvaient atteindre les États-Unis. C'est le cœur du débat sur la légalité de la frappe.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "La Croatie complète ses missiles français",
+      "resume": "Elle commande à MBDA deux simulateurs, pour environ 4 millions d'euros, afin d'entraîner ses soldats au missile antiaérien Mistral 3. L'achat passe par SAFE, le système de prêts européens créé pour aider les pays à s'armer.",
+      "source": "Forces Operations Blog",
+      "url": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Manchester City bloqué à Everton (0-0)",
+      "resume": "City n'a gagné que trois de ses onze derniers matchs de championnat et reste à trois points d'Arsenal, le leader. Les autres matchs : Leeds écrase Hull 5-0 et entre dans le top 4, Tottenham et Brighton font 1-1.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Premier League : les affiches de ce soir",
-      "resume": "Tottenham reçoit Brighton et Hull reçoit Leeds à 20 h 30, puis Everton affronte Manchester City à 21 h 15 (heure de Paris). City veut se rapprocher d'Arsenal ; Everton n'a plus gagné en championnat depuis le 6 novembre et son entraîneur David Moyes est sous pression.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Real Madrid : Courtois ne pense pas à la retraite",
-      "resume": "Le gardien belge a récemment prolongé son contrat d'un an et se voit encore jouer « trois ou quatre ans ». Côté transferts, le prêt du jeune Thiago Pitarch à Racing serait proche, mais rien n'est encore signé.",
-      "source": "World Soccer Talk",
-      "url": "https://worldsoccertalk.com/news/real-madrid-news-and-rumors-today-december-28-2026/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Fléchettes : Beau Greaves entre dans l'histoire",
-      "resume": "À 22 ans, l'Anglaise devient la première femme à atteindre le quatrième tour du championnat du monde, après une victoire 4-2 contre Jack Drayton. Hommes et femmes jouent dans le même tournoi ; elle affrontera Rob Cross, ancien champion du monde.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+      "titre": "Fléchettes : la belle aventure de Beau Greaves s'arrête",
+      "resume": "La première femme à atteindre le quatrième tour du championnat du monde a perdu 4-2 contre l'ancien champion Rob Cross. Autre surprise du jour : le triple champion Michael van Gerwen est éliminé lui aussi.",
+      "source": "KSAT (AP)",
+      "url": "https://www.ksat.com/sports/2026/12/29/beau-greaves-historic-run-at-world-darts-championship-ends-when-she-loses-to-former-champion/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Frank Ocean sort sa première chanson depuis 2020",
-      "resume": "Il a publié sur Instagram un morceau de Noël de près de six minutes, sans titre, avec l'actrice Taylor Russell. La chanson n'est pas sur Spotify ni Apple Music, et rien ne dit qu'un album va suivre, dix ans après « Blonde ».",
+      "titre": "Lil Wayne aura son étoile à Hollywood",
+      "resume": "Le rappeur de La Nouvelle-Orléans recevra le 14 janvier la première étoile de 2027 sur le Walk of Fame. Il rejoint Snoop Dogg, Ice Cube, Queen Latifah et 50 Cent.",
       "source": "XXL",
-      "url": "https://www.xxlmag.com/frank-ocean-new-song-taylor-russell/",
+      "url": "https://www.xxlmag.com/lil-wayne-walk-of-fame-first-star-2027/",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Gazo et Freeze Corleone sortent « CODE NOIR »",
-      "resume": "Cet album commun est la grosse sortie française de la semaine. Côté américain, la sélection retient The Alchemist, MIKE et Benny the Butcher.",
-      "source": "The Backpackerz",
-      "url": "https://www.thebackpackerz.com/mike-the-alchemist-skuna-x-thahomey-les-sorties-rap-de-la-semaine/"
+      "titre": "Super Bowl : 18,47 $ de l'heure pour jouer avec Jay-Z",
+      "resume": "Une société de production recrute des figurants pour son spectacle de la mi-temps, le 14 février. Voyage et logement sont à leur charge, et ils n'auront pas de billet pour le match.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/jay-z-2027-super-bowl-halftime-show-18-47-pay/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Bilbao : un festival de salle en salle jusqu'à fin février",
+      "resume": "La troisième édition du Negufest propose une vingtaine de concerts à Bilbao et Getxo, avec Fito & Fitipaldis, Los Enemigos ou Izaro. Le principe : plusieurs petites et grandes salles plutôt qu'un seul grand site.",
+      "source": "Mondo Sonoro",
+      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/tercera-edicion-negufest/",
+      "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
       "rubrique": "defense",
-      "source": "Rédigé d'après Breaking Defense et Business Standard",
-      "titre": "US jets strike Havana, and Washington argues about why",
-      "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
+      "source": "Rédigé d'après Defense News",
+      "titre": "Bangladesh picks Chinese jets, and India takes note",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
       "texte": [
-        "In the early hours of Monday, four American F-35 fighter jets dropped guided bombs on a shipyard in the port of Havana. According to the Pentagon, the site was part of a Cuban programme to build unmanned weapons. The Cuban authorities reported a brief fire and one person injured.",
-        "President Donald Trump called the operation a success and described it as a first phase. He claimed that Cuba had drones, missiles and torpedoes that could threaten the United States. However, he acknowledged that Havana had never said it was planning an attack, and no evidence has been made public.",
-        "Cuba firmly denies the accusations. President Miguel Díaz-Canel said his country had no offensive weapons, and that it would not negotiate under pressure. The government has ordered American diplomats to leave and is cutting its remaining ties with Washington.",
-        "The strike has also caused a political row at home. Leading Democrats say Congress was not consulted, while the White House insists that lawmakers were told. A few Republicans are uneasy too: one of them said there was no imminent threat, and another refused to give the president a blank cheque.",
-        "Abroad, the UN Secretary-General said the attack broke international law. China, Brazil and France condemned it, and the European Union called for restraint. Argentina's president, on the other hand, welcomed the move.",
-        "For companies, the consequences are already visible. Several airlines have suspended flights or changed their routes across the Caribbean. The UN Security Council is due to meet today, but the United States can veto any resolution. What happens next will depend mainly on two questions: whether Cuba retaliates, and whether Washington really intends to go further."
+        "Bangladesh has signed a deal to buy Chinese fighter jets, in a decision that could shift the balance of power in South Asia. The contract for the J-10CE, a single-engine aircraft built in Chengdu, was reportedly signed on 24 December.",
+        "The government has not said how many planes it has ordered or how much they will cost. Local media, quoting official documents, mention 20 aircraft for around 2.3 billion dollars. That figure is said to include training, spare parts and new infrastructure, but it has not been confirmed.",
+        "The need for new equipment is not in doubt. The country's air force still relies on ageing Chinese F-7s and Russian MiG-29s. A year ago, Dhaka seemed to be leaning towards Europe: it had signed a letter of intent with the Italian company Leonardo for the Eurofighter Typhoon. What will become of that letter remains unclear.",
+        "So why choose China? One reason may be reputation. During a four-day conflict in May 2025, Pakistan claimed that its J-10s had shot down Indian fighters. India disputes this, but the story caught the attention of potential buyers. Uzbekistan has since become a customer, and several other countries have reportedly shown interest.",
+        "Politics matters too. Former prime minister Sheikh Hasina was close to New Delhi. The current government, led by Tarique Rahman, is seeking warmer relations with Pakistan. As a result, India will soon have neighbours flying modern Chinese jets on both sides of its territory.",
+        "The deal also carries a lesson for exporters. A letter of intent is not a sale. Until the final contract is signed, a competitor can always step in with a better price, faster delivery or simply better political timing."
       ],
       "vocab": [
         {
-          "mot": "a shipyard",
-          "trad": "un chantier naval"
+          "mot": "the balance of power",
+          "trad": "l'équilibre des forces"
         },
         {
-          "mot": "unmanned",
-          "trad": "sans pilote, sans équipage"
+          "mot": "reportedly",
+          "trad": "selon certaines informations, paraît-il"
         },
         {
-          "mot": "to acknowledge",
-          "trad": "reconnaître, admettre"
+          "mot": "spare parts",
+          "trad": "les pièces détachées"
         },
         {
-          "mot": "a row",
-          "trad": "une dispute, une polémique (se prononce comme « now »)"
+          "mot": "ageing",
+          "trad": "vieillissant"
         },
         {
-          "mot": "lawmakers",
-          "trad": "les parlementaires, les élus"
+          "mot": "to lean towards",
+          "trad": "pencher pour"
         },
         {
-          "mot": "uneasy",
-          "trad": "mal à l'aise, inquiet"
+          "mot": "a letter of intent",
+          "trad": "une lettre d'intention"
         },
         {
-          "mot": "a blank cheque",
-          "trad": "un chèque en blanc, carte blanche"
+          "mot": "to shoot down",
+          "trad": "abattre (un avion)"
         },
         {
-          "mot": "to retaliate",
-          "trad": "riposter"
+          "mot": "to step in",
+          "trad": "intervenir, s'interposer"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "sport",
-      "source": "Rédigé d'après Sky Sports",
-      "titre": "Beau Greaves, the player rewriting the record books",
-      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+      "rubrique": "rap",
+      "source": "Rédigé d'après XXL",
+      "titre": "Wanted: people to stand near Jay-Z for $18.47 an hour",
+      "url": "https://www.xxlmag.com/jay-z-2027-super-bowl-halftime-show-18-47-pay/",
       "texte": [
-        "No woman had ever reached the fourth round of the World Darts Championship. On Sunday evening, in front of a noisy crowd at Alexandra Palace in London, Beau Greaves changed that. The 22-year-old beat Jack Drayton by four sets to two and described the experience as mind-blowing.",
-        "It was far from easy. Greaves lost the second set in spite of a brilliant finish, and soon found herself 2-1 down. Many players would have panicked. Instead, she raised her game, levelled the match and won six of the last seven legs. Her average of almost 99 points per visit would worry any opponent.",
-        "Darts is unusual because men and women can compete in the same tournament. Until now, the best performance by a woman had come from Fallon Sherrock, who reached the third round in the 2020 edition. Greaves had already knocked out James Wade and Gabriel Clemens on her way to matching that record. Now she has broken it.",
-        "The victory did not come out of nowhere. Earlier this year, she became the first woman to win a ranking title on the professional circuit, as well as the first to hit a perfect nine-dart leg on its main tour.",
-        "Her next opponent will be Rob Cross, a former world champion. If she gets past him, she could meet Luke Littler, the defending champion, in the quarter-finals. Littler has already said that he would love to play that match.",
-        "Whatever happens next, sponsors and broadcasters will be paying attention. A new star can bring a new audience to a sport, and Greaves insists that she still has plenty to prove."
+        "Sharing a stage with Jay-Z sounds like a dream job. The pay, however, is rather down to earth: 18.47 dollars an hour. That is what a production company is offering the people who will appear on the field during the Super Bowl halftime show.",
+        "The rapper is due to headline the event on 14 February 2027 at SoFi Stadium in Inglewood, California. According to the job advert, the company is hiring \"field cast members\", in other words extras who will move and stand in formation around the star.",
+        "You do not need to be a dancer to apply. Candidates must be over 18, at least five feet nine inches tall, or about 1.75 metres, and able to carry up to ten pounds for long periods. People with experience in marching bands are especially welcome, since they are used to learning complicated formations.",
+        "The commitment is serious. There are nine days of rehearsals between 31 January and 11 February, and missing one is not an option. Travel and accommodation are at the workers' own expense. There is also some disappointing news for football fans: the job does not come with a ticket to the game.",
+        "Is it a fair deal? Some will argue that the experience is priceless and will look impressive on a CV. Others will point out that the Super Bowl is one of the most profitable events in the world, and that exposure does not pay the rent.",
+        "As for the show itself, very little has been revealed. Rumours suggest that Beyoncé could make a guest appearance, which would be her third at a halftime show. For the moment, nobody has confirmed it."
       ],
       "vocab": [
         {
-          "mot": "mind-blowing",
-          "trad": "hallucinant, époustouflant"
+          "mot": "down to earth",
+          "trad": "terre à terre, modeste"
         },
         {
-          "mot": "to be 2-1 down",
-          "trad": "être mené 2 à 1"
+          "mot": "to headline",
+          "trad": "être en tête d'affiche"
         },
         {
-          "mot": "to raise one's game",
-          "trad": "élever son niveau de jeu"
+          "mot": "an extra",
+          "trad": "un figurant"
         },
         {
-          "mot": "to level the match",
-          "trad": "égaliser"
+          "mot": "a marching band",
+          "trad": "une fanfare"
         },
         {
-          "mot": "to knock out",
-          "trad": "éliminer"
+          "mot": "a rehearsal",
+          "trad": "une répétition (spectacle)"
         },
         {
-          "mot": "out of nowhere",
-          "trad": "de nulle part, par surprise"
+          "mot": "at one's own expense",
+          "trad": "à ses propres frais"
         },
         {
-          "mot": "the defending champion",
-          "trad": "le tenant du titre"
+          "mot": "priceless",
+          "trad": "inestimable"
         },
         {
-          "mot": "a broadcaster",
-          "trad": "une chaîne, un diffuseur"
+          "mot": "exposure",
+          "trad": "la visibilité"
         }
       ]
     },
@@ -249,48 +250,48 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Las empresas españolas se alejan de Cuba",
-      "url": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
+      "titre": "Seat fabrica más que nunca, pero el convenio no arranca",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/volkswagen-bloquea-convenio-colectivo-seat-pese-record-produccion_1_13763787.html",
       "texte": [
-        "El ataque de Estados Unidos contra La Habana llega cuando muchas empresas españolas ya habían hecho las maletas. Durante décadas, España fue uno de los socios más fieles de la isla, sobre todo en el turismo. Hoy, su inversión neta es prácticamente nula.",
-        "El caso más simbólico es el de Meliá. La cadena hotelera anunció en junio su salida tras más de treinta años en el país, donde gestionaba más de una treintena de hoteles. Alegó dificultades operativas, legales y financieras. Barceló e Iberostar siguieron el mismo camino, e Iberia suspendió sus vuelos a finales de agosto, al menos hasta mediados de 2027.",
-        "Detrás de este repliegue hay varias causas. Por un lado, Washington ha endurecido el embargo y amenaza con sanciones a quienes hagan negocios con la isla. Por otro, la falta de combustible provoca apagones y ahuyenta a los viajeros: entre enero y noviembre llegaron unos 537.000 turistas, un 67 % menos que el año anterior.",
-        "Las consecuencias se notan también en el comercio. En los diez primeros meses del año, las exportaciones españolas a Cuba cayeron casi un 40 %, hasta los 354 millones de euros. Además, unas 150 empresas reclaman cerca de 255 millones por facturas impagadas.",
-        "No todos se han marchado. Air Europa mantiene la ruta entre Madrid y La Habana, aunque canceló los vuelos del lunes y del martes por motivos de seguridad. El Banco Sabadell conserva una pequeña oficina, pero asegura que su exposición es muy limitada.",
-        "El caso cubano deja una lección clara para cualquier exportador: antes de entrar en un mercado, no basta con estudiar a los clientes. También hay que medir el riesgo político y asegurarse de poder cobrar."
+        "En la fábrica de Seat en Martorell, cerca de Barcelona, las cifras invitan al optimismo. La planta prevé producir unos 530.000 vehículos en 2027, más de un 10 % por encima de este año. Si lo consigue, superará el récord del año 2000.",
+        "El motor de este crecimiento son dos modelos eléctricos, el Cupra Raval y el Volkswagen ID. Polo, que ya suman más de 100.000 pedidos. Sin embargo, el ambiente entre los trabajadores no es de celebración. El convenio colectivo vence el 31 de diciembre y la negociación del siguiente ni siquiera ha empezado.",
+        "La causa está en Alemania. Volkswagen, la empresa matriz, atraviesa una crisis profunda y quiere congelar los salarios durante dos años. Los sindicatos españoles temen que esa medida se extienda a las filiales. Para el presidente del comité de empresa, Matías Carnero, hoy no se dan las condiciones para negociar.",
+        "Los representantes de la plantilla no piden solo dinero. Reclaman también una segunda plataforma eléctrica que permita fabricar coches más grandes y asegure trabajo a largo plazo. La dirección responde que el futuro industrial está garantizado y que no se perderá ningún empleo.",
+        "Las cuentas, eso sí, explican parte de la prudencia. Entre enero y septiembre, Seat ganó unos seis millones de euros, un 62,5 % menos que un año antes. Los coches eléctricos dejan menos margen y la competencia china aprieta.",
+        "Lo más probable es que el convenio actual se prorrogue mientras se aclara la situación. El caso demuestra que vender mucho no siempre significa ganar mucho, y que las decisiones que afectan a una fábrica se toman a menudo muy lejos de ella."
       ],
       "vocab": [
         {
-          "mot": "hacer las maletas",
-          "trad": "faire ses valises"
+          "mot": "el convenio colectivo",
+          "trad": "la convention collective"
         },
         {
-          "mot": "alegar",
-          "trad": "invoquer, avancer comme raison"
+          "mot": "vencer",
+          "trad": "expirer, arriver à échéance"
         },
         {
-          "mot": "el repliegue",
-          "trad": "le repli, le retrait"
+          "mot": "la empresa matriz",
+          "trad": "la maison mère"
         },
         {
-          "mot": "endurecer",
-          "trad": "durcir"
+          "mot": "congelar los salarios",
+          "trad": "geler les salaires"
         },
         {
-          "mot": "ahuyentar",
-          "trad": "faire fuir"
+          "mot": "la filial",
+          "trad": "la filiale"
         },
         {
-          "mot": "el apagón",
-          "trad": "la coupure de courant"
+          "mot": "la plantilla",
+          "trad": "le personnel, les effectifs"
         },
         {
-          "mot": "una factura impagada",
-          "trad": "une facture impayée"
+          "mot": "apretar",
+          "trad": "serrer ; ici : mettre la pression"
         },
         {
-          "mot": "no basta con",
-          "trad": "il ne suffit pas de"
+          "mot": "prorrogar",
+          "trad": "prolonger, reconduire"
         }
       ]
     }

@@ -1,286 +1,280 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "en": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Expédier et passer la douane : shipment, customs, bill of lading, FOB ou CIF ?",
+      "type": "Orthographe et prononciation",
+      "titre": "Les lettres muettes : receipt, debt, foreign, Wednesday…",
       "explication": [
-        "Pour vendre à l'étranger, il faut savoir raconter le trajet d'une marchandise. **The goods** (toujours au pluriel : « the goods **are** ready ») quittent **the warehouse** (l'entrepôt), sont **loaded** (chargées) sur un camion ou un bateau, **clear customs** (passent la douane), puis sont **delivered** (livrées) au client.",
-        "**Les documents** : **the bill of lading** (le connaissement, qui prouve que la marchandise est à bord du bateau), **the packing list** (la liste de colisage), **the commercial invoice** (la facture commerciale) et **the delivery note** (le bon de livraison).",
-        "**Les Incoterms** sont des règles internationales qui disent qui paie le transport et qui supporte le risque. **FOB** (Free On Board) : le vendeur livre à bord du bateau, puis l'acheteur paie le transport maritime. **CIF** (Cost, Insurance and Freight) : le vendeur paie le transport et l'assurance jusqu'au port d'arrivée. Attention, même en CIF, **le risque passe à l'acheteur dès que la marchandise est à bord**, au port de départ.",
-        "**Les pièges** : « la douane » se dit **customs**, avec un s (« a custom » est une coutume). Une expédition de marchandises est **a shipment**, pas « an expedition ». Et un magasin est **a shop** ou **a store** : « a warehouse » est un entrepôt."
+        "En anglais, beaucoup de lettres s'écrivent mais **ne se prononcent pas**. Un francophone a tendance à tout lire, et le mot devient difficile à comprendre. La règle d'or : apprends le son d'un mot nouveau en même temps que son orthographe.",
+        "**Au début ou à la fin du mot** : le **k** devant n (**k**now, **k**nowledge), le **w** devant r (**w**rite, **w**rong), le **b** après m (clim**b**, plum**b**er) et le **g** devant n en fin de mot (si**g**n, forei**g**n, campai**g**n, resi**g**n). Attention : dans **signature**, le g s'entend.",
+        "**Au milieu du mot** : le **b** de de**b**t (« dette ») et dou**b**t (« daoute »), le **p** de recei**p**t (« ri-siite »), le **s** de i**s**land (« aï-lend »), le **t** de lis**t**en, le **l** de shou**l**d, cou**l**d, wou**l**d, ha**l**f et ta**l**k. **Wednesday** se dit « wènz-dèï » et **business** « biz-ness ».",
+        "**Le h** se prononce presque toujours : **h**ouse, **h**otel, **h**elp. Il est muet dans une petite liste à connaître : **hour, honest, honour, heir**. C'est le son qui décide de l'article : **an** hour, **an** honest answer, mais **a** house, **a** hotel."
       ],
       "exemples": [
         {
-          "vo": "The goods cleared customs this morning.",
-          "fr": "La marchandise a passé la douane ce matin."
+          "vo": "Could you sign the receipt, please?",
+          "fr": "Pourriez-vous signer le reçu, s'il vous plaît ?"
         },
         {
-          "vo": "The shipment is due to leave Le Havre on Friday.",
-          "fr": "L'expédition doit quitter Le Havre vendredi."
+          "vo": "The meeting on Wednesday lasts half an hour.",
+          "fr": "La réunion de mercredi dure une demi-heure."
         },
         {
-          "vo": "Who pays the customs duties, you or us?",
-          "fr": "Qui paie les droits de douane, vous ou nous ?"
+          "vo": "We should talk to our foreign partners.",
+          "fr": "Nous devrions parler à nos partenaires étrangers."
         },
         {
-          "vo": "Our prices are quoted FOB Le Havre.",
-          "fr": "Nos prix s'entendent FOB Le Havre."
+          "vo": "I have no doubt they will pay the debt.",
+          "fr": "Je suis certain qu'ils paieront la dette."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Dans un contrat FOB, qui paie le transport maritime ?",
+          "question": "Quelle lettre est muette dans « receipt » ?",
           "choix": [
-            "Le vendeur",
-            "L'acheteur",
-            "La douane"
+            "Le c",
+            "Le p",
+            "Le t"
           ],
           "reponse": 1,
-          "explication": "FOB : le vendeur livre à bord du bateau, puis l'acheteur paie le transport maritime."
+          "explication": "On dit « ri-siite » : le p ne s'entend jamais."
         },
         {
           "type": "trou",
-          "phrase": "The goods have been stuck in ___ (douane) for three days.",
+          "phrase": "The meeting will last ___ (article : a ou an ?) hour.",
           "reponse": [
-            "customs"
+            "an"
           ],
-          "explication": "La douane = customs, toujours avec un s."
+          "explication": "Le h de hour est muet : le mot commence par un son voyelle, donc an."
         },
         {
           "type": "qcm",
-          "question": "« L'expédition est arrivée hier. » →",
+          "question": "Dans quel mot le g se prononce-t-il ?",
           "choix": [
-            "The expedition arrived yesterday.",
-            "The shipping note arrived yesterday.",
-            "The shipment arrived yesterday."
+            "sign",
+            "foreign",
+            "signature"
           ],
           "reponse": 2,
-          "explication": "Une expédition de marchandises = a shipment. « An expedition » est un voyage d'exploration."
-        },
-        {
-          "type": "trou",
-          "phrase": "The goods ___ (be, présent) ready to be loaded.",
-          "reponse": [
-            "are"
-          ],
-          "explication": "« Goods » est toujours pluriel : the goods are."
+          "explication": "Sign et foreign ont un g muet, mais il réapparaît dans signature."
         },
         {
           "type": "qcm",
-          "question": "Quel document prouve que la marchandise est à bord du bateau ?",
+          "question": "Quel mot rime avec « bet » ?",
           "choix": [
-            "The bill of lading",
-            "The delivery note",
-            "The packing list"
+            "debt",
+            "doubt",
+            "climb"
           ],
           "reponse": 0,
-          "explication": "The bill of lading (le connaissement) est le document clé du transport maritime."
+          "explication": "Debt se dit « dette », sans b. Doubt rime avec out, et climb avec time."
+        },
+        {
+          "type": "trou",
+          "phrase": "Our next meeting is on ___ (mercredi).",
+          "reponse": [
+            "Wednesday"
+          ],
+          "explication": "On l'écrit Wed-nes-day, avec une majuscule, mais on dit « wènz-dèï »."
         },
         {
           "type": "ordre",
-          "fr": "La marchandise passera la douane demain matin",
+          "fr": "Nous devrions écouter nos clients étrangers",
           "mots": [
-            "customs",
-            "tomorrow",
-            "The",
-            "clear",
-            "goods",
-            "morning",
-            "will"
+            "to",
+            "foreign",
+            "We",
+            "listen",
+            "our",
+            "should",
+            "customers"
           ],
-          "reponse": "The goods will clear customs tomorrow morning"
+          "reponse": "We should listen to our foreign customers"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a bill of lading",
-        "trad": "un connaissement (transport maritime)",
-        "exemple": "Please send us a copy of the bill of lading."
+        "mot": "a campaign",
+        "trad": "une campagne (publicité, élection)",
+        "exemple": "The advertising campaign starts on Wednesday."
       },
       {
-        "mot": "to clear customs",
-        "trad": "passer la douane, être dédouané",
-        "exemple": "The parcel cleared customs in two hours."
+        "mot": "to resign",
+        "trad": "démissionner",
+        "exemple": "The export manager resigned after half a year."
       },
       {
-        "mot": "customs duties",
-        "trad": "les droits de douane",
-        "exemple": "Customs duties can make a product much more expensive."
+        "mot": "a subsidiary",
+        "trad": "une filiale",
+        "exemple": "Seat is a subsidiary of the Volkswagen group."
       },
       {
-        "mot": "a warehouse",
-        "trad": "un entrepôt",
-        "exemple": "The goods are stored in a warehouse near the port."
+        "mot": "a wage freeze",
+        "trad": "un gel des salaires",
+        "exemple": "The company announced a two-year wage freeze."
       },
       {
-        "mot": "a delivery note",
-        "trad": "un bon de livraison",
-        "exemple": "Please sign the delivery note when the goods arrive."
+        "mot": "a trade union",
+        "trad": "un syndicat",
+        "exemple": "The trade union rejected the offer."
       }
     ],
     "oral": {
       "repeter": [
-        "The goods are ready to be loaded.",
-        "The shipment cleared customs this morning.",
-        "Who pays the customs duties?"
+        "Could you sign the receipt, please?",
+        "We should listen to our foreign customers.",
+        "The campaign starts in half an hour."
       ],
-      "question": "A British client has ordered 500 bottles of cider from your company in Brittany. Explain step by step how the goods will travel from your warehouse to London.",
-      "aide": "Parle 45 secondes et suis le trajet : « First, the goods leave… Then they are loaded… After that, they clear customs… Finally, they are delivered… ». Prononce « warehouse » comme « wère-haouse » et fais bien entendre le s final de « goods » et « customs ». Une phrase courte par étape suffit."
+      "question": "Your company wants to freeze wages for one year, even though sales are rising. Do you think it is fair? Explain your point of view.",
+      "aide": "Parle 45 secondes : ton avis (« I think it is… because… »), l'avis de l'entreprise (« The company could say that… ») et une solution (« Instead, they should… »). Surveille les lettres muettes : le l de should et could, le g de foreign et campaign. Et fais bien entendre le h de « however » et « help »."
     },
     "ecrit": {
-      "sujet": "Tu es en stage au service export d'une entreprise bretonne. Écris un e-mail en anglais (80 à 100 mots) à un client britannique : la commande est partie, tu expliques où elle se trouve, quels documents tu joins et quand elle sera livrée.",
+      "sujet": "Tu es en stage dans une entreprise française qui a une filiale à Dublin. Écris un e-mail en anglais (80 à 100 mots) à une collègue irlandaise : tu lui présentes la nouvelle campagne publicitaire pour les clients étrangers, tu donnes la date de lancement et tu lui demandes son avis.",
       "mots_imposes": [
-        "shipment",
-        "customs",
-        "bill of lading"
+        "campaign",
+        "foreign",
+        "subsidiary"
       ],
-      "conseils": "Structure : Dear Mr… / I am pleased to inform you that your shipment left our warehouse on… / It is now going through customs and should be delivered by… / Please find attached the bill of lading and… / Could you please sign the delivery note when… ? / Kind regards. Relis-toi : « the goods are », jamais « the goods is »."
+      "conseils": "Structure : Hi Aoife, / I hope you are well. / I am writing about our new campaign, which will start on Wednesday… / It is aimed at foreign customers, so your subsidiary… / Could you tell me what you think about… ? / Best regards. Vérifie l'orthographe : foreign (e-i), campaign (a-i), Wednesday avec son d."
     }
   },
   "es": {
     "lecon": {
-      "type": "Vocabulaire thématique",
-      "titre": "Enviar mercancía y pasar la aduana : el almacén, el arancel, el albarán…",
+      "type": "Orthographe et prononciation",
+      "titre": "Suenan igual, se escriben distinto : haber / a ver, hecho / echo, tuvo / tubo",
       "explication": [
-        "Tu connais déjà bien l'espagnol courant ; ici, on vise le vocabulaire exact d'un service export. **La mercancía** sort de **el almacén** (l'entrepôt), on la **carga** (charge) dans **un contenedor**, elle passe **el despacho de aduanas** (le dédouanement), puis on l'**entrega** (livre) au client.",
-        "**Les documents** : **el conocimiento de embarque** (le connaissement), **la lista de contenido** ou **packing list** (la liste de colisage), **la factura comercial** et **el albarán** (le bon de livraison). Ce dernier mot vient de l'arabe et n'a rien de transparent : il faut l'apprendre. En Amérique latine, on dit plutôt **la nota de entrega** ou **la remisión**, selon le pays.",
-        "**L'argent à la frontière** : **el arancel** est le droit de douane, à ne pas confondre avec **el impuesto** (l'impôt, la taxe en général). On dit « **subir los aranceles** » et « **un producto libre de aranceles** ». Pour les Incoterms, on garde les sigles anglais : « **el precio es FOB Valencia** ».",
-        "**Pièges** : **el almacén** n'est pas le magasin (**la tienda**), sauf dans « **los grandes almacenes** » (les grands magasins). « Livrer » se dit **entregar**, car **librar** signifie autre chose. Enfin, **la entrega** est la livraison et **el envío**, l'expédition : « **el envío** salió el lunes, **la entrega** será el jueves »."
+        "En espagnol, le **h** est toujours muet et **b** et **v** se prononcent exactement pareil. Pour beaucoup d'hispanophones, **ll** et **y** ont aussi le même son. Résultat : des mots identiques à l'oreille, mais pas à l'écrit. Même les natifs se trompent, donc bien les écrire te fera remarquer.",
+        "**Haber ou a ver ?** **Haber** est le verbe : « va a **haber** una reunión », « debe **haber** un error ». **A ver** veut dire « voyons » ou « pour voir » : « **a ver** si contestan hoy ». Astuce : si tu peux dire « veamos », c'est **a ver**.",
+        "**Hecho ou echo ?** **Hecho** vient de **hacer** : « hemos **hecho** un pedido », « es un **hecho** » (un fait). **Echo** vient de **echar** (jeter, mettre) : « **echo** de menos Sevilla ». De même, **tuvo** (de tener) n'est pas **tubo** (un tube), et **vaya** (de ir) n'est pas **valla** (une clôture, un panneau publicitaire).",
+        "**Ha ou a ?** Devant un participe, c'est l'auxiliaire, donc **ha** : « **ha** llegado el paquete ». Devant un infinitif ou un nom, c'est la préposition **a** : « va **a** llegar ». Enfin, **hay** (il y a), **ahí** (là) et **ay** (aïe) : seul **ahí** porte l'accent à l'oral sur le i."
       ],
       "exemples": [
         {
-          "vo": "La mercancía está retenida en la aduana.",
-          "fr": "La marchandise est bloquée à la douane."
+          "vo": "Va a haber cambios en la filial.",
+          "fr": "Il va y avoir des changements dans la filiale."
         },
         {
-          "vo": "El envío salió ayer del almacén de Zaragoza.",
-          "fr": "L'expédition est partie hier de l'entrepôt de Saragosse."
+          "vo": "A ver si el cliente contesta hoy.",
+          "fr": "On va voir si le client répond aujourd'hui."
         },
         {
-          "vo": "¿Quién paga los aranceles, ustedes o nosotros?",
-          "fr": "Qui paie les droits de douane, vous ou nous ?"
+          "vo": "Ya hemos hecho el pedido.",
+          "fr": "Nous avons déjà passé la commande."
         },
         {
-          "vo": "Firme el albarán al recibir el pedido, por favor.",
-          "fr": "Signez le bon de livraison à la réception de la commande, s'il vous plaît."
+          "vo": "La empresa tuvo que cerrar en agosto.",
+          "fr": "L'entreprise a dû fermer en août."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Nous vous livrerons la commande jeudi. » →",
+          "question": "Quelle phrase est bien écrite ?",
           "choix": [
-            "Le libraremos el pedido el jueves.",
-            "Le entregaremos el pedido el jueves.",
-            "Le enviaremos el albarán el jueves."
+            "Va a ver una huelga el lunes en la fábrica, según el sindicato.",
+            "Va a haber una huelga el lunes en la fábrica, según el sindicato.",
+            "Va haber una huelga el lunes en la fábrica, según el sindicato."
           ],
           "reponse": 1,
-          "explication": "Livrer = entregar. « Librar » a d'autres sens, comme libérer ou délivrer."
+          "explication": "« Il va y avoir » = va a haber : ir + a + le verbe haber."
         },
         {
           "type": "trou",
-          "phrase": "El transportista necesita que firmemos el ___ (bon de livraison).",
+          "phrase": "Hemos ___ (hacer, participio) todo lo posible.",
           "reponse": [
-            "albarán"
+            "hecho"
           ],
-          "explication": "El albarán = le bon de livraison (la nota de entrega dans plusieurs pays d'Amérique latine)."
-        },
-        {
-          "type": "qcm",
-          "question": "« La UE sube los aranceles a los coches chinos » veut dire que l'UE augmente…",
-          "choix": [
-            "les droits de douane.",
-            "les prix de vente.",
-            "l'impôt sur les sociétés."
-          ],
-          "reponse": 0,
-          "explication": "El arancel = le droit de douane, appliqué aux produits importés."
+          "explication": "Le participe de hacer prend un h : hecho. « Echo » vient de echar."
         },
         {
           "type": "trou",
-          "phrase": "La mercancía sigue retenida en la ___ (douane).",
+          "phrase": "___ (Voyons, deux mots) si nos confirman la fecha.",
           "reponse": [
-            "aduana"
+            "A ver"
           ],
-          "explication": "La aduana = la douane. Le dédouanement = el despacho de aduanas."
+          "explication": "On peut le remplacer par « veamos » : c'est donc a ver, en deux mots."
         },
         {
           "type": "qcm",
-          "question": "Dans quelle phrase « almacén » ou « almacenes » désigne-t-il un lieu où les particuliers font leurs achats ?",
+          "question": "« La filial ___ pérdidas el año pasado. »",
           "choix": [
-            "El almacén está junto al puerto.",
-            "Alquilamos un almacén de dos mil metros.",
-            "Compró el abrigo en unos grandes almacenes."
+            "tubo",
+            "tuvo",
+            "tubó"
           ],
-          "reponse": 2,
-          "explication": "« Los grandes almacenes » = le grand magasin. Dans les autres phrases, c'est un entrepôt."
+          "reponse": 1,
+          "explication": "Tuvo, de tener, s'écrit avec v. Un tubo est un tube."
+        },
+        {
+          "type": "trou",
+          "phrase": "El director todavía no ___ (haber, présent) llegado.",
+          "reponse": [
+            "ha"
+          ],
+          "explication": "Devant un participe (llegado), c'est l'auxiliaire haber : ha, avec h."
         },
         {
           "type": "ordre",
-          "fr": "L'expédition est partie de l'entrepôt avec deux jours de retard",
+          "fr": "Il doit y avoir une erreur sur la facture",
           "mots": [
-            "retraso",
-            "del",
-            "El",
-            "dos",
-            "salió",
-            "con",
-            "de",
-            "envío",
-            "almacén",
-            "días"
+            "un",
+            "factura",
+            "haber",
+            "en",
+            "Debe",
+            "la",
+            "error"
           ],
-          "reponse": "El envío salió del almacén con dos días de retraso"
+          "reponse": "Debe haber un error en la factura"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el conocimiento de embarque",
-        "trad": "le connaissement (transport maritime)",
-        "exemple": "Sin el conocimiento de embarque no podemos retirar la mercancía."
+        "mot": "la filial",
+        "trad": "la filiale",
+        "exemple": "La filial española ha hecho un gran año."
       },
       {
-        "mot": "el arancel",
-        "trad": "le droit de douane",
-        "exemple": "El nuevo arancel encarece el producto un diez por ciento."
+        "mot": "el convenio colectivo",
+        "trad": "la convention collective",
+        "exemple": "El convenio colectivo vence el 31 de diciembre."
       },
       {
-        "mot": "el despacho de aduanas",
-        "trad": "le dédouanement",
-        "exemple": "El despacho de aduanas tardó menos de un día."
+        "mot": "la congelación salarial",
+        "trad": "le gel des salaires",
+        "exemple": "Los trabajadores rechazan la congelación salarial."
       },
       {
-        "mot": "el almacén",
-        "trad": "l'entrepôt",
-        "exemple": "Guardamos las existencias en un almacén de las afueras."
+        "mot": "el sindicato",
+        "trad": "le syndicat",
+        "exemple": "El sindicato tuvo una reunión con la dirección."
       },
       {
-        "mot": "el albarán",
-        "trad": "le bon de livraison",
-        "exemple": "Compruebe que el albarán coincide con el pedido."
+        "mot": "dimitir",
+        "trad": "démissionner",
+        "exemple": "El director financiero ha dimitido esta mañana."
       }
     ],
     "oral": {
       "repeter": [
-        "La mercancía ya ha pasado la aduana.",
-        "El envío salió ayer del almacén.",
-        "Por favor, firme el albarán."
+        "Va a haber una reunión con el sindicato.",
+        "A ver si firman el convenio colectivo.",
+        "La filial tuvo un buen año."
       ],
-      "question": "Un cliente mexicano le llama: su pedido lleva cinco días parado en la aduana. Explíquele qué ocurre, qué documento falta y qué va a hacer usted.",
-      "aide": "Parle une minute, au registre formel (usted), en trois temps : le constat (« la mercancía está retenida… »), la cause (« falta el conocimiento de embarque… »), la solution (« hoy mismo le envío… »). Défi : place « despacho de aduanas », « arancel » et « entrega » sans lire tes notes."
+      "question": "Una fábrica bate su récord de producción, pero la dirección quiere congelar los salarios. Defienda primero la postura del sindicato y después la de la empresa.",
+      "aide": "Parle une minute, trente secondes par camp : « desde el punto de vista del sindicato… », puis « en cambio, la dirección sostiene que… ». Prononce b et v de la même façon (tuvo, había, convenio) et ne souffle jamais le h. Défi : place « va a haber » et « a ver si »."
     },
     "ecrit": {
-      "sujet": "Tu es en stage chez un exportateur français de produits alimentaires. Écris en espagnol un e-mail (80 à 100 mots) à ton transporteur à Valence : un envoi est bloqué à la douane. Demande la raison, propose d'envoyer le document manquant et demande une nouvelle date de livraison.",
+      "sujet": "Tu es en stage au siège d'un groupe français. Écris en espagnol un e-mail (80 à 100 mots) à un collègue de la filiale de Barcelone : tu lui annonces une réunion sur les salaires, tu résumes ce qui a déjà été fait et tu lui demandes les questions du syndicat.",
       "mots_imposes": [
-        "aduana",
-        "conocimiento de embarque",
-        "entrega"
+        "haber",
+        "hecho",
+        "filial"
       ],
-      "conseils": "Structure : Estimado señor… : / Le escribo en relación con el envío n.º… / Según nuestros datos, la mercancía está retenida en la aduana desde… / ¿Podría indicarnos el motivo? / Le adjunto el conocimiento de embarque… / Le agradecería que nos confirmara la nueva fecha de entrega. / Un cordial saludo. Après « le agradecería que », pense au subjonctif imparfait."
+      "conseils": "Structure : Hola, Jordi: / Te escribo porque la semana que viene va a haber una reunión sobre… / Hasta ahora hemos hecho… / ¿Podrías enviarme las preguntas del sindicato de la filial antes del… ? / A ver si podemos… / Un saludo. À la relecture, vérifie chaque « ha / a » et chaque « haber / a ver »."
     }
   }
 }
