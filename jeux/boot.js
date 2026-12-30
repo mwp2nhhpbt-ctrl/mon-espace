@@ -1,5 +1,5 @@
 $.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b.dataset.x)});
-$.addEventListener('input',e=>{const d=e.target;if(d.dataset.n)S.names[d.dataset.n]=d.value;else if(d.dataset.t)S.teams[d.dataset.t]=d.value;else if(d.id==='pals')S.pals=d.value;save()});
+$.addEventListener('input',e=>{const d=e.target;if(d.dataset.n)S.names[d.dataset.n]=d.value;else if(d.dataset.t)S.teams[d.dataset.t]=d.value;else if(d.dataset.m)(S.mem??=[])[d.dataset.m]=d.value;else if(d.id==='pals')S.pals=d.value;save()});
 /* Un prénom changé peut modifier les rôles proposés : on redessine sans perdre le champ actif. */
 $.addEventListener('change',e=>{if(e.target.dataset.n)setTimeout(()=>{const a=document.activeElement?.id;if(!document.getElementById('n0'))return;draw();if(a)document.getElementById(a)?.focus()},150)});
 const show=b=>{b.classList.add('on');b.innerHTML=b.dataset.w?`<span class="word">${esc(b.dataset.w)}</span>`:'<span class="word">Mister White</span><span>Tu n\'as pas de mot. Écoute et bluffe.</span>';if(b.dataset.p)b.innerHTML+=`<small>${esc(b.dataset.p)}</small>`;if(S.v==='pass'){S.g.seen=true;document.getElementById('seen').disabled=false;save()}};
