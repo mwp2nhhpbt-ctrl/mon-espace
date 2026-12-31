@@ -6,10 +6,10 @@ const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]
 const frais=(k,l,n=1)=>{S.vu??={};let u=S.vu[k]??=[];l=[...new Set(l)];let f=mix(l.filter(x=>!u.includes(x)));if(f.length<n){const o=mix(l.filter(x=>u.includes(x)));S.vu[k]=u=u.filter(x=>!l.includes(x));f=[...f,...o]}f=f.slice(0,n);u.push(...f);return f};
 const s_=n=>n>1?'s':'';
 let S={v:'home',ver:2,names:['','','','',''],und:1,wht:1,auto:true,cats:[...NICHE],used:[],bad:{},
- teams:['Équipe rouge','Équipe bleue'],tc:["Animaux","Personnages publics","Footballeurs","Autres sportifs","Humoristes","Stars des réseaux","Politiques","Chanteurs et chanteuses"],pals:'',n:40,sec:30,g:null,t:null,
+ teams:['Équipe rouge','Équipe bleue'],tc:["Animaux","Métiers","Objets","Lieux","À manger","Personnages publics","Footballeurs","Autres sportifs","Humoristes","Stars des réseaux","Politiques","Chanteurs et chanteuses"],pals:'',n:40,sec:30,g:null,t:null,
  wol:1,wauto:true,pw:{voyante:true,docteur:true,chasseur:true,sorciere:false,corbeau:false,ancien:false,idiot:false},l:null,
  fc:Object.keys(CARDS),fm:'q',fs:60,f:null, dc:Object.keys(THEMES),ds:10,dused:[],d:null, j:null,jn:0, r:null,rc:Object.keys(TRIO), a:null,adraw:["Animaux","Objets","Lieux"], e:null,
- qc:Object.keys(QUIZ),qn:8,qs:20,qalc:true,qth:true,qused:[],q:null, rvs:6,rv:null,rvu:[], rvx:false,ens:0,fresh:4, pat:2,pac:['Amour et ex','Dossiers de soirée','Le vrai caractère','Dans dix ans','Si ça tourne mal','Un peu osé','La vie en coloc','Argent et boulot'],pau:[],pa:null,pasp:true,paown:[], lev:true, dxp:[],imx:[],ims:{},qx:[],tx:[]};
+ qc:Object.keys(QUIZ),qn:8,qs:20,qalc:true,qth:true,qused:[],q:null, rvs:6,rv:null,rvu:[], rvx:false,ens:0,fresh:5, pat:2,pac:['Amour et ex','Dossiers de soirée','Le vrai caractère','Dans dix ans','Si ça tourne mal','Un peu osé','La vie en coloc','Argent et boulot'],pau:[],pa:null,pasp:true,paown:[], lev:true, dxp:[],imx:[],ims:{},qx:[],tx:[]};
 const V={},A={},AFTER={},GAMES=[],LIM={};
 let qT=null,msg='',quit=false,copied=false,tick=0,ac=null;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
