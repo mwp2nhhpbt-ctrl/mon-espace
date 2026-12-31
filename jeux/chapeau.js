@@ -7,7 +7,7 @@ const deck=()=>[...new Set([...S.pals.split(/[\n,;]/).map(s=>s.trim()).filter(Bo
 /* Partagé avec le quiz */
 const teamsPan=()=>`<div class="pan"><h2>Équipes</h2>${S.teams.map((n,i)=>`<div class="row"><input id="t${i}" data-t="${i}" value="${esc(n)}" maxlength="20" aria-label="Équipe ${i+1}" autocomplete="off">${S.teams.length>2?`<button data-a="delt" data-x="${i}" aria-label="Retirer l'équipe ${i+1}">×</button>`:''}</div>${meIn(i)}`).join('')}<small>Les prénoms sont facultatifs. Ils s'affichent sous le nom de l'équipe.</small>${S.teams.length<5?'<button data-a="addt">Ajouter une équipe</button>':''}</div>`;
 const tnames=()=>{const t=S.teams.map(s=>s.trim());if(t.some(x=>!x)||new Set(t.map(x=>x.toLowerCase())).size<t.length)return fail('Donne un nom différent à chaque équipe.');return t};
-const tstart=()=>{const t=tnames();if(!t)return;const pals=deck(),mp=mix(pals).slice(0,S.n),all=[...mp,...frais('cartes',S.tc.flatMap(c=>CARDS[c]).filter(x=>!pals.includes(x)),S.n-mp.length)];
+const tstart=()=>{const t=tnames();if(!t)return;const pals=deck(),mp=mix(pals).slice(0,S.n),all=[...mp,...frais('cartes',S.tc.flatMap(c=>CARDS[c]).filter(x=>!pals.includes(x)&&!FACILE.has(x)),S.n-mp.length)];
  if(all.length<10)return fail('Il faut au moins 10 cartes : ajoute une catégorie ou des proches.');
  S.t={all,bag:mix(all),m:0,team:rnd(t.length),nm:S.tx.includes('statue')?4:3,gold:S.tx.includes('or')?mix(all).slice(0,Math.ceil(all.length/6)):[],pts:t.map(()=>[0,0,0,0]),got:[],end:0,names:t};nav('tready')};
 AFTER.tplay=()=>timer(S.t.end,S.sec,stop);
