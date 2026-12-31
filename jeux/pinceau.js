@@ -5,3 +5,7 @@ const pointe=(c,e)=>{const r=c.getBoundingClientRect(),k=v=>Math.round(Math.max(
 /* Pour l'envoi : on enlève les points trop proches, invisibles à l'œil, et on aplatit en nombres entiers */
 const plie=d=>{const o=[];let l=null;d.forEach((p,i)=>{if(!l||i===d.length-1||Math.hypot(p[0]-l[0],p[1]-l[1])>.006){o.push(Math.round(p[0]*1e3),Math.round(p[1]*1e3));l=p}});return o};
 const deplie=a=>{const o=[];if(Array.isArray(a))for(let i=0;i+1<a.length&&i<4000;i+=2){const x=+a[i]/1e3,y=+a[i+1]/1e3;if(x>=0&&x<=1&&y>=0&&y<=1)o.push([x,y])}return o};
+/* Fin de partie du faux artiste, même texte sur l'ordi et les téléphones. f.imps = les faux artistes, f.pris = ceux que le groupe a démasqués. */
+const etli=l=>l.length>1?l.slice(0,-1).join(', ')+' et '+l.at(-1):l[0];
+const fafin=(f,noms)=>{const im=f.imps||[f.imp],b=im.length>1,g=l=>etli(l.map(i=>esc(noms[i]))),libre=im.filter(i=>!(f.pris||[]).includes(i)),mi=f.win&&b&&libre.length&&libre.length<im.length;
+ return `<h1>${!f.win?'Les artistes gagnent':mi?`${g(libre)} s'en ${libre.length>1?'sortent et gagnent':'sort et gagne'}`:b?'Les faux artistes gagnent':'Le faux artiste gagne'}</h1><p>${b?"C'étaient":"C'était"} <b>${g(im)}</b>. ${f.w2?`${b?'Leur':'Son'} mot : <b>${esc(f.w2)}</b>. Celui des autres : <b>${esc(f.w)}</b>.`:`Le mot : <b>${esc(f.w)}</b>.`}</p>`};
