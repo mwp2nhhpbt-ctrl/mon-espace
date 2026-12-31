@@ -1,196 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-24",
-      "en": {
-        "titre": "Verbe + -ing ou to + verbe ? « look forward to hearing », « agree to pay »",
-        "mots": [
-          {
-            "mot": "compliance",
-            "trad": "la conformité (aux règles)",
-            "exemple": "Compliance with the new EU rules takes time."
-          },
-          {
-            "mot": "traceability",
-            "trad": "la traçabilité",
-            "exemple": "Buyers now ask for full traceability of the cocoa."
-          },
-          {
-            "mot": "a loophole",
-            "trad": "une faille juridique",
-            "exemple": "The company found a loophole in the tax law."
-          },
-          {
-            "mot": "to postpone",
-            "trad": "reporter, remettre à plus tard",
-            "exemple": "They postponed signing the deal until January."
-          },
-          {
-            "mot": "raw materials",
-            "trad": "les matières premières",
-            "exemple": "The price of raw materials is rising again."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Quelle formule est correcte à la fin d'un e-mail ?",
-            "choix": [
-              "I look forward to hear from you.",
-              "I look forward to hearing from you.",
-              "I look forward hearing from you."
-            ],
-            "reponse": 1,
-            "explication": "Dans look forward to, « to » est une préposition : le verbe qui suit prend -ing."
-          },
-          {
-            "type": "trou",
-            "phrase": "They agreed ___ (sign) the contract in January.",
-            "reponse": [
-              "to sign"
-            ],
-            "explication": "Agree est suivi de to + verbe."
-          },
-          {
-            "type": "trou",
-            "phrase": "We should avoid ___ (pay) in cash.",
-            "reponse": [
-              "paying"
-            ],
-            "explication": "Avoid est toujours suivi de -ing."
-          },
-          {
-            "type": "qcm",
-            "question": "« I stopped to call the client » veut dire…",
-            "choix": [
-              "J'ai arrêté d'appeler le client.",
-              "Je me suis arrêté pour appeler le client.",
-              "J'ai oublié d'appeler le client."
-            ],
-            "reponse": 1,
-            "explication": "Stop to + verbe = s'arrêter pour faire autre chose. « Arrêter d'appeler » = stop calling."
-          },
-          {
-            "type": "trou",
-            "phrase": "Thank you for ___ (send) the samples so quickly.",
-            "reponse": [
-              "sending"
-            ],
-            "explication": "Après une préposition comme for, le verbe prend -ing."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous envisageons d'ouvrir un bureau à Madrid",
-            "mots": [
-              "opening",
-              "are",
-              "in",
-              "We",
-              "office",
-              "considering",
-              "Madrid",
-              "an"
-            ],
-            "reponse": "We are considering opening an office in Madrid"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Pronombres dobles : « te lo envío », « se lo envío », « envíeselo »",
-        "mots": [
-          {
-            "mot": "la trazabilidad",
-            "trad": "la traçabilité",
-            "exemple": "El cliente exige la trazabilidad del café."
-          },
-          {
-            "mot": "el cumplimiento",
-            "trad": "le respect (d'une règle), la conformité",
-            "exemple": "El cumplimiento de la norma es obligatorio."
-          },
-          {
-            "mot": "adjuntar",
-            "trad": "joindre (à un e-mail)",
-            "exemple": "Le adjunto el catálogo en este correo."
-          },
-          {
-            "mot": "la materia prima",
-            "trad": "la matière première",
-            "exemple": "La materia prima se ha encarecido este año."
-          },
-          {
-            "mot": "aplazar",
-            "trad": "reporter, remettre à plus tard",
-            "exemple": "Han aplazado la reunión hasta enero."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Envío el contrato a la directora » → avec deux pronoms :",
-            "choix": [
-              "Le lo envío.",
-              "Se lo envío.",
-              "Lo se envío."
-            ],
-            "reponse": 1,
-            "explication": "Le devient se devant lo, et la personne passe avant la chose."
-          },
-          {
-            "type": "trou",
-            "phrase": "¿Las facturas? Ya ___ ___ he mandado a los clientes. (deux pronoms)",
-            "reponse": [
-              "se las"
-            ],
-            "explication": "Les → se devant las ; las reprend « las facturas »."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle forme est bien écrite ?",
-            "choix": [
-              "Envíemelo hoy.",
-              "Enviemelo hoy.",
-              "Me lo envíe hoy, por favor (ordre direct)."
-            ],
-            "reponse": 0,
-            "explication": "À l'impératif affirmatif, les pronoms sont collés à la fin, et la syllabe forte garde un tilde : envíemelo."
-          },
-          {
-            "type": "trou",
-            "phrase": "Quiero ___ (explicar + a usted + el problema) en persona.",
-            "reponse": [
-              "explicárselo"
-            ],
-            "explication": "Infinitif + se + lo, avec un tilde pour garder l'accent sur -car : explicárselo."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase dit « Ne le lui dites pas » ?",
-            "choix": [
-              "No dígaselo.",
-              "No se lo diga.",
-              "No le lo diga."
-            ],
-            "reponse": 1,
-            "explication": "À l'impératif négatif, les pronoms passent devant le verbe : no se lo diga."
-          },
-          {
-            "type": "ordre",
-            "fr": "Nous allons vous l'envoyer demain",
-            "mots": [
-              "a",
-              "mañana",
-              "vamos",
-              "lo",
-              "enviar",
-              "Se"
-            ],
-            "reponse": "Se lo vamos a enviar mañana"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-25",
       "en": {
         "titre": "Téléphoner en anglais : put you through, hold on, get back to you…",
@@ -1353,6 +1163,200 @@
               "error"
             ],
             "reponse": "Debe haber un error en la factura"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "en": {
+        "titre": "Information, advice, equipment : les noms qui refusent le pluriel (much, many, little, few)",
+        "mots": [
+          {
+            "mot": "feedback",
+            "trad": "des retours, un avis (indénombrable)",
+            "exemple": "We received positive feedback from the client."
+          },
+          {
+            "mot": "expertise",
+            "trad": "le savoir-faire, la compétence (indénombrable)",
+            "exemple": "Her expertise in export law is very useful."
+          },
+          {
+            "mot": "an order book",
+            "trad": "un carnet de commandes",
+            "exemple": "The company starts the year with a full order book."
+          },
+          {
+            "mot": "a dealership",
+            "trad": "une concession (automobile)",
+            "exemple": "The brand will open ten dealerships in Spain."
+          },
+          {
+            "mot": "to expire",
+            "trad": "expirer, arriver à échéance",
+            "exemple": "The offer expires at midnight."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Quelle phrase est correcte dans un e-mail ?",
+            "choix": [
+              "I need some informations about delivery.",
+              "I need an information about delivery.",
+              "I need some information about delivery."
+            ],
+            "reponse": 2,
+            "explication": "Information est indénombrable : ni -s, ni an. On dit some information."
+          },
+          {
+            "type": "trou",
+            "phrase": "How ___ (much ou many ?) equipment do you need for the trade fair?",
+            "reponse": [
+              "much"
+            ],
+            "explication": "Equipment est indénombrable : on utilise much."
+          },
+          {
+            "type": "trou",
+            "phrase": "The news from our Dublin office ___ (be, présent) very good.",
+            "reponse": [
+              "is"
+            ],
+            "explication": "News finit par un s, mais il est toujours singulier : the news is."
+          },
+          {
+            "type": "qcm",
+            "question": "« Il nous reste peu de temps » se dit…",
+            "choix": [
+              "We have few time left.",
+              "We have little time left.",
+              "We have a few time left."
+            ],
+            "reponse": 1,
+            "explication": "Time est ici indénombrable : little time. Few s'emploie avec un pluriel : few days."
+          },
+          {
+            "type": "trou",
+            "phrase": "Can I give you a ___ of advice before your interview? (un conseil)",
+            "reponse": [
+              "piece",
+              "bit",
+              "word"
+            ],
+            "explication": "Advice ne se compte pas : pour « un conseil », on dit a piece of advice."
+          },
+          {
+            "type": "ordre",
+            "fr": "Nous avons besoin de plus d'informations sur le marché",
+            "mots": [
+              "We",
+              "more",
+              "information",
+              "market",
+              "the",
+              "about",
+              "need"
+            ],
+            "reponse": "We need more information about the market"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Traducir « dont », « ce que » y « ce qui » : cuyo, del que, lo que, lo cual",
+        "mots": [
+          {
+            "mot": "el concesionario",
+            "trad": "le concessionnaire",
+            "exemple": "El concesionario ofrece un descuento de fin de año."
+          },
+          {
+            "mot": "la matriculación",
+            "trad": "l'immatriculation",
+            "exemple": "Las matriculaciones han subido en noviembre."
+          },
+          {
+            "mot": "la cartera de pedidos",
+            "trad": "le carnet de commandes",
+            "exemple": "Empezamos el año con la cartera de pedidos llena."
+          },
+          {
+            "mot": "caducar",
+            "trad": "expirer, être périmé",
+            "exemple": "La oferta caduca esta noche."
+          },
+          {
+            "mot": "la deducción fiscal",
+            "trad": "la déduction fiscale",
+            "exemple": "La deducción fiscal termina el 31 de diciembre."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« El cliente ___ pedido llegó roto ha llamado dos veces. »",
+            "choix": [
+              "cuyo",
+              "que su",
+              "del que"
+            ],
+            "reponse": 0,
+            "explication": "Le client dont la commande… : c'est une possession, donc cuyo, accordé avec pedido."
+          },
+          {
+            "type": "trou",
+            "phrase": "Es una empresa ___ (dont) ventas han subido un 20 %.",
+            "reponse": [
+              "cuyas"
+            ],
+            "explication": "Cuyo s'accorde avec la chose possédée : ventas est féminin pluriel, donc cuyas."
+          },
+          {
+            "type": "trou",
+            "phrase": "La empresa para ___ ___ trabajo exporta a Chile. (deux mots)",
+            "reponse": [
+              "la que",
+              "la cual"
+            ],
+            "explication": "Après une préposition, on ajoute l'article : para la que. Para la cual est correct, mais plus soutenu."
+          },
+          {
+            "type": "qcm",
+            "question": "« No entiendo ___ dice esta cláusula. »",
+            "choix": [
+              "el que",
+              "que",
+              "lo que"
+            ],
+            "reponse": 2,
+            "explication": "Ce que = lo que, car il ne renvoie à aucun nom précis."
+          },
+          {
+            "type": "qcm",
+            "question": "« Han retrasado la entrega, ___ nos crea un problema. »",
+            "choix": [
+              "el cual",
+              "lo cual",
+              "cual"
+            ],
+            "reponse": 1,
+            "explication": "On reprend toute l'idée (le retard), pas un nom : il faut le neutre, lo cual ou lo que."
+          },
+          {
+            "type": "ordre",
+            "fr": "Voici le contrat dont je t'ai parlé",
+            "mots": [
+              "te",
+              "contrato",
+              "es",
+              "Este",
+              "hablé",
+              "el",
+              "que",
+              "del"
+            ],
+            "reponse": "Este es el contrato del que te hablé"
           }
         ]
       }

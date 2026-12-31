@@ -1,280 +1,284 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "en": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Les lettres muettes : receipt, debt, foreign, Wednesday…",
+      "type": "Grammaire",
+      "titre": "Information, advice, equipment : les noms qui refusent le pluriel (much, many, little, few)",
       "explication": [
-        "En anglais, beaucoup de lettres s'écrivent mais **ne se prononcent pas**. Un francophone a tendance à tout lire, et le mot devient difficile à comprendre. La règle d'or : apprends le son d'un mot nouveau en même temps que son orthographe.",
-        "**Au début ou à la fin du mot** : le **k** devant n (**k**now, **k**nowledge), le **w** devant r (**w**rite, **w**rong), le **b** après m (clim**b**, plum**b**er) et le **g** devant n en fin de mot (si**g**n, forei**g**n, campai**g**n, resi**g**n). Attention : dans **signature**, le g s'entend.",
-        "**Au milieu du mot** : le **b** de de**b**t (« dette ») et dou**b**t (« daoute »), le **p** de recei**p**t (« ri-siite »), le **s** de i**s**land (« aï-lend »), le **t** de lis**t**en, le **l** de shou**l**d, cou**l**d, wou**l**d, ha**l**f et ta**l**k. **Wednesday** se dit « wènz-dèï » et **business** « biz-ness ».",
-        "**Le h** se prononce presque toujours : **h**ouse, **h**otel, **h**elp. Il est muet dans une petite liste à connaître : **hour, honest, honour, heir**. C'est le son qui décide de l'article : **an** hour, **an** honest answer, mais **a** house, **a** hotel."
+        "En français, on dit « des informations » ou « un conseil ». En anglais, certains noms sont **indénombrables** : jamais de **-s**, jamais de **a / an**, et le verbe reste au **singulier**. C'est l'une des erreurs les plus fréquentes des francophones dans les e-mails.",
+        "**La liste à connaître au travail** : **information, advice** (conseils), **equipment, feedback** (retours), **research, software, training** (formation), **knowledge, progress, luggage, furniture**. Ajoute **news** : il finit par un s, mais il est singulier : « the news **is** good ».",
+        "**Pour en compter un seul**, on passe par **a piece of** : « a **piece of** advice », « a **piece of** equipment ». Pour une quantité vague, utilise **some** : « **some** information ».",
+        "**La quantité** : avec un indénombrable, on dit **much, little, less** (much time, little money, less work). Avec un pluriel, on dit **many, few, fewer** (many orders, few clients, fewer mistakes). **A lot of** marche avec les deux. Attention à la nuance : **little time** = trop peu de temps, mais **a little time** = un peu de temps."
       ],
       "exemples": [
         {
-          "vo": "Could you sign the receipt, please?",
-          "fr": "Pourriez-vous signer le reçu, s'il vous plaît ?"
+          "vo": "Could you send me some information about your prices?",
+          "fr": "Pourriez-vous m'envoyer des informations sur vos prix ?"
         },
         {
-          "vo": "The meeting on Wednesday lasts half an hour.",
-          "fr": "La réunion de mercredi dure une demi-heure."
+          "vo": "Let me give you a piece of advice.",
+          "fr": "Laisse-moi te donner un conseil."
         },
         {
-          "vo": "We should talk to our foreign partners.",
-          "fr": "Nous devrions parler à nos partenaires étrangers."
+          "vo": "The equipment is ready to ship.",
+          "fr": "Le matériel est prêt à être expédié."
         },
         {
-          "vo": "I have no doubt they will pay the debt.",
-          "fr": "Je suis certain qu'ils paieront la dette."
+          "vo": "We received many orders but little feedback.",
+          "fr": "Nous avons reçu beaucoup de commandes, mais peu de retours."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Quelle lettre est muette dans « receipt » ?",
+          "question": "Quelle phrase est correcte dans un e-mail ?",
           "choix": [
-            "Le c",
-            "Le p",
-            "Le t"
-          ],
-          "reponse": 1,
-          "explication": "On dit « ri-siite » : le p ne s'entend jamais."
-        },
-        {
-          "type": "trou",
-          "phrase": "The meeting will last ___ (article : a ou an ?) hour.",
-          "reponse": [
-            "an"
-          ],
-          "explication": "Le h de hour est muet : le mot commence par un son voyelle, donc an."
-        },
-        {
-          "type": "qcm",
-          "question": "Dans quel mot le g se prononce-t-il ?",
-          "choix": [
-            "sign",
-            "foreign",
-            "signature"
+            "I need some informations about delivery.",
+            "I need an information about delivery.",
+            "I need some information about delivery."
           ],
           "reponse": 2,
-          "explication": "Sign et foreign ont un g muet, mais il réapparaît dans signature."
-        },
-        {
-          "type": "qcm",
-          "question": "Quel mot rime avec « bet » ?",
-          "choix": [
-            "debt",
-            "doubt",
-            "climb"
-          ],
-          "reponse": 0,
-          "explication": "Debt se dit « dette », sans b. Doubt rime avec out, et climb avec time."
+          "explication": "Information est indénombrable : ni -s, ni an. On dit some information."
         },
         {
           "type": "trou",
-          "phrase": "Our next meeting is on ___ (mercredi).",
+          "phrase": "How ___ (much ou many ?) equipment do you need for the trade fair?",
           "reponse": [
-            "Wednesday"
+            "much"
           ],
-          "explication": "On l'écrit Wed-nes-day, avec une majuscule, mais on dit « wènz-dèï »."
+          "explication": "Equipment est indénombrable : on utilise much."
+        },
+        {
+          "type": "trou",
+          "phrase": "The news from our Dublin office ___ (be, présent) very good.",
+          "reponse": [
+            "is"
+          ],
+          "explication": "News finit par un s, mais il est toujours singulier : the news is."
+        },
+        {
+          "type": "qcm",
+          "question": "« Il nous reste peu de temps » se dit…",
+          "choix": [
+            "We have few time left.",
+            "We have little time left.",
+            "We have a few time left."
+          ],
+          "reponse": 1,
+          "explication": "Time est ici indénombrable : little time. Few s'emploie avec un pluriel : few days."
+        },
+        {
+          "type": "trou",
+          "phrase": "Can I give you a ___ of advice before your interview? (un conseil)",
+          "reponse": [
+            "piece",
+            "bit",
+            "word"
+          ],
+          "explication": "Advice ne se compte pas : pour « un conseil », on dit a piece of advice."
         },
         {
           "type": "ordre",
-          "fr": "Nous devrions écouter nos clients étrangers",
+          "fr": "Nous avons besoin de plus d'informations sur le marché",
           "mots": [
-            "to",
-            "foreign",
             "We",
-            "listen",
-            "our",
-            "should",
-            "customers"
+            "more",
+            "information",
+            "market",
+            "the",
+            "about",
+            "need"
           ],
-          "reponse": "We should listen to our foreign customers"
+          "reponse": "We need more information about the market"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a campaign",
-        "trad": "une campagne (publicité, élection)",
-        "exemple": "The advertising campaign starts on Wednesday."
+        "mot": "feedback",
+        "trad": "des retours, un avis (indénombrable)",
+        "exemple": "We received positive feedback from the client."
       },
       {
-        "mot": "to resign",
-        "trad": "démissionner",
-        "exemple": "The export manager resigned after half a year."
+        "mot": "expertise",
+        "trad": "le savoir-faire, la compétence (indénombrable)",
+        "exemple": "Her expertise in export law is very useful."
       },
       {
-        "mot": "a subsidiary",
-        "trad": "une filiale",
-        "exemple": "Seat is a subsidiary of the Volkswagen group."
+        "mot": "an order book",
+        "trad": "un carnet de commandes",
+        "exemple": "The company starts the year with a full order book."
       },
       {
-        "mot": "a wage freeze",
-        "trad": "un gel des salaires",
-        "exemple": "The company announced a two-year wage freeze."
+        "mot": "a dealership",
+        "trad": "une concession (automobile)",
+        "exemple": "The brand will open ten dealerships in Spain."
       },
       {
-        "mot": "a trade union",
-        "trad": "un syndicat",
-        "exemple": "The trade union rejected the offer."
+        "mot": "to expire",
+        "trad": "expirer, arriver à échéance",
+        "exemple": "The offer expires at midnight."
       }
     ],
     "oral": {
       "repeter": [
-        "Could you sign the receipt, please?",
-        "We should listen to our foreign customers.",
-        "The campaign starts in half an hour."
+        "Could you send me some information, please?",
+        "Thank you for your feedback.",
+        "Our offer expires on Friday."
       ],
-      "question": "Your company wants to freeze wages for one year, even though sales are rising. Do you think it is fair? Explain your point of view.",
-      "aide": "Parle 45 secondes : ton avis (« I think it is… because… »), l'avis de l'entreprise (« The company could say that… ») et une solution (« Instead, they should… »). Surveille les lettres muettes : le l de should et could, le g de foreign et campaign. Et fais bien entendre le h de « however » et « help »."
+      "question": "It is the last day of the year. What progress did you make in 2026, and what advice would you give yourself for 2027?",
+      "aide": "Parle 45 secondes, en deux temps : le bilan au prétérit (« This year I made a lot of progress in… ») puis les conseils (« My first piece of advice would be to… »). Fais attention à ne pas dire « progresses » ni « advices ». Le mot advice se termine par le son « s », alors que le verbe to advise se termine par « z »."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise française qui a une filiale à Dublin. Écris un e-mail en anglais (80 à 100 mots) à une collègue irlandaise : tu lui présentes la nouvelle campagne publicitaire pour les clients étrangers, tu donnes la date de lancement et tu lui demandes son avis.",
+      "sujet": "Tu es en stage dans une entreprise bretonne qui veut exporter en Irlande. Écris un e-mail en anglais (80 à 100 mots) à un distributeur de Cork : tu demandes des renseignements sur le marché, tu lui proposes un échantillon et tu lui demandes son avis sur le produit.",
       "mots_imposes": [
-        "campaign",
-        "foreign",
-        "subsidiary"
+        "information",
+        "feedback",
+        "expertise"
       ],
-      "conseils": "Structure : Hi Aoife, / I hope you are well. / I am writing about our new campaign, which will start on Wednesday… / It is aimed at foreign customers, so your subsidiary… / Could you tell me what you think about… ? / Best regards. Vérifie l'orthographe : foreign (e-i), campaign (a-i), Wednesday avec son d."
+      "conseils": "Structure : Dear Mr Murphy, / I am writing to ask for some information about… / With your expertise in the Irish market, you could… / We would be happy to send you a sample and to receive your feedback. / I look forward to hearing from you. / Kind regards. À la relecture, vérifie qu'aucun de ces trois mots ne porte de -s."
     }
   },
   "es": {
     "lecon": {
-      "type": "Orthographe et prononciation",
-      "titre": "Suenan igual, se escriben distinto : haber / a ver, hecho / echo, tuvo / tubo",
+      "type": "Grammaire",
+      "titre": "Traducir « dont », « ce que » y « ce qui » : cuyo, del que, lo que, lo cual",
       "explication": [
-        "En espagnol, le **h** est toujours muet et **b** et **v** se prononcent exactement pareil. Pour beaucoup d'hispanophones, **ll** et **y** ont aussi le même son. Résultat : des mots identiques à l'oreille, mais pas à l'écrit. Même les natifs se trompent, donc bien les écrire te fera remarquer.",
-        "**Haber ou a ver ?** **Haber** est le verbe : « va a **haber** una reunión », « debe **haber** un error ». **A ver** veut dire « voyons » ou « pour voir » : « **a ver** si contestan hoy ». Astuce : si tu peux dire « veamos », c'est **a ver**.",
-        "**Hecho ou echo ?** **Hecho** vient de **hacer** : « hemos **hecho** un pedido », « es un **hecho** » (un fait). **Echo** vient de **echar** (jeter, mettre) : « **echo** de menos Sevilla ». De même, **tuvo** (de tener) n'est pas **tubo** (un tube), et **vaya** (de ir) n'est pas **valla** (une clôture, un panneau publicitaire).",
-        "**Ha ou a ?** Devant un participe, c'est l'auxiliaire, donc **ha** : « **ha** llegado el paquete ». Devant un infinitif ou un nom, c'est la préposition **a** : « va **a** llegar ». Enfin, **hay** (il y a), **ahí** (là) et **ay** (aïe) : seul **ahí** porte l'accent à l'oral sur le i."
+        "Le mot français **dont** n'a pas de traduction unique en espagnol. Même à un bon niveau, on a tendance à écrire « que » partout. Le bon réflexe : se demander ce que **dont** remplace.",
+        "**Dont = possession** : on utilise **cuyo, cuya, cuyos, cuyas**. Il s'accorde avec la chose possédée, **pas** avec le possesseur, et il n'est jamais suivi d'un article : « una empresa **cuyas ventas** suben » (une entreprise dont les ventes augmentent).",
+        "**Dont = complément d'un verbe avec de** (hablar de, depender de…) : on utilise **del que, de la que, de los que, de las que** : « el contrato **del que** hablamos ». Même logique avec les autres prépositions : « la empresa **con la que** trabajamos », « la razón **por la que** llamo ». Pour une personne, **quien** marche aussi : « el cliente **con quien** hablé ».",
+        "**Ce que / ce qui** = **lo que** : « no entiendo **lo que** dice ». Quand « ce qui » reprend toute la phrase précédente, après une virgule, on a le choix entre **lo que** et **lo cual**, plus soutenu : « han subido los precios, **lo cual** nos preocupa »."
       ],
       "exemples": [
         {
-          "vo": "Va a haber cambios en la filial.",
-          "fr": "Il va y avoir des changements dans la filiale."
+          "vo": "Es una marca cuyos coches se venden muy bien.",
+          "fr": "C'est une marque dont les voitures se vendent très bien."
         },
         {
-          "vo": "A ver si el cliente contesta hoy.",
-          "fr": "On va voir si le client répond aujourd'hui."
+          "vo": "Este es el informe del que te hablé.",
+          "fr": "Voici le rapport dont je t'ai parlé."
         },
         {
-          "vo": "Ya hemos hecho el pedido.",
-          "fr": "Nous avons déjà passé la commande."
+          "vo": "Lo que más nos interesa es el plazo.",
+          "fr": "Ce qui nous intéresse le plus, c'est le délai."
         },
         {
-          "vo": "La empresa tuvo que cerrar en agosto.",
-          "fr": "L'entreprise a dû fermer en août."
+          "vo": "El proveedor no contesta, lo cual es raro.",
+          "fr": "Le fournisseur ne répond pas, ce qui est bizarre."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Quelle phrase est bien écrite ?",
+          "question": "« El cliente ___ pedido llegó roto ha llamado dos veces. »",
           "choix": [
-            "Va a ver una huelga el lunes en la fábrica, según el sindicato.",
-            "Va a haber una huelga el lunes en la fábrica, según el sindicato.",
-            "Va haber una huelga el lunes en la fábrica, según el sindicato."
+            "cuyo",
+            "que su",
+            "del que"
           ],
-          "reponse": 1,
-          "explication": "« Il va y avoir » = va a haber : ir + a + le verbe haber."
+          "reponse": 0,
+          "explication": "Le client dont la commande… : c'est une possession, donc cuyo, accordé avec pedido."
         },
         {
           "type": "trou",
-          "phrase": "Hemos ___ (hacer, participio) todo lo posible.",
+          "phrase": "Es una empresa ___ (dont) ventas han subido un 20 %.",
           "reponse": [
-            "hecho"
+            "cuyas"
           ],
-          "explication": "Le participe de hacer prend un h : hecho. « Echo » vient de echar."
+          "explication": "Cuyo s'accorde avec la chose possédée : ventas est féminin pluriel, donc cuyas."
         },
         {
           "type": "trou",
-          "phrase": "___ (Voyons, deux mots) si nos confirman la fecha.",
+          "phrase": "La empresa para ___ ___ trabajo exporta a Chile. (deux mots)",
           "reponse": [
-            "A ver"
+            "la que",
+            "la cual"
           ],
-          "explication": "On peut le remplacer par « veamos » : c'est donc a ver, en deux mots."
+          "explication": "Après une préposition, on ajoute l'article : para la que. Para la cual est correct, mais plus soutenu."
         },
         {
           "type": "qcm",
-          "question": "« La filial ___ pérdidas el año pasado. »",
+          "question": "« No entiendo ___ dice esta cláusula. »",
           "choix": [
-            "tubo",
-            "tuvo",
-            "tubó"
+            "el que",
+            "que",
+            "lo que"
           ],
-          "reponse": 1,
-          "explication": "Tuvo, de tener, s'écrit avec v. Un tubo est un tube."
+          "reponse": 2,
+          "explication": "Ce que = lo que, car il ne renvoie à aucun nom précis."
         },
         {
-          "type": "trou",
-          "phrase": "El director todavía no ___ (haber, présent) llegado.",
-          "reponse": [
-            "ha"
+          "type": "qcm",
+          "question": "« Han retrasado la entrega, ___ nos crea un problema. »",
+          "choix": [
+            "el cual",
+            "lo cual",
+            "cual"
           ],
-          "explication": "Devant un participe (llegado), c'est l'auxiliaire haber : ha, avec h."
+          "reponse": 1,
+          "explication": "On reprend toute l'idée (le retard), pas un nom : il faut le neutre, lo cual ou lo que."
         },
         {
           "type": "ordre",
-          "fr": "Il doit y avoir une erreur sur la facture",
+          "fr": "Voici le contrat dont je t'ai parlé",
           "mots": [
-            "un",
-            "factura",
-            "haber",
-            "en",
-            "Debe",
-            "la",
-            "error"
+            "te",
+            "contrato",
+            "es",
+            "Este",
+            "hablé",
+            "el",
+            "que",
+            "del"
           ],
-          "reponse": "Debe haber un error en la factura"
+          "reponse": "Este es el contrato del que te hablé"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la filial",
-        "trad": "la filiale",
-        "exemple": "La filial española ha hecho un gran año."
+        "mot": "el concesionario",
+        "trad": "le concessionnaire",
+        "exemple": "El concesionario ofrece un descuento de fin de año."
       },
       {
-        "mot": "el convenio colectivo",
-        "trad": "la convention collective",
-        "exemple": "El convenio colectivo vence el 31 de diciembre."
+        "mot": "la matriculación",
+        "trad": "l'immatriculation",
+        "exemple": "Las matriculaciones han subido en noviembre."
       },
       {
-        "mot": "la congelación salarial",
-        "trad": "le gel des salaires",
-        "exemple": "Los trabajadores rechazan la congelación salarial."
+        "mot": "la cartera de pedidos",
+        "trad": "le carnet de commandes",
+        "exemple": "Empezamos el año con la cartera de pedidos llena."
       },
       {
-        "mot": "el sindicato",
-        "trad": "le syndicat",
-        "exemple": "El sindicato tuvo una reunión con la dirección."
+        "mot": "caducar",
+        "trad": "expirer, être périmé",
+        "exemple": "La oferta caduca esta noche."
       },
       {
-        "mot": "dimitir",
-        "trad": "démissionner",
-        "exemple": "El director financiero ha dimitido esta mañana."
+        "mot": "la deducción fiscal",
+        "trad": "la déduction fiscale",
+        "exemple": "La deducción fiscal termina el 31 de diciembre."
       }
     ],
     "oral": {
       "repeter": [
-        "Va a haber una reunión con el sindicato.",
-        "A ver si firman el convenio colectivo.",
-        "La filial tuvo un buen año."
+        "Es una marca cuyas ventas no dejan de subir.",
+        "La oferta de la que hablamos caduca hoy.",
+        "Lo que necesitamos es una cartera de pedidos más grande."
       ],
-      "question": "Una fábrica bate su récord de producción, pero la dirección quiere congelar los salarios. Defienda primero la postura del sindicato y después la de la empresa.",
-      "aide": "Parle une minute, trente secondes par camp : « desde el punto de vista del sindicato… », puis « en cambio, la dirección sostiene que… ». Prononce b et v de la même façon (tuvo, había, convenio) et ne souffle jamais le h. Défi : place « va a haber » et « a ver si »."
+      "question": "En España, casi uno de cada cuatro coches nuevos es de una marca china. ¿Es una oportunidad o una amenaza para Europa? Defienda su opinión.",
+      "aide": "Parle une minute : un constat (« lo que llama la atención es que… »), un avantage pour l'acheteur, un risque pour l'industrie, puis ta conclusion. Défi : place au moins un « cuyo » et un « lo cual ». Prononce bien cuyo en deux syllabes : cu-yo."
     },
     "ecrit": {
-      "sujet": "Tu es en stage au siège d'un groupe français. Écris en espagnol un e-mail (80 à 100 mots) à un collègue de la filiale de Barcelone : tu lui annonces une réunion sur les salaires, tu résumes ce qui a déjà été fait et tu lui demandes les questions du syndicat.",
+      "sujet": "Tu es en stage chez un importateur de pièces automobiles. Écris en espagnol un e-mail (80 à 100 mots) à un concessionnaire de Valence : tu rappelles l'offre dont vous avez parlé au téléphone, tu précises quand elle expire et tu demandes ce dont il a besoin.",
       "mots_imposes": [
-        "haber",
-        "hecho",
-        "filial"
+        "de la que",
+        "caduca",
+        "lo que"
       ],
-      "conseils": "Structure : Hola, Jordi: / Te escribo porque la semana que viene va a haber una reunión sobre… / Hasta ahora hemos hecho… / ¿Podrías enviarme las preguntas del sindicato de la filial antes del… ? / A ver si podemos… / Un saludo. À la relecture, vérifie chaque « ha / a » et chaque « haber / a ver »."
+      "conseils": "Structure : Estimado señor Ferrer: / Le escribo por la oferta de la que hablamos el… / Le recuerdo que caduca el… / Si nos indica lo que necesita, le enviaremos… / Quedo a la espera de su respuesta. / Un cordial saludo. Astuce : pour « ce dont vous avez besoin », necesitar se construit sans de, donc lo que necesita."
     }
   }
 }

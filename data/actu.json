@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2026-12-30",
-  "synthese": "Kyiv a été visée par des missiles russes cette nuit, quelques heures avant une trêve de 48 heures qui doit commencer ce soir à 22 h 01, heure de Paris. À l'ONU, la réunion d'urgence sur Cuba s'est terminée sans vote : même le Royaume-Uni et la France contestent la frappe américaine. En Espagne, le vote pour faire d'Alberto Núñez Feijóo le chef du gouvernement est fixé aux 12 et 13 janvier. En France, le budget 2027 obligera environ 173 000 étudiants à choisir entre leurs APL et l'avantage fiscal de leurs parents. Côté foot, Manchester City cale à Everton (0-0) et reste à trois points d'Arsenal.",
+  "date": "2026-12-31",
+  "synthese": "Emmanuel Macron prononce ce soir à 20 h ses derniers vœux de président, à un peu plus de trois mois de la présidentielle. En Ukraine, la trêve de 48 heures a commencé hier soir, mais les frappes russes ont laissé une grande partie de Kyiv sans électricité. Cuba dit qu'elle ne cédera pas aux États-Unis, trois jours après le bombardement de La Havane. La Turquie s'est séparée de ses missiles russes S-400 et espère récupérer le F-35 américain. Côté foot, Arsenal termine l'année avec six points d'avance.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,124 +27,123 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "APL étudiantes : 173 000 jeunes devront choisir",
-      "resume": "À la rentrée 2027, dans les foyers à partir de 30 000 € de revenu par part, il faudra garder soit les APL, soit l'avantage fiscal des parents. Le choix se fera dès la déclaration de revenus du printemps ; le montant des APL est aussi gelé pour tous en 2027.",
-      "source": "Magnum La Radio",
-      "url": "https://www.magnumlaradio.com/budget-2027-a-la-rentree-prochaine-173-000-etudiants-devront-choisir-entre-apl-et-rattachement-fiscal",
-      "bord": "centre"
+      "titre": "Macron présente ses derniers vœux ce soir",
+      "resume": "À 20 h, il devrait défendre dix ans de bilan et parler d'Europe, d'Ukraine et d'économie, en dix minutes environ. Il ne peut pas se représenter : le premier tour de la présidentielle a lieu le 11 avril.",
+      "source": "Sud Radio (AFP)",
+      "bord": "centre",
+      "url": "https://www.sudradio.fr/societe/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an"
     },
     {
       "rubrique": "politique",
-      "titre": "Présidentielle : Le Pen favorite, mais moins qu'en novembre",
-      "resume": "Un modèle basé sur les sondages lui donne 63 % de chances de gagner, contre 80 % à la mi-novembre. Son score reste stable : c'est la montée de David Lisnard (droite) qui change la donne. Attention, c'est une probabilité à un instant donné, pas une prévision.",
-      "source": "Le Grand Continent",
-      "url": "https://legrandcontinent.eu/fr/2026/12/28/apres-cinq-semaines-de-baisse-les-chances-de-victoire-de-marine-le-pen-remontent-legerement/",
-      "bord": "centre"
+      "titre": "La ministre Sabrina Roubache quitte le gouvernement",
+      "resume": "Chargée de l'enseignement professionnel et proche d'Emmanuel Macron, elle dit vouloir retrouver sa vie de cheffe d'entreprise et de mère. Elle aurait aussi voulu que le gouvernement écoute davantage la colère des lycéens, mobilisés depuis plusieurs mois.",
+      "source": "Orange Actu (L'Express, 6Medias)",
+      "bord": "centre",
+      "url": "https://actu.orange.fr/politique/sabrina-roubache-ministre-deleguee-a-l-enseignement-professionnel-demissionne-du-gouvernement-l-express-via-6medias-CNT000002ujTYS.html"
     },
     {
       "rubrique": "politique",
-      "titre": "Espagne : le vote sur Feijóo aura lieu les 12 et 13 janvier",
-      "resume": "Vox (extrême droite) promet de voter pour le chef du PP (droite) « en toutes circonstances », même sans accord signé. Feijóo veut être en place avant le sommet européen du 21 janvier, qui doit fixer le budget de l'UE pour sept ans.",
+      "titre": "Ce qui change demain pour ton budget",
+      "resume": "La lettre verte passe de 1,52 à 1,67 €, le prix repère du gaz augmente de 3,9 % et les retraites de base de 1,8 %. À noter aussi : les soldes d'hiver commencent le 6 janvier dans la plupart des départements et les chèques énergie partent dès le 14 janvier.",
+      "source": "MoneyVox",
+      "url": "https://moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+    },
+    {
+      "rubrique": "politique",
+      "titre": "Espagne : les petits partis dénoncent une coupe dans leurs moyens",
+      "resume": "Le PP (droite) et Vox (extrême droite) veulent réduire de moitié la somme fixe versée chaque mois aux groupes du Congrès, et mieux payer chaque siège. Les petits groupes pourraient perdre un tiers de leurs moyens ou plus ; vote prévu le 7 janvier.",
       "source": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
       "bord": "gauche",
-      "vo": "es"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Seat : production record, mais salaires en suspens",
-      "resume": "L'usine de Martorell, près de Barcelone, vise 530 000 voitures en 2027, un record. Pourtant, la crise de Volkswagen, sa maison mère, bloque la négociation du nouvel accord salarial, alors que l'actuel expire demain.",
-      "source": "elDiario.es",
-      "url": "https://www.eldiario.es/motor/sector_y_mercado/volkswagen-bloquea-convenio-colectivo-seat-pese-record-produccion_1_13763787.html",
-      "bord": "gauche",
+      "url": "https://www.eldiario.es/politica/grupos-minoritarios-estallan-hachazo-economico-pp-vox-motosierra_1_13765096.html",
       "vo": "es"
     },
     {
       "rubrique": "geo",
-      "titre": "Cuba : l'ONU se réunit, mais ne décide rien",
-      "resume": "Le Conseil de sécurité s'est séparé sans vote, car les États-Unis peuvent tout bloquer avec leur veto. Washington parle de légitime défense ; Londres dit n'avoir vu aucune preuve qui justifie la frappe, et Paris dénonce une violation du droit international.",
-      "source": "Latin Times",
-      "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643",
+      "titre": "Ukraine : la trêve a commencé, Kyiv en partie sans courant",
+      "resume": "La pause de 48 heures dure jusqu'à demain soir, 22 h 01, heure de Paris. Juste avant, les frappes russes ont coupé l'électricité dans sept des dix quartiers de Kyiv ; 350 prisonniers de chaque camp ont été libérés, et autant doivent l'être aujourd'hui.",
+      "source": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/94256",
       "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : Kyiv visée quelques heures avant la trêve",
-      "resume": "Au moins quatre explosions ont été entendues dans la nuit et des impacts signalés à deux endroits ; aucun bilan fiable n'était disponible tôt ce matin. La pause de 48 heures commence ce soir, et 700 prisonniers de chaque camp doivent être échangés, sans progrès vers une paix durable.",
-      "source": "Arab News (AFP)",
-      "url": "https://www.arabnews.pk/world/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-3011446",
+      "titre": "Cuba refuse de « s'agenouiller » devant les États-Unis",
+      "resume": "Trois jours après les frappes sur La Havane, le président Díaz-Canel juge « ridicule » l'idée d'une menace de drones cubains. Treize pays d'Amérique latine soutiennent les inquiétudes de Washington, mais dix experts de l'ONU parlent d'agression, et des compagnies aériennes suspendent leurs vols.",
+      "source": "Yahoo News UK (The Independent)",
+      "url": "https://uk.news.yahoo.com/us-cuba-strikes-latest-cuban-044103954.html",
       "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "La Corée du Nord aurait volé 6,5 milliards d'euros en cryptomonnaies",
-      "resume": "C'est l'estimation des services secrets sud-coréens pour 2026, un record, dû surtout au piratage de la plateforme Binance en octobre. Selon Séoul et Washington, cet argent aide le régime à contourner les sanctions ; Pyongyang juge l'accusation absurde.",
-      "source": "elDiario.es (EFE)",
-      "url": "https://www.eldiario.es/tecnologia/corea-norte-bate-record-6-500-millones-euros-robados-criptomonedas-2026-seul_1_13763886.html",
-      "vo": "es"
+      "titre": "Corée du Nord : la Chine d'abord, et plus d'armes nucléaires",
+      "resume": "Kim Jong Un fait des liens avec Pékin sa priorité diplomatique pour 2027, car la Chine fait vivre l'économie du pays. Il refuse toujours de parler de désarmement, alors que Donald Trump dit vouloir le rencontrer l'an prochain.",
+      "source": "The Standard (Hong Kong)",
+      "url": "https://www.thestandard.com.hk/world/article/352738/N-Koreas-Kim-vows-to-prioritize-China-ties-and-expand-nuclear-forces-in-2027",
+      "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Le Bangladesh achète des avions de chasse chinois",
-      "resume": "Dhaka a signé pour des J-10CE, alors qu'il avait envisagé l'Eurofighter européen ; la presse locale parle de 20 appareils pour 2,3 milliards de dollars. L'Inde aura donc des chasseurs chinois modernes chez deux de ses voisins, le Pakistan et le Bangladesh.",
+      "titre": "Les missiles russes S-400 ont quitté la Turquie",
+      "resume": "Ankara l'annonce sans dire où ils sont partis. C'est à cause d'eux que la Turquie avait été exclue du programme de l'avion américain F-35 en 2019 ; elle espère y revenir, mais le Congrès américain peut encore s'y opposer.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "defense",
+      "titre": "Armement : une année en or en Europe, sauf pour les projets communs",
+      "resume": "BAE Systems, Saab ou le fabricant de missiles MBDA ont profité de dépenses record. Mais la France et l'Allemagne ont abandonné en juin leur futur avion de combat commun (SCAF), et leur projet de char semble condamné : chacun préfère son industrie nationale.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+      "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Les drones cubains étaient-ils vraiment dangereux ?",
-      "resume": "Les experts sont divisés : certains y voient de vieux appareils du commerce, faciles à brouiller ; le patron d'Anduril, un fabricant d'armes américain, pense qu'ils pouvaient atteindre les États-Unis. C'est le cœur du débat sur la légalité de la frappe.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "defense",
-      "titre": "La Croatie complète ses missiles français",
-      "resume": "Elle commande à MBDA deux simulateurs, pour environ 4 millions d'euros, afin d'entraîner ses soldats au missile antiaérien Mistral 3. L'achat passe par SAFE, le système de prêts européens créé pour aider les pays à s'armer.",
-      "source": "Forces Operations Blog",
-      "url": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/"
-    },
-    {
-      "rubrique": "sport",
-      "titre": "Manchester City bloqué à Everton (0-0)",
-      "resume": "City n'a gagné que trois de ses onze derniers matchs de championnat et reste à trois points d'Arsenal, le leader. Les autres matchs : Leeds écrase Hull 5-0 et entre dans le top 4, Tottenham et Brighton font 1-1.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs",
+      "titre": "Ventes d'armes : la Chine en passe de doubler la Russie",
+      "resume": "Selon le Pentagone, la part russe du marché mondial est tombée de 21 % à 6,8 % en cinq ans. Moscou garde ses armes pour la guerre en Ukraine, et Pékin récupère ses clients en Asie, en Afrique et au Moyen-Orient.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Fléchettes : la belle aventure de Beau Greaves s'arrête",
-      "resume": "La première femme à atteindre le quatrième tour du championnat du monde a perdu 4-2 contre l'ancien champion Rob Cross. Autre surprise du jour : le triple champion Michael van Gerwen est éliminé lui aussi.",
+      "titre": "Arsenal finit l'année avec six points d'avance",
+      "resume": "Mené à Fulham, le leader gagne 2-1 et creuse l'écart sur Manchester City. Liverpool, mené 2-0 à Aston Villa, s'impose 5-2 et monte à la quatrième place ; Manchester United bat Sunderland 2-0 et respire un peu, à la 15e place.",
       "source": "KSAT (AP)",
-      "url": "https://www.ksat.com/sports/2026/12/29/beau-greaves-historic-run-at-world-darts-championship-ends-when-she-loses-to-former-champion/",
+      "url": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Brésil : le gardien de Santos meurt dans un accident de bateau",
+      "resume": "Diógenes Vinicius da Silva avait 25 ans ; son fils de 11 mois, sa mère et la nourrice de l'enfant sont morts aussi. Titulaire la saison dernière, il était au club depuis six ans ; Santos a décrété trois jours de deuil.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "Lil Wayne aura son étoile à Hollywood",
-      "resume": "Le rappeur de La Nouvelle-Orléans recevra le 14 janvier la première étoile de 2027 sur le Walk of Fame. Il rejoint Snoop Dogg, Ice Cube, Queen Latifah et 50 Cent.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/lil-wayne-walk-of-fame-first-star-2027/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Super Bowl : 18,47 $ de l'heure pour jouer avec Jay-Z",
-      "resume": "Une société de production recrute des figurants pour son spectacle de la mi-temps, le 14 février. Voyage et logement sont à leur charge, et ils n'auront pas de billet pour le match.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/jay-z-2027-super-bowl-halftime-show-18-47-pay/",
-      "vo": "en"
-    },
-    {
-      "rubrique": "rap",
-      "titre": "Bilbao : un festival de salle en salle jusqu'à fin février",
-      "resume": "La troisième édition du Negufest propose une vingtaine de concerts à Bilbao et Getxo, avec Fito & Fitipaldis, Los Enemigos ou Izaro. Le principe : plusieurs petites et grandes salles plutôt qu'un seul grand site.",
+      "titre": "Alcalá Norte, meilleur album espagnol de l'année",
+      "resume": "Mondo Sonoro place « Dejémoslo como estaba », le deuxième album de ce groupe madrilène, en tête de son classement 2026. Suivent les Galiciennes de Fillas de Cassandra et Viva Belgrado : une bonne liste pour travailler l'espagnol en musique.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/noticias-actualidad-musical/tercera-edicion-negufest/",
+      "url": "https://www.mondosonoro.com/blog-musica/mejores-discos-2026-nacional/",
       "vo": "es"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Hip-hop : les artistes disparus en 2026",
+      "resume": "XXL rend hommage à DJ Michael « 5000 » Watts, cofondateur du label texan Swisha House, mort à 52 ans, et au rappeur de Floride Lil Poppa, 25 ans. Le producteur de Memphis Tay Keith est lui aussi mort cette année, à 29 ans.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/hip-hop-artists-lost-2026/",
+      "vo": "en"
+    },
+    {
+      "rubrique": "rap",
+      "titre": "Atlanta : le rappeur Lil Tony arrêté pour meurtre",
+      "resume": "Le jeune homme de 22 ans est accusé d'avoir tué un homme de 38 ans en juin 2025, dans un garage. Il n'a pas été jugé et reste donc présumé innocent ; son nouveau projet devait sortir demain.",
+      "source": "XXL",
+      "url": "https://www.xxlmag.com/lil-tony-arrested-murder-charge-2025-shooting/",
+      "vo": "en"
     }
   ],
   "lecture": [
@@ -152,97 +151,97 @@
       "langue": "en",
       "rubrique": "defense",
       "source": "Rédigé d'après Defense News",
-      "titre": "Bangladesh picks Chinese jets, and India takes note",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+      "titre": "A golden year for Europe's arms makers, but not for teamwork",
+      "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
       "texte": [
-        "Bangladesh has signed a deal to buy Chinese fighter jets, in a decision that could shift the balance of power in South Asia. The contract for the J-10CE, a single-engine aircraft built in Chengdu, was reportedly signed on 24 December.",
-        "The government has not said how many planes it has ordered or how much they will cost. Local media, quoting official documents, mention 20 aircraft for around 2.3 billion dollars. That figure is said to include training, spare parts and new infrastructure, but it has not been confirmed.",
-        "The need for new equipment is not in doubt. The country's air force still relies on ageing Chinese F-7s and Russian MiG-29s. A year ago, Dhaka seemed to be leaning towards Europe: it had signed a letter of intent with the Italian company Leonardo for the Eurofighter Typhoon. What will become of that letter remains unclear.",
-        "So why choose China? One reason may be reputation. During a four-day conflict in May 2025, Pakistan claimed that its J-10s had shot down Indian fighters. India disputes this, but the story caught the attention of potential buyers. Uzbekistan has since become a customer, and several other countries have reportedly shown interest.",
-        "Politics matters too. Former prime minister Sheikh Hasina was close to New Delhi. The current government, led by Tarique Rahman, is seeking warmer relations with Pakistan. As a result, India will soon have neighbours flying modern Chinese jets on both sides of its territory.",
-        "The deal also carries a lesson for exporters. A letter of intent is not a sale. Until the final contract is signed, a competitor can always step in with a better price, faster delivery or simply better political timing."
+        "Europe's defence companies are ending 2026 with full order books. Governments spent record amounts on rearmament this year, and the biggest names in the industry were quick to benefit.",
+        "BAE Systems, the largest of them, reported orders worth £33 billion in November, up from just over £27 billion a year earlier. Sweden's Saab did even better in relative terms: its order book had grown by 80% by the end of September, thanks to submarines for Poland and fighter jets for Ukraine. MBDA, which makes missiles, raised its output by 40%.",
+        "Newcomers had a good year too. ICEYE, a Finnish company that builds radar satellites, raised more than a billion euros. It now has 87 satellites in total and has even made a two-billion-euro takeover bid for the Italian rocket maker Avio.",
+        "Yet there is another side to the story. While individual companies thrived, joint European projects fell apart. In June, France and Germany dropped their plans for a common fighter jet, the centrepiece of a programme known as FCAS. Airbus and Dassault Aviation had argued for years about who should be in charge. A shared Franco-German tank now appears doomed as well, with each country working on its own model.",
+        "There were industrial losers, too. The Dutch shipbuilder Damen Naval lost a German contract for six frigates after delays and rising costs. It plans to cut about 225 jobs in the Netherlands.",
+        "The lesson is uncomfortable for Brussels. European countries agree that they need more weapons, and they are willing to pay for them. But when it comes to choosing a supplier, many still prefer to buy at home. Whether that makes the continent stronger, or simply more expensive to defend, is a question for 2027."
       ],
       "vocab": [
         {
-          "mot": "the balance of power",
-          "trad": "l'équilibre des forces"
+          "mot": "an order book",
+          "trad": "un carnet de commandes"
         },
         {
-          "mot": "reportedly",
-          "trad": "selon certaines informations, paraît-il"
+          "mot": "rearmament",
+          "trad": "le réarmement"
         },
         {
-          "mot": "spare parts",
-          "trad": "les pièces détachées"
+          "mot": "output",
+          "trad": "la production"
         },
         {
-          "mot": "ageing",
-          "trad": "vieillissant"
+          "mot": "a takeover bid",
+          "trad": "une offre de rachat"
         },
         {
-          "mot": "to lean towards",
-          "trad": "pencher pour"
+          "mot": "to thrive",
+          "trad": "prospérer"
         },
         {
-          "mot": "a letter of intent",
-          "trad": "une lettre d'intention"
+          "mot": "to fall apart",
+          "trad": "s'effondrer, se désagréger"
         },
         {
-          "mot": "to shoot down",
-          "trad": "abattre (un avion)"
+          "mot": "the centrepiece",
+          "trad": "la pièce maîtresse"
         },
         {
-          "mot": "to step in",
-          "trad": "intervenir, s'interposer"
+          "mot": "doomed",
+          "trad": "condamné, voué à l'échec"
         }
       ]
     },
     {
       "langue": "en",
-      "rubrique": "rap",
-      "source": "Rédigé d'après XXL",
-      "titre": "Wanted: people to stand near Jay-Z for $18.47 an hour",
-      "url": "https://www.xxlmag.com/jay-z-2027-super-bowl-halftime-show-18-47-pay/",
+      "rubrique": "sport",
+      "source": "Rédigé d'après KSAT (AP)",
+      "titre": "Arsenal pull clear as Liverpool stage a wild comeback",
+      "url": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/",
       "texte": [
-        "Sharing a stage with Jay-Z sounds like a dream job. The pay, however, is rather down to earth: 18.47 dollars an hour. That is what a production company is offering the people who will appear on the field during the Super Bowl halftime show.",
-        "The rapper is due to headline the event on 14 February 2027 at SoFi Stadium in Inglewood, California. According to the job advert, the company is hiring \"field cast members\", in other words extras who will move and stand in formation around the star.",
-        "You do not need to be a dancer to apply. Candidates must be over 18, at least five feet nine inches tall, or about 1.75 metres, and able to carry up to ten pounds for long periods. People with experience in marching bands are especially welcome, since they are used to learning complicated formations.",
-        "The commitment is serious. There are nine days of rehearsals between 31 January and 11 February, and missing one is not an option. Travel and accommodation are at the workers' own expense. There is also some disappointing news for football fans: the job does not come with a ticket to the game.",
-        "Is it a fair deal? Some will argue that the experience is priceless and will look impressive on a CV. Others will point out that the Super Bowl is one of the most profitable events in the world, and that exposure does not pay the rent.",
-        "As for the show itself, very little has been revealed. Rumours suggest that Beyoncé could make a guest appearance, which would be her third at a halftime show. For the moment, nobody has confirmed it."
+        "Arsenal will start the new year with some breathing space. Mikel Arteta's side came from behind to beat Fulham 2-1 on Wednesday and moved six points clear at the top of the Premier League.",
+        "It was not a comfortable evening. The hosts struck first, with Calvin Bassey putting Fulham in front after only 12 minutes. But Arsenal responded before the break. Piero Hincapie equalised, and Christos Tzolis then finished off a move that had begun with a long pass from goalkeeper David Raya. The two closest challengers, Manchester City and Brighton, had both dropped points the day before.",
+        "The most dramatic match took place in Birmingham. Aston Villa were two goals up against Liverpool after 26 minutes and seemed to be cruising. Everything changed in the 40th minute, when Tyrone Mings was sent off for a high tackle on Alexis Mac Allister. Liverpool pulled one back before half-time, then ran riot against ten men. The final score was 5-2, and the visitors climbed to fourth place.",
+        "Manchester United, meanwhile, are slowly climbing away from danger. Bottom of the table at Christmas, they have now won two games in a row. Marcus Rashford scored in the second minute against Sunderland and later set up Bruno Fernandes, who had missed a penalty in the first half. The 2-0 win lifts United to 15th, four points above the relegation zone.",
+        "Elsewhere, Chelsea thrashed Ipswich 4-0 and moved up to seventh, while Newcastle threw away a two-goal lead and drew 2-2 with Nottingham Forest.",
+        "There is little time to rest. The January transfer window is about to open, and several struggling clubs will be looking for quick solutions."
       ],
       "vocab": [
         {
-          "mot": "down to earth",
-          "trad": "terre à terre, modeste"
+          "mot": "to come from behind",
+          "trad": "remonter au score, gagner après avoir été mené"
         },
         {
-          "mot": "to headline",
-          "trad": "être en tête d'affiche"
+          "mot": "breathing space",
+          "trad": "un répit, une marge"
         },
         {
-          "mot": "an extra",
-          "trad": "un figurant"
+          "mot": "to drop points",
+          "trad": "perdre des points"
         },
         {
-          "mot": "a marching band",
-          "trad": "une fanfare"
+          "mot": "to be sent off",
+          "trad": "être expulsé"
         },
         {
-          "mot": "a rehearsal",
-          "trad": "une répétition (spectacle)"
+          "mot": "to run riot",
+          "trad": "se déchaîner"
         },
         {
-          "mot": "at one's own expense",
-          "trad": "à ses propres frais"
+          "mot": "to set up",
+          "trad": "faire une passe décisive à"
         },
         {
-          "mot": "priceless",
-          "trad": "inestimable"
+          "mot": "the relegation zone",
+          "trad": "la zone de relégation"
         },
         {
-          "mot": "exposure",
-          "trad": "la visibilité"
+          "mot": "to thrash",
+          "trad": "écraser, battre largement"
         }
       ]
     },
@@ -250,48 +249,47 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "Seat fabrica más que nunca, pero el convenio no arranca",
-      "url": "https://www.eldiario.es/motor/sector_y_mercado/volkswagen-bloquea-convenio-colectivo-seat-pese-record-produccion_1_13763787.html",
+      "titre": "Los coches chinos pisan el acelerador en España",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/llega-nuevo-tsunami-coches-chinos-desembarco-marcas-2027_1_13728416.html",
       "texte": [
-        "En la fábrica de Seat en Martorell, cerca de Barcelona, las cifras invitan al optimismo. La planta prevé producir unos 530.000 vehículos en 2027, más de un 10 % por encima de este año. Si lo consigue, superará el récord del año 2000.",
-        "El motor de este crecimiento son dos modelos eléctricos, el Cupra Raval y el Volkswagen ID. Polo, que ya suman más de 100.000 pedidos. Sin embargo, el ambiente entre los trabajadores no es de celebración. El convenio colectivo vence el 31 de diciembre y la negociación del siguiente ni siquiera ha empezado.",
-        "La causa está en Alemania. Volkswagen, la empresa matriz, atraviesa una crisis profunda y quiere congelar los salarios durante dos años. Los sindicatos españoles temen que esa medida se extienda a las filiales. Para el presidente del comité de empresa, Matías Carnero, hoy no se dan las condiciones para negociar.",
-        "Los representantes de la plantilla no piden solo dinero. Reclaman también una segunda plataforma eléctrica que permita fabricar coches más grandes y asegure trabajo a largo plazo. La dirección responde que el futuro industrial está garantizado y que no se perderá ningún empleo.",
-        "Las cuentas, eso sí, explican parte de la prudencia. Entre enero y septiembre, Seat ganó unos seis millones de euros, un 62,5 % menos que un año antes. Los coches eléctricos dejan menos margen y la competencia china aprieta.",
-        "Lo más probable es que el convenio actual se prorrogue mientras se aclara la situación. El caso demuestra que vender mucho no siempre significa ganar mucho, y que las decisiones que afectan a una fábrica se toman a menudo muy lejos de ella."
+        "Hace apenas unos años, ver un coche chino en una calle española era una rareza. Hoy es algo cotidiano. En noviembre, las marcas chinas o de capital chino acapararon el 22,6 % de las ventas en España, y el sector calcula que la cuota rondará el 25 % a finales de año.",
+        "La oferta tampoco deja de crecer. En España operan ya 94 marcas de automóviles, frente a las 49 de 2017, y 39 de ellas son chinas o tienen capital chino. En 2027 está previsto que desembarquen otras siete, con lo cual el mercado superará por primera vez el centenar. Entre las recién llegadas destaca Xiaomi, cuyos teléfonos conocen millones de españoles y que ya vende coches eléctricos en su país.",
+        "La marca que lidera el ranking es BYD, con más de 44.000 matriculaciones entre enero y noviembre, casi el doble que un año antes. Le pisa los talones MG, que pertenece al grupo SAIC y que prevé empezar a fabricar en Ferrol a finales de 2027. El salto más espectacular es el de Leapmotor, participada por Stellantis, cuyas ventas casi se han cuadruplicado.",
+        "El fenómeno también transforma los concesionarios. Casi uno de cada cuatro puntos de venta oficiales trabaja ya con alguna marca de capital chino, lo que supone una oportunidad para muchos empresarios que buscaban nuevos socios.",
+        "Queda por ver si el ritmo se mantendrá. Las ventas de diciembre se han beneficiado de las promociones de fin de año y de una deducción fiscal del 15 % que caduca precisamente hoy. Además, no todas las marcas podrán sobrevivir en un mercado tan saturado. Para el comprador, de momento, la competencia es una buena noticia: hay más donde elegir. Para los fabricantes europeos, en cambio, el desafío no ha hecho más que empezar."
       ],
       "vocab": [
         {
-          "mot": "el convenio colectivo",
-          "trad": "la convention collective"
+          "mot": "acaparar",
+          "trad": "accaparer, concentrer"
         },
         {
-          "mot": "vencer",
-          "trad": "expirer, arriver à échéance"
+          "mot": "la cuota",
+          "trad": "la part (de marché)"
         },
         {
-          "mot": "la empresa matriz",
-          "trad": "la maison mère"
+          "mot": "rondar",
+          "trad": "avoisiner"
         },
         {
-          "mot": "congelar los salarios",
-          "trad": "geler les salaires"
+          "mot": "desembarcar",
+          "trad": "débarquer, arriver sur le marché"
         },
         {
-          "mot": "la filial",
-          "trad": "la filiale"
+          "mot": "la matriculación",
+          "trad": "l'immatriculation"
         },
         {
-          "mot": "la plantilla",
-          "trad": "le personnel, les effectifs"
+          "mot": "pisarle los talones a alguien",
+          "trad": "talonner quelqu'un"
         },
         {
-          "mot": "apretar",
-          "trad": "serrer ; ici : mettre la pression"
+          "mot": "el concesionario",
+          "trad": "le concessionnaire"
         },
         {
-          "mot": "prorrogar",
-          "trad": "prolonger, reconduire"
+          "mot": "caducar",
+          "trad": "expirer"
         }
       ]
     }
