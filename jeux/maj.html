@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Mise à jour des jeux</title><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="background:#2b1020;color:#fff;font:700 22px system-ui,sans-serif;text-align:center;padding:30vh 24px 0"><p id="t">Mise à jour des jeux…</p>
+<script>(async()=>{try{const t=await(await fetch('sw.js?'+Date.now(),{cache:'no-store'})).text(),C=t.match(/C='(jeux-[^']+)'/)[1],F=JSON.parse(t.match(/F=(\[.*?\]);/)[1]);
+const neuf=await Promise.all(F.map(async f=>{const r=await fetch(f+(f==='./'?'index.html':'')+'?maj='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(f);return[f,await r.blob(),r.headers.get('content-type')]}));
+/* Même l'ancien gardien de cache sert alors les nouveaux fichiers ; le nouveau prend ensuite sa place */
+if(window.caches&&navigator.serviceWorker){const met=async k=>{const c=await caches.open(k);for(const q of await c.keys())await c.delete(q);for(const[f,b,t]of neuf)await c.put(f,new Response(b,{headers:{'content-type':t}}))};
+for(const k of new Set([C,...(await caches.keys()).filter(k=>k.startsWith('jeux-'))]))await met(k);
+const g=await navigator.serviceWorker.register('sw.js');await g.update().catch(()=>{});const w=g.installing||g.waiting;if(w)await new Promise(z=>{const f=()=>/activated|redundant/.test(w.state)&&z();w.onstatechange=f;f();setTimeout(z,15000)})}
+location.replace('./')}catch(e){document.getElementById('t').innerHTML='Pas de connexion. Vérifie Internet, puis <a style="color:#ffc42e" href="maj.html">réessaie</a>.<br><br><a style="color:#ffc42e" href="./">Ouvrir les jeux quand même</a>'}})()</script></body></html>

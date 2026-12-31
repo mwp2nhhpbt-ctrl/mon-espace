@@ -1,6 +1,6 @@
 /* Vos questions : le groupe ajoute ses propres contenus, mélangés à ceux de l'appli. */
 ajout(CARDS,'cartes');ajout(PAIRS,'paires');ajout(THEMES,'themes');ajout(QUIZ,'quiz');
-const OWT={cartes:['Noms à deviner','Pour le chapeau et le post-it.','Tonton Marc',['tc','fc'],x=>x.length>1],
+const OWT={cartes:['Noms à deviner',"Pour Time's Up et le post-it.",'Tonton Marc',['tc','fc'],x=>x.length>1],
 paires:["Paires de L'imposteur",'Deux mots proches, séparés par une barre.','Festival / Camping',['cats'],x=>x.split('/').filter(y=>y.trim()).length===2,x=>x.split('/').map(y=>y.trim()).join('|')],
 quiz:['Questions du quiz','La question, la bonne réponse, puis trois fausses. Tout séparé par des barres.','Qui a vomi à Barcelone ? / Tom / Léa / Inès / Karim',['qc'],x=>x.split('/').filter(y=>y.trim()).length===5,x=>x.split('/').map(y=>y.trim())],
 themes:['Thèmes de Dix secondes','Un thème où il y a beaucoup de réponses.','Des excuses de Tom',['dc'],x=>x.length>2],
