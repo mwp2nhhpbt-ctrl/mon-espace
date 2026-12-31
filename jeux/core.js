@@ -9,7 +9,7 @@ let S={v:'home',ver:2,names:['','','','',''],und:1,wht:1,auto:true,cats:[...NICH
  teams:['Équipe rouge','Équipe bleue'],tc:["Animaux","Personnages publics","Footballeurs","Autres sportifs","Humoristes","Stars des réseaux","Politiques","Chanteurs et chanteuses"],pals:'',n:40,sec:30,g:null,t:null,
  wol:1,wauto:true,pw:{voyante:true,docteur:true,chasseur:true,sorciere:false,corbeau:false,ancien:false,idiot:false},l:null,
  fc:Object.keys(CARDS),fm:'q',fs:60,f:null, dc:Object.keys(THEMES),ds:10,dused:[],d:null, j:null,jn:0, r:null,rc:Object.keys(TRIO), a:null,adraw:["Animaux","Objets","Lieux"], e:null,
- qc:Object.keys(QUIZ),qn:8,qs:20,qalc:true,qth:true,qused:[],q:null, rvs:6,rv:null,rvu:[], rvx:false,ens:0,fresh:3, pat:2,pac:['Amour et ex','Dossiers de soirée','Le vrai caractère','Dans dix ans','Si ça tourne mal','Un peu osé','La vie en coloc','Argent et boulot'],pau:[],pa:null,pasp:true,paown:[], lev:true, dxp:[],imx:[],ims:{},qx:[],tx:[]};
+ qc:Object.keys(QUIZ),qn:8,qs:20,qalc:true,qth:true,qused:[],q:null, rvs:6,rv:null,rvu:[], rvx:false,ens:0,fresh:4, pat:2,pac:['Amour et ex','Dossiers de soirée','Le vrai caractère','Dans dix ans','Si ça tourne mal','Un peu osé','La vie en coloc','Argent et boulot'],pau:[],pa:null,pasp:true,paown:[], lev:true, dxp:[],imx:[],ims:{},qx:[],tx:[]};
 const V={},A={},AFTER={},GAMES=[],LIM={};
 let qT=null,msg='',quit=false,copied=false,tick=0,ac=null;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
