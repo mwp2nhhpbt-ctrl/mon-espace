@@ -1,284 +1,287 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "en": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Information, advice, equipment : les noms qui refusent le pluriel (much, many, little, few)",
+      "type": "Expressions idiomatiques et langue professionnelle",
+      "titre": "Présenter à l'oral sans paniquer : walk you through, move on to, sum up…",
       "explication": [
-        "En français, on dit « des informations » ou « un conseil ». En anglais, certains noms sont **indénombrables** : jamais de **-s**, jamais de **a / an**, et le verbe reste au **singulier**. C'est l'une des erreurs les plus fréquentes des francophones dans les e-mails.",
-        "**La liste à connaître au travail** : **information, advice** (conseils), **equipment, feedback** (retours), **research, software, training** (formation), **knowledge, progress, luggage, furniture**. Ajoute **news** : il finit par un s, mais il est singulier : « the news **is** good ».",
-        "**Pour en compter un seul**, on passe par **a piece of** : « a **piece of** advice », « a **piece of** equipment ». Pour une quantité vague, utilise **some** : « **some** information ».",
-        "**La quantité** : avec un indénombrable, on dit **much, little, less** (much time, little money, less work). Avec un pluriel, on dit **many, few, fewer** (many orders, few clients, fewer mistakes). **A lot of** marche avec les deux. Attention à la nuance : **little time** = trop peu de temps, mais **a little time** = un peu de temps."
+        "À l'oral, ce qui fait peur, c'est de chercher ses mots devant les autres. La solution des anglophones : des **phrases toutes faites** pour passer d'une partie à l'autre. Apprends-en six par cœur, et la moitié de ta présentation est déjà prête.",
+        "**Commencer** : « Thank you all for coming », puis « Today, I'm going to **walk you through** our results » (vous présenter pas à pas). Pour donner le plan : « I'll **start with**… and then I'll **move on to**… ».",
+        "**Guider le public** : « **Let's move on to** the next slide » (passons à), « **As you can see**… » (comme vous pouvez le voir), « This **brings me to** my next point » (cela m'amène à). Pour finir : « **To sum up**… » (pour résumer) et « I'm **happy to take** any questions ».",
+        "**Se sauver en cas de trou** : « **Let me put it another way** » (je vais le dire autrement), « **Bear with me** a second » (un instant, s'il vous plaît), « That's a good question, **let me get back to you on that** » (je reviendrai vers vous). Deux expressions à connaître : **to break the ice** (briser la glace) et **in a nutshell** (en un mot). Attention au faux ami : pour « assister à » une réunion, on dit **attend**, pas assist."
       ],
       "exemples": [
         {
-          "vo": "Could you send me some information about your prices?",
-          "fr": "Pourriez-vous m'envoyer des informations sur vos prix ?"
+          "vo": "Today, I'm going to walk you through our export plan.",
+          "fr": "Aujourd'hui, je vais vous présenter notre plan d'export étape par étape."
         },
         {
-          "vo": "Let me give you a piece of advice.",
-          "fr": "Laisse-moi te donner un conseil."
+          "vo": "Let's move on to the next slide.",
+          "fr": "Passons à la diapositive suivante."
         },
         {
-          "vo": "The equipment is ready to ship.",
-          "fr": "Le matériel est prêt à être expédié."
+          "vo": "Let me put it another way.",
+          "fr": "Je vais le dire autrement."
         },
         {
-          "vo": "We received many orders but little feedback.",
-          "fr": "Nous avons reçu beaucoup de commandes, mais peu de retours."
+          "vo": "To sum up, Spain is our best market.",
+          "fr": "Pour résumer, l'Espagne est notre meilleur marché."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "Quelle phrase est correcte dans un e-mail ?",
+          "question": "Tu veux passer à la partie suivante. Que dis-tu ?",
           "choix": [
-            "I need some informations about delivery.",
-            "I need an information about delivery.",
-            "I need some information about delivery."
+            "Let's pass at the next point.",
+            "Let's move on to the next point.",
+            "Let's go in the next point."
           ],
-          "reponse": 2,
-          "explication": "Information est indénombrable : ni -s, ni an. On dit some information."
+          "reponse": 1,
+          "explication": "« Passer à » un autre point se dit move on to."
         },
         {
           "type": "trou",
-          "phrase": "How ___ (much ou many ?) equipment do you need for the trade fair?",
+          "phrase": "I'd like to ___ you through our sales figures. (présenter pas à pas)",
           "reponse": [
-            "much"
+            "walk",
+            "take",
+            "talk"
           ],
-          "explication": "Equipment est indénombrable : on utilise much."
-        },
-        {
-          "type": "trou",
-          "phrase": "The news from our Dublin office ___ (be, présent) very good.",
-          "reponse": [
-            "is"
-          ],
-          "explication": "News finit par un s, mais il est toujours singulier : the news is."
+          "explication": "Walk someone through something : présenter quelque chose étape par étape. Take et talk sont aussi possibles."
         },
         {
           "type": "qcm",
-          "question": "« Il nous reste peu de temps » se dit…",
+          "question": "Tu as perdu tes notes et tu as besoin de quelques secondes. Que dis-tu ?",
           "choix": [
-            "We have few time left.",
-            "We have little time left.",
-            "We have a few time left."
+            "Bear with me a second.",
+            "Break the ice a second.",
+            "Sum up a second."
           ],
-          "reponse": 1,
-          "explication": "Time est ici indénombrable : little time. Few s'emploie avec un pluriel : few days."
+          "reponse": 0,
+          "explication": "Bear with me : un peu de patience, s'il vous plaît."
         },
         {
           "type": "trou",
-          "phrase": "Can I give you a ___ of advice before your interview? (un conseil)",
+          "phrase": "To ___ up, our exports grew by 10% last year. (pour résumer)",
           "reponse": [
-            "piece",
-            "bit",
-            "word"
+            "sum"
           ],
-          "explication": "Advice ne se compte pas : pour « un conseil », on dit a piece of advice."
+          "explication": "To sum up : pour résumer. On l'utilise pour annoncer la conclusion."
+        },
+        {
+          "type": "qcm",
+          "question": "« In a nutshell » veut dire…",
+          "choix": [
+            "dans une situation difficile",
+            "en un mot, en bref",
+            "au tout début"
+          ],
+          "reponse": 1,
+          "explication": "Nutshell est la coquille de noix : toute l'idée tient dans un petit espace."
         },
         {
           "type": "ordre",
-          "fr": "Nous avons besoin de plus d'informations sur le marché",
+          "fr": "Je répondrai volontiers à vos questions à la fin",
           "mots": [
-            "We",
-            "more",
-            "information",
-            "market",
+            "happy",
             "the",
-            "about",
-            "need"
+            "questions",
+            "I'm",
+            "at",
+            "to",
+            "end",
+            "take",
+            "your"
           ],
-          "reponse": "We need more information about the market"
+          "reponse": "I'm happy to take your questions at the end"
         }
       ]
     },
     "mots": [
       {
-        "mot": "feedback",
-        "trad": "des retours, un avis (indénombrable)",
-        "exemple": "We received positive feedback from the client."
+        "mot": "a slide",
+        "trad": "une diapositive",
+        "exemple": "The next slide shows our main markets."
       },
       {
-        "mot": "expertise",
-        "trad": "le savoir-faire, la compétence (indénombrable)",
-        "exemple": "Her expertise in export law is very useful."
+        "mot": "an audience",
+        "trad": "un public",
+        "exemple": "She spoke slowly so that the audience could follow."
       },
       {
-        "mot": "an order book",
-        "trad": "un carnet de commandes",
-        "exemple": "The company starts the year with a full order book."
+        "mot": "a takeaway",
+        "trad": "un point à retenir",
+        "exemple": "The main takeaway is that prices are rising."
       },
       {
-        "mot": "a dealership",
-        "trad": "une concession (automobile)",
-        "exemple": "The brand will open ten dealerships in Spain."
+        "mot": "to leak",
+        "trad": "faire fuiter, divulguer",
+        "exemple": "Someone leaked the recording to the press."
       },
       {
-        "mot": "to expire",
-        "trad": "expirer, arriver à échéance",
-        "exemple": "The offer expires at midnight."
+        "mot": "a share price",
+        "trad": "un cours de Bourse",
+        "exemple": "The share price fell by 4% on Wednesday."
       }
     ],
     "oral": {
       "repeter": [
-        "Could you send me some information, please?",
-        "Thank you for your feedback.",
-        "Our offer expires on Friday."
+        "Today, I'm going to walk you through our results.",
+        "Let's move on to the next slide.",
+        "To sum up, there is one key takeaway."
       ],
-      "question": "It is the last day of the year. What progress did you make in 2026, and what advice would you give yourself for 2027?",
-      "aide": "Parle 45 secondes, en deux temps : le bilan au prétérit (« This year I made a lot of progress in… ») puis les conseils (« My first piece of advice would be to… »). Fais attention à ne pas dire « progresses » ni « advices ». Le mot advice se termine par le son « s », alors que le verbe to advise se termine par « z »."
+      "question": "Happy New Year! Give a one-minute presentation: what are your three goals for 2027, and how will you reach them?",
+      "aide": "Fais comme devant un vrai public, debout si possible. Trois étapes : « I'm going to walk you through my three goals », puis « Let's move on to… » entre chaque objectif, puis « To sum up… ». Si tu bloques, dis « Let me put it another way » et continue : ne recommence pas au début. Parle lentement et fais une pause après chaque expression de liaison."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise bretonne qui veut exporter en Irlande. Écris un e-mail en anglais (80 à 100 mots) à un distributeur de Cork : tu demandes des renseignements sur le marché, tu lui proposes un échantillon et tu lui demandes son avis sur le produit.",
+      "sujet": "Tu es en stage dans une entreprise qui exporte des produits bretons. Écris le début de ta présentation orale en anglais (80 à 100 mots) devant des acheteurs irlandais : tu salues le public, tu annonces ton plan, tu donnes le point le plus important à retenir et tu invites à poser des questions.",
       "mots_imposes": [
-        "information",
-        "feedback",
-        "expertise"
+        "walk you through",
+        "move on to",
+        "takeaway"
       ],
-      "conseils": "Structure : Dear Mr Murphy, / I am writing to ask for some information about… / With your expertise in the Irish market, you could… / We would be happy to send you a sample and to receive your feedback. / I look forward to hearing from you. / Kind regards. À la relecture, vérifie qu'aucun de ces trois mots ne porte de -s."
+      "conseils": "Structure : Good morning everyone, and thank you for coming. / Today, I'm going to walk you through… / I'll start with… and then I'll move on to… / The main takeaway is that… / I'm happy to take any questions at the end. Fais des phrases courtes : ce texte est fait pour être dit, alors lis-le à voix haute après l'avoir écrit."
     }
   },
   "es": {
     "lecon": {
-      "type": "Grammaire",
-      "titre": "Traducir « dont », « ce que » y « ce qui » : cuyo, del que, lo que, lo cual",
+      "type": "Expressions idiomatiques et langue professionnelle",
+      "titre": "Empezar un proyecto con buen pie : manos a la obra, sobre la marcha, tirar la toalla…",
       "explication": [
-        "Le mot français **dont** n'a pas de traduction unique en espagnol. Même à un bon niveau, on a tendance à écrire « que » partout. Le bon réflexe : se demander ce que **dont** remplace.",
-        "**Dont = possession** : on utilise **cuyo, cuya, cuyos, cuyas**. Il s'accorde avec la chose possédée, **pas** avec le possesseur, et il n'est jamais suivi d'un article : « una empresa **cuyas ventas** suben » (une entreprise dont les ventes augmentent).",
-        "**Dont = complément d'un verbe avec de** (hablar de, depender de…) : on utilise **del que, de la que, de los que, de las que** : « el contrato **del que** hablamos ». Même logique avec les autres prépositions : « la empresa **con la que** trabajamos », « la razón **por la que** llamo ». Pour une personne, **quien** marche aussi : « el cliente **con quien** hablé ».",
-        "**Ce que / ce qui** = **lo que** : « no entiendo **lo que** dice ». Quand « ce qui » reprend toute la phrase précédente, après une virgule, on a le choix entre **lo que** et **lo cual**, plus soutenu : « han subido los precios, **lo cual** nos preocupa »."
+        "Premier jour de l'année, donc place aux expressions du travail et des projets. Elles s'emploient dans une réunion ou avec des collègues, et elles rendent ton espagnol beaucoup plus naturel qu'une traduction mot à mot.",
+        "**Démarrer** : **empezar con buen pie** (partir du bon pied ; le contraire est **con mal pie**), **ponerse manos a la obra** (se mettre au travail), **partir de cero** (partir de zéro). Attention : **manos** ne change pas, seul le verbe s'accorde : « **nos ponemos** manos a la obra ».",
+        "**Avancer** : **ir viento en popa** (marcher à merveille), **sobre la marcha** (au fur et à mesure, en improvisant), **echar una mano** (donner un coup de main), **dar en el clavo** (viser juste, mettre le doigt dessus).",
+        "**Quand ça coince** : **tirar la toalla** (jeter l'éponge ; mot à mot « la serviette »), **llover sobre mojado** (un problème de plus après d'autres), **quedarse en agua de borrajas** (tomber à l'eau, ne rien donner). **Le registre** : ces expressions vont bien à l'oral et dans un e-mail à un collègue. Dans une lettre de motivation ou un contrat, préfère un verbe neutre : **comenzar**, **progresar**, **abandonar**."
       ],
       "exemples": [
         {
-          "vo": "Es una marca cuyos coches se venden muy bien.",
-          "fr": "C'est une marque dont les voitures se vendent très bien."
+          "vo": "Hemos empezado el año con buen pie.",
+          "fr": "Nous avons commencé l'année du bon pied."
         },
         {
-          "vo": "Este es el informe del que te hablé.",
-          "fr": "Voici le rapport dont je t'ai parlé."
+          "vo": "Tenemos el presupuesto, así que manos a la obra.",
+          "fr": "Nous avons le budget, alors au travail."
         },
         {
-          "vo": "Lo que más nos interesa es el plazo.",
-          "fr": "Ce qui nous intéresse le plus, c'est le délai."
+          "vo": "Las ventas en Chile van viento en popa.",
+          "fr": "Les ventes au Chili marchent à merveille."
         },
         {
-          "vo": "El proveedor no contesta, lo cual es raro.",
-          "fr": "Le fournisseur ne répond pas, ce qui est bizarre."
+          "vo": "No tires la toalla por un solo rechazo.",
+          "fr": "Ne jette pas l'éponge pour un seul refus."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« El cliente ___ pedido llegó roto ha llamado dos veces. »",
+          "question": "« Resolveremos los detalles sobre la marcha » significa que…",
           "choix": [
-            "cuyo",
-            "que su",
-            "del que"
-          ],
-          "reponse": 0,
-          "explication": "Le client dont la commande… : c'est une possession, donc cuyo, accordé avec pedido."
-        },
-        {
-          "type": "trou",
-          "phrase": "Es una empresa ___ (dont) ventas han subido un 20 %.",
-          "reponse": [
-            "cuyas"
-          ],
-          "explication": "Cuyo s'accorde avec la chose possédée : ventas est féminin pluriel, donc cuyas."
-        },
-        {
-          "type": "trou",
-          "phrase": "La empresa para ___ ___ trabajo exporta a Chile. (deux mots)",
-          "reponse": [
-            "la que",
-            "la cual"
-          ],
-          "explication": "Après une préposition, on ajoute l'article : para la que. Para la cual est correct, mais plus soutenu."
-        },
-        {
-          "type": "qcm",
-          "question": "« No entiendo ___ dice esta cláusula. »",
-          "choix": [
-            "el que",
-            "que",
-            "lo que"
-          ],
-          "reponse": 2,
-          "explication": "Ce que = lo que, car il ne renvoie à aucun nom précis."
-        },
-        {
-          "type": "qcm",
-          "question": "« Han retrasado la entrega, ___ nos crea un problema. »",
-          "choix": [
-            "el cual",
-            "lo cual",
-            "cual"
+            "los resolveremos andando por la calle",
+            "los resolveremos a medida que avancemos",
+            "no los resolveremos nunca"
           ],
           "reponse": 1,
-          "explication": "On reprend toute l'idée (le retard), pas un nom : il faut le neutre, lo cual ou lo que."
+          "explication": "Sobre la marcha = au fur et à mesure, sans tout préparer à l'avance."
+        },
+        {
+          "type": "trou",
+          "phrase": "Ya tenemos el contrato firmado: ¡___ a la obra! (au travail !)",
+          "reponse": [
+            "manos"
+          ],
+          "explication": "Manos a la obra s'emploie seul, comme une exclamation, ou avec ponerse."
+        },
+        {
+          "type": "qcm",
+          "question": "Après vingt refus, Lucía continue à chercher un stage. On peut dire qu'elle…",
+          "choix": [
+            "no tira la toalla",
+            "se queda en agua de borrajas",
+            "empieza con mal pie"
+          ],
+          "reponse": 0,
+          "explication": "Tirar la toalla = jeter l'éponge. Lucía, elle, n'abandonne pas."
+        },
+        {
+          "type": "trou",
+          "phrase": "¿Me echas una ___ con este informe? (un coup de main)",
+          "reponse": [
+            "mano"
+          ],
+          "explication": "Echar una mano = donner un coup de main."
+        },
+        {
+          "type": "qcm",
+          "question": "Quelle phrase convient à une lettre de motivation ?",
+          "choix": [
+            "Deseo progresar en el comercio internacional.",
+            "Quiero ir viento en popa en su empresa.",
+            "Me pongo manos a la obra cuando quiera."
+          ],
+          "reponse": 0,
+          "explication": "Dans une lettre formelle, on choisit un verbe neutre comme progresar plutôt qu'une expression familière."
         },
         {
           "type": "ordre",
-          "fr": "Voici le contrat dont je t'ai parlé",
+          "fr": "Le nouveau projet marche à merveille",
           "mots": [
-            "te",
-            "contrato",
-            "es",
-            "Este",
-            "hablé",
-            "el",
-            "que",
-            "del"
+            "en",
+            "proyecto",
+            "va",
+            "El",
+            "popa",
+            "viento",
+            "nuevo"
           ],
-          "reponse": "Este es el contrato del que te hablé"
+          "reponse": "El nuevo proyecto va viento en popa"
         }
       ]
     },
     "mots": [
       {
-        "mot": "el concesionario",
-        "trad": "le concessionnaire",
-        "exemple": "El concesionario ofrece un descuento de fin de año."
+        "mot": "la filtración",
+        "trad": "la fuite (d'informations)",
+        "exemple": "La filtración provocó una caída en la Bolsa."
       },
       {
-        "mot": "la matriculación",
-        "trad": "l'immatriculation",
-        "exemple": "Las matriculaciones han subido en noviembre."
+        "mot": "el consejero delegado",
+        "trad": "le directeur général, le PDG",
+        "exemple": "El consejero delegado pidió disculpas."
       },
       {
-        "mot": "la cartera de pedidos",
-        "trad": "le carnet de commandes",
-        "exemple": "Empezamos el año con la cartera de pedidos llena."
+        "mot": "desembolsar",
+        "trad": "débourser",
+        "exemple": "El cliente desembolsó 20.000 euros."
       },
       {
-        "mot": "caducar",
-        "trad": "expirer, être périmé",
-        "exemple": "La oferta caduca esta noche."
+        "mot": "la cotización",
+        "trad": "le cours (de Bourse)",
+        "exemple": "La cotización bajó casi un 4 %."
       },
       {
-        "mot": "la deducción fiscal",
-        "trad": "la déduction fiscale",
-        "exemple": "La deducción fiscal termina el 31 de diciembre."
+        "mot": "el lujo",
+        "trad": "le luxe",
+        "exemple": "El sector del lujo vende menos en China."
       }
     ],
     "oral": {
       "repeter": [
-        "Es una marca cuyas ventas no dejan de subir.",
-        "La oferta de la que hablamos caduca hoy.",
-        "Lo que necesitamos es una cartera de pedidos más grande."
+        "Hemos empezado el año con buen pie.",
+        "Vamos resolviendo los problemas sobre la marcha.",
+        "El proyecto va viento en popa, no tires la toalla."
       ],
-      "question": "En España, casi uno de cada cuatro coches nuevos es de una marca china. ¿Es una oportunidad o una amenaza para Europa? Defienda su opinión.",
-      "aide": "Parle une minute : un constat (« lo que llama la atención es que… »), un avantage pour l'acheteur, un risque pour l'industrie, puis ta conclusion. Défi : place au moins un « cuyo » et un « lo cual ». Prononce bien cuyo en deux syllabes : cu-yo."
+      "question": "Es 1 de enero. ¿Qué proyecto quiere empezar con buen pie en 2027, y qué hará para no tirar la toalla en febrero?",
+      "aide": "Parle une minute : le projet, la première étape concrète (« la semana que viene me pondré manos a la obra con… »), l'obstacle possible, puis ta solution. Défi : place trois expressions de la leçon sans avoir l'air de les réciter. Attention au r de « proyecto » et de « tirar », battu avec la pointe de la langue, et non dans la gorge comme en français."
     },
     "ecrit": {
-      "sujet": "Tu es en stage chez un importateur de pièces automobiles. Écris en espagnol un e-mail (80 à 100 mots) à un concessionnaire de Valence : tu rappelles l'offre dont vous avez parlé au téléphone, tu précises quand elle expire et tu demandes ce dont il a besoin.",
+      "sujet": "Tu es en stage dans une entreprise franco-espagnole. Écris en espagnol un e-mail (80 à 100 mots) à ton équipe de Bilbao pour le Nouvel An : tu souhaites une bonne année, tu donnes une bonne nouvelle sur les ventes, tu demandes un coup de main pour un salon en février et tu motives tout le monde.",
       "mots_imposes": [
-        "de la que",
-        "caduca",
-        "lo que"
+        "con buen pie",
+        "viento en popa",
+        "una mano"
       ],
-      "conseils": "Structure : Estimado señor Ferrer: / Le escribo por la oferta de la que hablamos el… / Le recuerdo que caduca el… / Si nos indica lo que necesita, le enviaremos… / Quedo a la espera de su respuesta. / Un cordial saludo. Astuce : pour « ce dont vous avez besoin », necesitar se construit sans de, donc lo que necesita."
+      "conseils": "Structure : Hola a todos: / Os deseo un feliz año 2027. / Empezamos el año con buen pie, porque… / Las ventas van viento en popa: … / ¿Alguien me puede echar una mano con…? / ¡Manos a la obra! / Un saludo. Comme tu écris à des collègues, utilise vosotros (os, podéis), pas ustedes."
     }
   }
 }

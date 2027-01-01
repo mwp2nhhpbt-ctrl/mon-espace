@@ -1,200 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-25",
-      "en": {
-        "titre": "Téléphoner en anglais : put you through, hold on, get back to you…",
-        "mots": [
-          {
-            "mot": "a voicemail",
-            "trad": "un message vocal, une messagerie",
-            "exemple": "I left you a voicemail this morning."
-          },
-          {
-            "mot": "a takeover",
-            "trad": "un rachat, une prise de contrôle",
-            "exemple": "The government may block the takeover."
-          },
-          {
-            "mot": "a shareholder",
-            "trad": "un actionnaire",
-            "exemple": "The shareholders will vote on the offer in January."
-          },
-          {
-            "mot": "to go bankrupt",
-            "trad": "faire faillite",
-            "exemple": "The club almost went bankrupt last year."
-          },
-          {
-            "mot": "a switchboard",
-            "trad": "un standard téléphonique",
-            "exemple": "Please call the switchboard and ask for Ms Clark."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Comment te présenter au début d'un appel professionnel ?",
-            "choix": [
-              "Hello, I am Paul of Breizh Export.",
-              "Hello, this is Paul from Breizh Export.",
-              "Hello, here is Paul from Breizh Export."
-            ],
-            "reponse": 1,
-            "explication": "Au téléphone, on se présente avec this is, et on indique son entreprise avec from."
-          },
-          {
-            "type": "trou",
-            "phrase": "Hold on, please. I'll put you ___ to the sales department.",
-            "reponse": [
-              "through"
-            ],
-            "explication": "Put someone through = passer quelqu'un, transférer l'appel."
-          },
-          {
-            "type": "qcm",
-            "question": "On te dit : « You're breaking up. » Qu'est-ce qui se passe ?",
-            "choix": [
-              "La personne va raccrocher",
-              "La ligne coupe, on t'entend mal",
-              "La personne veut rompre le contrat"
-            ],
-            "reponse": 1,
-            "explication": "Au téléphone, « you're breaking up » veut dire que le son coupe. Dans un couple, « break up » veut dire rompre !"
-          },
-          {
-            "type": "trou",
-            "phrase": "I don't have the figures here, but I'll get ___ to you tomorrow.",
-            "reponse": [
-              "back"
-            ],
-            "explication": "Get back to someone = revenir vers quelqu'un avec une réponse."
-          },
-          {
-            "type": "qcm",
-            "question": "Tu n'as pas compris un prix. Quelle phrase est la plus professionnelle ?",
-            "choix": [
-              "What?",
-              "Repeat, please.",
-              "Sorry, I didn't catch that. Could you say it again?"
-            ],
-            "reponse": 2,
-            "explication": "On s'excuse, on dit ce qui n'a pas été saisi et on demande avec could."
-          },
-          {
-            "type": "ordre",
-            "fr": "Pourrais-je parler à la responsable des exportations",
-            "mots": [
-              "speak",
-              "the",
-              "Could",
-              "export",
-              "to",
-              "I",
-              "manager"
-            ],
-            "reponse": "Could I speak to the export manager"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Hablar de dinero : costar un ojo de la cara, salir a cuenta, estar en números rojos…",
-        "mots": [
-          {
-            "mot": "la ganga",
-            "trad": "la bonne affaire",
-            "exemple": "Este local en el centro es una ganga."
-          },
-          {
-            "mot": "la quiebra",
-            "trad": "la faillite",
-            "exemple": "La subida de los costes llevó a la empresa a la quiebra."
-          },
-          {
-            "mot": "la tregua comercial",
-            "trad": "la trêve commerciale",
-            "exemple": "China y Estados Unidos prolongan la tregua comercial."
-          },
-          {
-            "mot": "el fabricante",
-            "trad": "le fabricant, le constructeur",
-            "exemple": "El fabricante ofrece dos años de garantía."
-          },
-          {
-            "mot": "ahorrar",
-            "trad": "économiser, épargner",
-            "exemple": "Con este transportista ahorramos un diez por ciento."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "« Las tiendas hacen su agosto en diciembre » veut dire que…",
-            "choix": [
-              "les magasins ferment en décembre",
-              "les magasins gagnent beaucoup d'argent en décembre",
-              "les magasins préparent déjà l'été"
-            ],
-            "reponse": 1,
-            "explication": "Hacer su agosto = faire de très bonnes affaires, à n'importe quel moment de l'année."
-          },
-          {
-            "type": "trou",
-            "phrase": "El transporte aéreo es carísimo: cuesta un ojo de la ___.",
-            "reponse": [
-              "cara"
-            ],
-            "explication": "Costar un ojo de la cara = coûter les yeux de la tête."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase convient dans un e-mail formel à un client ?",
-            "choix": [
-              "Nuestros productos están tirados de precio.",
-              "Le ofrecemos un precio muy competitivo.",
-              "Esto es una ganga, aprovéchese."
-            ],
-            "reponse": 1,
-            "explication": "À l'écrit professionnel, on choisit une formule neutre : un precio muy competitivo."
-          },
-          {
-            "type": "trou",
-            "phrase": "Este año hay menos pedidos, así que tenemos que apretarnos el ___. (nous serrer la ceinture)",
-            "reponse": [
-              "cinturón"
-            ],
-            "explication": "Apretarse el cinturón = se serrer la ceinture. N'oublie pas le tilde : mot aigu terminé par -n."
-          },
-          {
-            "type": "qcm",
-            "question": "Ton collègue dit : « No nos sale a cuenta. » Que pense-t-il ?",
-            "choix": [
-              "Ce n'est pas rentable pour nous",
-              "Il manque une facture",
-              "Le compte bancaire est fermé"
-            ],
-            "reponse": 0,
-            "explication": "Salir a cuenta = être avantageux, valoir le coup financièrement."
-          },
-          {
-            "type": "ordre",
-            "fr": "L'entreprise est dans le rouge depuis trois ans",
-            "mots": [
-              "en",
-              "lleva",
-              "rojos",
-              "La",
-              "tres",
-              "empresa",
-              "números",
-              "años"
-            ],
-            "reponse": "La empresa lleva tres años en números rojos"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-26",
       "en": {
         "titre": "Révision : present perfect, candidature, chiffres, -ing / to et téléphone",
@@ -1357,6 +1163,203 @@
               "del"
             ],
             "reponse": "Este es el contrato del que te hablé"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "en": {
+        "titre": "Présenter à l'oral sans paniquer : walk you through, move on to, sum up…",
+        "mots": [
+          {
+            "mot": "a slide",
+            "trad": "une diapositive",
+            "exemple": "The next slide shows our main markets."
+          },
+          {
+            "mot": "an audience",
+            "trad": "un public",
+            "exemple": "She spoke slowly so that the audience could follow."
+          },
+          {
+            "mot": "a takeaway",
+            "trad": "un point à retenir",
+            "exemple": "The main takeaway is that prices are rising."
+          },
+          {
+            "mot": "to leak",
+            "trad": "faire fuiter, divulguer",
+            "exemple": "Someone leaked the recording to the press."
+          },
+          {
+            "mot": "a share price",
+            "trad": "un cours de Bourse",
+            "exemple": "The share price fell by 4% on Wednesday."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "Tu veux passer à la partie suivante. Que dis-tu ?",
+            "choix": [
+              "Let's pass at the next point.",
+              "Let's move on to the next point.",
+              "Let's go in the next point."
+            ],
+            "reponse": 1,
+            "explication": "« Passer à » un autre point se dit move on to."
+          },
+          {
+            "type": "trou",
+            "phrase": "I'd like to ___ you through our sales figures. (présenter pas à pas)",
+            "reponse": [
+              "walk",
+              "take",
+              "talk"
+            ],
+            "explication": "Walk someone through something : présenter quelque chose étape par étape. Take et talk sont aussi possibles."
+          },
+          {
+            "type": "qcm",
+            "question": "Tu as perdu tes notes et tu as besoin de quelques secondes. Que dis-tu ?",
+            "choix": [
+              "Bear with me a second.",
+              "Break the ice a second.",
+              "Sum up a second."
+            ],
+            "reponse": 0,
+            "explication": "Bear with me : un peu de patience, s'il vous plaît."
+          },
+          {
+            "type": "trou",
+            "phrase": "To ___ up, our exports grew by 10% last year. (pour résumer)",
+            "reponse": [
+              "sum"
+            ],
+            "explication": "To sum up : pour résumer. On l'utilise pour annoncer la conclusion."
+          },
+          {
+            "type": "qcm",
+            "question": "« In a nutshell » veut dire…",
+            "choix": [
+              "dans une situation difficile",
+              "en un mot, en bref",
+              "au tout début"
+            ],
+            "reponse": 1,
+            "explication": "Nutshell est la coquille de noix : toute l'idée tient dans un petit espace."
+          },
+          {
+            "type": "ordre",
+            "fr": "Je répondrai volontiers à vos questions à la fin",
+            "mots": [
+              "happy",
+              "the",
+              "questions",
+              "I'm",
+              "at",
+              "to",
+              "end",
+              "take",
+              "your"
+            ],
+            "reponse": "I'm happy to take your questions at the end"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Empezar un proyecto con buen pie : manos a la obra, sobre la marcha, tirar la toalla…",
+        "mots": [
+          {
+            "mot": "la filtración",
+            "trad": "la fuite (d'informations)",
+            "exemple": "La filtración provocó una caída en la Bolsa."
+          },
+          {
+            "mot": "el consejero delegado",
+            "trad": "le directeur général, le PDG",
+            "exemple": "El consejero delegado pidió disculpas."
+          },
+          {
+            "mot": "desembolsar",
+            "trad": "débourser",
+            "exemple": "El cliente desembolsó 20.000 euros."
+          },
+          {
+            "mot": "la cotización",
+            "trad": "le cours (de Bourse)",
+            "exemple": "La cotización bajó casi un 4 %."
+          },
+          {
+            "mot": "el lujo",
+            "trad": "le luxe",
+            "exemple": "El sector del lujo vende menos en China."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Resolveremos los detalles sobre la marcha » significa que…",
+            "choix": [
+              "los resolveremos andando por la calle",
+              "los resolveremos a medida que avancemos",
+              "no los resolveremos nunca"
+            ],
+            "reponse": 1,
+            "explication": "Sobre la marcha = au fur et à mesure, sans tout préparer à l'avance."
+          },
+          {
+            "type": "trou",
+            "phrase": "Ya tenemos el contrato firmado: ¡___ a la obra! (au travail !)",
+            "reponse": [
+              "manos"
+            ],
+            "explication": "Manos a la obra s'emploie seul, comme une exclamation, ou avec ponerse."
+          },
+          {
+            "type": "qcm",
+            "question": "Après vingt refus, Lucía continue à chercher un stage. On peut dire qu'elle…",
+            "choix": [
+              "no tira la toalla",
+              "se queda en agua de borrajas",
+              "empieza con mal pie"
+            ],
+            "reponse": 0,
+            "explication": "Tirar la toalla = jeter l'éponge. Lucía, elle, n'abandonne pas."
+          },
+          {
+            "type": "trou",
+            "phrase": "¿Me echas una ___ con este informe? (un coup de main)",
+            "reponse": [
+              "mano"
+            ],
+            "explication": "Echar una mano = donner un coup de main."
+          },
+          {
+            "type": "qcm",
+            "question": "Quelle phrase convient à une lettre de motivation ?",
+            "choix": [
+              "Deseo progresar en el comercio internacional.",
+              "Quiero ir viento en popa en su empresa.",
+              "Me pongo manos a la obra cuando quiera."
+            ],
+            "reponse": 0,
+            "explication": "Dans une lettre formelle, on choisit un verbe neutre comme progresar plutôt qu'une expression familière."
+          },
+          {
+            "type": "ordre",
+            "fr": "Le nouveau projet marche à merveille",
+            "mots": [
+              "en",
+              "proyecto",
+              "va",
+              "El",
+              "popa",
+              "viento",
+              "nuevo"
+            ],
+            "reponse": "El nuevo proyecto va viento en popa"
           }
         ]
       }
