@@ -1,7 +1,7 @@
 {
   "demo": false,
-  "date": "2027-01-01",
-  "synthese": "Emmanuel Macron a présenté hier soir ses derniers vœux de président : il admet ne pas avoir « tout réussi » et appelle à voter en avril. Le pétrole a bondi de plus de 6 %, car Donald Trump envisage de nouvelles frappes contre l'Iran. En Ukraine, la trêve du Nouvel An se termine ce soir, et chaque camp accuse l'autre de la violer. La Lituanie prend aujourd'hui la présidence du Conseil de l'Union européenne, et l'ONU commence l'année avec une dirigeante provisoire. Côté foot, le Real Madrid recrute JJ Gabriel, 16 ans, mais perd Courtois et Endrick sur blessure.",
+  "date": "2027-01-02",
+  "synthese": "La guerre reprend en Iran : les États-Unis et Israël ont lancé cette nuit des frappes massives, et le sort du guide suprême Mojtaba Khamenei est inconnu. L'Iran riposte contre Israël et plusieurs pays du Golfe, pendant que les démocrates, majoritaires au Congrès américain dès demain, veulent arrêter le conflit. En Ukraine, la trêve du Nouvel An a pris fin hier soir. En France, la présidentielle est à 100 jours et les candidats ont présenté leurs vœux. Côté foot, Lamine Yamal revient pour le derby de Barcelone.",
   "rubriques": [
     {
       "id": "politique",
@@ -27,170 +27,168 @@
   "articles": [
     {
       "rubrique": "politique",
-      "titre": "Macron : « pas tout réussi », mais fier de son bilan",
-      "resume": "Dans ses derniers vœux, onze minutes depuis son bureau, il défend son action sur l'emploi et l'Europe, et présente le vote de 2027 comme un « acte de résistance ». Jean-Luc Mélenchon répond qu'il faut « tout changer » ; le premier tour a lieu dans 100 jours.",
-      "source": "Imaz Press (AFP)",
-      "bord": "centre",
-      "url": "https://imazpress.com/france-monde/voeux-d-emmanuel-macron"
+      "titre": "Présidentielle : Marine Le Pen appelle ses électeurs à se mobiliser",
+      "resume": "À 100 jours du premier tour, la candidate du Rassemblement national a présenté ses vœux en vidéo et promet une « année de renouveau ». On vote les 11 et 25 avril : chaque camp utilise les vœux du Nouvel An pour lancer la dernière ligne droite de la campagne.",
+      "source": "Europe 1",
+      "bord": "droite",
+      "url": "https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850"
     },
     {
       "rubrique": "politique",
-      "titre": "Budget 2027 : l'essentiel est validé, pas la « taxe lapin »",
-      "resume": "Le Conseil constitutionnel rejette la pénalité pour les rendez-vous médicaux manqués, jugée trop floue. Le gel des APL et de la prime d'activité est confirmé : ces aides n'augmenteront donc pas en 2027, et l'État vise un déficit de 5 % du PIB.",
-      "source": "FranceTransactions",
-      "url": "https://www.francetransactions.com/actus/news-finances/budget-2027-valide.html"
-    },
-    {
-      "rubrique": "politique",
-      "titre": "Le patron du groupe Gucci compare ses clients à des « vaches à traire »",
-      "resume": "Dans un enregistrement qui a fuité, Luca de Meo, ancien patron de Renault, se moque des plus gros clients de la marque. Il s'est excusé, mais l'action du groupe français Kering a perdu près de 4 % mercredi, au plus bas depuis 2016.",
+      "titre": "Les États-Unis interdisent les voitures connectées chinoises pour 15 ans",
+      "resume": "Une loi signée par Donald Trump bloque l'importation, la fabrication et la vente de véhicules connectés liés à la Chine, au nom de la sécurité nationale. Les constructeurs américains veulent éviter le scénario européen : l'UE a importé plus de 1,1 million de véhicules de Chine en huit mois en 2026.",
       "source": "elDiario.es",
       "bord": "gauche",
-      "url": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/eeuu-choca-china-prohibir-coches-durante-15-anos-evitar-avalancha-sufre-ue_1_13767933.html",
       "vo": "es"
     },
     {
       "rubrique": "politique",
-      "titre": "La Lituanie prend la présidence du Conseil de l'UE",
-      "resume": "Pour six mois, ce pays de 3 millions d'habitants va organiser les négociations entre les 27. Le plus dur l'attend dès le 21 janvier : un sommet sur le budget européen 2028-2034, aujourd'hui bloqué, et sur 45 milliards d'euros pour l'Ukraine.",
-      "source": "VOL.AT (APA/AFP)",
-      "url": "https://www.vol.at/litauens-eu-vorsitz-im-zeichen-von-budgetstreit-und-ukraine/11700944"
+      "titre": "Culture : Liepāja et Évora capitales européennes, avant Bourges en 2028",
+      "resume": "La ville lettone et la ville portugaise portent ce titre européen depuis hier. Ce sera le tour de Bourges l'an prochain : elle sera la cinquième ville française choisie, après Paris, Avignon, Lille et Marseille.",
+      "source": "Toute l'Europe",
+      "bord": "centre",
+      "url": "https://www.touteleurope.eu/societe/les-capitales-europeennes-de-la-culture/"
     },
     {
       "rubrique": "geo",
-      "titre": "Iran : Trump hésite à frapper, le pétrole bondit",
-      "resume": "Selon le New York Times, il envisage une nouvelle offensive, mais n'a rien décidé. Le baril de Brent a pris plus de 6 % hier, à près de 90 dollars ; il finit l'année en hausse d'environ 47 %, ce qui pèse sur les prix à la pompe et les transports.",
-      "source": "Yahoo Finance (UPI)",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-surge-6-trump-201238567.html",
+      "titre": "Iran : les États-Unis et Israël relancent des frappes massives",
+      "resume": "Plusieurs centaines de sites ont été visés cette nuit, et le guide suprême Mojtaba Khamenei était une cible : Israël pense l'avoir tué, mais rien n'est confirmé. Donald Trump accuse l'Iran d'avoir préparé son assassinat ; les preuves qu'il dit avoir déclassifiées n'ont pas été publiées tout de suite.",
+      "source": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran-7eecc3fffaaef98f97d1ec8442596f23"
+    },
+    {
+      "rubrique": "geo",
+      "titre": "L'Iran riposte, et le Congrès américain veut arrêter la guerre",
+      "resume": "Téhéran dit avoir répondu aux frappes, alors que ses voisins du Golfe demandaient à Washington de privilégier le dialogue. Les démocrates prennent le contrôle du Congrès demain et promettent un texte pour mettre fin à cette guerre commencée le 28 février.",
+      "source": "OPB (AP)",
+      "url": "https://www.opb.org/article/2027/01/01/here-s-where-things-stand-as-us-and-israel-attack-iran-again-and-tehran-responds/",
       "vo": "en"
     },
     {
       "rubrique": "geo",
-      "titre": "Ukraine : une trêve fragile, qui se termine ce soir",
-      "resume": "Kyiv compte 3 940 violations russes et trois morts ; Moscou accuse l'Ukraine de 420 violations. L'échange de prisonniers a quand même eu lieu hier, avec 350 soldats libérés de chaque côté, et un autre est prévu vers le 7 janvier.",
-      "source": "ABC News (Australie)",
-      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
-      "vo": "en"
+      "titre": "Ukraine : la trêve du Nouvel An est terminée",
+      "resume": "La pause de 48 heures a pris fin hier soir. Les attaques ont baissé, mais Kyiv compte 16 civils tués et chaque camp accuse l'autre de milliers de violations ; une troisième trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "source": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-russie-fin-d-une-fragile-treve-de-nouvel-an-18552bb10dbdc3733ed6c892f05eacde"
     },
     {
       "rubrique": "geo",
-      "titre": "À Cuba, un Nouvel An entre canons et gâteaux",
-      "resume": "Des armes antiaériennes sont installées dans le centre de La Havane, quatre jours après les frappes américaines. Le président Díaz-Canel demande un dialogue « respectueux », tandis que l'ambassade américaine conseille à ses citoyens d'envisager de quitter l'île.",
-      "source": "Inquirer (AFP)",
-      "url": "https://globalnation.inquirer.net/354389/nervous-after-us-strikes-cubans-celebrate-new-year-with-guns-and-cakes",
-      "vo": "en"
-    },
-    {
-      "rubrique": "geo",
-      "titre": "L'ONU dirigée par une femme pour la première fois, mais pour deux mois",
-      "resume": "António Guterres est parti hier sans successeur, car le Conseil de sécurité n'arrive pas à se mettre d'accord. Catherine Pollard, du Guyana, assure l'intérim jusqu'au 28 février et ne pourra pas garder le poste.",
-      "source": "Particle News",
-      "url": "https://particle.news/story/guterres-departs-as-un-installs-two-month-caretaker-after-security-council-deadlock",
+      "titre": "Cuba : Trump n'exclut pas d'envoyer des soldats au sol",
+      "resume": "Quelques jours après avoir bombardé un chantier naval à La Havane, le président américain dit que « toutes les options sont ouvertes ». Le président cubain se dit prêt à dialoguer, mais sans conditions ni ingérence.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2027/01/01/trump-says-all-options-are-open-on-us-ground-troops-in-cuba/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Drones : l'Ukraine cherche une solution de secours à Starlink",
-      "resume": "De nouveaux brouilleurs russes coupent la liaison satellite des drones, et SpaceX bride aussi la connexion au-delà d'environ 130 km/h. L'Europe prépare son propre réseau, IRIS², mais le premier lancement n'est pas prévu avant 2029.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "titre": "La « mère de toutes les bombes » larguée sur une île iranienne",
+      "resume": "L'armée américaine confirme avoir utilisé cette bombe géante, la GBU-43, contre une île du détroit d'Ormuz utilisée par les Gardiens de la révolution. C'est seulement la deuxième utilisation connue au combat, après l'Afghanistan en 2017 : un message autant qu'une arme.",
+      "source": "Ynet",
+      "url": "https://www.ynetnews.com/article/by7pikiz7x",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Nucléaire : la Chine voudrait pouvoir riposter plus vite",
-      "resume": "D'après le Pentagone, Pékin se prépare à tirer ses missiles dès qu'une attaque est détectée, avant même l'impact. Le danger : une fausse alerte laisserait très peu de temps pour décider. La Chine n'a pas confirmé.",
+      "titre": "Un drone bon marché pour abattre les drones Shahed",
+      "resume": "L'entreprise américaine Neros livre son intercepteur Bandit à l'Ukraine, aux forces spéciales américaines et aux Marines. Il vole à environ 300 km/h et percute sa cible : l'idée est de ne plus gaspiller des missiles très chers contre des drones qui ne le sont pas.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
       "vo": "en"
     },
     {
       "rubrique": "defense",
-      "titre": "Le nouveau char américain arrive avec un an d'avance",
-      "resume": "Le prototype du M1E3 Abrams pèse environ 60 tonnes au lieu de 78 et se conduit avec une commande proche d'une manette de Xbox. Son moteur pourrait consommer jusqu'à 50 % de carburant en moins ; les essais commencent début 2027.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+      "titre": "Budget militaire américain : les démocrates reprennent la main",
+      "resume": "Leur victoire aux élections de mi-mandat enterre presque le projet de budget de 1 500 milliards de dollars voulu par l'administration Trump. Ils veulent dépenser moins pour l'armée et limiter la guerre en Iran, mais ils n'ont pas assez de voix pour passer outre un veto du président.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "JJ Gabriel, 16 ans, quitte Manchester United pour le Real Madrid",
-      "resume": "Les deux clubs ont trouvé un accord, qui doit encore être enregistré. L'attaquant anglais, aussi suivi par le PSG et Barcelone, jouera d'abord avec l'équipe B ; son entourage trouvait qu'il progressait trop lentement à Manchester.",
+      "titre": "Leeds bat Everton 3-1 et monte à la quatrième place",
+      "resume": "Dominic Calvert-Lewin a marqué contre son ancien club, un but « plus important que le football » pour lui, car sa famille avait reçu des menaces de mort en 2025. Everton n'a plus gagné en championnat depuis neuf matchs.",
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "url": "https://www.skysports.com/football/news/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
       "vo": "en"
     },
     {
       "rubrique": "sport",
-      "titre": "Real Madrid : Endrick et Courtois blessés",
-      "resume": "Le Brésilien s'est cassé le pied gauche et sera absent plusieurs mois, alors qu'il espérait changer de club cet hiver. Le gardien belge, touché à la cheville, manquerait au moins trois semaines ; Madrid a huit points de retard sur Barcelone.",
+      "titre": "Barcelone : Lamine Yamal de retour pour le derby",
+      "resume": "Blessé à la cuisse droite depuis un mois, l'attaquant peut débuter ce samedi contre l'Espanyol, selon son entraîneur Hansi Flick. Le Barça a huit points d'avance sur le Real Madrid, qui reçoit Getafe demain.",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "url": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby",
+      "vo": "en"
+    },
+    {
+      "rubrique": "sport",
+      "titre": "Ronaldo et Al-Nassr battus dans le choc saoudien",
+      "resume": "Al-Hilal gagne 1-0 et prend six points d'avance en tête du championnat. Cristiano Ronaldo a touché la barre, puis il a été remplacé : il reste à 992 buts en carrière, à huit du cap des 1 000.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
       "vo": "en"
     },
     {
       "rubrique": "rap",
-      "titre": "GloRilla inculpée pour possession de cannabis",
-      "resume": "La rappeuse de Memphis avait été cambriolée en juillet 2025 ; en enquêtant chez elle, la police dit avoir trouvé plus d'un kilo de cannabis. Son avocat critique une enquête qui la vise elle plutôt que les voleurs ; audience le 3 février.",
-      "source": "XXL",
-      "url": "https://www.xxlmag.com/glorilla-indicted-weed-charge/",
-      "vo": "en"
+      "titre": "Lagui invite Gims, Maes et Freeze Corleone sur son album",
+      "resume": "« Maudit, Méchant, Mal-Aimé » sort vendredi 8 janvier, avec 17 titres et aussi La Rvfleuze en invité. Son projet précédent, « En Croix », sorti il y a quelques mois, est déjà disque d'or.",
+      "source": "Generations",
+      "url": "https://generations.fr/news/musique/82443/lagui-17-titres-gims-maes-rvfleuze-sait-album-8-janvier"
     },
     {
       "rubrique": "rap",
-      "titre": "La pop espagnole bizarre des années 80 ressort en disque",
-      "resume": "« La ola nocturna » réunit 24 morceaux de l'underground espagnol d'après Franco, quand les groupes découvraient les sons de Londres et de Berlin. Mondo Sonoro lui donne 8/10 : idéal pour écouter de l'espagnol hors des sentiers battus.",
+      "titre": "Cinéma espagnol : le top 2026 de Mondo Sonoro",
+      "resume": "« El ser querido », de Rodrigo Sorogoyen, arrive en tête avec l'histoire d'un père et de sa fille, devant « La bola negra » de Javier Ambrossi et Javier Calvo. Une bonne liste pour travailler ton espagnol devant un film.",
       "source": "Mondo Sonoro",
-      "url": "https://www.mondosonoro.com/criticas/discos-musica/la-ola-nocturna/",
+      "url": "https://www.mondosonoro.com/blog-musica/mejores-peliculas-2026-nacional/",
       "vo": "es"
     }
   ],
   "lecture": [
     {
       "langue": "en",
-      "rubrique": "defense",
-      "source": "Rédigé d'après Defense News",
-      "titre": "Ukraine's drones need a plan B in space",
-      "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "rubrique": "geo",
+      "source": "Rédigé d'après OPB (AP)",
+      "titre": "Back to war: the US and Israel strike Iran again",
+      "url": "https://www.opb.org/article/2027/01/01/here-s-where-things-stand-as-us-and-israel-attack-iran-again-and-tehran-responds/",
       "texte": [
-        "For Ukrainian drone pilots, losing the satellite signal means losing the aircraft. According to officials in Kyiv, that is happening more and more often. Russia has begun to use new electronic warfare systems that jam the link between drones and satellites, and one of them is small enough to be carried by a single soldier.",
-        "The problem is not only Russian. SpaceX, the company behind the Starlink network, has confirmed that it caps connections in Ukraine at 80 miles per hour, blaming unauthorised use on drones. Kyiv disagrees: it argues that low-speed drones are covered by an existing contract with the US Air Force. Ukraine's top commander says the army now needs two or sometimes three times as many drones to hit the same target, although he does not consider the situation critical.",
-        "The episode highlights an uncomfortable truth. Ukraine, like much of Europe, relies heavily on a private American supplier whose decisions it cannot control. Finding a replacement will take time. Starlink has more than 11,000 satellites in orbit, whereas its French rival, Eutelsat's OneWeb, has about 650. Eutelsat plans to double its fleet by 2030, but the gap would remain huge.",
-        "Other projects are further away. The Finnish company ICEYE and its partner Nokia have signed a letter of intent with Ukraine for a network controlled by Kyiv, with launches starting in 2028. The European Union is preparing its own system, known as IRIS², but the first satellites are not due to take off before 2029.",
-        "In the meantime, Brussels is offering a stopgap. Early this year, Ukraine could gain access to satellites that already belong to EU member states. Their capacity is limited, yet for the soldiers on the front line, a modest connection is far better than none at all."
+        "The new year was barely a day old when the bombs began to fall. In the early hours of Saturday, the United States and Israel launched a new wave of strikes on Iran, ending months of relative quiet. Explosions were reported in Tehran, Mashhad and several other cities. Iran fired back with missiles, and sirens sounded in Tel Aviv as people rushed to the shelters.",
+        "The war began on 28 February, but in recent months it had turned into a battle of nerves over the Strait of Hormuz. Iran stepped up its attacks on commercial ships, while the US Navy continued to blockade Iranian ports. Talks led by mediators had stalled. Israel's army says the aim is now to weaken Iran's nuclear programme further, and its first strikes targeted commanders, missile launch sites and air defences.",
+        "The attack comes at an awkward time for several capitals. Gulf countries are weary of Iranian drones and of the economic fallout. Saudi Arabia's crown prince had reportedly urged Donald Trump to choose dialogue over escalation, and an adviser to the United Arab Emirates insisted that diplomacy was still the best path. Iranian media had even announced a regional security meeting in Tehran for Sunday.",
+        "Washington may be the next battlefield, at least politically. On Sunday, a Congress controlled by the Democrats takes office, and its leaders have promised to act quickly to stop the war. Even Vice President JD Vance has admitted that the unpopular conflict helped cost Republicans the midterm elections. Whether lawmakers can really tie the president's hands is another matter. For now, the decisions are being made in the White House, and the rest of the world is watching the oil price and waiting."
       ],
       "vocab": [
         {
-          "mot": "to jam",
-          "trad": "brouiller (un signal)"
+          "mot": "barely",
+          "trad": "à peine"
         },
         {
-          "mot": "electronic warfare",
-          "trad": "la guerre électronique"
+          "mot": "to step up",
+          "trad": "intensifier"
         },
         {
-          "mot": "to cap",
-          "trad": "plafonner, limiter"
+          "mot": "to stall",
+          "trad": "être au point mort, caler"
         },
         {
-          "mot": "to rely on",
-          "trad": "dépendre de, compter sur"
+          "mot": "weary of",
+          "trad": "las de, fatigué de"
         },
         {
-          "mot": "whereas",
-          "trad": "alors que, tandis que"
+          "mot": "the fallout",
+          "trad": "les retombées, les conséquences"
         },
         {
-          "mot": "a letter of intent",
-          "trad": "une lettre d'intention"
+          "mot": "to urge",
+          "trad": "exhorter, pousser à"
         },
         {
-          "mot": "to be due to",
-          "trad": "être prévu pour, devoir"
+          "mot": "the midterm elections",
+          "trad": "les élections de mi-mandat"
         },
         {
-          "mot": "a stopgap",
-          "trad": "une solution provisoire"
+          "mot": "to tie someone's hands",
+          "trad": "lier les mains de quelqu'un"
         }
       ]
     },
@@ -198,47 +196,46 @@
       "langue": "en",
       "rubrique": "sport",
       "source": "Rédigé d'après Sky Sports",
-      "titre": "JJ Gabriel: the teenager who would not wait",
-      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "titre": "Calvert-Lewin's goal that meant more than football",
+      "url": "https://www.skysports.com/football/news/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
       "texte": [
-        "He is only 16 and had barely featured for Manchester United's first team. Even so, JJ Gabriel has just become one of the most talked-about transfers of the winter. Real Madrid and United confirmed on Thursday that they had agreed a deal for the London-born forward, subject to international clearance.",
-        "Gabriel joined United's academy in 2020, at the age of ten, and quickly stood out. He trained with the senior squad in pre-season and played a few minutes against Atlético Madrid. His camp, however, wanted him to move up faster. In September they asked the club to release him, and in early November he reached a verbal agreement with Madrid. Barcelona, Bayern Munich and Paris Saint-Germain were also keen.",
-        "The dispute could have ended up in court. Instead, the two clubs negotiated throughout December. The fee has not been made public, but United are said to be receiving far more than the usual compensation set by FIFA rules. They have also secured a sell-on clause, which means they will earn a share of any future transfer.",
-        "Gabriel is understood to have signed for three years, the longest professional contract allowed for a player of his age. For now, he is expected to play for Madrid's B team rather than alongside the stars managed by José Mourinho.",
-        "The contrast with Arsenal is striking. On the very same day, Max Dowman celebrated his 17th birthday by signing his first professional contract with the London club, where he already has 25 senior appearances. One teenager has stayed because he was given a chance; the other has left because he felt he was not. United can be satisfied with the deal they struck. Whether they will regret it is another matter."
+        "Some goals are worth more than three points. When Dominic Calvert-Lewin scored for Leeds United on New Year's Day, just before half-time, he was not simply adding to his tally. He was facing Everton, the club he had left after a painful farewell, and he later said that the moment was about \"more than football\".",
+        "The story goes back to May 2025. After his last home match at Goodison Park, his wife Sandra posted a message of support on Instagram. The backlash was brutal. The player says that his family even received death threats. Everton condemned the racist and misogynistic abuse, called it criminal and said it was working with the police. On Friday, the striker explained that he was playing for the badge on the front of his shirt, but also for the name on the back.",
+        "On the pitch, Leeds were ruthless. Noah Okafor opened the scoring after nine minutes, Sean Longstaff doubled the lead, and Calvert-Lewin made it three with his twelfth goal of the season. Everton pulled one back late on, but it was little more than a consolation. Their goalkeeper, Jordan Pickford, had an evening to forget, and manager David Moyes said he was really sorry for the supporters who had made the trip.",
+        "The two clubs now seem to be heading in opposite directions. Leeds have climbed to fourth place, at least for a day, and their fans are beginning to dream of the Champions League. Everton have gone nine league games without a win and are looking nervously over their shoulder at the relegation zone. For Calvert-Lewin, however, the table can wait. He needed eight games to settle in at his new club, and he has been on fire ever since."
       ],
       "vocab": [
         {
-          "mot": "a forward",
-          "trad": "un attaquant"
+          "mot": "a tally",
+          "trad": "un total (ici, de buts)"
         },
         {
-          "mot": "subject to",
-          "trad": "sous réserve de"
+          "mot": "a farewell",
+          "trad": "un adieu"
         },
         {
-          "mot": "to stand out",
-          "trad": "se distinguer"
+          "mot": "a backlash",
+          "trad": "une réaction hostile, un retour de bâton"
         },
         {
-          "mot": "his camp",
-          "trad": "son entourage"
+          "mot": "abuse",
+          "trad": "des insultes, des injures (faux ami)"
         },
         {
-          "mot": "to be keen",
-          "trad": "être intéressé, motivé"
+          "mot": "ruthless",
+          "trad": "impitoyable"
         },
         {
-          "mot": "a sell-on clause",
-          "trad": "une clause de pourcentage à la revente"
+          "mot": "to pull one back",
+          "trad": "réduire l'écart (au score)"
         },
         {
-          "mot": "to strike a deal",
-          "trad": "conclure un accord"
+          "mot": "the relegation zone",
+          "trad": "la zone de relégation"
         },
         {
-          "mot": "whether",
-          "trad": "(la question de savoir) si"
+          "mot": "to settle in",
+          "trad": "s'adapter, trouver ses marques"
         }
       ]
     },
@@ -246,47 +243,46 @@
       "langue": "es",
       "rubrique": "politique",
       "source": "Rédigé d'après elDiario.es",
-      "titre": "«Vacas lecheras»: una frase que le sale cara a Gucci",
-      "url": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
+      "titre": "El Ibex cierra otro año de récords, pese a las guerras",
+      "url": "https://www.eldiario.es/economia/doce-meses-records-pese-guerras-burbuja-ia-ibex-cierra-cuarto-ano-verde-sube-13_1_13768223.html",
       "texte": [
-        "Hay frases que cuestan millones. Luca de Meo, consejero delegado de Kering, el grupo francés propietario de Gucci, Yves Saint Laurent y Balenciaga, lo ha comprobado esta semana. En una grabación filtrada a la prensa, el directivo llama «locos» a sus mejores clientes y los compara con vacas a las que hay que ordeñar.",
-        "Los aludidos son los llamados «VIC», clientes muy importantes que gastan entre 20.000 y 100.000 euros al año. Según De Meo, quien desembolsa semejantes cantidades «debe tener algún tipo de enfermedad». Las palabras proceden, al parecer, de una reunión interna celebrada en diciembre y las difundió un antiguo directivo que lleva años enfrentado con el grupo.",
-        "La reacción de los inversores no se hizo esperar. El miércoles, las acciones de Kering cayeron casi un 4 % en la Bolsa de París, hasta niveles que no se veían desde 2016. El golpe llega en mal momento: el valor ha perdido más de la mitad en un año, lastrado por la débil demanda de lujo en China y por una inflación que empuja a muchos consumidores hacia opciones más baratas.",
-        "Además, llueve sobre mojado. Antes de Navidad ya había circulado otro vídeo de la misma reunión, en el que la directora general de Gucci admitía que la marca había «estafado» a sus clientes: había subido el precio de un bolso muy conocido mientras el coste del cuero se reducía a la mitad.",
-        "De Meo, que dirigió Renault antes de pasarse al lujo, ha pedido disculpas en LinkedIn. Reconoce que fue «demasiado lejos» y asegura que, en realidad, criticaba a su propia empresa por dar demasiado poco a sus compradores más fieles. Queda por ver si estos aceptan la explicación. En un sector que vende sobre todo imagen, recuperar la confianza puede resultar más difícil que recuperar la cotización."
+        "La Bolsa española ha despedido 2026 con una sonrisa. El Ibex 35, el índice que reúne a las grandes empresas cotizadas del país, terminó el año en 19.522 puntos, casi un 13 % más que doce meses antes. Es su cuarta subida anual consecutiva, una racha que no se veía desde principios de siglo. En agosto llegó incluso a superar los 20.000 puntos, un máximo histórico.",
+        "El camino, sin embargo, no ha sido tranquilo. La guerra con Irán y los choques por los aranceles provocaron caídas bruscas, y los inversores siguen preocupados por la inteligencia artificial. Muchos temen que las empresas tecnológicas, muy endeudadas, valgan en Bolsa bastante más de lo que deberían. El propio Banco de España ha estudiado qué pasaría si estallara esa burbuja, como ocurrió con las «puntocom».",
+        "No todas las empresas han vivido el mismo año. La gran ganadora es Repsol, cuyas acciones han subido más de un 80 % gracias al encarecimiento del petróleo. Le siguen Indra, vinculada a la defensa, y el fabricante de acero ArcelorMittal. En el otro extremo está Solaria, que ha perdido más de un 20 % por su fuerte exposición a los centros de datos. Inditex, la dueña de Zara, continúa siendo la compañía más valiosa del índice.",
+        "¿Y en 2027? Los analistas son optimistas, pero con matices. Un experto del banco Julius Baer espera una rentabilidad cercana al 10 % y sostiene que el mercado español no está caro. También confía en que, tras las elecciones de noviembre, bajen los impuestos a la banca y a las eléctricas. Aun así, los tipos de interés han subido y la guerra ha frenado el consumo. Después de cuatro años de alegrías, la prudencia nunca está de más."
       ],
       "vocab": [
         {
-          "mot": "el consejero delegado",
-          "trad": "le directeur général, le PDG"
+          "mot": "la empresa cotizada",
+          "trad": "l'entreprise cotée en Bourse"
         },
         {
-          "mot": "filtrar",
-          "trad": "faire fuiter, divulguer"
+          "mot": "una racha",
+          "trad": "une série, une bonne (ou mauvaise) passe"
         },
         {
-          "mot": "ordeñar",
-          "trad": "traire"
+          "mot": "estallar",
+          "trad": "éclater"
         },
         {
-          "mot": "desembolsar",
-          "trad": "débourser"
+          "mot": "la burbuja",
+          "trad": "la bulle"
         },
         {
-          "mot": "no hacerse esperar",
-          "trad": "ne pas se faire attendre"
+          "mot": "el encarecimiento",
+          "trad": "la hausse du prix, le renchérissement"
         },
         {
-          "mot": "lastrar",
-          "trad": "plomber, freiner"
+          "mot": "con matices",
+          "trad": "avec des nuances"
         },
         {
-          "mot": "llover sobre mojado",
-          "trad": "s'ajouter à d'autres ennuis"
+          "mot": "la rentabilidad",
+          "trad": "le rendement, la rentabilité"
         },
         {
-          "mot": "estafar",
-          "trad": "escroquer"
+          "mot": "nunca está de más",
+          "trad": "cela ne fait jamais de mal"
         }
       ]
     }

@@ -1,287 +1,283 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "en": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Présenter à l'oral sans paniquer : walk you through, move on to, sum up…",
+      "type": "Révision des points de la semaine",
+      "titre": "Révision : futur, douane, lettres muettes, indénombrables et présentation orale",
       "explication": [
-        "À l'oral, ce qui fait peur, c'est de chercher ses mots devant les autres. La solution des anglophones : des **phrases toutes faites** pour passer d'une partie à l'autre. Apprends-en six par cœur, et la moitié de ta présentation est déjà prête.",
-        "**Commencer** : « Thank you all for coming », puis « Today, I'm going to **walk you through** our results » (vous présenter pas à pas). Pour donner le plan : « I'll **start with**… and then I'll **move on to**… ».",
-        "**Guider le public** : « **Let's move on to** the next slide » (passons à), « **As you can see**… » (comme vous pouvez le voir), « This **brings me to** my next point » (cela m'amène à). Pour finir : « **To sum up**… » (pour résumer) et « I'm **happy to take** any questions ».",
-        "**Se sauver en cas de trou** : « **Let me put it another way** » (je vais le dire autrement), « **Bear with me** a second » (un instant, s'il vous plaît), « That's a good question, **let me get back to you on that** » (je reviendrai vers vous). Deux expressions à connaître : **to break the ice** (briser la glace) et **in a nutshell** (en un mot). Attention au faux ami : pour « assister à » une réunion, on dit **attend**, pas assist."
+        "Cinq leçons cette semaine, cinq réflexes à garder. **Le futur** : **will** pour une décision prise sur le moment, **be going to** pour une intention déjà décidée, le **présent continu** pour un rendez-vous fixé. Et jamais de will après **when** ou **as soon as** : « I'll call you when the goods **arrive** ».",
+        "**La douane** : **customs** prend toujours un s, et **goods** est toujours pluriel (« the goods **are** ready »). Une expédition se dit **a shipment**. En **FOB**, c'est l'acheteur qui paie le transport maritime ; en **CIF**, c'est le vendeur, qui paie aussi l'assurance.",
+        "**Les lettres muettes** : on n'entend pas le **p** de receipt, le **b** de debt, le **g** de foreign, ni le **h** de hour (donc « **an** hour »). **Les indénombrables** : information, advice, equipment, feedback et news ne prennent ni a ni pluriel. On dit **much** ou **little** information, et **a piece of** advice.",
+        "**La présentation orale** : « I'm going to **walk you through**… », « Let's **move on to**… », « **To sum up**… ». Et si tu as un trou : « **Bear with me** a second ». Fais les exercices sans relire ce résumé : ce que tu rates, c'est ce qu'il faut revoir demain."
       ],
       "exemples": [
         {
-          "vo": "Today, I'm going to walk you through our export plan.",
-          "fr": "Aujourd'hui, je vais vous présenter notre plan d'export étape par étape."
+          "vo": "I'll send you the documents as soon as the goods clear customs.",
+          "fr": "Je vous enverrai les documents dès que la marchandise aura passé la douane."
         },
         {
-          "vo": "Let's move on to the next slide.",
-          "fr": "Passons à la diapositive suivante."
+          "vo": "We're going to hire an intern in April.",
+          "fr": "Nous allons embaucher un stagiaire en avril."
         },
         {
-          "vo": "Let me put it another way.",
-          "fr": "Je vais le dire autrement."
+          "vo": "She gave me some useful advice about the receipt.",
+          "fr": "Elle m'a donné des conseils utiles au sujet du reçu."
         },
         {
-          "vo": "To sum up, Spain is our best market.",
-          "fr": "Pour résumer, l'Espagne est notre meilleur marché."
+          "vo": "Let's move on to the feedback from our customers.",
+          "fr": "Passons aux retours de nos clients."
         }
       ],
       "exercices": [
         {
-          "type": "qcm",
-          "question": "Tu veux passer à la partie suivante. Que dis-tu ?",
-          "choix": [
-            "Let's pass at the next point.",
-            "Let's move on to the next point.",
-            "Let's go in the next point."
-          ],
-          "reponse": 1,
-          "explication": "« Passer à » un autre point se dit move on to."
-        },
-        {
           "type": "trou",
-          "phrase": "I'd like to ___ you through our sales figures. (présenter pas à pas)",
+          "phrase": "We'll pay you as soon as we ___ (receive) the invoice.",
           "reponse": [
-            "walk",
-            "take",
-            "talk"
+            "receive"
           ],
-          "explication": "Walk someone through something : présenter quelque chose étape par étape. Take et talk sont aussi possibles."
+          "explication": "Après as soon as, on met le présent, même si le sens est futur."
         },
         {
           "type": "qcm",
-          "question": "Tu as perdu tes notes et tu as besoin de quelques secondes. Que dis-tu ?",
+          "question": "Le téléphone sonne, personne ne bouge. Tu dis :",
           "choix": [
-            "Bear with me a second.",
-            "Break the ice a second.",
-            "Sum up a second."
+            "I'm answering it at 3 p.m.",
+            "I answer it usually.",
+            "I'll get it!"
+          ],
+          "reponse": 2,
+          "explication": "Décision prise à l'instant : will. « I'll get it » = je réponds."
+        },
+        {
+          "type": "qcm",
+          "question": "Contrat CIF Dublin : qui paie le transport maritime et l'assurance ?",
+          "choix": [
+            "Le vendeur",
+            "L'acheteur",
+            "Le transporteur"
           ],
           "reponse": 0,
-          "explication": "Bear with me : un peu de patience, s'il vous plaît."
+          "explication": "CIF = cost, insurance and freight : ces frais sont à la charge du vendeur, jusqu'au port d'arrivée."
         },
         {
           "type": "trou",
-          "phrase": "To ___ up, our exports grew by 10% last year. (pour résumer)",
+          "phrase": "The equipment ___ (be, présent) still in the warehouse.",
           "reponse": [
-            "sum"
+            "is"
           ],
-          "explication": "To sum up : pour résumer. On l'utilise pour annoncer la conclusion."
+          "explication": "Equipment est indénombrable, donc toujours singulier : the equipment is."
         },
         {
           "type": "qcm",
-          "question": "« In a nutshell » veut dire…",
+          "question": "Dans quel mot entend-on vraiment le b ?",
           "choix": [
-            "dans une situation difficile",
-            "en un mot, en bref",
-            "au tout début"
+            "debt",
+            "doubt",
+            "number"
           ],
-          "reponse": 1,
-          "explication": "Nutshell est la coquille de noix : toute l'idée tient dans un petit espace."
+          "reponse": 2,
+          "explication": "Le b est muet dans debt et doubt, mais il se prononce dans number."
         },
         {
           "type": "ordre",
-          "fr": "Je répondrai volontiers à vos questions à la fin",
+          "fr": "Laissez-moi vous présenter nos résultats étape par étape",
           "mots": [
-            "happy",
-            "the",
-            "questions",
-            "I'm",
-            "at",
-            "to",
-            "end",
-            "take",
-            "your"
+            "through",
+            "me",
+            "our",
+            "Let",
+            "results",
+            "walk",
+            "you"
           ],
-          "reponse": "I'm happy to take your questions at the end"
+          "reponse": "Let me walk you through our results"
         }
       ]
     },
     "mots": [
       {
-        "mot": "a slide",
-        "trad": "une diapositive",
-        "exemple": "The next slide shows our main markets."
+        "mot": "a ban",
+        "trad": "une interdiction",
+        "exemple": "The ban on Chinese cars will last fifteen years."
       },
       {
-        "mot": "an audience",
-        "trad": "un public",
-        "exemple": "She spoke slowly so that the audience could follow."
+        "mot": "a breach",
+        "trad": "une violation, un manquement (contrat, règle)",
+        "exemple": "Late delivery is a breach of contract."
       },
       {
-        "mot": "a takeaway",
-        "trad": "un point à retenir",
-        "exemple": "The main takeaway is that prices are rising."
+        "mot": "to soar",
+        "trad": "monter en flèche, s'envoler",
+        "exemple": "Energy prices soared after the attack."
       },
       {
-        "mot": "to leak",
-        "trad": "faire fuiter, divulguer",
-        "exemple": "Someone leaked the recording to the press."
+        "mot": "an investor",
+        "trad": "un investisseur",
+        "exemple": "Investors are worried about the war."
       },
       {
-        "mot": "a share price",
-        "trad": "un cours de Bourse",
-        "exemple": "The share price fell by 4% on Wednesday."
+        "mot": "a setback",
+        "trad": "un revers, un contretemps",
+        "exemple": "Losing this client is a serious setback."
       }
     ],
     "oral": {
       "repeter": [
-        "Today, I'm going to walk you through our results.",
-        "Let's move on to the next slide.",
-        "To sum up, there is one key takeaway."
+        "I'll call you as soon as the goods arrive.",
+        "Let's move on to the feedback from our investors.",
+        "We had a setback, but the receipt is in the folder."
       ],
-      "question": "Happy New Year! Give a one-minute presentation: what are your three goals for 2027, and how will you reach them?",
-      "aide": "Fais comme devant un vrai public, debout si possible. Trois étapes : « I'm going to walk you through my three goals », puis « Let's move on to… » entre chaque objectif, puis « To sum up… ». Si tu bloques, dis « Let me put it another way » et continue : ne recommence pas au début. Parle lentement et fais une pause après chaque expression de liaison."
+      "question": "Tell me about your week in English: what did you do, what was a setback, and what are you going to do next week?",
+      "aide": "Parle une minute, en trois parties : le passé (« On Monday, I… »), le contretemps (« I had a small setback: … »), puis la semaine prochaine (« I'm going to… » pour tes projets, « I'm meeting… » pour tes rendez-vous). Attention au p muet de receipt : on dit « ri-siite ». Enregistre-toi deux fois : la deuxième version sera déjà plus fluide."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise qui exporte des produits bretons. Écris le début de ta présentation orale en anglais (80 à 100 mots) devant des acheteurs irlandais : tu salues le public, tu annonces ton plan, tu donnes le point le plus important à retenir et tu invites à poser des questions.",
+      "sujet": "Tu es en stage au service export. Un client irlandais attend une livraison bloquée à la douane. Écris-lui un e-mail en anglais (80 à 100 mots) : tu expliques le contretemps, tu dis ce que tu vas faire et tu promets de le recontacter dès que la marchandise sera libérée.",
       "mots_imposes": [
-        "walk you through",
-        "move on to",
-        "takeaway"
+        "customs",
+        "as soon as",
+        "setback"
       ],
-      "conseils": "Structure : Good morning everyone, and thank you for coming. / Today, I'm going to walk you through… / I'll start with… and then I'll move on to… / The main takeaway is that… / I'm happy to take any questions at the end. Fais des phrases courtes : ce texte est fait pour être dit, alors lis-le à voix haute après l'avoir écrit."
+      "conseils": "Structure : Dear Mr Murphy, / I'm writing to give you some information about your order. / Unfortunately, we have had a setback: the goods are stuck in customs. / We are going to… / I'll call you as soon as the goods arrive. / We apologise for the delay. / Kind regards. Vérifie deux points : pas de s à information, et pas de will après as soon as."
     }
   },
   "es": {
     "lecon": {
-      "type": "Expressions idiomatiques et langue professionnelle",
-      "titre": "Empezar un proyecto con buen pie : manos a la obra, sobre la marcha, tirar la toalla…",
+      "type": "Révision des points de la semaine",
+      "titre": "Repaso : perífrasis, aduana, haber / a ver, cuyo y expresiones de proyectos",
       "explication": [
-        "Premier jour de l'année, donc place aux expressions du travail et des projets. Elles s'emploient dans une réunion ou avec des collègues, et elles rendent ton espagnol beaucoup plus naturel qu'une traduction mot à mot.",
-        "**Démarrer** : **empezar con buen pie** (partir du bon pied ; le contraire est **con mal pie**), **ponerse manos a la obra** (se mettre au travail), **partir de cero** (partir de zéro). Attention : **manos** ne change pas, seul le verbe s'accorde : « **nos ponemos** manos a la obra ».",
-        "**Avancer** : **ir viento en popa** (marcher à merveille), **sobre la marcha** (au fur et à mesure, en improvisant), **echar una mano** (donner un coup de main), **dar en el clavo** (viser juste, mettre le doigt dessus).",
-        "**Quand ça coince** : **tirar la toalla** (jeter l'éponge ; mot à mot « la serviette »), **llover sobre mojado** (un problème de plus après d'autres), **quedarse en agua de borrajas** (tomber à l'eau, ne rien donner). **Le registre** : ces expressions vont bien à l'oral et dans un e-mail à un collègue. Dans une lettre de motivation ou un contrat, préfère un verbe neutre : **comenzar**, **progresar**, **abandonar**."
+        "Révision des cinq leçons de la semaine. **Les périphrases** : **acabar de** + infinitif (venir de), **volver a** + infinitif (refaire), **llevar** + durée + gérondif (faire depuis), **dejar de** + infinitif (arrêter de). Le piège : « venir de faire » ne se traduit jamais par « venir de ».",
+        "**La douane** : **la aduana** (la douane), **el arancel** (le droit de douane), **el albarán** (le bon de livraison), **el almacén** (l'entrepôt). Et livrer se dit **entregar**, pas librar.",
+        "**Les homophones** : **a ver** (voyons) ou **haber** (il y a, avoir) ; **hecho** (fait) ou **echo** (je jette, j'ajoute) ; **tuvo** (il a eu) ou **tubo** (un tube). Le test : si tu peux dire « veamos », c'est **a ver**.",
+        "**Les relatifs** : **cuyo** s'accorde avec la chose possédée (« la empresa **cuyas ventas** suben »), **del que** traduit dont après hablar de, et **lo que** traduit ce que. **Les expressions** : **con buen pie**, **manos a la obra**, **sobre la marcha**, **viento en popa**, **tirar la toalla**. Elles vont bien entre collègues, pas dans un contrat."
       ],
       "exemples": [
         {
-          "vo": "Hemos empezado el año con buen pie.",
-          "fr": "Nous avons commencé l'année du bon pied."
+          "vo": "Acabamos de recibir el albarán.",
+          "fr": "Nous venons de recevoir le bon de livraison."
         },
         {
-          "vo": "Tenemos el presupuesto, así que manos a la obra.",
-          "fr": "Nous avons le budget, alors au travail."
+          "vo": "Va a haber un nuevo arancel en marzo.",
+          "fr": "Il va y avoir un nouveau droit de douane en mars."
         },
         {
-          "vo": "Las ventas en Chile van viento en popa.",
-          "fr": "Les ventes au Chili marchent à merveille."
+          "vo": "Es un cliente cuya confianza queremos recuperar.",
+          "fr": "C'est un client dont nous voulons regagner la confiance."
         },
         {
-          "vo": "No tires la toalla por un solo rechazo.",
-          "fr": "Ne jette pas l'éponge pour un seul refus."
+          "vo": "Lleva tres meses buscando prácticas y no tira la toalla.",
+          "fr": "Il cherche un stage depuis trois mois et il ne jette pas l'éponge."
         }
       ],
       "exercices": [
         {
           "type": "qcm",
-          "question": "« Resolveremos los detalles sobre la marcha » significa que…",
+          "question": "« Le client vient d'appeler » se dit…",
           "choix": [
-            "los resolveremos andando por la calle",
-            "los resolveremos a medida que avancemos",
-            "no los resolveremos nunca"
+            "El cliente acaba de llamar.",
+            "El cliente viene de llamar.",
+            "El cliente vuelve a llamar."
+          ],
+          "reponse": 0,
+          "explication": "Venir de + infinitif = acabar de. « Vuelve a llamar » veut dire « il rappelle »."
+        },
+        {
+          "type": "trou",
+          "phrase": "Es un proveedor ___ (dont) precios son muy bajos.",
+          "reponse": [
+            "cuyos"
+          ],
+          "explication": "Cuyo s'accorde avec la chose possédée : precios est masculin pluriel, donc cuyos."
+        },
+        {
+          "type": "qcm",
+          "question": "« Mañana va a ___ una reunión en el almacén. »",
+          "choix": [
+            "a ver",
+            "haber",
+            "aber"
           ],
           "reponse": 1,
-          "explication": "Sobre la marcha = au fur et à mesure, sans tout préparer à l'avance."
+          "explication": "« Il va y avoir » = va a haber, avec le verbe haber."
         },
         {
           "type": "trou",
-          "phrase": "Ya tenemos el contrato firmado: ¡___ a la obra! (au travail !)",
+          "phrase": "El comprador tiene que pagar un ___ (droit de douane) del 10 %.",
           "reponse": [
-            "manos"
+            "arancel"
           ],
-          "explication": "Manos a la obra s'emploie seul, comme une exclamation, ou avec ponerse."
+          "explication": "El arancel = le droit de douane. La aduana est le service ou le lieu."
         },
         {
           "type": "qcm",
-          "question": "Après vingt refus, Lucía continue à chercher un stage. On peut dire qu'elle…",
+          "question": "Ton collègue dit : « El proyecto se quedó en agua de borrajas. » Que s'est-il passé ?",
           "choix": [
-            "no tira la toalla",
-            "se queda en agua de borrajas",
-            "empieza con mal pie"
+            "Le projet a été livré en avance.",
+            "Le projet avance petit à petit.",
+            "Le projet n'a rien donné."
           ],
-          "reponse": 0,
-          "explication": "Tirar la toalla = jeter l'éponge. Lucía, elle, n'abandonne pas."
-        },
-        {
-          "type": "trou",
-          "phrase": "¿Me echas una ___ con este informe? (un coup de main)",
-          "reponse": [
-            "mano"
-          ],
-          "explication": "Echar una mano = donner un coup de main."
-        },
-        {
-          "type": "qcm",
-          "question": "Quelle phrase convient à une lettre de motivation ?",
-          "choix": [
-            "Deseo progresar en el comercio internacional.",
-            "Quiero ir viento en popa en su empresa.",
-            "Me pongo manos a la obra cuando quiera."
-          ],
-          "reponse": 0,
-          "explication": "Dans une lettre formelle, on choisit un verbe neutre comme progresar plutôt qu'une expression familière."
+          "reponse": 2,
+          "explication": "Quedarse en agua de borrajas = tomber à l'eau, ne rien donner."
         },
         {
           "type": "ordre",
-          "fr": "Le nouveau projet marche à merveille",
+          "fr": "Cela fait deux ans que nous travaillons avec cette entreprise",
           "mots": [
-            "en",
-            "proyecto",
-            "va",
-            "El",
-            "popa",
-            "viento",
-            "nuevo"
+            "empresa",
+            "dos",
+            "con",
+            "Llevamos",
+            "trabajando",
+            "esta",
+            "años"
           ],
-          "reponse": "El nuevo proyecto va viento en popa"
+          "reponse": "Llevamos dos años trabajando con esta empresa"
         }
       ]
     },
     "mots": [
       {
-        "mot": "la filtración",
-        "trad": "la fuite (d'informations)",
-        "exemple": "La filtración provocó una caída en la Bolsa."
+        "mot": "la prohibición",
+        "trad": "l'interdiction",
+        "exemple": "La prohibición durará quince años."
       },
       {
-        "mot": "el consejero delegado",
-        "trad": "le directeur général, le PDG",
-        "exemple": "El consejero delegado pidió disculpas."
+        "mot": "el incumplimiento",
+        "trad": "le manquement, le non-respect (d'un contrat)",
+        "exemple": "El incumplimiento del contrato puede costar caro."
       },
       {
-        "mot": "desembolsar",
-        "trad": "débourser",
-        "exemple": "El cliente desembolsó 20.000 euros."
+        "mot": "dispararse",
+        "trad": "s'envoler, monter en flèche",
+        "exemple": "El precio del petróleo se ha disparado."
       },
       {
-        "mot": "la cotización",
-        "trad": "le cours (de Bourse)",
-        "exemple": "La cotización bajó casi un 4 %."
+        "mot": "el inversor",
+        "trad": "l'investisseur",
+        "exemple": "Los inversores temen una burbuja tecnológica."
       },
       {
-        "mot": "el lujo",
-        "trad": "le luxe",
-        "exemple": "El sector del lujo vende menos en China."
+        "mot": "el contratiempo",
+        "trad": "le contretemps",
+        "exemple": "Ha surgido un contratiempo en la aduana."
       }
     ],
     "oral": {
       "repeter": [
-        "Hemos empezado el año con buen pie.",
-        "Vamos resolviendo los problemas sobre la marcha.",
-        "El proyecto va viento en popa, no tires la toalla."
+        "Acabamos de recibir el albarán.",
+        "Va a haber un contratiempo en la aduana.",
+        "Los precios se han disparado, pero no tiramos la toalla."
       ],
-      "question": "Es 1 de enero. ¿Qué proyecto quiere empezar con buen pie en 2027, y qué hará para no tirar la toalla en febrero?",
-      "aide": "Parle une minute : le projet, la première étape concrète (« la semana que viene me pondré manos a la obra con… »), l'obstacle possible, puis ta solution. Défi : place trois expressions de la leçon sans avoir l'air de les réciter. Attention au r de « proyecto » et de « tirar », battu avec la pointe de la langue, et non dans la gorge comme en français."
+      "question": "Imagine que es responsable de exportación y que el precio del transporte se dispara. ¿Qué les dice a sus clientes y qué soluciones propone?",
+      "aide": "Parle une minute : la situation (« acaban de subir los precios… »), la conséquence (« lo que nos obliga a… »), puis deux solutions. Défi : une périphrase, un cuyo et une expression de la semaine. Attention au j de « trabajar » et de « viaje » : un son raclé au fond de la gorge, jamais comme le j français."
     },
     "ecrit": {
-      "sujet": "Tu es en stage dans une entreprise franco-espagnole. Écris en espagnol un e-mail (80 à 100 mots) à ton équipe de Bilbao pour le Nouvel An : tu souhaites une bonne année, tu donnes une bonne nouvelle sur les ventes, tu demandes un coup de main pour un salon en février et tu motives tout le monde.",
+      "sujet": "Tu es en stage dans une entreprise d'export. Une cliente de Valence attend sa commande, bloquée à la douane. Écris-lui un e-mail en espagnol (80 à 100 mots) : tu expliques le contretemps, tu dis ce que l'entreprise vient de faire et tu donnes une nouvelle date de livraison.",
       "mots_imposes": [
-        "con buen pie",
-        "viento en popa",
-        "una mano"
+        "contratiempo",
+        "acabamos de",
+        "aduana"
       ],
-      "conseils": "Structure : Hola a todos: / Os deseo un feliz año 2027. / Empezamos el año con buen pie, porque… / Las ventas van viento en popa: … / ¿Alguien me puede echar una mano con…? / ¡Manos a la obra! / Un saludo. Comme tu écris à des collègues, utilise vosotros (os, podéis), pas ustedes."
+      "conseils": "Structure : Estimada señora Ferrer: / Le escribo en relación con su pedido, cuya entrega estaba prevista para… / Ha surgido un contratiempo: la mercancía sigue en la aduana. / Acabamos de enviar… / Le entregaremos el pedido el… / Lamentamos las molestias. / Un cordial saludo. C'est une cliente : garde usted du début à la fin et évite les expressions familières."
     }
   }
 }

@@ -1,202 +1,6 @@
 {
   "jours": [
     {
-      "date": "2026-12-26",
-      "en": {
-        "titre": "Révision : present perfect, candidature, chiffres, -ing / to et téléphone",
-        "mots": [
-          {
-            "mot": "an outage",
-            "trad": "une panne, une coupure (courant, réseau)",
-            "exemple": "A power outage stopped production for two hours."
-          },
-          {
-            "mot": "to retire",
-            "trad": "prendre sa retraite",
-            "exemple": "Our sales manager will retire next summer."
-          },
-          {
-            "mot": "a household",
-            "trad": "un ménage, un foyer",
-            "exemple": "Chinese households are saving more and buying less."
-          },
-          {
-            "mot": "to turn down",
-            "trad": "refuser, décliner",
-            "exemple": "The supplier turned down our offer."
-          },
-          {
-            "mot": "loss-making",
-            "trad": "déficitaire",
-            "exemple": "The group will sell its loss-making factories."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte ?",
-            "choix": [
-              "We have received your order yesterday.",
-              "We received your order yesterday.",
-              "We have receive your order yesterday."
-            ],
-            "reponse": 1,
-            "explication": "Yesterday est une date terminée : on utilise le prétérit, received."
-          },
-          {
-            "type": "trou",
-            "phrase": "She has worked here ___ 2024. (depuis)",
-            "reponse": [
-              "since"
-            ],
-            "explication": "Since + point de départ (2024, Monday) ; for + durée (two years)."
-          },
-          {
-            "type": "trou",
-            "phrase": "We are considering ___ (hire) an intern in April.",
-            "reponse": [
-              "hiring"
-            ],
-            "explication": "Consider est toujours suivi de -ing : considering hiring."
-          },
-          {
-            "type": "qcm",
-            "question": "Sur un devis britannique, tu lis « €1.250 per unit ». L'unité coûte…",
-            "choix": [
-              "mille deux cent cinquante euros",
-              "cent vingt-cinq euros",
-              "un euro vingt-cinq"
-            ],
-            "reponse": 2,
-            "explication": "En anglais, le point indique les décimales : 1.250 = un euro vingt-cinq. Mille deux cent cinquante s'écrit 1,250."
-          },
-          {
-            "type": "qcm",
-            "question": "L'assistante te dit : « Hold on, I'll put you through. » Que fais-tu ?",
-            "choix": [
-              "Tu restes en ligne, elle te passe quelqu'un",
-              "Tu raccroches, elle te rappellera",
-              "Tu répètes ton nom, elle n'a pas compris"
-            ],
-            "reponse": 0,
-            "explication": "Hold on = ne quittez pas ; put someone through = transférer l'appel."
-          },
-          {
-            "type": "ordre",
-            "fr": "Merci de m'avoir rappelé si vite",
-            "mots": [
-              "calling",
-              "so",
-              "Thank",
-              "back",
-              "for",
-              "quickly",
-              "you",
-              "me"
-            ],
-            "reponse": "Thank you for calling me back so quickly"
-          }
-        ]
-      },
-      "es": {
-        "titre": "Repaso : he firmado o firmé, la candidatura, pagué, se lo envío y hablar de dinero",
-        "mots": [
-          {
-            "mot": "jubilarse",
-            "trad": "prendre sa retraite",
-            "exemple": "Mi jefa se jubila en junio."
-          },
-          {
-            "mot": "el apagón",
-            "trad": "la coupure de courant, la panne",
-            "exemple": "El apagón paralizó la fábrica durante dos horas."
-          },
-          {
-            "mot": "cotizar",
-            "trad": "cotiser ; être coté (en Bourse)",
-            "exemple": "La empresa cotiza en la Bolsa de Madrid."
-          },
-          {
-            "mot": "rechazar",
-            "trad": "refuser, rejeter",
-            "exemple": "El cliente rechazó nuestra oferta."
-          },
-          {
-            "mot": "deficitario",
-            "trad": "déficitaire",
-            "exemple": "El grupo cerrará sus fábricas deficitarias."
-          }
-        ],
-        "exercices": [
-          {
-            "type": "trou",
-            "phrase": "Ayer ___ (buscar, indefinido, yo) otro proveedor en internet.",
-            "reponse": [
-              "busqué"
-            ],
-            "explication": "Ayer demande l'indefinido, et c devient qu devant é pour garder le son [k] : busqué."
-          },
-          {
-            "type": "qcm",
-            "question": "« J'ai envoyé la facture à la cliente » (ce matin, en Espagne) se dit…",
-            "choix": [
-              "Le la he enviado.",
-              "La se he enviado.",
-              "Se la he enviado."
-            ],
-            "reponse": 2,
-            "explication": "Le devient se devant la, et le pronom indirect passe toujours en premier : se la he enviado."
-          },
-          {
-            "type": "qcm",
-            "question": "Quelle phrase est correcte en espagnol d'Espagne ?",
-            "choix": [
-              "La semana pasada hemos firmado el contrato.",
-              "La semana pasada firmamos el contrato.",
-              "La semana pasada habemos firmado el contrato."
-            ],
-            "reponse": 1,
-            "explication": "La semana pasada est une période terminée : indefinido, firmamos."
-          },
-          {
-            "type": "trou",
-            "phrase": "El contrato está listo. ___ (enviar, imperativo, usted + a ella + el contrato) hoy mismo.",
-            "reponse": [
-              "Envíeselo",
-              "envíeselo"
-            ],
-            "explication": "Impératif envíe + se + lo : les pronoms se collent et le tilde reste, envíeselo."
-          },
-          {
-            "type": "qcm",
-            "question": "« Este pedido no nos sale a cuenta » veut dire que la commande…",
-            "choix": [
-              "n'est pas rentable pour nous",
-              "n'a pas été payée",
-              "n'apparaît pas sur la facture"
-            ],
-            "reponse": 0,
-            "explication": "Salir a cuenta = valoir le coup financièrement."
-          },
-          {
-            "type": "ordre",
-            "fr": "Je voudrais intégrer votre équipe en avril",
-            "mots": [
-              "equipo",
-              "Me",
-              "a",
-              "abril",
-              "gustaría",
-              "su",
-              "en",
-              "incorporarme"
-            ],
-            "reponse": "Me gustaría incorporarme a su equipo en abril"
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-27",
       "en": {
         "titre": "Révision légère : expliquer un retard de livraison à un client",
@@ -1360,6 +1164,199 @@
               "nuevo"
             ],
             "reponse": "El nuevo proyecto va viento en popa"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "en": {
+        "titre": "Révision : futur, douane, lettres muettes, indénombrables et présentation orale",
+        "mots": [
+          {
+            "mot": "a ban",
+            "trad": "une interdiction",
+            "exemple": "The ban on Chinese cars will last fifteen years."
+          },
+          {
+            "mot": "a breach",
+            "trad": "une violation, un manquement (contrat, règle)",
+            "exemple": "Late delivery is a breach of contract."
+          },
+          {
+            "mot": "to soar",
+            "trad": "monter en flèche, s'envoler",
+            "exemple": "Energy prices soared after the attack."
+          },
+          {
+            "mot": "an investor",
+            "trad": "un investisseur",
+            "exemple": "Investors are worried about the war."
+          },
+          {
+            "mot": "a setback",
+            "trad": "un revers, un contretemps",
+            "exemple": "Losing this client is a serious setback."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "trou",
+            "phrase": "We'll pay you as soon as we ___ (receive) the invoice.",
+            "reponse": [
+              "receive"
+            ],
+            "explication": "Après as soon as, on met le présent, même si le sens est futur."
+          },
+          {
+            "type": "qcm",
+            "question": "Le téléphone sonne, personne ne bouge. Tu dis :",
+            "choix": [
+              "I'm answering it at 3 p.m.",
+              "I answer it usually.",
+              "I'll get it!"
+            ],
+            "reponse": 2,
+            "explication": "Décision prise à l'instant : will. « I'll get it » = je réponds."
+          },
+          {
+            "type": "qcm",
+            "question": "Contrat CIF Dublin : qui paie le transport maritime et l'assurance ?",
+            "choix": [
+              "Le vendeur",
+              "L'acheteur",
+              "Le transporteur"
+            ],
+            "reponse": 0,
+            "explication": "CIF = cost, insurance and freight : ces frais sont à la charge du vendeur, jusqu'au port d'arrivée."
+          },
+          {
+            "type": "trou",
+            "phrase": "The equipment ___ (be, présent) still in the warehouse.",
+            "reponse": [
+              "is"
+            ],
+            "explication": "Equipment est indénombrable, donc toujours singulier : the equipment is."
+          },
+          {
+            "type": "qcm",
+            "question": "Dans quel mot entend-on vraiment le b ?",
+            "choix": [
+              "debt",
+              "doubt",
+              "number"
+            ],
+            "reponse": 2,
+            "explication": "Le b est muet dans debt et doubt, mais il se prononce dans number."
+          },
+          {
+            "type": "ordre",
+            "fr": "Laissez-moi vous présenter nos résultats étape par étape",
+            "mots": [
+              "through",
+              "me",
+              "our",
+              "Let",
+              "results",
+              "walk",
+              "you"
+            ],
+            "reponse": "Let me walk you through our results"
+          }
+        ]
+      },
+      "es": {
+        "titre": "Repaso : perífrasis, aduana, haber / a ver, cuyo y expresiones de proyectos",
+        "mots": [
+          {
+            "mot": "la prohibición",
+            "trad": "l'interdiction",
+            "exemple": "La prohibición durará quince años."
+          },
+          {
+            "mot": "el incumplimiento",
+            "trad": "le manquement, le non-respect (d'un contrat)",
+            "exemple": "El incumplimiento del contrato puede costar caro."
+          },
+          {
+            "mot": "dispararse",
+            "trad": "s'envoler, monter en flèche",
+            "exemple": "El precio del petróleo se ha disparado."
+          },
+          {
+            "mot": "el inversor",
+            "trad": "l'investisseur",
+            "exemple": "Los inversores temen una burbuja tecnológica."
+          },
+          {
+            "mot": "el contratiempo",
+            "trad": "le contretemps",
+            "exemple": "Ha surgido un contratiempo en la aduana."
+          }
+        ],
+        "exercices": [
+          {
+            "type": "qcm",
+            "question": "« Le client vient d'appeler » se dit…",
+            "choix": [
+              "El cliente acaba de llamar.",
+              "El cliente viene de llamar.",
+              "El cliente vuelve a llamar."
+            ],
+            "reponse": 0,
+            "explication": "Venir de + infinitif = acabar de. « Vuelve a llamar » veut dire « il rappelle »."
+          },
+          {
+            "type": "trou",
+            "phrase": "Es un proveedor ___ (dont) precios son muy bajos.",
+            "reponse": [
+              "cuyos"
+            ],
+            "explication": "Cuyo s'accorde avec la chose possédée : precios est masculin pluriel, donc cuyos."
+          },
+          {
+            "type": "qcm",
+            "question": "« Mañana va a ___ una reunión en el almacén. »",
+            "choix": [
+              "a ver",
+              "haber",
+              "aber"
+            ],
+            "reponse": 1,
+            "explication": "« Il va y avoir » = va a haber, avec le verbe haber."
+          },
+          {
+            "type": "trou",
+            "phrase": "El comprador tiene que pagar un ___ (droit de douane) del 10 %.",
+            "reponse": [
+              "arancel"
+            ],
+            "explication": "El arancel = le droit de douane. La aduana est le service ou le lieu."
+          },
+          {
+            "type": "qcm",
+            "question": "Ton collègue dit : « El proyecto se quedó en agua de borrajas. » Que s'est-il passé ?",
+            "choix": [
+              "Le projet a été livré en avance.",
+              "Le projet avance petit à petit.",
+              "Le projet n'a rien donné."
+            ],
+            "reponse": 2,
+            "explication": "Quedarse en agua de borrajas = tomber à l'eau, ne rien donner."
+          },
+          {
+            "type": "ordre",
+            "fr": "Cela fait deux ans que nous travaillons avec cette entreprise",
+            "mots": [
+              "empresa",
+              "dos",
+              "con",
+              "Llevamos",
+              "trabajando",
+              "esta",
+              "años"
+            ],
+            "reponse": "Llevamos dos años trabajando con esta empresa"
           }
         ]
       }
